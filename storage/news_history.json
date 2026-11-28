@@ -393,9 +393,37 @@
     "https://www.dw.com/es/encuentran-muertos-a-ocho-migrantes-en-una-embarcación-que-trataba-de-llegar-a-canarias/a-80081588?maca=spa-rss-sp-all-1122-rdf",
     "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/es/sube-a-34-la-cifra-de-muertos-en-ecuador-por-lluvias-provocadas-por-el-fenómenos-de-el-niño/a-80082986?maca=spa-rss-sp-all-1122-rdf",
-    "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region?traffic_source=rss",
+    "https://www.xataka.com.mx/cine-y-tv/autentica-maravilla-calificacion-4-1-5-este-mejor-western-2017-mejores-actuaciones-christian-bale"
   ],
   "processedSignatures": [
+    {
+      "title": "EL WESTERN HOSTILES RECONFIGURA LA NARRATIVA SOBRE EL EXPANSIONISMO",
+      "normalizedTokens": [
+        "western",
+        "hostiles",
+        "reconfigura",
+        "narrativa",
+        "expansionismo"
+      ],
+      "date": "2026-11-28T23:04:28.482Z"
+    },
+    {
+      "title": "\"Una auténtica maravilla\": con una calificación de 4.1 sobre 5, este es el mejor western de 2017 y una de las mejores actuaciones de Christian Bale",
+      "normalizedTokens": [
+        "autentica",
+        "maravilla",
+        "calificacion",
+        "mejor",
+        "western",
+        "2017",
+        "mejores",
+        "actuaciones",
+        "christian",
+        "bale"
+      ],
+      "date": "2026-11-28T23:04:28.474Z"
+    },
     {
       "title": "ESTADOS UNIDOS PRESIONA A VENEZUELA E IRAK PARA DESMANTELAR LA OPEP",
       "normalizedTokens": [
@@ -7459,34 +7487,6 @@
         "crecen"
       ],
       "date": "2026-11-11T13:40:17.595Z"
-    },
-    {
-      "title": "BANCO CENTRAL DE CHILE CONGELARÁ TASA EN 4,5% EN DICIEMBRE",
-      "normalizedTokens": [
-        "banco",
-        "central",
-        "chile",
-        "congelara",
-        "tasa",
-        "diciembre"
-      ],
-      "date": "2026-11-11T12:33:01.666Z"
-    },
-    {
-      "title": "Banco Central de Chile mantendrá tasa clave de interés en 4,5% en diciembre: sondeo operadores",
-      "normalizedTokens": [
-        "banco",
-        "central",
-        "chile",
-        "mantendra",
-        "tasa",
-        "clave",
-        "interes",
-        "diciembre",
-        "sondeo",
-        "operadores"
-      ],
-      "date": "2026-11-11T12:33:01.664Z"
     }
   ]
 }

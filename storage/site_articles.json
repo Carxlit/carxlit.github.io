@@ -1,5 +1,80 @@
 [
   {
+    "slug": "mito-frontera-reescritura-western-contemporaneo-admf",
+    "path": "noticias/mito-frontera-reescritura-western-contemporaneo-admf/",
+    "title": "El mito de la frontera y la reescritura del western contemporáneo",
+    "headline": "EL WESTERN HOSTILES RECONFIGURA LA NARRATIVA SOBRE EL EXPANSIONISMO",
+    "dek": "El resurgimiento de la película Hostiles en el catálogo de streaming reabre el debate sobre cómo la industria cultural procesa la conquista del Oeste. Detrás de sus elogios interpretativos subyace la neutralización del conflicto político mediante la culpa individual.",
+    "category": "PODER & SOCIEDAD",
+    "sourceName": "Xataka México",
+    "image": "img/mito-frontera-reescritura-western-contemporaneo-admf.jpg",
+    "photo": "img/mito-frontera-reescritura-western-contemporaneo-admf-foto.jpg",
+    "publishedAt": "2026-11-28T23:04:28.266Z",
+    "article": {
+      "slug": "mito-frontera-reescritura-western-contemporaneo-admf",
+      "title": "El mito de la frontera y la reescritura del western contemporáneo",
+      "dek": "El resurgimiento de la película Hostiles en el catálogo de streaming reabre el debate sobre cómo la industria cultural procesa la conquista del Oeste. Detrás de sus elogios interpretativos subyace la neutralización del conflicto político mediante la culpa individual.",
+      "keyFacts": [
+        "La película Hostiles fue dirigida por Scott Cooper y se estrenó a finales de 2017 con una duración de 2 horas y 15 minutos.",
+        "La trama se sitúa en 1892 y cuenta con un elenco integrado por Christian Bale, Rosamund Pike, Wes Studi, Jesse Plemons, Ben Foster y Timothée Chalamet.",
+        "En la plataforma AlloCiné registra una valoración promedio de 4.1 estrellas sobre 5 por parte de los usuarios.",
+        "El largometraje se encuentra disponible para su consumo en la plataforma Amazon Prime Video."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Según información reportada por Xataka México, el largometraje Hostiles, dirigido por Scott Cooper —autor de títulos como Crazy Heart y Black Mass—, ha recobrado visibilidad en el ecosistema digital tras su llegada a Amazon Prime Video. Con una duración de 2 horas y 15 minutos, la cinta estrenada a finales de 2017 ha mantenido un perfil destacado entre la audiencia de cine de época.",
+            "En la plataforma europea AlloCiné, la obra cuenta con una puntuación de 4.1 estrellas sobre 5. Las valoraciones del público elogian la fotografía en escenarios naturales, la atmósfera tensa y la interpretación sobria del elenco principal."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La narrativa de la película se traslada al año 1892. El capitán de caballería Joseph Blocker, encarnado por Christian Bale, recibe la misión de escoltar a Yellow Hawk (interpretado por Wes Studi), un anciano jefe cheyenne enfermo de muerte, hacia sus tierras ancestrales.",
+            "A lo largo del trayecto se suma Rosalee Quaid, interpretada por Rosamund Pike, una mujer traumatizada tras el asesinato de su familia. El grupo, completado por soldados interpretados por actores como Jesse Plemons y Timothée Chalamet, debe atravesar parajes peligrosos mientras lidia con los resentimientos acumulados tras años de enfrentamientos armados."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Desde la perspectiva de Punto Ciego, el elemento no examinado en la recepción de este largometraje es el mecanismo mediante el cual Hollywood reelabora el pasado colonial. La película sustituye la desposesión estructural y el desplazamiento forzado perpetrados por las instituciones estatales en el siglo XIX por un drama sombrío enfocado en el remordimiento y la salud mental del veterano de guerra.",
+            "Al priorizar los silencios tensos y la reconciliación entre víctimas y victimarios en un plano puramente personal, la obra reduce un proceso de anexión territorial y dominación geopolítica a un mero conflicto de moralidad individual."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Gana la industria del entretenimiento y las plataformas de distribución, que logran rentabilizar contenidos de catálogo al presentarlos bajo una apariencia de revisión crítica y madurez cinematográfica.",
+            "Pierde la comprensión histórica objetiva, en tanto la violencia de Estado queda amortiguada por la estética de la desolación y por la redención personal de sus ejecutores."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Resulta clave observar el comportamiento del algoritmo de las plataformas de streaming en la promoción de ficciones históricas y cómo estas producciones continúan moldeando la percepción pública global sobre la formación de los Estados del Norte de América."
+          ]
+        }
+      ],
+      "tags": [
+        "Cine",
+        "Streaming",
+        "Estados Unidos",
+        "Poder Cuestionado",
+        "Historia"
+      ],
+      "sources": [
+        {
+          "name": "Xataka México",
+          "title": "\"Una auténtica maravilla\": con una calificación de 4.1 sobre 5, este es el mejor western de 2017 y una de las mejores actuaciones de Christian Bale",
+          "url": "https://www.xataka.com.mx/cine-y-tv/autentica-maravilla-calificacion-4-1-5-este-mejor-western-2017-mejores-actuaciones-christian-bale"
+        }
+      ],
+      "wordCount": 422
+    },
+    "blindSpot": "Detrás de la recepción favorable en plataformas de streaming se esconde la tendencia de la industria cinematográfica a sustituir la responsabilidad del Estado en el despojo de los pueblos originarios por un conflicto moral e introspectivo de arrepentimiento individual."
+  },
+  {
     "slug": "explosion-junto-escuela-kunar-expone-falta-wrbi",
     "path": "noticias/explosion-junto-escuela-kunar-expone-falta-wrbi/",
     "title": "Explosión junto a una escuela en Kunar expone la falta de control en Afganistán",
