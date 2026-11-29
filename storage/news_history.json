@@ -398,9 +398,40 @@
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EcTQ1ZXZfTG85UHV5MmlzZWZIdjNSUWhGcHlzUGJ6eVhJSFY1bUlwbW0zdXZjel9pWGZjZzhHUEo0WC1ZNkhWV3F4RVF0emhNY1JUWnZtWVB5TjdFbzN1REpFMW5xVE9nakdoazViVXJBVTBVTFFFbUpmcjU?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
-    "https://elpais.com/us/2026-11-28/capitalismo-de-estado-a-la-estadounidense-como-trump-normaliza-la-injerencia-en-las-grandes-empresas.html"
+    "https://elpais.com/us/2026-11-28/capitalismo-de-estado-a-la-estadounidense-como-trump-normaliza-la-injerencia-en-las-grandes-empresas.html",
+    "https://www.dw.com/es/más-de-40-muertos-dejan-bombardeos-lanzados-por-el-gobierno-militar-en-cinco-regiones-de-birmania/a-80089036?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "JUNTA MILITAR BIRMANA ESCALA BOMBARDEOS TRAS HISTÓRICO FALLO INTERNACIONAL",
+      "normalizedTokens": [
+        "junta",
+        "militar",
+        "birmana",
+        "escala",
+        "bombardeos",
+        "historico",
+        "fallo",
+        "internacional"
+      ],
+      "date": "2026-11-29T06:17:14.224Z"
+    },
+    {
+      "title": "Más de 40 muertos dejan bombardeos lanzados por el Gobierno militar en cinco regiones de Birmania",
+      "normalizedTokens": [
+        "mas",
+        "muertos",
+        "dejan",
+        "bombardeos",
+        "lanzados",
+        "gobierno",
+        "militar",
+        "cinco",
+        "regiones",
+        "birmania"
+      ],
+      "date": "2026-11-29T06:17:14.221Z"
+    },
     {
       "title": "TRUMP NORMALIZA LA INTERVENCIÓN ESTATAL EN EL SECTOR PRIVADO",
       "normalizedTokens": [
@@ -7465,36 +7496,6 @@
         "artificial"
       ],
       "date": "2026-11-11T22:16:49.803Z"
-    },
-    {
-      "title": "TEHERÁN CALIFICA COMO TERRORISTAS A FUERZAS ARMADAS ARGENTINAS",
-      "normalizedTokens": [
-        "teheran",
-        "califica",
-        "terroristas",
-        "fuerzas",
-        "armadas",
-        "argentinas"
-      ],
-      "date": "2026-11-11T21:17:31.874Z"
-    },
-    {
-      "title": "La tensión por la guerra en Irán llega a Suramérica: Teherán designa como ‘terroristas’ a la Armada y la Fuerza Aérea de Argentina",
-      "normalizedTokens": [
-        "tension",
-        "guerra",
-        "iran",
-        "llega",
-        "suramerica",
-        "teheran",
-        "designa",
-        "terroristas",
-        "armada",
-        "fuerza",
-        "aerea",
-        "argentina"
-      ],
-      "date": "2026-11-11T21:17:31.872Z"
     }
   ]
 }
