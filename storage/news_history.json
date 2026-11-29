@@ -397,9 +397,36 @@
     "https://www.xataka.com.mx/cine-y-tv/autentica-maravilla-calificacion-4-1-5-este-mejor-western-2017-mejores-actuaciones-christian-bale",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EcTQ1ZXZfTG85UHV5MmlzZWZIdjNSUWhGcHlzUGJ6eVhJSFY1bUlwbW0zdXZjel9pWGZjZzhHUEo0WC1ZNkhWV3F4RVF0emhNY1JUWnZtWVB5TjdFbzN1REpFMW5xVE9nakdoazViVXJBVTBVTFFFbUpmcjU?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5"
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
+    "https://elpais.com/us/2026-11-28/capitalismo-de-estado-a-la-estadounidense-como-trump-normaliza-la-injerencia-en-las-grandes-empresas.html"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP NORMALIZA LA INTERVENCIÓN ESTATAL EN EL SECTOR PRIVADO",
+      "normalizedTokens": [
+        "trump",
+        "normaliza",
+        "intervencion",
+        "estatal",
+        "sector",
+        "privado"
+      ],
+      "date": "2026-11-29T03:08:10.192Z"
+    },
+    {
+      "title": "Capitalismo de Estado a la estadounidense: cómo Trump normaliza la injerencia en las grandes empresas",
+      "normalizedTokens": [
+        "capitalismo",
+        "estado",
+        "estadounidense",
+        "trump",
+        "normaliza",
+        "injerencia",
+        "grandes",
+        "empresas"
+      ],
+      "date": "2026-11-29T03:08:10.182Z"
+    },
     {
       "title": "ATAQUE DE DRON ISRAELÍ MATA A DOS MIEMBROS DE MSF EN GAZA",
       "normalizedTokens": [
@@ -7468,31 +7495,6 @@
         "argentina"
       ],
       "date": "2026-11-11T21:17:31.872Z"
-    },
-    {
-      "title": "KENIA LOGRA CONTENER EL BROTE DE ÉBOLA TRAS CASOS IMPORTADOS",
-      "normalizedTokens": [
-        "kenia",
-        "logra",
-        "contener",
-        "brote",
-        "ebola",
-        "casos",
-        "importados"
-      ],
-      "date": "2026-11-11T19:20:36.390Z"
-    },
-    {
-      "title": "Kenya's last Ebola patient leaves hospital",
-      "normalizedTokens": [
-        "kenya",
-        "last",
-        "ebola",
-        "patient",
-        "leaves",
-        "hospital"
-      ],
-      "date": "2026-11-11T19:20:36.389Z"
     }
   ]
 }
