@@ -407,6 +407,32 @@
   ],
   "processedSignatures": [
     {
+      "title": "TRUMP NORMALIZA LA INTERVENCIÓN ESTATAL EN EL SECTOR PRIVADO",
+      "normalizedTokens": [
+        "trump",
+        "normaliza",
+        "intervencion",
+        "estatal",
+        "sector",
+        "privado"
+      ],
+      "date": "2026-11-29T14:14:29.265Z"
+    },
+    {
+      "title": "Capitalismo de Estado a la estadounidense: cómo Trump normaliza la injerencia en las grandes empresas",
+      "normalizedTokens": [
+        "capitalismo",
+        "estado",
+        "estadounidense",
+        "trump",
+        "normaliza",
+        "injerencia",
+        "grandes",
+        "empresas"
+      ],
+      "date": "2026-11-29T14:14:29.263Z"
+    },
+    {
       "title": "VIOLENCIA EN BANGLADÉS TRAS EL ANUNCIO DE RETORNO DE HASINA",
       "normalizedTokens": [
         "violencia",
@@ -7474,39 +7500,6 @@
         "dolares"
       ],
       "date": "2026-11-12T11:02:18.166Z"
-    },
-    {
-      "title": "COLAPSO EN BROOKLYN EXPONE FALLAS DE REGULACIÓN INMOBILIARIA",
-      "normalizedTokens": [
-        "colapso",
-        "brooklyn",
-        "expone",
-        "fallas",
-        "regulacion",
-        "inmobiliaria"
-      ],
-      "date": "2026-11-12T06:31:56.716Z"
-    },
-    {
-      "title": "At least two dead while others are trapped in the rubble after a building collapse in New York City",
-      "normalizedTokens": [
-        "least",
-        "two",
-        "dead",
-        "while",
-        "others",
-        "are",
-        "trapped",
-        "the",
-        "rubble",
-        "after",
-        "building",
-        "collapse",
-        "new",
-        "york",
-        "city"
-      ],
-      "date": "2026-11-12T06:31:56.714Z"
     }
   ]
 }
