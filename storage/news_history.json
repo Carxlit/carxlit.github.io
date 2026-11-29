@@ -407,6 +407,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "SANITAS CONFIRMA CIBERATAQUE CON EXPOSICIÓN DE DATOS MÉDICOS Y DNI",
+      "normalizedTokens": [
+        "sanitas",
+        "confirma",
+        "ciberataque",
+        "exposicion",
+        "datos",
+        "medicos",
+        "dni"
+      ],
+      "date": "2026-11-29T15:23:28.572Z"
+    },
+    {
+      "title": "Sanitas confirma un ciberataque a su app y advierte de un \"riesgo alto\" de fraude y estafas",
+      "normalizedTokens": [
+        "sanitas",
+        "confirma",
+        "ciberataque",
+        "app",
+        "advierte",
+        "riesgo",
+        "alto",
+        "fraude",
+        "estafas"
+      ],
+      "date": "2026-11-29T15:23:28.570Z"
+    },
+    {
       "title": "TRUMP NORMALIZA LA INTERVENCIÓN ESTATAL EN EL SECTOR PRIVADO",
       "normalizedTokens": [
         "trump",
@@ -7468,38 +7496,6 @@
         "extremo"
       ],
       "date": "2026-11-12T11:25:20.761Z"
-    },
-    {
-      "title": "TRIBUNAL UCRANIANO CONDENA A RUSIA POR CONFISCACIÓN DE PROPIEDADES PRIVADAS",
-      "normalizedTokens": [
-        "tribunal",
-        "ucraniano",
-        "condena",
-        "rusia",
-        "confiscacion",
-        "propiedades",
-        "privadas"
-      ],
-      "date": "2026-11-12T11:02:18.168Z"
-    },
-    {
-      "title": "Un ucraniano construyó el hotel de sus sueños y entonces lo invadió Rusia. A Moscú le acaba de llegar una factura de 5,1 millones de dólares",
-      "normalizedTokens": [
-        "ucraniano",
-        "construyo",
-        "hotel",
-        "suenos",
-        "entonces",
-        "invadio",
-        "rusia",
-        "moscu",
-        "acaba",
-        "llegar",
-        "factura",
-        "millones",
-        "dolares"
-      ],
-      "date": "2026-11-12T11:02:18.166Z"
     }
   ]
 }
