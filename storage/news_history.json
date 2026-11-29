@@ -394,9 +394,36 @@
     "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/es/sube-a-34-la-cifra-de-muertos-en-ecuador-por-lluvias-provocadas-por-el-fenómenos-de-el-niño/a-80082986?maca=spa-rss-sp-all-1122-rdf",
     "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region?traffic_source=rss",
-    "https://www.xataka.com.mx/cine-y-tv/autentica-maravilla-calificacion-4-1-5-este-mejor-western-2017-mejores-actuaciones-christian-bale"
+    "https://www.xataka.com.mx/cine-y-tv/autentica-maravilla-calificacion-4-1-5-este-mejor-western-2017-mejores-actuaciones-christian-bale",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "EL DEPARTAMENTO DE PENSIONES BRITÁNICO SUFRE CIBERATAQUE MASIVO",
+      "normalizedTokens": [
+        "departamento",
+        "pensiones",
+        "britanico",
+        "sufre",
+        "ciberataque",
+        "masivo"
+      ],
+      "date": "2026-11-29T00:05:20.116Z"
+    },
+    {
+      "title": "UK pensions department says cyberattack hit services, payments unaffected",
+      "normalizedTokens": [
+        "pensions",
+        "department",
+        "says",
+        "cyberattack",
+        "hit",
+        "services",
+        "payments",
+        "unaffected"
+      ],
+      "date": "2026-11-29T00:05:20.108Z"
+    },
     {
       "title": "EL WESTERN HOSTILES RECONFIGURA LA NARRATIVA SOBRE EL EXPANSIONISMO",
       "normalizedTokens": [
@@ -7460,33 +7487,6 @@
         "prisioneros"
       ],
       "date": "2026-11-11T17:17:18.720Z"
-    },
-    {
-      "title": "TSMC BLINDA SU CADENA CON INVERSIÓN EN IA",
-      "normalizedTokens": [
-        "tsmc",
-        "blinda",
-        "cadena",
-        "inversion"
-      ],
-      "date": "2026-11-11T13:40:17.596Z"
-    },
-    {
-      "title": "TSMC aprueba inversión de hasta 1,000 millones de dólares en Anthropic y OpenAI; ventas de octubre crecen 60%",
-      "normalizedTokens": [
-        "tsmc",
-        "aprueba",
-        "inversion",
-        "000",
-        "millones",
-        "dolares",
-        "anthropic",
-        "openai",
-        "ventas",
-        "octubre",
-        "crecen"
-      ],
-      "date": "2026-11-11T13:40:17.595Z"
     }
   ]
 }

@@ -1,5 +1,90 @@
 [
   {
+    "slug": "ciberataque-departamento-pensiones-britanico-expone-fragilidad-2csq",
+    "path": "noticias/ciberataque-departamento-pensiones-britanico-expone-fragilidad-2csq/",
+    "title": "El ciberataque al departamento de pensiones británico expone la fragilidad digital del Estado",
+    "headline": "EL DEPARTAMENTO DE PENSIONES BRITÁNICO SUFRE CIBERATAQUE MASIVO",
+    "dek": "El organismo con mayor presupuesto del Reino Unido sufrió una intrusión informática que bloqueó servicios esenciales para millones de usuarios. La promesa oficial de que los pagos no sufrieron alteraciones contrasta con las dudas sobre la seguridad de la infraestructura estatal.",
+    "category": "TECNOLOGÍA & IA",
+    "sourceName": "Reuters",
+    "image": "img/ciberataque-departamento-pensiones-britanico-expone-fragilidad-2csq.jpg",
+    "photo": "img/ciberataque-departamento-pensiones-britanico-expone-fragilidad-2csq-foto.jpg",
+    "publishedAt": "2026-11-29T00:05:19.973Z",
+    "article": {
+      "slug": "ciberataque-departamento-pensiones-britanico-expone-fragilidad-2csq",
+      "title": "El ciberataque al departamento de pensiones británico expone la fragilidad digital del Estado",
+      "dek": "El organismo con mayor presupuesto del Reino Unido sufrió una intrusión informática que bloqueó servicios esenciales para millones de usuarios. La promesa oficial de que los pagos no sufrieron alteraciones contrasta con las dudas sobre la seguridad de la infraestructura estatal.",
+      "keyFacts": [
+        "El departamento afectado es el mayor pagador de gasto gubernamental en el Reino Unido.",
+        "El ciberataque bloqueó el acceso a servicios de pensiones en línea para millones de ciudadanos.",
+        "Fuentes oficiales confirmaron que los pagos programados se mantienen intactos a pesar de la brecha."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El Departamento de Trabajo y Pensiones del Reino Unido, la entidad pública que canaliza el mayor volumen de gasto gubernamental del país, confirmó haber sufrido un ciberataque que afectó directamente sus plataformas digitales.",
+            "La interrupción dejó a millones de usuarios sin acceso a los servicios de pensiones en línea, generando incertidumbre y obligando a las autoridades a activar protocolos de contención y evaluación de daños informáticos."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Según la cobertura de medios como Reuters y La Nación, el incidente recae sobre la estructura administrativa más costosa del Estado británico, un blanco atractivo para actores maliciosos que buscan vulnerar sistemas públicos esenciales.",
+            "TradingView reportó que millones de personas se vieron privadas de acceder a sus gestiones habituales a través de la red, evidenciando el impacto inmediato que una falla de esta magnitud provoca en la vida cotidiana de los contribuyentes."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras el mensaje oficial se centra en tranquilizar a la ciudadanía garantizando que las transferencias financieras directas no han sido alteradas, el trasfondo técnico revela deficiencias profundas en la arquitectura de ciberseguridad del sector público.",
+            "La dependencia de sistemas heredados y la falta de inversión sostenida en la actualización de portales ciudadanos dejan abiertas puertas traseras que ningún comunicado gubernamental logra disimular."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este escenario, los grandes perdedores son los contribuyentes y los beneficiarios, cuya confianza en la privacidad y continuidad de los servicios del Estado queda seriamente cuestionada.",
+            "Por otro lado, los organismos de defensa cibernética ganan argumentos presupuestarios para exigir mayores recursos, mientras que los actores detrás del ataque evalúan la capacidad de respuesta de una de las administraciones más digitalizadas de Europa."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los próximos movimientos del gobierno británico exigirán una auditoría transparente sobre el origen y la profundidad real de la intrusión.",
+            "Es imperativo observar si esta crisis acelera la modernización tecnológica prometida para las agencias estatales o si se limita a una contención temporal de daños reputacionales."
+          ]
+        }
+      ],
+      "tags": [
+        "Ciberseguridad",
+        "Reino Unido",
+        "Pensiones",
+        "Infraestructura",
+        "Gobierno"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "UK pensions department says cyberattack hit services, payments unaffected",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5"
+        },
+        {
+          "name": "La Nación",
+          "title": "UK's biggest-spending government department confirms it was hit by a cyberattack",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRjlWMUhtLXI1MGJXOXBqM0dWdWpWV2hUYWpEOVNVellya1RMS2JIWHMySTJrdHJyMWwtb2hRZTlqNWNmOFZSZWIyXzUyb1B6eVlLRWZnYzFVcE52YXlra01oQW5XbmZRR2FLTFBZLWFqd2xLZmZKbmFlSjdYczV1QzA4MkRubmxVYUE5WlFDd1NGQTh6U0ozS1Z4cUFDUzA5ME93RGFtV0QyRnR6NXBFS2FwSmYxT2FmaFBHYXpCT2VQQQ?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "title": "Why millions in UK have lost access to online pensions services?",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNT3p2Qzk0XzVNTkpRZ2sxT3BvSEdxWXRPd3VvSEZtZGVsUkV0bDQ4R2QybHUzN1ZzVUdFcUZKaG5nWnptazJtdU5jRDRrX1pvM0NORHVhcFkwdkk3ZUp5dlJBT2NyRDFMS196QnVpYy1JUnNoYlIwR3VFaWtNeUw3NkJwUW5TMjlnOGNOZi1XY203NTVKbUpZLTRJSjhxZmFISVZ1MnFIZjBRb003SHozU3VFY1pwSjRPYTF4cXFBZTNMU1piMFM1dUlkU19Ea3BzckRsZA?oc=5"
+        }
+      ],
+      "wordCount": 350
+    },
+    "blindSpot": "La insistencia oficial en que los pagos directos están a salvo oculta una brecha de infraestructura crítica y una vulnerabilidad sistémica en los portales de atención ciudadana que los proveedores privados llevan meses advirtiendo sin recibir presupuestos adecuados para su modernización."
+  },
+  {
     "slug": "mito-frontera-reescritura-western-contemporaneo-admf",
     "path": "noticias/mito-frontera-reescritura-western-contemporaneo-admf/",
     "title": "El mito de la frontera y la reescritura del western contemporáneo",
