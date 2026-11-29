@@ -26088,5 +26088,135 @@
       }
     },
     "publishedAt": "2026-11-29T07:34:45.805Z"
+  },
+  {
+    "id": "queue-1795950621559-gt4jm",
+    "news": {
+      "id": "0ia4ch1iq",
+      "originalUrl": "https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas",
+      "originalTitle": "Sanitas confirma un ciberataque a su app y advierte de un \"riesgo alto\" de fraude y estafas",
+      "sourceName": "Xataka",
+      "category": "TECNOLOGÍA & IA",
+      "urgencyScore": 84,
+      "headline": "SANITAS CONFIRMA CIBERATAQUE CON EXPOSICIÓN DE DATOS MÉDICOS Y DNI",
+      "subHeadline": "La aseguradora de salud notificó a sus usuarios la exfiltración de nombres, números de identificación e historial de informes tras detectar un acceso no autorizado masivo en la aplicación MiSanitas.",
+      "blindSpotAngle": "La brecha pone de manifiesto la vulnerabilidad crítica de los datos identificativos primarios e inmutables frente a contraseñas modificables. A diferencia de una clave de acceso, el DNI y la traza de especialidades médicas consultadas no pueden ser sustituidos, abriendo una ventana permanente para ataques de ingeniería social e hipotética suplantación dirigidos a los asegurados.",
+      "facebookPost": "Sanitas ha confirmado una brecha de seguridad grave en su aplicación MiSanitas tras detectar accesos no autorizados masivos. La exfiltración incluye datos de carácter personal como nombres, apellidos, DNI y metadatos del historial de informes médicos. La compañía asegura haber controlado el incidente en pocas horas y haber notificado formalmente a la Policía Nacional y a la Agencia Española de Protección de Datos (AEPD).\n\nEl aspecto más crítico de este incidente no es la rapidez del restablecimiento técnico, sino la naturaleza inalterable de los datos expuestos. Una contraseña comprometida se renueva en segundos, pero un número de documento de identidad y un expediente de consultas médicas permanecen fijos en el tiempo. Esta permanencia permite a grupos maliciosos estructurar campañas de suplantación o ingeniería social hiperespecíficas, capaces de simular comunicaciones de unidades médicas reales durante meses.\n\n¿Debería la normativa de protección de datos establecer indemnizaciones directas para los usuarios cuando la información filtrada sea de carácter inalterable? Los leemos en los comentarios.\n\nFuente: Xataka\n\n#PuntoCiego #Ciberseguridad #Privacidad",
+      "telegramPost": "<b>SANITAS CONFIRMA CIBERATAQUE CON EXPOSICIÓN DE DATOS MÉDICOS Y DNI</b>\n\n• <b>Qué ocurrió:</b> Sanitas detectó intentos masivos de acceso no autorizado en la app MiSanitas el pasado martes 24 de noviembre, confirmando la exfiltración de nombres, DNI y listados de la sección de informes médicos.\n• <b>Por qué importa:</b> Los datos de salud gozan de especial protección bajo el RGPD. Al ser datos inmutables, la exposición del DNI y antecedentes médicos extiende el riesgo de estafas e ingeniería social mucho más allá del cierre técnico del incidente.\n• <b>Qué sigue:</b> La AEPD analiza el cumplimiento de los protocolos de notificación en un contexto con precedentes de sanciones elevadas en el sector asegurador, como la multa de 5 millones de euros a Generali en 2022.",
+      "linkedInPost": "La brecha de seguridad comunicada por Sanitas en su plataforma digital MiSanitas plantea un análisis necesario sobre la gestión del riesgo de identidad en el sector corporativo. La exfiltración de nombres, números de DNI y metadatos de informes de salud afecta a variables que los usuarios no pueden sustituir, elevando el riesgo de ingeniería social a largo plazo.\n\nBajo el marco del Reglamento General de Protección de Datos (RGPD), las corporaciones deben responder en plazos estrictos de 72 horas ante el regulador cuando se detectan riesgos altos para los interesados. El precedente de multas impuestas por la AEPD a entidades del sector financiero y asegurador demuestra que la supervisión gubernamental no solo evalúa la contención inmediata, sino la idoneidad de los controles defensivos previos.\n\nLas organizaciones que gestionan datos de salud enfrentan hoy una redefinición de sus métricas de continuidad de negocio y reputación institucional.\n\nFuente: Xataka\n\n#PuntoCiego #Ciberseguridad #GestionDeRiesgos",
+      "blueskyPost": "Sanitas sufre brecha de datos en MiSanitas: DNI e historial médico exfiltrados. A diferencia de una clave, tu identidad y registros no se cambian tras el ataque. #PuntoCiego #Ciberseguridad",
+      "copies": {
+        "facebook": "Sanitas ha confirmado una brecha de seguridad grave en su aplicación MiSanitas tras detectar accesos no autorizados masivos. La exfiltración incluye datos de carácter personal como nombres, apellidos, DNI y metadatos del historial de informes médicos. La compañía asegura haber controlado el incidente en pocas horas y haber notificado formalmente a la Policía Nacional y a la Agencia Española de Protección de Datos (AEPD).\n\nEl aspecto más crítico de este incidente no es la rapidez del restablecimiento técnico, sino la naturaleza inalterable de los datos expuestos. Una contraseña comprometida se renueva en segundos, pero un número de documento de identidad y un expediente de consultas médicas permanecen fijos en el tiempo. Esta permanencia permite a grupos maliciosos estructurar campañas de suplantación o ingeniería social hiperespecíficas, capaces de simular comunicaciones de unidades médicas reales durante meses.\n\n¿Debería la normativa de protección de datos establecer indemnizaciones directas para los usuarios cuando la información filtrada sea de carácter inalterable? Los leemos en los comentarios. #PuntoCiego #Ciberseguridad #Privacidad",
+        "telegram": "<b>SANITAS CONFIRMA CIBERATAQUE CON EXPOSICIÓN DE DATOS MÉDICOS Y DNI</b>\n\n• <b>Qué ocurrió:</b> Sanitas detectó intentos masivos de acceso no autorizado en la app MiSanitas el pasado martes 24 de noviembre, confirmando la exfiltración de nombres, DNI y listados de la sección de informes médicos.\n• <b>Por qué importa:</b> Los datos de salud gozan de especial protección bajo el RGPD. Al ser datos inmutables, la exposición del DNI y antecedentes médicos extiende el riesgo de estafas e ingeniería social mucho más allá del cierre técnico del incidente.\n• <b>Qué sigue:</b> La AEPD analiza el cumplimiento de los protocolos de notificación en un contexto con precedentes de sanciones elevadas en el sector asegurador, como la multa de 5 millones de euros a Generali en 2022.",
+        "bluesky": "Sanitas sufre brecha de datos en MiSanitas: DNI e historial médico exfiltrados. A diferencia de una clave, tu identidad y registros no se cambian tras el ataque. #PuntoCiego #Ciberseguridad",
+        "linkedIn": "La brecha de seguridad comunicada por Sanitas en su plataforma digital MiSanitas plantea un análisis necesario sobre la gestión del riesgo de identidad en el sector corporativo. La exfiltración de nombres, números de DNI y metadatos de informes de salud afecta a variables que los usuarios no pueden sustituir, elevando el riesgo de ingeniería social a largo plazo.\n\nBajo el marco del Reglamento General de Protección de Datos (RGPD), las corporaciones deben responder en plazos estrictos de 72 horas ante el regulador cuando se detectan riesgos altos para los interesados. El precedente de multas impuestas por la AEPD a entidades del sector financiero y asegurador demuestra que la supervisión gubernamental no solo evalúa la contención inmediata, sino la idoneidad de los controles defensivos previos.\n\nLas organizaciones que gestionan datos de salud enfrentan hoy una redefinición de sus métricas de continuidad de negocio y reputación institucional. #PuntoCiego #Ciberseguridad #GestionDeRiesgos"
+      },
+      "article": {
+        "slug": "sanitas-confirma-ciberataque-aplicacion-filtracion-datos-ib3e",
+        "title": "Sanitas confirma un ciberataque en su aplicación con filtración de datos personales y médicos",
+        "dek": "La aseguradora notifica un riesgo alto de fraudes tras la exfiltración de nombres, DNI y registros de informes. El carácter inalterable de los datos expuestos prolonga la vulnerabilidad de los clientes.",
+        "keyFacts": [
+          "Sanitas detectó intentos masivos de acceso no autorizado a la app MiSanitas el pasado martes 24 de noviembre.",
+          "Los datos exfiltrados comprenden nombres, apellidos, números de DNI y la lista de documentos de la sección de informes médicos.",
+          "La compañía notificó el incidente a la Policía Nacional y a la Agencia Española de Protección de Datos (AEPD).",
+          "El Reglamento General de Protección de Datos (RGPD) otorga a la información de salud la consideración de categoría especialmente protegida.",
+          "En 2022, la AEPD sancionó a la aseguradora Generali con 5 millones de euros por una filtración de datos de clientes."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "Según reportó el portal especializado Xataka, la aseguradora Sanitas ha comenzado a comunicar por correo electrónico a sus clientes la ocurrencia de un incidente de seguridad grave en su plataforma MiSanitas. La anomalía fue identificada el pasado martes 24 de noviembre, cuando los sistemas informáticos de la entidad detectaron una oleada masiva de intentos de acceso no autorizado a cuentas de usuarios.",
+              "La investigación interna de la empresa confirmó que los atacantes lograron obtener acceso de lectura a información confidencial. Entre los datos expuestos figuran los nombres, apellidos, números de DNI y la relación de documentos almacenados en la sección de informes médicos. Sanitas aclaró que la filtración alcanzó a los metadatos y listados de asistencia, sin que se hayan expuesto diagnósticos o resultados completos, y afirmó haber contenido el incidente horas después de su detección."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "El marco regulatorio europeo impone obligaciones estrictas para el tratamiento de información médica. El Reglamento General de Protección de Datos (RGPD) clasifica estos registros como categorías especiales de datos, exigiendo a los responsables corporativos medidas de seguridad proporcionales a la gravedad del riesgo.",
+              "La legislación establece que las empresas afectadas deben notificar cualquier brecha a la Agencia Española de Protección de Datos (AEPD) en un plazo máximo de 72 horas desde que se tiene constancia del suceso, además de informar directamente a los usuarios en escenarios de riesgo elevado. El cumplimiento riguroso de estos plazos es determinante para evitar sanciones administrativas, como ocurrió en 2022 cuando Generali recibió una multa de 5 millones de euros tras una brecha de datos, sanción que posteriormente fue recurrida."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "El análisis de Punto Ciego pone de relieve una asimetría fundamental entre la respuesta técnica corporativa y la protección real del ciudadano. Mientras la empresa da por resuelto el incidente al cerrar la vulnerabilidad del servidor, la información exfiltrada mantiene su vigencia de forma indefinida.",
+              "Una contraseña comprometida se puede cambiar de forma inmediata, pero el número de DNI y el historial de atención médica son inmutables. La combinación de identidad real con datos sobre especialidades de salud atendidas proporciona a los ciberdelincuentes el insumo perfecto para diseñar ataques de ingeniería social y spear-phishing de alta precisión, suplantando a centros de salud o gestores durante meses."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "Los grupos dedicados al cibercrimen obtienen una base de datos valiosa para ejecutar estafas dirigidas con un porcentaje de éxito superior al del correo basura tradicional. Por su parte, la aseguradora encara un impacto directo a la confianza de sus asegurados y el escrutinio de las autoridades reguladoras.",
+              "Los clientes afectados asumen el costo principal del incidente. Además de la vulneración de su privacidad personal, se ven expuestos de forma permanente a intentos de fraude sin disponer de mecanismos para anular o renovar los datos de identidad que han sido filtrados."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "Corresponde observar las resoluciones que emita la AEPD tras evaluar las auditorías de seguridad presentadas por Sanitas. Asimismo, será relevante comprobar si la entidad hace pública la cifra total de usuarios afectados y los detalles del vector de entrada utilizado durante el ataque."
+            ]
+          }
+        ],
+        "tags": [
+          "ciberseguridad",
+          "sanitas",
+          "privacidad",
+          "aepd",
+          "rgpd",
+          "proteccion de datos"
+        ],
+        "sources": [
+          {
+            "name": "Xataka",
+            "title": "Sanitas confirma un ciberataque a su app y advierte de un \"riesgo alto\" de fraude y estafas",
+            "url": "https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas"
+          },
+          {
+            "name": "Prensa Mercosur",
+            "title": "Disneyland París ha convertido 11.200 plazas de su aparcamiento en una de las mayores centrales solares sobre parkings de Europa",
+            "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORzZyQXJlR01xV2h4WXlwSDFNang3b1VINU95QkpIRXlnVG5xbkQ3R2ZTVERzSUtxRU5YWlJGWG9RVzRzenl0SWJCMzF0NTVHLUVHcEdiQktBSjBqTGJTcndNcEc3NHpWRk15MW9sZk5pT1BsdlkxdjJUOEN3eXFoLWJPQVd2U0lzUWxRZGQzZHhES1BZNjViRjlTMXp5TVRialJTZFg0eHQ5amVTdk9OeWw3ZU9ZN3hJN1ZGWXdsTW1iaF9KaU5oTGdrS0ZKMmptREctdlpSUDl4dHdVOFgzSjRzZnF3anhIMWhQYlhmX3FuV1lEUThSQ3VySQ?oc=5"
+          },
+          {
+            "name": "Prensa Mercosur",
+            "title": "Francia — En Francia han ideado una segunda vida para los aviones de pasajeros: convertirlos en hidroaviones contra incendios",
+            "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQR3dHT3JTc1psWlVraE13d2U3TUdoX2Z5NWJZckFmSVk0WXQzQmcxdjQ5Y1BYZF9DUVJoX0l0Vi1EazVCNTI1ZGE1RTdVTlRUMnZxeHZqaWQydy1wMmdYLUphZTVoZnZXeUhscE1vQjNORXRMcGEteldFUkxnVjZvVkUzcVlUVVAwVHhxZzUwcjVuaFUyZHNLcmdNbEVGZTE1MHF2WVRuNHFvRlpsTFltaGJUYVhuQk9mMWNTQVpmMDhSVUhQT2lQdS1ZZVlVRGhGdXFaaVdZc2hYbjBucTFzekdpWC1Ib2tJR3ZpRTdzaDZxenc?oc=5"
+          }
+        ],
+        "wordCount": 532
+      },
+      "videoScript": {
+        "hook": "¿Sabías que un ciberataque a Sanitas expuso datos médicos y DNI de sus usuarios?",
+        "beats": [
+          "Ojo porque los atacantes lograron filtrar nombres, números de DNI y listados de informes desde la aplicación MiSanitas.",
+          "Precedentes similares han costado sanciones de 5 millones de euros, pero la empresa asegura tener la situación bajo control.",
+          "Lo que nadie dice es que, a diferencia de una contraseña, tu documento de identidad y tu historial no se pueden cambiar."
+        ],
+        "close": "Lee el análisis completo sobre esta brecha en el enlace del perfil."
+      },
+      "rawImageUrl": "https://i.blogs.es/c520b9/sanitasss/840_560.jpeg",
+      "status": "pending",
+      "createdAt": "2026-11-29T11:10:18.376Z",
+      "cardImageUrl": "/news-cards/news-0ia4ch1iq-1795950618376.jpg",
+      "reelCoverUrl": "/news-cards/news-0ia4ch1iq-1795950619991-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-0ia4ch1iq-1795950620472-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/sanitas-confirma-ciberataque-aplicacion-filtracion-datos-ib3e/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-11-29T14:19:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-11-29T11:10:21.559Z"
   }
 ]

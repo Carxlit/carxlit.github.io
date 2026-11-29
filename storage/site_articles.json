@@ -1,5 +1,92 @@
 [
   {
+    "slug": "sanitas-confirma-ciberataque-aplicacion-filtracion-datos-ib3e",
+    "path": "noticias/sanitas-confirma-ciberataque-aplicacion-filtracion-datos-ib3e/",
+    "title": "Sanitas confirma un ciberataque en su aplicación con filtración de datos personales y médicos",
+    "headline": "SANITAS CONFIRMA CIBERATAQUE CON EXPOSICIÓN DE DATOS MÉDICOS Y DNI",
+    "dek": "La aseguradora notifica un riesgo alto de fraudes tras la exfiltración de nombres, DNI y registros de informes. El carácter inalterable de los datos expuestos prolonga la vulnerabilidad de los clientes.",
+    "category": "TECNOLOGÍA & IA",
+    "sourceName": "Xataka",
+    "image": "img/sanitas-confirma-ciberataque-aplicacion-filtracion-datos-ib3e.jpg",
+    "photo": "img/sanitas-confirma-ciberataque-aplicacion-filtracion-datos-ib3e-foto.jpg",
+    "publishedAt": "2026-11-29T11:10:21.421Z",
+    "article": {
+      "slug": "sanitas-confirma-ciberataque-aplicacion-filtracion-datos-ib3e",
+      "title": "Sanitas confirma un ciberataque en su aplicación con filtración de datos personales y médicos",
+      "dek": "La aseguradora notifica un riesgo alto de fraudes tras la exfiltración de nombres, DNI y registros de informes. El carácter inalterable de los datos expuestos prolonga la vulnerabilidad de los clientes.",
+      "keyFacts": [
+        "Sanitas detectó intentos masivos de acceso no autorizado a la app MiSanitas el pasado martes 24 de noviembre.",
+        "Los datos exfiltrados comprenden nombres, apellidos, números de DNI y la lista de documentos de la sección de informes médicos.",
+        "La compañía notificó el incidente a la Policía Nacional y a la Agencia Española de Protección de Datos (AEPD).",
+        "El Reglamento General de Protección de Datos (RGPD) otorga a la información de salud la consideración de categoría especialmente protegida.",
+        "En 2022, la AEPD sancionó a la aseguradora Generali con 5 millones de euros por una filtración de datos de clientes."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Según reportó el portal especializado Xataka, la aseguradora Sanitas ha comenzado a comunicar por correo electrónico a sus clientes la ocurrencia de un incidente de seguridad grave en su plataforma MiSanitas. La anomalía fue identificada el pasado martes 24 de noviembre, cuando los sistemas informáticos de la entidad detectaron una oleada masiva de intentos de acceso no autorizado a cuentas de usuarios.",
+            "La investigación interna de la empresa confirmó que los atacantes lograron obtener acceso de lectura a información confidencial. Entre los datos expuestos figuran los nombres, apellidos, números de DNI y la relación de documentos almacenados en la sección de informes médicos. Sanitas aclaró que la filtración alcanzó a los metadatos y listados de asistencia, sin que se hayan expuesto diagnósticos o resultados completos, y afirmó haber contenido el incidente horas después de su detección."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El marco regulatorio europeo impone obligaciones estrictas para el tratamiento de información médica. El Reglamento General de Protección de Datos (RGPD) clasifica estos registros como categorías especiales de datos, exigiendo a los responsables corporativos medidas de seguridad proporcionales a la gravedad del riesgo.",
+            "La legislación establece que las empresas afectadas deben notificar cualquier brecha a la Agencia Española de Protección de Datos (AEPD) en un plazo máximo de 72 horas desde que se tiene constancia del suceso, además de informar directamente a los usuarios en escenarios de riesgo elevado. El cumplimiento riguroso de estos plazos es determinante para evitar sanciones administrativas, como ocurrió en 2022 cuando Generali recibió una multa de 5 millones de euros tras una brecha de datos, sanción que posteriormente fue recurrida."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El análisis de Punto Ciego pone de relieve una asimetría fundamental entre la respuesta técnica corporativa y la protección real del ciudadano. Mientras la empresa da por resuelto el incidente al cerrar la vulnerabilidad del servidor, la información exfiltrada mantiene su vigencia de forma indefinida.",
+            "Una contraseña comprometida se puede cambiar de forma inmediata, pero el número de DNI y el historial de atención médica son inmutables. La combinación de identidad real con datos sobre especialidades de salud atendidas proporciona a los ciberdelincuentes el insumo perfecto para diseñar ataques de ingeniería social y spear-phishing de alta precisión, suplantando a centros de salud o gestores durante meses."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Los grupos dedicados al cibercrimen obtienen una base de datos valiosa para ejecutar estafas dirigidas con un porcentaje de éxito superior al del correo basura tradicional. Por su parte, la aseguradora encara un impacto directo a la confianza de sus asegurados y el escrutinio de las autoridades reguladoras.",
+            "Los clientes afectados asumen el costo principal del incidente. Además de la vulneración de su privacidad personal, se ven expuestos de forma permanente a intentos de fraude sin disponer de mecanismos para anular o renovar los datos de identidad que han sido filtrados."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Corresponde observar las resoluciones que emita la AEPD tras evaluar las auditorías de seguridad presentadas por Sanitas. Asimismo, será relevante comprobar si la entidad hace pública la cifra total de usuarios afectados y los detalles del vector de entrada utilizado durante el ataque."
+          ]
+        }
+      ],
+      "tags": [
+        "ciberseguridad",
+        "sanitas",
+        "privacidad",
+        "aepd",
+        "rgpd",
+        "proteccion de datos"
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "title": "Sanitas confirma un ciberataque a su app y advierte de un \"riesgo alto\" de fraude y estafas",
+          "url": "https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas"
+        },
+        {
+          "name": "Prensa Mercosur",
+          "title": "Disneyland París ha convertido 11.200 plazas de su aparcamiento en una de las mayores centrales solares sobre parkings de Europa",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORzZyQXJlR01xV2h4WXlwSDFNang3b1VINU95QkpIRXlnVG5xbkQ3R2ZTVERzSUtxRU5YWlJGWG9RVzRzenl0SWJCMzF0NTVHLUVHcEdiQktBSjBqTGJTcndNcEc3NHpWRk15MW9sZk5pT1BsdlkxdjJUOEN3eXFoLWJPQVd2U0lzUWxRZGQzZHhES1BZNjViRjlTMXp5TVRialJTZFg0eHQ5amVTdk9OeWw3ZU9ZN3hJN1ZGWXdsTW1iaF9KaU5oTGdrS0ZKMmptREctdlpSUDl4dHdVOFgzSjRzZnF3anhIMWhQYlhmX3FuV1lEUThSQ3VySQ?oc=5"
+        },
+        {
+          "name": "Prensa Mercosur",
+          "title": "Francia — En Francia han ideado una segunda vida para los aviones de pasajeros: convertirlos en hidroaviones contra incendios",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQR3dHT3JTc1psWlVraE13d2U3TUdoX2Z5NWJZckFmSVk0WXQzQmcxdjQ5Y1BYZF9DUVJoX0l0Vi1EazVCNTI1ZGE1RTdVTlRUMnZxeHZqaWQydy1wMmdYLUphZTVoZnZXeUhscE1vQjNORXRMcGEteldFUkxnVjZvVkUzcVlUVVAwVHhxZzUwcjVuaFUyZHNLcmdNbEVGZTE1MHF2WVRuNHFvRlpsTFltaGJUYVhuQk9mMWNTQVpmMDhSVUhQT2lQdS1ZZVlVRGhGdXFaaVdZc2hYbjBucTFzekdpWC1Ib2tJR3ZpRTdzaDZxenc?oc=5"
+        }
+      ],
+      "wordCount": 532
+    },
+    "blindSpot": "La brecha pone de manifiesto la vulnerabilidad crítica de los datos identificativos primarios e inmutables frente a contraseñas modificables. A diferencia de una clave de acceso, el DNI y la traza de especialidades médicas consultadas no pueden ser sustituidos, abriendo una ventana permanente para ataques de ingeniería social e hipotética suplantación dirigidos a los asegurados."
+  },
+  {
     "slug": "muerte-mike-love-85-anos-reconfigura-cnz7",
     "path": "noticias/muerte-mike-love-85-anos-reconfigura-cnz7/",
     "title": "La muerte de Mike Love a los 85 años reconfigura el legado de Beach Boys",

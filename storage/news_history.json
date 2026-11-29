@@ -401,9 +401,38 @@
     "https://elpais.com/us/2026-11-28/capitalismo-de-estado-a-la-estadounidense-como-trump-normaliza-la-injerencia-en-las-grandes-empresas.html",
     "https://www.dw.com/es/más-de-40-muertos-dejan-bombardeos-lanzados-por-el-gobierno-militar-en-cinco-regiones-de-birmania/a-80089036?maca=spa-rss-sp-all-1122-rdf",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg?oc=5",
-    "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85"
+    "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
+    "https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas"
   ],
   "processedSignatures": [
+    {
+      "title": "SANITAS CONFIRMA CIBERATAQUE CON EXPOSICIÓN DE DATOS MÉDICOS Y DNI",
+      "normalizedTokens": [
+        "sanitas",
+        "confirma",
+        "ciberataque",
+        "exposicion",
+        "datos",
+        "medicos",
+        "dni"
+      ],
+      "date": "2026-11-29T11:10:21.573Z"
+    },
+    {
+      "title": "Sanitas confirma un ciberataque a su app y advierte de un \"riesgo alto\" de fraude y estafas",
+      "normalizedTokens": [
+        "sanitas",
+        "confirma",
+        "ciberataque",
+        "app",
+        "advierte",
+        "riesgo",
+        "alto",
+        "fraude",
+        "estafas"
+      ],
+      "date": "2026-11-29T11:10:21.571Z"
+    },
     {
       "title": "MIKE LOVE COFUNDADOR DE BEACH BOYS FALLECE A LOS 85 AÑOS",
       "normalizedTokens": [
@@ -7471,35 +7500,6 @@
         "brooklyn"
       ],
       "date": "2026-11-12T05:46:28.745Z"
-    },
-    {
-      "title": "MÉXICO OTORGA ASILO DIPLOMÁTICO A ABOGADA BOLIVIANA TRAS ATENTADO",
-      "normalizedTokens": [
-        "mexico",
-        "otorga",
-        "asilo",
-        "diplomatico",
-        "abogada",
-        "boliviana",
-        "atentado"
-      ],
-      "date": "2026-11-12T05:02:03.263Z"
-    },
-    {
-      "title": "Informe desde Ciudad de México: Nadia Beller recibe asilo político tras sobrevivir a atentado",
-      "normalizedTokens": [
-        "informe",
-        "ciudad",
-        "mexico",
-        "nadia",
-        "beller",
-        "recibe",
-        "asilo",
-        "politico",
-        "sobrevivir",
-        "atentado"
-      ],
-      "date": "2026-11-12T05:02:03.262Z"
     }
   ]
 }
