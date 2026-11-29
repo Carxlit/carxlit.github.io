@@ -400,9 +400,37 @@
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
     "https://elpais.com/us/2026-11-28/capitalismo-de-estado-a-la-estadounidense-como-trump-normaliza-la-injerencia-en-las-grandes-empresas.html",
     "https://www.dw.com/es/más-de-40-muertos-dejan-bombardeos-lanzados-por-el-gobierno-militar-en-cinco-regiones-de-birmania/a-80089036?maca=spa-rss-sp-all-1122-rdf",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg?oc=5"
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg?oc=5",
+    "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85"
   ],
   "processedSignatures": [
+    {
+      "title": "MIKE LOVE COFUNDADOR DE BEACH BOYS FALLECE A LOS 85 AÑOS",
+      "normalizedTokens": [
+        "mike",
+        "love",
+        "cofundador",
+        "beach",
+        "boys",
+        "fallece",
+        "anos"
+      ],
+      "date": "2026-11-29T07:31:56.689Z"
+    },
+    {
+      "title": "Beach Boys frontman and co-founder Mike Love dies at 85",
+      "normalizedTokens": [
+        "beach",
+        "boys",
+        "frontman",
+        "and",
+        "founder",
+        "mike",
+        "love",
+        "dies"
+      ],
+      "date": "2026-11-29T07:31:56.681Z"
+    },
     {
       "title": "HEROE DE BONDI BEACH RECIBE MAXIMA CONDECORACION AUSTRALIANA",
       "normalizedTokens": [
@@ -7472,36 +7500,6 @@
         "atentado"
       ],
       "date": "2026-11-12T05:02:03.262Z"
-    },
-    {
-      "title": "OLEADA DE AMENAZAS FALSAS DE BOMBA PARALIZA ESCUELAS EN ITALIA",
-      "normalizedTokens": [
-        "oleada",
-        "amenazas",
-        "falsas",
-        "bomba",
-        "paraliza",
-        "escuelas",
-        "italia"
-      ],
-      "date": "2026-11-11T23:45:42.935Z"
-    },
-    {
-      "title": "Al menos 300 colegios evacuados en Italia después de que más de 6.000 recibieran amenazas de bomba",
-      "normalizedTokens": [
-        "menos",
-        "300",
-        "colegios",
-        "evacuados",
-        "italia",
-        "despues",
-        "mas",
-        "000",
-        "recibieran",
-        "amenazas",
-        "bomba"
-      ],
-      "date": "2026-11-11T23:45:42.933Z"
     }
   ]
 }
