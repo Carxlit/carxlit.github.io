@@ -395,9 +395,37 @@
     "https://www.dw.com/es/sube-a-34-la-cifra-de-muertos-en-ecuador-por-lluvias-provocadas-por-el-fenómenos-de-el-niño/a-80082986?maca=spa-rss-sp-all-1122-rdf",
     "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region?traffic_source=rss",
     "https://www.xataka.com.mx/cine-y-tv/autentica-maravilla-calificacion-4-1-5-este-mejor-western-2017-mejores-actuaciones-christian-bale",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5"
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EcTQ1ZXZfTG85UHV5MmlzZWZIdjNSUWhGcHlzUGJ6eVhJSFY1bUlwbW0zdXZjel9pWGZjZzhHUEo0WC1ZNkhWV3F4RVF0emhNY1JUWnZtWVB5TjdFbzN1REpFMW5xVE9nakdoazViVXJBVTBVTFFFbUpmcjU?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "SISMO DE MAGNITUD 5,0 SACUDE LA COSTA DE LOS ÁNGELES",
+      "normalizedTokens": [
+        "sismo",
+        "magnitud",
+        "sacude",
+        "costa",
+        "angeles"
+      ],
+      "date": "2026-11-29T01:14:26.979Z"
+    },
+    {
+      "title": "Numerosas réplicas se sienten tras un sismo de magnitud preliminar 5,0 frente a la costa cerca de Los Ángeles",
+      "normalizedTokens": [
+        "numerosas",
+        "replicas",
+        "sienten",
+        "sismo",
+        "magnitud",
+        "preliminar",
+        "frente",
+        "costa",
+        "cerca",
+        "angeles"
+      ],
+      "date": "2026-11-29T01:14:26.965Z"
+    },
     {
       "title": "EL DEPARTAMENTO DE PENSIONES BRITÁNICO SUFRE CIBERATAQUE MASIVO",
       "normalizedTokens": [
@@ -7459,34 +7487,6 @@
         "actual"
       ],
       "date": "2026-11-11T18:21:26.525Z"
-    },
-    {
-      "title": "MOSCÚ Y WASHINGTON REDISEÑAN LA SEGURIDAD EUROPEA SIN UCRANIA",
-      "normalizedTokens": [
-        "moscu",
-        "washington",
-        "redisenan",
-        "seguridad",
-        "europea",
-        "ucrania"
-      ],
-      "date": "2026-11-11T17:17:18.722Z"
-    },
-    {
-      "title": "Rusia y Ucrania concluyen otra ronda de negociaciones de paz solo con un canje de prisioneros",
-      "normalizedTokens": [
-        "rusia",
-        "ucrania",
-        "concluyen",
-        "otra",
-        "ronda",
-        "negociaciones",
-        "paz",
-        "solo",
-        "canje",
-        "prisioneros"
-      ],
-      "date": "2026-11-11T17:17:18.720Z"
     }
   ]
 }
