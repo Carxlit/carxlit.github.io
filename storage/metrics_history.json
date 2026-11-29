@@ -670,5 +670,33 @@
       "type": "REELS",
       "at": "2026-11-27T12:58:24+0000"
     }
+  },
+  {
+    "date": "2026-11-28",
+    "at": "2026-11-29T02:01:12.578Z",
+    "bluesky": {
+      "followers": 2,
+      "posts": 391
+    },
+    "facebook": {
+      "followers": 2
+    },
+    "telegram": {
+      "members": 2
+    },
+    "instagram": {
+      "followers": 301,
+      "posts": 342,
+      "likes": 294,
+      "comments": 26,
+      "reels": 50
+    },
+    "topPost": {
+      "url": "https://www.instagram.com/reel/DgPu7uqsK76/",
+      "likes": 11,
+      "comments": 14,
+      "type": "REELS",
+      "at": "2026-11-27T12:58:24+0000"
+    }
   }
 ]
