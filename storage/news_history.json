@@ -402,9 +402,37 @@
     "https://www.dw.com/es/más-de-40-muertos-dejan-bombardeos-lanzados-por-el-gobierno-militar-en-cinco-regiones-de-birmania/a-80089036?maca=spa-rss-sp-all-1122-rdf",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg?oc=5",
     "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
-    "https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas"
+    "https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas",
+    "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "VIOLENCIA EN BANGLADÉS TRAS EL ANUNCIO DE RETORNO DE HASINA",
+      "normalizedTokens": [
+        "violencia",
+        "banglades",
+        "anuncio",
+        "retorno",
+        "hasina"
+      ],
+      "date": "2026-11-29T13:03:15.893Z"
+    },
+    {
+      "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+      "normalizedTokens": [
+        "two",
+        "killed",
+        "bangladesh",
+        "violence",
+        "amid",
+        "tensions",
+        "over",
+        "hasina",
+        "return",
+        "plan"
+      ],
+      "date": "2026-11-29T13:03:15.891Z"
+    },
     {
       "title": "ATAQUE DE DRON ISRAELÍ MATA A DOS MIEMBROS DE MSF EN GAZA",
       "normalizedTokens": [
@@ -7479,32 +7507,6 @@
         "city"
       ],
       "date": "2026-11-12T06:31:56.714Z"
-    },
-    {
-      "title": "LA ONU Y SUDÁN DEL SUR FALLARON EN MASACRE",
-      "normalizedTokens": [
-        "onu",
-        "sudan",
-        "sur",
-        "fallaron",
-        "masacre"
-      ],
-      "date": "2026-11-12T06:01:19.002Z"
-    },
-    {
-      "title": "Amnesty says UN, South Sudan officials failed to prevent village massacre",
-      "normalizedTokens": [
-        "amnesty",
-        "says",
-        "south",
-        "sudan",
-        "officials",
-        "failed",
-        "prevent",
-        "village",
-        "massacre"
-      ],
-      "date": "2026-11-12T06:01:19.000Z"
     }
   ]
 }

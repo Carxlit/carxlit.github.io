@@ -1,5 +1,87 @@
 [
   {
+    "slug": "violencia-e-hiperrepresion-banglades-ante-posible-kfbe",
+    "path": "noticias/violencia-e-hiperrepresion-banglades-ante-posible-kfbe/",
+    "title": "Violencia e hiperrepresión en Bangladés ante el posible retorno de Sheikh Hasina",
+    "headline": "VIOLENCIA EN BANGLADÉS TRAS EL ANUNCIO DE RETORNO DE HASINA",
+    "dek": "Los enfrentamientos mortales entre militantes de la proscrita Liga Awami y el oficialismo exponen el lado más oscuro de la transición. Detenciones masivas y bloqueos financieros marcan la estrategia del gobierno interino.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "Al Jazeera",
+    "image": "img/violencia-e-hiperrepresion-banglades-ante-posible-kfbe.jpg",
+    "photo": "img/violencia-e-hiperrepresion-banglades-ante-posible-kfbe-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "cghL-kBXgw4",
+      "title": "Bangladesh Vs India's Bengal With Minister Arjun Singh's Roar For Hindu Amid Hasina Drama, Violence?",
+      "channel": "Times Now"
+    },
+    "publishedAt": "2026-11-29T13:03:15.683Z",
+    "article": {
+      "slug": "violencia-e-hiperrepresion-banglades-ante-posible-kfbe",
+      "title": "Violencia e hiperrepresión en Bangladés ante el posible retorno de Sheikh Hasina",
+      "dek": "Los enfrentamientos mortales entre militantes de la proscrita Liga Awami y el oficialismo exponen el lado más oscuro de la transición. Detenciones masivas y bloqueos financieros marcan la estrategia del gobierno interino.",
+      "keyFacts": [
+        "Dos personas murieron en choques violentos en el distrito de Shariatpur, a 90 kilómetros de la capital, según el ministro del Interior Salahuddin Ahmed.",
+        "Al menos 3.520 líderes, activistas y simpatizantes de la Liga Awami han sido arrestados desde el 1 de noviembre, según denunció Bangladesh Watch.",
+        "Sheikh Hasina permanece en el exilio desde agosto de 2024 tras 15 años de mandato y fue condenada a muerte en ausencia por crímenes contra la humanidad.",
+        "Residentes del distrito de Gopalganj fueron desconectados de los servicios financieros móviles como medida de presión gubernamental."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "La frágil estabilidad política de Bangladés volvió a quebrarse tras el anuncio de la exprimer ministra Sheikh Hasina sobre sus planes de regresar al país. En el distrito de Shariatpur, situado a 90 kilómetros de la capital, Daca, y en la localidad de Gopalganj, se produjeron violentos enfrentamientos entre seguidores de la suspendida Liga Awami y miembros del gobernante Partido Nacionalista de Bangladés (BNP).",
+            "El ministro del Interior, Salahuddin Ahmed, confirmó la muerte de dos personas durante los disturbios. Una de las víctimas fue identificada por la policía como Ibrahim Sepahi, militante de la Liga Awami, quien falleció a causa de las heridas provocadas por el intercambio de cócteles Molotov en las inmediaciones del puente Padma, donde grupos opositores intentaban instalar barricadas y quemar neumáticos."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Hasina se vio obligada a huir al exilio en agosto de 2024 después de que una insurrección popular encabezada por estudiantes pusiera fin a 15 años de gobierno continuado. Tras su salida, un tribunal la condenó a muerte en ausencia por crímenes contra la humanidad cometidos durante la represión armada de las protestas callejeras.",
+            "Rechazando el fallo judicial, Hasina declaró recientemente su intención de regresar a Bangladés para litigar su caso. En respuesta, sus partidarios convocaron un paro nacional de dos días para exigir la anulación de la proscripción que pesa sobre la Liga Awami, desatando la violenta reacción de las fuerzas de seguridad y de los grupos leales al nuevo gobierno."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Detrás del discurso oficial de pacificación, los reportes sobre el terreno revelan un uso intensivo del aparato punitivo del Estado. La organización de monitoreo Bangladesh Watch, vinculada al International Crimes Strategy Forum (ICSF), ha contabilizado al menos 3.520 arrestos de dirigentes y simpatizantes del partido de Hasina desde el 1 de noviembre.",
+            "Paralelamente, habitantes de la región de Gopalganj sufrieron el bloqueo total de los servicios financieros móviles. Esta medida, calificada por defensores de derechos humanos como un castigo colectivo, busca inhabilitar el flujo de recursos de la oposición, pero golpea directamente la subsistencia económica de la población civil."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "El gobierno interino y la cúpula del BNP logran neutralizar temporalmente la capacidad de movilización de su principal rival político al cerrarle las vías institucionales y financieras. No obstante, esta táctica debilita la legitimidad internacional del proceso de transición.",
+            "Los grandes perjudicados son la ciudadanía y la economía del país. La interrupción de servicios básicos y el riesgo de paralización en infraestructuras clave como el puente Padma erosionan el clima de negocios y profundizan la polarización social."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Corresponderá dar seguimiento a la capacidad de la oposición para sostener la resistencia callejera a pesar de las detenciones masivas. Asimismo, será determinante observar si los organismos internacionales imponen condenas diplomáticas ante el uso de sanciones financieras comunitarias como herramienta de control político."
+          ]
+        }
+      ],
+      "tags": [
+        "Bangladés",
+        "Geopolítica",
+        "Sheikh Hasina",
+        "Derechos Humanos",
+        "Liga Awami",
+        "Punto Ciego"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+          "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss"
+        }
+      ],
+      "wordCount": 488
+    },
+    "blindSpot": "Detrás de la narrativa de transición y rendición de cuentas tras la caída de Hasina en agosto de 2024, el gobierno interino aplica tácticas de proscripción y castigo colectivo, incluyendo el corte arbitrario de servicios financieros móviles en Gopalganj. La violencia en torno a infraestructuras estratégicas como el puente Padma revela una profunda fractura institucional que amenaza con derivar en un conflicto soterrado de larga duración."
+  },
+  {
     "slug": "sanitas-confirma-ciberataque-aplicacion-filtracion-datos-ib3e",
     "path": "noticias/sanitas-confirma-ciberataque-aplicacion-filtracion-datos-ib3e/",
     "title": "Sanitas confirma un ciberataque en su aplicación con filtración de datos personales y médicos",
