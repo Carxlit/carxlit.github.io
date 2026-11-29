@@ -406,6 +406,39 @@
   ],
   "processedSignatures": [
     {
+      "title": "ATAQUE DE DRON ISRAELÍ MATA A DOS MIEMBROS DE MSF EN GAZA",
+      "normalizedTokens": [
+        "ataque",
+        "dron",
+        "israeli",
+        "mata",
+        "dos",
+        "miembros",
+        "msf",
+        "gaza"
+      ],
+      "date": "2026-11-29T12:32:29.597Z"
+    },
+    {
+      "title": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
+      "normalizedTokens": [
+        "msf",
+        "charity",
+        "condemns",
+        "israeli",
+        "drone",
+        "strike",
+        "that",
+        "killed",
+        "two",
+        "staff",
+        "outside",
+        "gaza",
+        "clinic"
+      ],
+      "date": "2026-11-29T12:32:29.595Z"
+    },
+    {
       "title": "SANITAS CONFIRMA CIBERATAQUE CON EXPOSICIÓN DE DATOS MÉDICOS Y DNI",
       "normalizedTokens": [
         "sanitas",
@@ -7472,34 +7505,6 @@
         "massacre"
       ],
       "date": "2026-11-12T06:01:19.000Z"
-    },
-    {
-      "title": "DERRUMBE EN BROOKLYN EVIDENCIA FALLAS EN INSPECCIÓN INMOBILIARIA URBANA",
-      "normalizedTokens": [
-        "derrumbe",
-        "brooklyn",
-        "evidencia",
-        "fallas",
-        "inspeccion",
-        "inmobiliaria",
-        "urbana"
-      ],
-      "date": "2026-11-12T05:46:28.746Z"
-    },
-    {
-      "title": "Al menos dos muertos y 17 heridos tras el derrumbe de un edificio en el distrito neoyorquino de Brooklyn",
-      "normalizedTokens": [
-        "menos",
-        "dos",
-        "muertos",
-        "heridos",
-        "derrumbe",
-        "edificio",
-        "distrito",
-        "neoyorquino",
-        "brooklyn"
-      ],
-      "date": "2026-11-12T05:46:28.745Z"
     }
   ]
 }
