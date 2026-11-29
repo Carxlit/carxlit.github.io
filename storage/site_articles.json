@@ -1,5 +1,84 @@
 [
   {
+    "slug": "costo-oculto-detras-maxima-condecoracion-ataque-sxpr",
+    "path": "noticias/costo-oculto-detras-maxima-condecoracion-ataque-sxpr/",
+    "title": "El costo oculto detrás de la máxima condecoración por el ataque en Bondi Beach",
+    "headline": "HEROE DE BONDI BEACH RECIBE MAXIMA CONDECORACION AUSTRALIANA",
+    "dek": "Australia otorga su más alta distinción a la valentía tras el atentado en Bondi Beach, un reconocimiento que exalta el valor civil mientras evita revisar las fallas estructurales de seguridad.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "Reuters",
+    "image": "img/costo-oculto-detras-maxima-condecoracion-ataque-sxpr.jpg",
+    "photo": "img/costo-oculto-detras-maxima-condecoracion-ataque-sxpr-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "WdVaoSjq-dk",
+      "title": "Bondi Beach terror attack hero posthumously awarded Bravery Medal | ABC NEWS",
+      "channel": "ABC News (Australia)"
+    },
+    "publishedAt": "2026-11-29T07:01:44.023Z",
+    "article": {
+      "slug": "costo-oculto-detras-maxima-condecoracion-ataque-sxpr",
+      "title": "El costo oculto detrás de la máxima condecoración por el ataque en Bondi Beach",
+      "dek": "Australia otorga su más alta distinción a la valentía tras el atentado en Bondi Beach, un reconocimiento que exalta el valor civil mientras evita revisar las fallas estructurales de seguridad.",
+      "keyFacts": [
+        "El reconocimiento otorgado es la máxima condecoración a la valentía en Australia.",
+        "El hecho se origina a raíz del ataque perpetrado en Bondi Beach.",
+        "La cobertura informativa principal es emitida por la agencia Reuters."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El gobierno de Australia ha entregado su máxima condecoración a la valentía al ciudadano que intervino para frenar el violento ataque registrado en Bondi Beach. La noticia, reportada por la agencia Reuters, destaca el acto de arrojo que evitó una tragedia de mayores proporciones en uno de los puntos más concurridos del país."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Los ataques en espacios públicos abiertos representan uno de los desafíos más complejos para los organismos encargados de hacer cumplir la ley. La respuesta inmediata de los ciudadanos en situaciones críticas suele transformar la dinámica de los eventos, obligando a las autoridades a reaccionar tanto en el plano operativo como en el comunicacional.",
+            "Las condecoraciones de esta magnitud buscan honrar el sacrificio y la audacia individual en momentos de extrema vulnerabilidad colectiva, estableciendo un referente oficial sobre cómo debe actuar la sociedad ante la violencia repentina."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Más allá de la validación institucional del heroísmo, el foco mediático tiende a pasar por alto las preguntas fundamentales sobre la prevención. Según los análisis de inteligencia crítica, condecorar la respuesta ciudadana desvía la atención de las deficiencias en los sistemas de seguridad y en los tiempos de reacción de las fuerzas del orden.",
+            "El Estado encuentra en estos reconocimientos una herramienta eficaz para cohesionar a la opinión pública, minimizando el debate sobre la efectividad de las políticas de control y el despliegue policial preventivo."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este escenario, el gobierno y las instituciones de seguridad obtienen un respiro político al canalizar el trauma social hacia una narrativa de orgullo y resiliencia cívica.",
+            "Por otro lado, pierden los ciudadanos que exigen rendición de cuentas y una revisión profunda de los protocolos de seguridad interior, cuyos reclamos quedan diluidos bajo el peso emocional de la condecoración."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es necesario monitorear si este evento impulsará reformas presupuestarias o logísticas en los cuerpos de seguridad australianos, o si quedará únicamente como un episodio de validación moral sin consecuencias estructurales en la prevención del delito."
+          ]
+        }
+      ],
+      "tags": [
+        "Australia",
+        "Seguridad",
+        "Defensa",
+        "Geopolítica",
+        "Punto Ciego"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Bondi Beach attack hero receives Australia's highest bravery award",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg?oc=5"
+        }
+      ],
+      "wordCount": 348
+    },
+    "blindSpot": "Mientras la narrativa oficial exalta el heroísmo individual para reforzar la cohesión social y la moral institucional, los vacíos en los protocolos de respuesta policial y el debate sobre seguridad interior quedan relegados bajo la sombra del reconocimiento."
+  },
+  {
     "slug": "escalada-militar-birmania-desmiente-alcance-disuasorio-ik9s",
     "path": "noticias/escalada-militar-birmania-desmiente-alcance-disuasorio-ik9s/",
     "title": "Escalada militar en Birmania desmiente el alcance disuasorio de la justicia internacional",
