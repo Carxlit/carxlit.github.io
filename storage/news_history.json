@@ -403,9 +403,38 @@
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg?oc=5",
     "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
     "https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas",
-    "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTnNQMVdpUjNoWFg5S2ZubTFsbXVWUTFMdXI4OEpUVG0ydUg5Vm05el9sOTg0bURDVk5VYTlIYm5lSmgzRnVqcVpIa3FHYXhETk1CVzRUb1FkaXJ4SVNrNGhKSVh0NlpyeTVVd0dMdzJ4YXFfSWtGeDZnQmY1czhORUJ3SlR5ejNfcVNXSkdUcjRKM0QzWVVYTl9NbG01VDhJeEJKSFlYR1YtbTZaMHN4QW92NzBGQU1ub0lheGo0aUJ6RTFhR0RtSHFEWm53Wng4a3Y5Smx2RndsN19PVkdNU05wdTk?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "CHILE ALCANZA EL NIVEL 2 DE CATALOGACIÓN OTAN",
+      "normalizedTokens": [
+        "chile",
+        "alcanza",
+        "nivel",
+        "catalogacion",
+        "otan"
+      ],
+      "date": "2026-11-29T23:06:20.375Z"
+    },
+    {
+      "title": "Chile alcanzó el nivel de 2 de catalogación OTAN: un hito que puede proyectar su Industria de Defensa Nacional",
+      "normalizedTokens": [
+        "chile",
+        "alcanzo",
+        "nivel",
+        "catalogacion",
+        "otan",
+        "hito",
+        "puede",
+        "proyectar",
+        "industria",
+        "defensa",
+        "nacional"
+      ],
+      "date": "2026-11-29T23:06:20.372Z"
+    },
     {
       "title": "SANITAS CONFIRMA CIBERATAQUE CON EXPOSICIÓN DE DATOS MÉDICOS Y DNI",
       "normalizedTokens": [
@@ -7469,33 +7498,6 @@
         "street"
       ],
       "date": "2026-11-12T11:33:14.430Z"
-    },
-    {
-      "title": "SONY Y LA INVERSIÓN DEL MODELO ECONÓMICO EN CONSOLAS",
-      "normalizedTokens": [
-        "sony",
-        "inversion",
-        "modelo",
-        "economico",
-        "consolas"
-      ],
-      "date": "2026-11-12T11:25:20.762Z"
-    },
-    {
-      "title": "Las consolas han cambiado las reglas de los precios, pero PlayStation llevó la filosofía contraria al extremo",
-      "normalizedTokens": [
-        "consolas",
-        "han",
-        "cambiado",
-        "reglas",
-        "precios",
-        "playstation",
-        "llevo",
-        "filosofia",
-        "contraria",
-        "extremo"
-      ],
-      "date": "2026-11-12T11:25:20.761Z"
     }
   ]
 }
