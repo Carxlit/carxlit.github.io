@@ -412,9 +412,43 @@
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0xUSUVxZC1FLUlYYTJJS3A1OExXS0dJMGF0aDFzTDY4eVRIUTg5OUltZVJoUm1KM0hXRW9vV3p6ZkFYSU4zTVl1UE5uUUhDQS1CR3NYU3F5cWpQZHB5M0NDQldqRzg3c0hPS1RqdjN6NktncWlzaU0wN0M4endEcFdjeExIVmhwWGU4anpBWU1fenE3ZDAySQ?oc=5",
     "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
     "https://es.euronews.com/2026/11/30/al-menos-24-muertos-al-caer-un-autobus-con-estudiantes-y-profesores-por-un-barranco-en-mya",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONGFLTFFlYTNxNVRTMERGUHlhVkVmcFExbnpuTDk3YXN3eXBMMHVyazY3ZlJtaTdnU0pBbU5YZlItUW5zVUVHcVZGLWNsTWl3WjFnVkF6aWliTWhHUFZFclo2RDhTZGVCQmhWT1luQTBlVmR4Y2JUcnh2VldySUxBNTI5b0lSR0FqbmRvcGpVb0xMNFhwNzByVnk2TjViVnpYb25LQzBlblI3ZUY5ZnlkSERmR182UFNQT2k4dEZ2Tm1jZw?oc=5"
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONGFLTFFlYTNxNVRTMERGUHlhVkVmcFExbnpuTDk3YXN3eXBMMHVyazY3ZlJtaTdnU0pBbU5YZlItUW5zVUVHcVZGLWNsTWl3WjFnVkF6aWliTWhHUFZFclo2RDhTZGVCQmhWT1luQTBlVmR4Y2JUcnh2VldySUxBNTI5b0lSR0FqbmRvcGpVb0xMNFhwNzByVnk2TjViVnpYb25LQzBlblI3ZUY5ZnlkSERmR182UFNQT2k4dEZ2Tm1jZw?oc=5",
+    "https://www.xataka.com/seleccion/rtx-5080-intel-core-ultra-9-pantalla-brutal-asi-portatil-gaming-a-precio-minimo-que-destaca-cyber-monday-amazon"
   ],
   "processedSignatures": [
+    {
+      "title": "EL COSTE REAL DEL HARDWARE GAMING TRAS EL AUGE DE LA IA",
+      "normalizedTokens": [
+        "coste",
+        "real",
+        "hardware",
+        "gaming",
+        "auge"
+      ],
+      "date": "2026-11-30T11:16:52.947Z"
+    },
+    {
+      "title": "Con RTX 5080, Intel Core Ultra 9 y una pantalla brutal: así es el portátil gaming (a precio mínimo) que destaca en el Cyber Monday de Amazon",
+      "normalizedTokens": [
+        "rtx",
+        "5080",
+        "intel",
+        "core",
+        "ultra",
+        "pantalla",
+        "brutal",
+        "asi",
+        "portatil",
+        "gaming",
+        "precio",
+        "minimo",
+        "destaca",
+        "cyber",
+        "monday",
+        "amazon"
+      ],
+      "date": "2026-11-30T11:16:52.945Z"
+    },
     {
       "title": "ESTADOS UNIDOS RETIRA  DE TSUNAMI TRAS SISMO EN ALASKA",
       "normalizedTokens": [
@@ -7481,35 +7515,6 @@
         "himself"
       ],
       "date": "2026-11-12T21:51:19.912Z"
-    },
-    {
-      "title": "SHEINBAUM ABRE EL SECTOR PÚBLICO A OPENAI SIN REGULACIÓN FEDERAL",
-      "normalizedTokens": [
-        "sheinbaum",
-        "abre",
-        "sector",
-        "publico",
-        "openai",
-        "regulacion",
-        "federal"
-      ],
-      "date": "2026-11-12T20:13:23.949Z"
-    },
-    {
-      "title": "Sheinbaum se reúne con el presidente de OpenAI: “Coincidimos en que la IA puede generar beneficios en el sector salud”",
-      "normalizedTokens": [
-        "sheinbaum",
-        "reune",
-        "presidente",
-        "openai",
-        "coincidimos",
-        "puede",
-        "generar",
-        "beneficios",
-        "sector",
-        "salud"
-      ],
-      "date": "2026-11-12T20:13:23.947Z"
     }
   ]
 }

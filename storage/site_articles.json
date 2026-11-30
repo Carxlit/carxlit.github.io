@@ -1,5 +1,101 @@
 [
   {
+    "slug": "crisis-semiconductores-encarecimiento-estructural-hardware-gama-wmfq",
+    "path": "noticias/crisis-semiconductores-encarecimiento-estructural-hardware-gama-wmfq/",
+    "title": "La crisis de semiconductores y el encarecimiento estructural del hardware de gama alta",
+    "headline": "EL COSTE REAL DEL HARDWARE GAMING TRAS EL AUGE DE LA IA",
+    "dek": "El mercado de equipos de alto rendimiento enfrenta un año crítico marcado por el encarecimiento de la memoria RAM y el almacenamiento SSD debido a la presión de la infraestructura de inteligencia artificial.",
+    "category": "TECNOLOGÍA & IA",
+    "sourceName": "Xataka",
+    "image": "img/crisis-semiconductores-encarecimiento-estructural-hardware-gama-wmfq.jpg",
+    "photo": "img/crisis-semiconductores-encarecimiento-estructural-hardware-gama-wmfq-foto.jpg",
+    "publishedAt": "2026-11-30T11:16:52.802Z",
+    "article": {
+      "slug": "crisis-semiconductores-encarecimiento-estructural-hardware-gama-wmfq",
+      "title": "La crisis de semiconductores y el encarecimiento estructural del hardware de gama alta",
+      "dek": "El mercado de equipos de alto rendimiento enfrenta un año crítico marcado por el encarecimiento de la memoria RAM y el almacenamiento SSD debido a la presión de la infraestructura de inteligencia artificial.",
+      "keyFacts": [
+        "El precio del portátil HyperX HP Omen Max se sitúa en 3.099 euros durante las rebajas del Cyber Monday.",
+        "El equipo integra una tarjeta gráfica NVIDIA RTX 5080 y un procesador Intel Core Ultra 9 290HX.",
+        "La configuración de memoria incluye 32 GB de RAM DDR5 y 1 TB de almacenamiento SSD.",
+        "La pantalla ofrece una diagonal de 16 pulgadas con resolución 1600p y una tasa de refresco de 240 Hz."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El calendario comercial de finales de 2026 ha dejado un escenario paradójico en el mercado de la informática de consumo. Mientras las campañas de Cyber Monday intentan dinamizar las ventas con descuentos puntuales en portátiles gaming de gama alta, el trasfondo operativo del sector refleja un ejercicio especialmente castigado para la renovación de equipos.",
+            "Entre las configuraciones destacadas figura el HyperX HP Omen Max, un modelo equipado con componentes de última generación que se comercializa a un mínimo histórico de 3.099 euros. El dispositivo incorpora una tarjeta gráfica NVIDIA RTX 5080, un procesador Intel Core Ultra 9 290HX, 32 GB de memoria RAM DDR5 y 1 TB de almacenamiento SSD, operando bajo el entorno de Windows 11."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Según los análisis del sector tecnológico recogidos por plataformas especializadas, el ejercicio actual pasará a la historia como uno de los periodos más complejos para acceder a hardware avanzado. La causa principal no radica en problemas logísticos tradicionales, sino en una transformación profunda en la demanda de componentes esenciales.",
+            "El despliegue masivo de centros de datos destinados al entrenamiento y ejecución de modelos de inteligencia artificial ha redirigido la capacidad de producción global de semiconductores, priorizando obleas de memoria y circuitos avanzados hacia el sector corporativo y los gigantes tecnológicos."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La cobertura habitual de las ofertas comerciales tiende a presentar estas rebajas como una oportunidad aislada de ahorro para el consumidor, omitiendo la dimensión estructural del problema. La escasez crónica de memoria RAM y unidades de estado sólido no es un bache temporal, sino el resultado directo de la competencia por los recursos de fabricación.",
+            "Mientras la industria desvía sus líneas de producción para atender la demanda institucional y de IA, los usuarios finales de PC asumen un incremento de coste por vatio y por giga que amenaza con desacelerar la adopción de tecnologías gráficas avanzadas en el ámbito doméstico."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este tablero económico, los principales beneficiados son los grandes fabricantes de componentes y proveedores de infraestructura de IA, capaces de absorber los costes de producción al trasladarlos a contratos corporativos de alta rentabilidad.",
+            "Por el contrario, los usuarios particulares y los fabricantes de equipos de consumo sufren un estrechamiento de márgenes y una pérdida de accesibilidad, obligando a los compradores a destinar presupuestos históricamente altos para adquirir configuraciones capaces de soportar los estándares gráficos más exigentes."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los próximos trimestres exigirán observar la evolución de los contratos de suministro de memoria en los mercados asiáticos y la capacidad de las plantas de fabricación para equilibrar la demanda de chips orientados a IA frente al silicio destinado al mercado general.",
+            "Cualquier ajuste en la asignación de capacidad de producción marcará si el hardware de alto rendimiento se consolida como un bien de lujo o si los precios logran estabilizarse a medio plazo."
+          ]
+        }
+      ],
+      "tags": [
+        "Hardware",
+        "Inteligencia Artificial",
+        "Semiconductores",
+        "Mercados",
+        "Tecnología"
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "title": "Con RTX 5080, Intel Core Ultra 9 y una pantalla brutal: así es el portátil gaming (a precio mínimo) que destaca en el Cyber Monday de Amazon",
+          "url": "https://www.xataka.com/seleccion/rtx-5080-intel-core-ultra-9-pantalla-brutal-asi-portatil-gaming-a-precio-minimo-que-destaca-cyber-monday-amazon"
+        },
+        {
+          "name": "news.lavx.hu",
+          "title": "HP Omen 35L con RTX 5080, Core Ultra 9 285K y 64 GB de RAM baja a 3.499,99 $",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaGkwMnJDLWZYbnRSLVdpMWlEcDVPeG43bnVsMXpMUEt0SGI3Wjk1QlZ4YjFMODVkREktdUZhT0djQ3ZHVk92aHNJOE9EaGRRSnJXUkp2UTJaNmY0N3dWamxMeXE0Vm9qMVRfRWttQzhDTkEtRTZ1U0lnckJNVmxKelk0eVNQbC1XNERpZzVvYXlUT1hlSkhmWk11cGVHVmp3Zjk3YjRyM3E?oc=5"
+        },
+        {
+          "name": "Clavecd.es",
+          "title": "Los Requisitos de PC de EXODUS Son Razonables para 1080p, pero Jugar en 4K Exige una RTX 5080 y 32 GB de RAM",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tQWNoWGQ2eFlhOUFMeW1XWXNaMXFZZENQRmljWjJ2RGd1NUU5X1JBYm0xZmlINTlYbUtoaVNnM1RUaTZoeld0dzhsSVBpN3IydG82SGVxWktzUjBqdFl3dXNHSVFyWUZvOThnRXdSZkczeWhLa0hhUA?oc=5"
+        },
+        {
+          "name": "Instant Gaming News",
+          "title": "Estos son los requisitos de EXODUS en PC",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbTlyVXJhMkRzclpXV2ZvbFFHTy0yMWM3THlBSmlpbmxVU2JWWDhvc01iYUVQaWhZWnR1VlFrOGVaVmJuZjhzdERrd1YwTWlqZDgtakYxaDY2R2hZdTdxMmpZQVRlaDdaR2hhVHRfMHlReFBlbk0wSnNZMDhlclZqQ2ZFNm1BektVTUd4VTl1Y0hJcThUbGc?oc=5"
+        },
+        {
+          "name": "iXBT.games",
+          "title": "Se revelan los requisitos del sistema de la «sucesora de Mass Effect»: se necesita una RTX 2060 para ejecutar Exodus",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNHY4Y0dsTjJZbG0wT3ZqODVvUk9tcWJTTTJ6ejBjVEsycEdWYy1zdzRmV1Q1WTlueE96and0VjRYWVNONWFLRzA5TUdPaUIxbWR4X2NuSEVJMmVLbkVJWUx1YjNsRHBUX0tTb05FWHlNWmxaSlBSSzMtc2JIT2E4c3YyZUV1d3d4M2w1M0E1YzJORkp0Y09leEtfeW1aemhPOEF5b2hoX0VPemZ6c2IyY0VZVElOREZfMmtuSnZjdFpSZkVOcnhMOXFRMFdfNmPSAc8BQVVfeXFMUDR2OGNHbE4yWWxtME92ajg1b1JPbXFiU00yenowY1RLMnBHVmMtc3c0ZldUNVk5bnhPemp3dFY0WFlTTjVhS0cwOU1HT2lCMW1keF9jbkhFSTJlS25FSVlMdWIzbERwVF9LU29ORVh5TVpsWkpQUkszLXNiSE9hOHN2MmVFdXd3eDNsNTNBNWMyTkZKdGNPZXhLX3ltWnpoTzhBeW9oaF9FT3pmenNiMmNFWVRJTkRGXzJrbkp2Y3RaUmZFTnJ4TDlxUTBXXzZj?oc=5"
+        }
+      ],
+      "wordCount": 491
+    },
+    "blindSpot": "Mientras la atención mediática se centra en los descuentos del Cyber Monday, la verdadera historia es cómo la absorción masiva de obleas de silicio y memoria por parte de los centros de datos de inteligencia artificial está encareciendo el hardware de consumo masivo, obligando a los usuarios a pagar primas de más de 3.000 euros por equipos de gama alta."
+  },
+  {
     "slug": "estados-unidos-levanta-alerta-tsunami-tras-upt8",
     "path": "noticias/estados-unidos-levanta-alerta-tsunami-tras-upt8/",
     "title": "Estados Unidos levanta la alerta de tsunami tras un fuerte sismo frente a las costas de Alaska",
