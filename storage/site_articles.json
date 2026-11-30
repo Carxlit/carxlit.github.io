@@ -1,5 +1,86 @@
 [
   {
+    "slug": "estados-unidos-levanta-alerta-tsunami-tras-upt8",
+    "path": "noticias/estados-unidos-levanta-alerta-tsunami-tras-upt8/",
+    "title": "Estados Unidos levanta la alerta de tsunami tras un fuerte sismo frente a las costas de Alaska",
+    "headline": "ESTADOS UNIDOS RETIRA  DE TSUNAMI TRAS SISMO EN ALASKA",
+    "dek": "Un terremoto sacudió la región de las Islas Aleutianas y activó temporalmente los protocolos de emergencia sísmica en el Pacífico Norte. Las autoridades estadounidenses descartaron la amenaza tras evaluar la actividad marina en la zona.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "Reuters",
+    "image": "img/estados-unidos-levanta-alerta-tsunami-tras-upt8.jpg",
+    "photo": "img/estados-unidos-levanta-alerta-tsunami-tras-upt8-foto.jpg",
+    "publishedAt": "2026-11-30T10:34:00.687Z",
+    "article": {
+      "slug": "estados-unidos-levanta-alerta-tsunami-tras-upt8",
+      "title": "Estados Unidos levanta la alerta de tsunami tras un fuerte sismo frente a las costas de Alaska",
+      "dek": "Un terremoto sacudió la región de las Islas Aleutianas y activó temporalmente los protocolos de emergencia sísmica en el Pacífico Norte. Las autoridades estadounidenses descartaron la amenaza tras evaluar la actividad marina en la zona.",
+      "keyFacts": [
+        "Según Reuters, el sismo alcanzó una magnitud de 7,5 frente a las costas de Alaska.",
+        "Según Demócrata, la magnitud fue reportada en 7,4 cerca de las Islas Aleutianas.",
+        "Estados Unidos retiró formalmente la alerta de tsunami emitida tras el movimiento telúrico.",
+        "No se registraron daños materiales mayores ni víctimas fatales tras la evaluación inicial."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Un potente terremoto sacudió las aguas del Pacífico Norte frente a las costas de Alaska, lo que llevó a los organismos de monitoreo geológico a emitir una advertencia de tsunami para las zonas costeras colindantes. El evento telúrico registró una magnitud de 7,5 según los datos difundidos por la agencia Reuters, mientras que el medio Demócrata precisó la magnitud en 7,4 en las inmediaciones del archipiélago de las Islas Aleutianas.",
+            "Poco después de la emisión de las alertas preventivas y tras analizar los datos hidrográficos en tiempo real, las autoridades de Estados Unidos procedieron a levantar la advertencia de tsunami al confirmar que no existía riesgo de oleaje destructivo para las poblaciones continentales o insulares del sector."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La región de las Islas Aleutianas forma parte del Cinturón de Fuego del Pacífico, una de las zonas de mayor actividad tectónica y volcánica del planeta. Los sismos de gran magnitud son relativamente frecuentes en esta área submarina debido a la subducción de la placa del Pacífico bajo la placa Norteamericana.",
+            "Dado el aislamiento geográfico de Alaska y la escasa densidad poblacional en las islas exteriores, la principal preocupación ante eventos de esta magnitud radica en la formación de tsunamis de propagación transoceánica que puedan afectar costas más distantes del pacífico norte y del continente americano."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la atención informativa se centra en la rápida cancelación del aviso de tsunami y la ausencia de víctimas, el verdadero punto ciego reside en la continua dependencia de la infraestructura logística y de telecomunicaciones instalada en terrenos insulares extremadamente vulnerables. Las Aleutianas albergan instalaciones clave para el seguimiento meteorológico, la navegación aérea transpolar y la vigilancia marítima del Pacífico subártico.",
+            "Un evento sísmico de gran escala en esta zona no solo representa un peligro hidrográfico inmediato, sino que amenaza con desconectar sensores estratégicos y estaciones de enlace satelital que garantizan la seguridad operativa del comercio entre Norteamérica y Asia. La resiliencia de estos sistemas frente a eventos telúricos recurrentes rara vez es objeto de debate público hasta que una interrupción mayor tiene lugar."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el corto plazo, los servicios de emergencia y las agencias de protección civil de Estados Unidos reafirman la efectividad de sus protocolos de comunicación y evaluación de riesgos, logrando desescalar la alerta sin causar pánico innecesario en la población costera.",
+            "Por otro lado, las empresas de transporte marítimo y aseguradoras internacionales ven expuesto el nivel de riesgo implícito al operar en rutas septentrionales donde la infraestructura de apoyo en tierra es limitada y susceptible a parálisis temporales ante contingencias naturales."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Corresponderá vigilar las futuras inspecciones técnicas a los equipos de telemetría y boyas de detección de tsunamis desplegados en el Pacífico norte para asegurar que la sacudida no afectó la calibración de los instrumentos. Asimismo, será relevante observar si las agencias federales estadounidenses destinan presupuesto adicional para reforzar la infraestructura de respuesta ante desastres en el territorio de Alaska."
+          ]
+        }
+      ],
+      "tags": [
+        "Alaska",
+        "Sismo",
+        "Tsunami",
+        "Aleutianas",
+        "Estados Unidos",
+        "Pacífico Norte"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Alaska tsunami advisory lifted after powerful 7.5 magnitude offshore quake",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONGFLTFFlYTNxNVRTMERGUHlhVkVmcFExbnpuTDk3YXN3eXBMMHVyazY3ZlJtaTdnU0pBbU5YZlItUW5zVUVHcVZGLWNsTWl3WjFnVkF6aWliTWhHUFZFclo2RDhTZGVCQmhWT1luQTBlVmR4Y2JUcnh2VldySUxBNTI5b0lSR0FqbmRvcGpVb0xMNFhwNzByVnk2TjViVnpYb25LQzBlblI3ZUY5ZnlkSERmR182UFNQT2k4dEZ2Tm1jZw?oc=5"
+        },
+        {
+          "name": "Demócrata",
+          "title": "Expansion | The United States lifts the tsunami alert after a 7.4-magnitude earthquake near the Aleutian Islands",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQy1TOElVWXFjSEM3VkRRSURGdG9vS3lxU3ZQaU1xZGw5TzlKUEtTaDZmamdUSGZRb2dla19sRUJwMkYwY2dEeFM3UEI1RGZRQ2ZSQVlnc256ZFZDVkk0SExIY0JqelZ1ZHJSNUV2c3FQZGR5NHdVTVBETzF6Y3hYNTlyNmtVUWpkLVBtOVo5ZnE4REdXUUpfMlh5d2FWWUJzYWNna0hWbkk2bzd0RGVIR1cxSV9YQTFfcW52QzJhdXcyUEI0MGwxa3hLcWlPNUl6cUlKcmlCR1k4V3N6M25mY1BHWDlEQTJK0gHuAUFVX3lxTFBTTHBMRjBtMTJTRXdSY1A2Y1ctMmM4NnNabUlQTWpMQk9iR2N2R2IwRkZiR2c1X3FXNlVhcHpvOS1ab3ZXd25sd0h1cHZxRHVyN24yVzhXU0JuZC02S2sxaEFYNTBab2ZBV1c3b0Nvb2J5NXZPN0hGajJRUENNSWN3aHBZRlZleWljcFF1VVVKcjlWUTIwM1RTOW9RdEtlWEVPeV9hQUoySXZ0a3hyWjZpdVFGRlFqbjFZN0FoXzNnUEc4cE1tNmZEbGhoZTFtUkkzV2FVSzBWdHBydmNWX0ZjaGJoa0ppVExKaTk5dXc?oc=5"
+        }
+      ],
+      "wordCount": 512
+    },
+    "blindSpot": "Más allá de la cancelación inmediata del aviso de emergencia, la actividad sísmica recurrente en la fosa de las Aleutianas expone la vulnerabilidad subyacente de las rutas de navegación marítima y aérea del Pacífico Norte. La infraestructura de alerta temprana en territorios insulares remotos opera bajo condiciones extremas donde cualquier interrupción logística afecta directamente la vigilancia geoestratégica del Ártico y las líneas de transporte global."
+  },
+  {
     "slug": "tragedia-vial-myanmar-expone-deterioro-institucional-62pu",
     "path": "noticias/tragedia-vial-myanmar-expone-deterioro-institucional-62pu/",
     "title": "Tragedia vial en Myanmar expone el deterioro institucional del régimen militar",

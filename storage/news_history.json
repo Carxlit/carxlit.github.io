@@ -411,9 +411,37 @@
     "https://es.wired.com/articulos/un-millonario-emirati-quiere-hacer-un-hotel-frente-al-famoso-glaciar-perito-moreno-el-gobierno-local-ya-autorizo-la-venta-del-terreno",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0xUSUVxZC1FLUlYYTJJS3A1OExXS0dJMGF0aDFzTDY4eVRIUTg5OUltZVJoUm1KM0hXRW9vV3p6ZkFYSU4zTVl1UE5uUUhDQS1CR3NYU3F5cWpQZHB5M0NDQldqRzg3c0hPS1RqdjN6NktncWlzaU0wN0M4endEcFdjeExIVmhwWGU4anpBWU1fenE3ZDAySQ?oc=5",
     "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
-    "https://es.euronews.com/2026/11/30/al-menos-24-muertos-al-caer-un-autobus-con-estudiantes-y-profesores-por-un-barranco-en-mya"
+    "https://es.euronews.com/2026/11/30/al-menos-24-muertos-al-caer-un-autobus-con-estudiantes-y-profesores-por-un-barranco-en-mya",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONGFLTFFlYTNxNVRTMERGUHlhVkVmcFExbnpuTDk3YXN3eXBMMHVyazY3ZlJtaTdnU0pBbU5YZlItUW5zVUVHcVZGLWNsTWl3WjFnVkF6aWliTWhHUFZFclo2RDhTZGVCQmhWT1luQTBlVmR4Y2JUcnh2VldySUxBNTI5b0lSR0FqbmRvcGpVb0xMNFhwNzByVnk2TjViVnpYb25LQzBlblI3ZUY5ZnlkSERmR182UFNQT2k4dEZ2Tm1jZw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ESTADOS UNIDOS RETIRA  DE TSUNAMI TRAS SISMO EN ALASKA",
+      "normalizedTokens": [
+        "estados",
+        "unidos",
+        "retira",
+        "tsunami",
+        "sismo",
+        "alaska"
+      ],
+      "date": "2026-11-30T10:34:00.821Z"
+    },
+    {
+      "title": "Alaska tsunami advisory lifted after powerful 7.5 magnitude offshore quake",
+      "normalizedTokens": [
+        "alaska",
+        "tsunami",
+        "advisory",
+        "lifted",
+        "after",
+        "powerful",
+        "magnitude",
+        "offshore",
+        "quake"
+      ],
+      "date": "2026-11-30T10:34:00.819Z"
+    },
     {
       "title": "TRAGEDIA EN MYANMAR DEJA 24 MUERTOS TRAS CAÍDA DE AUTOBÚS",
       "normalizedTokens": [
@@ -7482,32 +7510,6 @@
         "salud"
       ],
       "date": "2026-11-12T20:13:23.947Z"
-    },
-    {
-      "title": "ATAQUE ISRAELÍ DEVASTA INFRAESTRUCTURA MÉDICA CRÍTICA EN GAZA",
-      "normalizedTokens": [
-        "ataque",
-        "israeli",
-        "devasta",
-        "infraestructura",
-        "medica",
-        "critica",
-        "gaza"
-      ],
-      "date": "2026-11-12T18:48:02.713Z"
-    },
-    {
-      "title": "Un ataque israelí devasta uno de los pocos hospitales que quedan en Gaza",
-      "normalizedTokens": [
-        "ataque",
-        "israeli",
-        "devasta",
-        "pocos",
-        "hospitales",
-        "quedan",
-        "gaza"
-      ],
-      "date": "2026-11-12T18:48:02.712Z"
     }
   ]
 }
