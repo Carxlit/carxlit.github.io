@@ -414,9 +414,35 @@
     "https://es.euronews.com/2026/11/30/al-menos-24-muertos-al-caer-un-autobus-con-estudiantes-y-profesores-por-un-barranco-en-mya",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONGFLTFFlYTNxNVRTMERGUHlhVkVmcFExbnpuTDk3YXN3eXBMMHVyazY3ZlJtaTdnU0pBbU5YZlItUW5zVUVHcVZGLWNsTWl3WjFnVkF6aWliTWhHUFZFclo2RDhTZGVCQmhWT1luQTBlVmR4Y2JUcnh2VldySUxBNTI5b0lSR0FqbmRvcGpVb0xMNFhwNzByVnk2TjViVnpYb25LQzBlblI3ZUY5ZnlkSERmR182UFNQT2k4dEZ2Tm1jZw?oc=5",
     "https://www.xataka.com/seleccion/rtx-5080-intel-core-ultra-9-pantalla-brutal-asi-portatil-gaming-a-precio-minimo-que-destaca-cyber-monday-amazon",
-    "https://www.infobae.com/mexico/2026/11/30/gobierno-de-mexico-activa-protocolos-de-revision-en-todos-los-estados-tras-sismo-de-68-en-chiapas/"
+    "https://www.infobae.com/mexico/2026/11/30/gobierno-de-mexico-activa-protocolos-de-revision-en-todos-los-estados-tras-sismo-de-68-en-chiapas/",
+    "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas"
   ],
   "processedSignatures": [
+    {
+      "title": "CYBER MONDAY ENMASCARA EL ENCARECIMIENTO DE LA TECNOLOGÍA GLOBAL",
+      "normalizedTokens": [
+        "cyber",
+        "monday",
+        "enmascara",
+        "encarecimiento",
+        "tecnologia",
+        "global"
+      ],
+      "date": "2026-11-30T23:03:51.739Z"
+    },
+    {
+      "title": "The best Cyber Monday deals we’ve found so far",
+      "normalizedTokens": [
+        "the",
+        "best",
+        "cyber",
+        "monday",
+        "deals",
+        "found",
+        "far"
+      ],
+      "date": "2026-11-30T23:03:51.737Z"
+    },
     {
       "title": "SISMO DE 6.8 EN CHIAPAS ACTIVA PROTOCOLOS NACIONALES",
       "normalizedTokens": [
@@ -7488,34 +7514,6 @@
         "iran"
       ],
       "date": "2026-11-13T10:19:47.656Z"
-    },
-    {
-      "title": "UCRANIA GOLPEA VOLGOGRADO EN UNA ESCALADA MASIVA DE DRONES",
-      "normalizedTokens": [
-        "ucrania",
-        "golpea",
-        "volgogrado",
-        "escalada",
-        "masiva",
-        "drones"
-      ],
-      "date": "2026-11-13T07:31:51.822Z"
-    },
-    {
-      "title": "Mueren cuatro personas en un ataque de Ucrania contra una zona industrial en la región rusa de Volgogrado",
-      "normalizedTokens": [
-        "mueren",
-        "cuatro",
-        "personas",
-        "ataque",
-        "ucrania",
-        "zona",
-        "industrial",
-        "region",
-        "rusa",
-        "volgogrado"
-      ],
-      "date": "2026-11-13T07:31:51.821Z"
     }
   ]
 }
