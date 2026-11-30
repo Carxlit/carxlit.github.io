@@ -407,9 +407,45 @@
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTnNQMVdpUjNoWFg5S2ZubTFsbXVWUTFMdXI4OEpUVG0ydUg5Vm05el9sOTg0bURDVk5VYTlIYm5lSmgzRnVqcVpIa3FHYXhETk1CVzRUb1FkaXJ4SVNrNGhKSVh0NlpyeTVVd0dMdzJ4YXFfSWtGeDZnQmY1czhORUJ3SlR5ejNfcVNXSkdUcjRKM0QzWVVYTl9NbG01VDhJeEJKSFlYR1YtbTZaMHN4QW92NzBGQU1ub0lheGo0aUJ6RTFhR0RtSHFEWm53Wng4a3Y5Smx2RndsN19PVkdNU05wdTk?oc=5",
     "https://es.wired.com/articulos/pedro-sanchez-cae-derrotado-en-espana-bloque-conservador-triunfa-en-las-elecciones-del-29n",
     "https://www.xataka.com.mx/cine-y-tv/cinco-temporadas-52-episodios-verdadero-final-serie-ciencia-ficcion-postapocaliptica-steven-spielberg-que-puedes-ver-netflix",
-    "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html"
+    "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+    "https://es.wired.com/articulos/un-millonario-emirati-quiere-hacer-un-hotel-frente-al-famoso-glaciar-perito-moreno-el-gobierno-local-ya-autorizo-la-venta-del-terreno"
   ],
   "processedSignatures": [
+    {
+      "title": "SANTA CRUZ EXCEPCIONA LEYES AMBIENTALES PARA INVERSIÓN PATAGÓNICA EMIRATÍ",
+      "normalizedTokens": [
+        "santa",
+        "cruz",
+        "excepciona",
+        "leyes",
+        "ambientales",
+        "inversion",
+        "patagonica",
+        "emirati"
+      ],
+      "date": "2026-11-30T03:07:30.658Z"
+    },
+    {
+      "title": "Un millonario emiratí quiere hacer un hotel frente al famoso glaciar Perito Moreno; el gobierno local ya autorizó la venta del terreno",
+      "normalizedTokens": [
+        "millonario",
+        "emirati",
+        "quiere",
+        "hacer",
+        "hotel",
+        "frente",
+        "famoso",
+        "glaciar",
+        "perito",
+        "moreno",
+        "gobierno",
+        "local",
+        "autorizo",
+        "venta",
+        "terreno"
+      ],
+      "date": "2026-11-30T03:07:30.649Z"
+    },
     {
       "title": "PP Y VOX LOGRAN MAYORÍA ABSOLUTA EN ESPAÑA CON 186 ESCAÑOS",
       "normalizedTokens": [
@@ -7477,36 +7513,6 @@
         "desastres"
       ],
       "date": "2026-11-12T14:30:21.342Z"
-    },
-    {
-      "title": "JUNTA DE NVIDIA EVALÚA LA DESTITUCIÓN DE JENSEN HUANG POR RIESGO DE ESPIONAJE",
-      "normalizedTokens": [
-        "junta",
-        "nvidia",
-        "evalua",
-        "destitucion",
-        "jensen",
-        "huang",
-        "riesgo",
-        "espionaje"
-      ],
-      "date": "2026-11-12T13:37:30.001Z"
-    },
-    {
-      "title": "La posible destitución de Jensen Huang sacude Nvidia y pone en vilo al sector global de la IA",
-      "normalizedTokens": [
-        "posible",
-        "destitucion",
-        "jensen",
-        "huang",
-        "sacude",
-        "nvidia",
-        "pone",
-        "vilo",
-        "sector",
-        "global"
-      ],
-      "date": "2026-11-12T13:37:29.995Z"
     }
   ]
 }
