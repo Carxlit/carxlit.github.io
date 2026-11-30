@@ -417,6 +417,38 @@
   ],
   "processedSignatures": [
     {
+      "title": "PP Y VOX LOGRAN MAYORÍA ABSOLUTA EN ESPAÑA CON 186 ESCAÑOS",
+      "normalizedTokens": [
+        "vox",
+        "logran",
+        "mayoria",
+        "absoluta",
+        "espana",
+        "186",
+        "escanos"
+      ],
+      "date": "2026-11-30T12:52:27.740Z"
+    },
+    {
+      "title": "Resultados de las elecciones generales 29N, en directo | Feijóo: “Además de ganar las elecciones, hemos conseguido derribar el muro”",
+      "normalizedTokens": [
+        "resultados",
+        "elecciones",
+        "generales",
+        "29n",
+        "directo",
+        "feijoo",
+        "ademas",
+        "ganar",
+        "elecciones",
+        "hemos",
+        "conseguido",
+        "derribar",
+        "muro"
+      ],
+      "date": "2026-11-30T12:52:27.738Z"
+    },
+    {
       "title": "EL COSTE REAL DEL HARDWARE GAMING TRAS EL AUGE DE LA IA",
       "normalizedTokens": [
         "coste",
@@ -7486,35 +7518,6 @@
         "muertos"
       ],
       "date": "2026-11-13T05:02:43.257Z"
-    },
-    {
-      "title": "CINCO BALEADOS EN WASHINGTON DC MIENTRAS EL SOSPECHOSO SE SUICIDA",
-      "normalizedTokens": [
-        "cinco",
-        "baleados",
-        "washington",
-        "mientras",
-        "sospechoso",
-        "suicida"
-      ],
-      "date": "2026-11-12T21:51:19.913Z"
-    },
-    {
-      "title": "5 people are shot in DC, including 1 killed at a gym, and then suspect kills himself",
-      "normalizedTokens": [
-        "people",
-        "are",
-        "shot",
-        "including",
-        "killed",
-        "gym",
-        "and",
-        "then",
-        "suspect",
-        "kills",
-        "himself"
-      ],
-      "date": "2026-11-12T21:51:19.912Z"
     }
   ]
 }
