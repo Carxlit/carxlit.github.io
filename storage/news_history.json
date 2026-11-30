@@ -417,6 +417,41 @@
   ],
   "processedSignatures": [
     {
+      "title": "SANTA CRUZ EXCEPCIONA LEYES AMBIENTALES PARA INVERSIÓN PATAGÓNICA EMIRATÍ",
+      "normalizedTokens": [
+        "santa",
+        "cruz",
+        "excepciona",
+        "leyes",
+        "ambientales",
+        "inversion",
+        "patagonica",
+        "emirati"
+      ],
+      "date": "2026-11-30T13:49:28.295Z"
+    },
+    {
+      "title": "Un millonario emiratí quiere hacer un hotel frente al famoso glaciar Perito Moreno; el gobierno local ya autorizó la venta del terreno",
+      "normalizedTokens": [
+        "millonario",
+        "emirati",
+        "quiere",
+        "hacer",
+        "hotel",
+        "frente",
+        "famoso",
+        "glaciar",
+        "perito",
+        "moreno",
+        "gobierno",
+        "local",
+        "autorizo",
+        "venta",
+        "terreno"
+      ],
+      "date": "2026-11-30T13:49:28.292Z"
+    },
+    {
       "title": "PP Y VOX LOGRAN MAYORÍA ABSOLUTA EN ESPAÑA CON 186 ESCAÑOS",
       "normalizedTokens": [
         "vox",
@@ -7488,36 +7523,6 @@
         "oficial"
       ],
       "date": "2026-11-13T05:18:09.917Z"
-    },
-    {
-      "title": "ACTUALIZACIÓN: ATAQUE EN HOSPITAL NASSER DEJA SEIS MUERTOS EN GAZA",
-      "normalizedTokens": [
-        "actualizacion",
-        "ataque",
-        "hospital",
-        "nasser",
-        "deja",
-        "seis",
-        "muertos",
-        "gaza"
-      ],
-      "date": "2026-11-13T05:02:43.259Z"
-    },
-    {
-      "title": "Ataque israelí contra hospital Nasser en Gaza deja al menos seis palestinos muertos",
-      "normalizedTokens": [
-        "ataque",
-        "israeli",
-        "hospital",
-        "nasser",
-        "gaza",
-        "deja",
-        "menos",
-        "seis",
-        "palestinos",
-        "muertos"
-      ],
-      "date": "2026-11-13T05:02:43.257Z"
     }
   ]
 }
