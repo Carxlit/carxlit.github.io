@@ -1,5 +1,87 @@
 [
   {
+    "slug": "sismo-6-8-chiapas-activa-protocolos-sxxd",
+    "path": "noticias/sismo-6-8-chiapas-activa-protocolos-sxxd/",
+    "title": "Sismo de 6.8 en Chiapas activa protocolos de revisión en todo el país sin daños graves inmediatos",
+    "headline": "SISMO DE 6.8 EN CHIAPAS ACTIVA PROTOCOLOS NACIONALES",
+    "dek": "Un movimiento telúrico con epicentro en Arriaga movilizó al Comité Nacional de Emergencias y a los gobiernos locales, mientras las autoridades descartan afectaciones mayores en la capital y el sur del país.",
+    "category": "SEGURIDAD & DEFENSA",
+    "sourceName": "Infobae América",
+    "image": "img/sismo-6-8-chiapas-activa-protocolos-sxxd.jpg",
+    "photo": "img/sismo-6-8-chiapas-activa-protocolos-sxxd-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "_p6U02jFoJg",
+      "title": "Sismo de 6.8 Sacude Chiapas y Activa Alerta Sísmica en CDMX: Saldo Oficial",
+      "channel": "Inmersión Profunda | Noticias y Análisis"
+    },
+    "publishedAt": "2026-11-30T14:54:34.665Z",
+    "article": {
+      "slug": "sismo-6-8-chiapas-activa-protocolos-sxxd",
+      "title": "Sismo de 6.8 en Chiapas activa protocolos de revisión en todo el país sin daños graves inmediatos",
+      "dek": "Un movimiento telúrico con epicentro en Arriaga movilizó al Comité Nacional de Emergencias y a los gobiernos locales, mientras las autoridades descartan afectaciones mayores en la capital y el sur del país.",
+      "keyFacts": [
+        "Sismo de magnitud 6.8 registrado el lunes 30 de noviembre de 2026 a las 07:36:02 horas.",
+        "Epicentro ubicado a 15 kilómetros al noreste de Arriaga, Chiapas, con una profundidad de 123 kilómetros.",
+        "Efectividad de los altavoces del C5 en la Ciudad de México de 98.61% tras el movimiento.",
+        "Réplica registrada a las 08:28:43 horas con magnitud de 4.0 al noreste de Arriaga."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "La Coordinación Nacional de Protección Civil (CNPC), dependiente de la Secretaría de Seguridad y Protección Ciudadana (SSPC), informó sobre la activación inmediata de los protocolos de revisión y monitoreo en Chiapas y en las entidades donde se percibió el sismo de magnitud 6.8 registrado la mañana de este lunes 30 de noviembre.",
+            "Según los datos del Servicio Sismológico Nacional (SSN), el movimiento telúrico ocurrió a las 07:36:02 horas. Su epicentro se localizó a 15 kilómetros al noreste de Arriaga, Chiapas, con una profundidad de 123 kilómetros. La amplitud del radio de percepción incluyó varias zonas y alcaldías de la Ciudad de México, lo que motivó la intervención del Comité Nacional de Emergencias (CNE)."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Tras el evento, las autoridades de los tres órdenes de gobierno implementaron enlaces permanentes para evaluar el estado de la infraestructura estratégica. En la capital del país, la jefa de gobierno, Clara Brugada Molina, confirmó que la percepción fue baja y que se activaron los protocolos correspondientes con saldo blanco.",
+            "Por su parte, la secretaria de Gestión Integral de Riesgos y Protección Civil, Miriam Urzúa Venegas, detalló que el movimiento registró una aceleración de arribo de 8.44 gal en la capital, considerada muy baja. En paralelo, el secretario de Seguridad Ciudadana, Pablo Vázquez Camacho, desplegó sobrevuelos de cóndores y patrullajes de vigilancia, mientras que Salvador Guerrero Chiprés, titular del C5, reportó una efectividad del 98.61% en la red de altavoces, con apenas ocho caídas registradas."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "A pesar de la fluidez en los reportes metropolitanos y la comunicación directa entre el gobernador de Chiapas, Eduardo Ramírez, y la presidenta Claudia Sheinbaum Pardo para confirmar la ausencia de víctimas o daños materiales graves, la atención mediática tiende a concentrarse en la aparente normalidad de los centros urbanos.",
+            "El verdadero flanco vulnerable reside en la capacidad de inspección técnica en las comunidades rurales más alejadas del epicentro en Chiapas, donde los tiempos de respuesta y la evaluación exhaustiva de viviendas autoconstruidas suelen depender de brigadas terrestres cuyas valoraciones demoran más que los comunicados oficiales."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Los gobiernos locales y federales capitalizan políticamente la rápida respuesta y la ausencia de catástrofes inmediatas, reforzando la confianza pública en los sistemas de alerta y monitoreo tecnológico como el C5.",
+            "Por el contrario, los sectores poblacionales más desprotegidos en zonas sísmicas recurrentes asumen el costo latente de la vulnerabilidad estructural crónica, cuya solución excede los protocolos de emergencia y requiere inversiones profundas en vivienda y urbanismo preventivo."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Las autoridades recordaron que pueden presentarse réplicas del sismo principal. De hecho, el Servicio Sismológico Nacional confirmó un movimiento secundario de magnitud 4.0 al noreste de Arriaga a las 08:28:43 horas, con una profundidad de 119 kilómetros.",
+            "El seguimiento debe centrarse en los reportes consolidados de las unidades municipales de protección civil en Chiapas durante las siguientes 48 horas y en la verificación técnica de posibles daños acumulativos en edificaciones públicas."
+          ]
+        }
+      ],
+      "tags": [
+        "ProteccionCivil",
+        "Sismo",
+        "Chiapas",
+        "CDMX",
+        "Seguridad"
+      ],
+      "sources": [
+        {
+          "name": "Infobae América",
+          "title": "Gobierno de México activa protocolos de revisión en todos los estados tras sismo de 6.8 en Chiapas",
+          "url": "https://www.infobae.com/mexico/2026/11/30/gobierno-de-mexico-activa-protocolos-de-revision-en-todos-los-estados-tras-sismo-de-68-en-chiapas/"
+        }
+      ],
+      "wordCount": 505
+    },
+    "blindSpot": "Mientras la cobertura oficial destaca la ausencia de daños inmediatos y la operatividad de los sistemas en la capital, el verdadero desafío radica en la vulnerabilidad a largo plazo de la infraestructura habitacional y de transporte en zonas rurales profundas de Chiapas, cuya evaluación detallada suele retrasarse por las limitaciones logísticas del Estado."
+  },
+  {
     "slug": "crisis-semiconductores-encarecimiento-estructural-hardware-gama-wmfq",
     "path": "noticias/crisis-semiconductores-encarecimiento-estructural-hardware-gama-wmfq/",
     "title": "La crisis de semiconductores y el encarecimiento estructural del hardware de gama alta",

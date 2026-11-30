@@ -413,9 +413,35 @@
     "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
     "https://es.euronews.com/2026/11/30/al-menos-24-muertos-al-caer-un-autobus-con-estudiantes-y-profesores-por-un-barranco-en-mya",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONGFLTFFlYTNxNVRTMERGUHlhVkVmcFExbnpuTDk3YXN3eXBMMHVyazY3ZlJtaTdnU0pBbU5YZlItUW5zVUVHcVZGLWNsTWl3WjFnVkF6aWliTWhHUFZFclo2RDhTZGVCQmhWT1luQTBlVmR4Y2JUcnh2VldySUxBNTI5b0lSR0FqbmRvcGpVb0xMNFhwNzByVnk2TjViVnpYb25LQzBlblI3ZUY5ZnlkSERmR182UFNQT2k4dEZ2Tm1jZw?oc=5",
-    "https://www.xataka.com/seleccion/rtx-5080-intel-core-ultra-9-pantalla-brutal-asi-portatil-gaming-a-precio-minimo-que-destaca-cyber-monday-amazon"
+    "https://www.xataka.com/seleccion/rtx-5080-intel-core-ultra-9-pantalla-brutal-asi-portatil-gaming-a-precio-minimo-que-destaca-cyber-monday-amazon",
+    "https://www.infobae.com/mexico/2026/11/30/gobierno-de-mexico-activa-protocolos-de-revision-en-todos-los-estados-tras-sismo-de-68-en-chiapas/"
   ],
   "processedSignatures": [
+    {
+      "title": "SISMO DE 6.8 EN CHIAPAS ACTIVA PROTOCOLOS NACIONALES",
+      "normalizedTokens": [
+        "sismo",
+        "chiapas",
+        "activa",
+        "protocolos",
+        "nacionales"
+      ],
+      "date": "2026-11-30T14:54:34.851Z"
+    },
+    {
+      "title": "Gobierno de México activa protocolos de revisión en todos los estados tras sismo de 6.8 en Chiapas",
+      "normalizedTokens": [
+        "gobierno",
+        "mexico",
+        "activa",
+        "protocolos",
+        "revision",
+        "estados",
+        "sismo",
+        "chiapas"
+      ],
+      "date": "2026-11-30T14:54:34.849Z"
+    },
     {
       "title": "SANTA CRUZ EXCEPCIONA LEYES AMBIENTALES PARA INVERSIÓN PATAGÓNICA EMIRATÍ",
       "normalizedTokens": [
@@ -7490,39 +7516,6 @@
         "volgogrado"
       ],
       "date": "2026-11-13T07:31:51.821Z"
-    },
-    {
-      "title": "FILTRACIÓN OFICIAL REVELA BAJAS MASIVAS EN EL BANDO RUSO",
-      "normalizedTokens": [
-        "filtracion",
-        "oficial",
-        "revela",
-        "bajas",
-        "masivas",
-        "bando",
-        "ruso"
-      ],
-      "date": "2026-11-13T05:18:09.919Z"
-    },
-    {
-      "title": "Más de 450.000 combatientes del bando ruso han muerto desde el inicio de la guerra, según la base de datos oficial",
-      "normalizedTokens": [
-        "mas",
-        "450",
-        "000",
-        "combatientes",
-        "bando",
-        "ruso",
-        "han",
-        "muerto",
-        "inicio",
-        "guerra",
-        "segun",
-        "base",
-        "datos",
-        "oficial"
-      ],
-      "date": "2026-11-13T05:18:09.917Z"
     }
   ]
 }
