@@ -410,9 +410,36 @@
     "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
     "https://es.wired.com/articulos/un-millonario-emirati-quiere-hacer-un-hotel-frente-al-famoso-glaciar-perito-moreno-el-gobierno-local-ya-autorizo-la-venta-del-terreno",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0xUSUVxZC1FLUlYYTJJS3A1OExXS0dJMGF0aDFzTDY4eVRIUTg5OUltZVJoUm1KM0hXRW9vV3p6ZkFYSU4zTVl1UE5uUUhDQS1CR3NYU3F5cWpQZHB5M0NDQldqRzg3c0hPS1RqdjN6NktncWlzaU0wN0M4endEcFdjeExIVmhwWGU4anpBWU1fenE3ZDAySQ?oc=5",
-    "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak"
+    "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
+    "https://es.euronews.com/2026/11/30/al-menos-24-muertos-al-caer-un-autobus-con-estudiantes-y-profesores-por-un-barranco-en-mya"
   ],
   "processedSignatures": [
+    {
+      "title": "TRAGEDIA EN MYANMAR DEJA 24 MUERTOS TRAS CAÍDA DE AUTOBÚS",
+      "normalizedTokens": [
+        "tragedia",
+        "myanmar",
+        "deja",
+        "muertos",
+        "caida",
+        "autobus"
+      ],
+      "date": "2026-11-30T08:58:39.990Z"
+    },
+    {
+      "title": "Al menos 24 muertos al caer un autobús con estudiantes y profesores por un barranco en Myanmar",
+      "normalizedTokens": [
+        "menos",
+        "muertos",
+        "caer",
+        "autobus",
+        "estudiantes",
+        "profesores",
+        "barranco",
+        "myanmar"
+      ],
+      "date": "2026-11-30T08:58:39.987Z"
+    },
     {
       "title": "EL EBOLA SUPERA LAS SEIS MIL MUERTES EN EL CONGO",
       "normalizedTokens": [
@@ -7481,31 +7508,6 @@
         "gaza"
       ],
       "date": "2026-11-12T18:48:02.712Z"
-    },
-    {
-      "title": "TRUMP AMENAZA CON DUPLICAR ARANCELES A MÉXICO POR MIGRACIÓN",
-      "normalizedTokens": [
-        "trump",
-        "amenaza",
-        "duplicar",
-        "aranceles",
-        "mexico",
-        "migracion"
-      ],
-      "date": "2026-11-12T17:43:50.321Z"
-    },
-    {
-      "title": "Trump amenaza con duplicar los aranceles a México si no endurece la frontera",
-      "normalizedTokens": [
-        "trump",
-        "amenaza",
-        "duplicar",
-        "aranceles",
-        "mexico",
-        "endurece",
-        "frontera"
-      ],
-      "date": "2026-11-12T17:43:50.320Z"
     }
   ]
 }
