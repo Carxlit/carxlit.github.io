@@ -405,9 +405,42 @@
     "https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas",
     "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTnNQMVdpUjNoWFg5S2ZubTFsbXVWUTFMdXI4OEpUVG0ydUg5Vm05el9sOTg0bURDVk5VYTlIYm5lSmgzRnVqcVpIa3FHYXhETk1CVzRUb1FkaXJ4SVNrNGhKSVh0NlpyeTVVd0dMdzJ4YXFfSWtGeDZnQmY1czhORUJ3SlR5ejNfcVNXSkdUcjRKM0QzWVVYTl9NbG01VDhJeEJKSFlYR1YtbTZaMHN4QW92NzBGQU1ub0lheGo0aUJ6RTFhR0RtSHFEWm53Wng4a3Y5Smx2RndsN19PVkdNU05wdTk?oc=5",
-    "https://es.wired.com/articulos/pedro-sanchez-cae-derrotado-en-espana-bloque-conservador-triunfa-en-las-elecciones-del-29n"
+    "https://es.wired.com/articulos/pedro-sanchez-cae-derrotado-en-espana-bloque-conservador-triunfa-en-las-elecciones-del-29n",
+    "https://www.xataka.com.mx/cine-y-tv/cinco-temporadas-52-episodios-verdadero-final-serie-ciencia-ficcion-postapocaliptica-steven-spielberg-que-puedes-ver-netflix"
   ],
   "processedSignatures": [
+    {
+      "title": "NETFLIX REVALORIZA CATÁLOGOS FINANCIADOS POR TELEVISIÓN TRADICIONAL",
+      "normalizedTokens": [
+        "netflix",
+        "revaloriza",
+        "catalogos",
+        "financiados",
+        "television",
+        "tradicional"
+      ],
+      "date": "2026-11-30T01:01:39.906Z"
+    },
+    {
+      "title": "Cinco temporadas, 52 episodios y un verdadero final: la serie de ciencia ficción postapocalíptica de Steven Spielberg que puedes ver en Netflix",
+      "normalizedTokens": [
+        "cinco",
+        "temporadas",
+        "episodios",
+        "verdadero",
+        "final",
+        "serie",
+        "ciencia",
+        "ficcion",
+        "postapocaliptica",
+        "steven",
+        "spielberg",
+        "puedes",
+        "ver",
+        "netflix"
+      ],
+      "date": "2026-11-30T01:01:39.905Z"
+    },
     {
       "title": "EL BLOQUE CONSERVADOR REFIGURA EL PODER EN ESPAÑA",
       "normalizedTokens": [
@@ -7469,35 +7502,6 @@
         "adelante"
       ],
       "date": "2026-11-12T12:37:17.693Z"
-    },
-    {
-      "title": "LA OTAN PROYECTA UNIDAD EN ABU DABI ANTE NEGOCIACIONES DE PAZ",
-      "normalizedTokens": [
-        "otan",
-        "proyecta",
-        "unidad",
-        "abu",
-        "dabi",
-        "negociaciones",
-        "paz"
-      ],
-      "date": "2026-11-12T11:48:20.807Z"
-    },
-    {
-      "title": "OTAN asegura que Estados Unidos, Europa y Ucrania están \"completamente alineados y unidos\"",
-      "normalizedTokens": [
-        "otan",
-        "asegura",
-        "estados",
-        "unidos",
-        "europa",
-        "ucrania",
-        "estan",
-        "completamente",
-        "alineados",
-        "unidos"
-      ],
-      "date": "2026-11-12T11:48:20.806Z"
     }
   ]
 }
