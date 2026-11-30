@@ -409,9 +409,37 @@
     "https://www.xataka.com.mx/cine-y-tv/cinco-temporadas-52-episodios-verdadero-final-serie-ciencia-ficcion-postapocaliptica-steven-spielberg-que-puedes-ver-netflix",
     "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
     "https://es.wired.com/articulos/un-millonario-emirati-quiere-hacer-un-hotel-frente-al-famoso-glaciar-perito-moreno-el-gobierno-local-ya-autorizo-la-venta-del-terreno",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0xUSUVxZC1FLUlYYTJJS3A1OExXS0dJMGF0aDFzTDY4eVRIUTg5OUltZVJoUm1KM0hXRW9vV3p6ZkFYSU4zTVl1UE5uUUhDQS1CR3NYU3F5cWpQZHB5M0NDQldqRzg3c0hPS1RqdjN6NktncWlzaU0wN0M4endEcFdjeExIVmhwWGU4anpBWU1fenE3ZDAySQ?oc=5"
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0xUSUVxZC1FLUlYYTJJS3A1OExXS0dJMGF0aDFzTDY4eVRIUTg5OUltZVJoUm1KM0hXRW9vV3p6ZkFYSU4zTVl1UE5uUUhDQS1CR3NYU3F5cWpQZHB5M0NDQldqRzg3c0hPS1RqdjN6NktncWlzaU0wN0M4endEcFdjeExIVmhwWGU4anpBWU1fenE3ZDAySQ?oc=5",
+    "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak"
   ],
   "processedSignatures": [
+    {
+      "title": "EL EBOLA SUPERA LAS SEIS MIL MUERTES EN EL CONGO",
+      "normalizedTokens": [
+        "ebola",
+        "supera",
+        "seis",
+        "mil",
+        "muertes",
+        "congo"
+      ],
+      "date": "2026-11-30T05:46:51.769Z"
+    },
+    {
+      "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
+      "normalizedTokens": [
+        "ebola",
+        "death",
+        "toll",
+        "tops",
+        "000",
+        "congo",
+        "worst",
+        "outbreak",
+        "record"
+      ],
+      "date": "2026-11-30T05:46:51.767Z"
+    },
     {
       "title": "TERREMOTO DE MAGNITUD 7.4 SACUDE EL SUROESTE DE ALASKA",
       "normalizedTokens": [
@@ -7478,36 +7506,6 @@
         "frontera"
       ],
       "date": "2026-11-12T17:43:50.320Z"
-    },
-    {
-      "title": "DIMISIÓN DE JENSEN HUANG SACUDE EL ECOSISTEMA GLOBAL DE SEMICONDUCTORES",
-      "normalizedTokens": [
-        "dimision",
-        "jensen",
-        "huang",
-        "sacude",
-        "ecosistema",
-        "global",
-        "semiconductores"
-      ],
-      "date": "2026-11-12T16:11:51.007Z"
-    },
-    {
-      "title": "Jensen Huang renuncia como director ejecutivo de Nvidia tras conocerse su relación con una supuesta espía china",
-      "normalizedTokens": [
-        "jensen",
-        "huang",
-        "renuncia",
-        "director",
-        "ejecutivo",
-        "nvidia",
-        "conocerse",
-        "relacion",
-        "supuesta",
-        "espia",
-        "china"
-      ],
-      "date": "2026-11-12T16:11:51.005Z"
     }
   ]
 }
