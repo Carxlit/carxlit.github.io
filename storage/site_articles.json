@@ -1,5 +1,85 @@
 [
   {
+    "slug": "sismo-magnitud-7-4-alaska-expone-zssc",
+    "path": "noticias/sismo-magnitud-7-4-alaska-expone-zssc/",
+    "title": "Un sismo de magnitud 7.4 en Alaska expone los riesgos logísticos en el Ártico",
+    "headline": "TERREMOTO DE MAGNITUD 7.4 SACUDE EL SUROESTE DE ALASKA",
+    "dek": "El terremoto registrado en el suroeste de Alaska obligó a emitir alertas de tsunami, poniendo bajo lupa la estabilidad de una zona clave para la proyección estratégica norteamericana.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "AP News",
+    "image": "img/sismo-magnitud-7-4-alaska-expone-zssc.jpg",
+    "photo": "img/sismo-magnitud-7-4-alaska-expone-zssc-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "CW7rxvNGd_Y",
+      "title": "BREAKING: Alaska Rat Islands Earthquake Prompts Aleutian Tsunami Warning | Neon Bulletin",
+      "channel": "Neon Bulletin"
+    },
+    "publishedAt": "2026-11-30T05:31:34.149Z",
+    "article": {
+      "slug": "sismo-magnitud-7-4-alaska-expone-zssc",
+      "title": "Un sismo de magnitud 7.4 en Alaska expone los riesgos logísticos en el Ártico",
+      "dek": "El terremoto registrado en el suroeste de Alaska obligó a emitir alertas de tsunami, poniendo bajo lupa la estabilidad de una zona clave para la proyección estratégica norteamericana.",
+      "keyFacts": [
+        "Magnitud preliminar del sismo: 7.4",
+        "Ubicación: Suroeste de Alaska",
+        "Medida inmediata: Alerta de tsunami activada"
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Un terremoto preliminar de magnitud 7.4 sacudió la región del suroeste de Alaska, según los reportes iniciales difundidos por AP News. El movimiento telúrico provocó la emisión inmediata de una alerta de tsunami para advertir a las comunidades costeras sobre posibles olas peligrosas.",
+            "Las autoridades locales y federales activaron los protocolos habituales de emergencia para evacuar las zonas de riesgo y evaluar los daños estructurales en los asentamientos cercanos al epicentro."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Alaska se encuentra en el Cinturón de Fuego del Pacífico, una de las zonas con mayor actividad sísmica y volcánica del planeta. Los terremotos de gran magnitud no son inéditos en este territorio, lo que ha obligado históricamente a desarrollar una infraestructura habitacional y de comunicaciones adaptada a estos riesgos.",
+            "Sin embargo, la creciente importancia geopolítica del Ártico ha transformado a esta región en un nodo vital para la vigilancia militar, las rutas de navegación y el control de recursos energéticos."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la cobertura informativa convencional se concentra en el impacto inmediato sobre la población civil y la ausencia de víctimas catastróficas en las primeras horas, el análisis de Punto Ciego revela una capa distinta. La verdadera prueba no es solo humanitaria, sino de resistencia para la infraestructura de defensa y los sistemas de radar apostados en el norte.",
+            "Cualquier fallo prolongado en las comunicaciones o en las bases logísticas de la zona altera temporalmente el equilibrio de vigilancia en un teatro donde potencias como Rusia y China mantienen una atención constante."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En términos de poder, los desastres naturales en zonas estratégicas exponen las debilidades logísticas de Estados Unidos, obligando a destinar presupuestos extraordinarios a la fortificación de instalaciones frente a imprevistos geológicos.",
+            "Los estados rivales observan con atención la capacidad de reacción y recuperación rápida de Washington en su propio patio trasero ártico, midiendo los márgenes de maniobra en caso de crisis simultáneas."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los próximos informes de los servicios geológicos y de defensa permitirán dimensionar si hubo afectaciones reales en bases militares o rutas de suministro críticas. La prioridad inmediata es la estabilidad de la red eléctrica y de comunicaciones en el suroeste de Alaska."
+          ]
+        }
+      ],
+      "tags": [
+        "Alaska",
+        "Terremoto",
+        "Ártico",
+        "Defensa",
+        "Geopolítica"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "title": "A preliminary magnitude 7.4 earthquake shakes southwestern Alaska, prompting a tsunami warning",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0xUSUVxZC1FLUlYYTJJS3A1OExXS0dJMGF0aDFzTDY4eVRIUTg5OUltZVJoUm1KM0hXRW9vV3p6ZkFYSU4zTVl1UE5uUUhDQS1CR3NYU3F5cWpQZHB5M0NDQldqRzg3c0hPS1RqdjN6NktncWlzaU0wN0M4endEcFdjeExIVmhwWGU4anpBWU1fenE3ZDAySQ?oc=5"
+        }
+      ],
+      "wordCount": 375
+    },
+    "blindSpot": "Más allá de la respuesta de emergencia local, este tipo de eventos en zonas de alta sensibilidad geoestratégica como Alaska ponen a prueba la resiliencia de la infraestructura militar crítica de Estados Unidos en el Ártico, un flanco clave frente a Rusia y China."
+  },
+  {
     "slug": "decreto-santa-cruz-abre-glaciar-perito-7ztn",
     "path": "noticias/decreto-santa-cruz-abre-glaciar-perito-7ztn/",
     "title": "El decreto de Santa Cruz que abre el glaciar Perito Moreno al capital emiratí",
