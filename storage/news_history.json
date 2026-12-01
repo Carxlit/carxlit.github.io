@@ -429,6 +429,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "TRUMP MEDIA AFRONTA CRISIS FINANCIERA Y APUESTA POR FUSIÓN NUCLEAR",
+      "normalizedTokens": [
+        "trump",
+        "media",
+        "afronta",
+        "crisis",
+        "financiera",
+        "apuesta",
+        "fusion",
+        "nuclear"
+      ],
+      "date": "2026-12-01T14:52:25.505Z"
+    },
+    {
+      "title": "Trump Media, la matriz de Truth Social, tiene una crisis financiera y apuesta por la fusión nuclear para salvarse",
+      "normalizedTokens": [
+        "trump",
+        "media",
+        "matriz",
+        "truth",
+        "social",
+        "crisis",
+        "financiera",
+        "apuesta",
+        "fusion",
+        "nuclear",
+        "salvarse"
+      ],
+      "date": "2026-12-01T14:52:25.503Z"
+    },
+    {
       "title": "BANCO DE LA REPÚBLICA CONDICIONA EL SALARIO MÍNIMO A LA INFLACIÓN",
       "normalizedTokens": [
         "banco",
@@ -7472,32 +7503,6 @@
         "china"
       ],
       "date": "2026-11-13T23:30:31.176Z"
-    },
-    {
-      "title": "ESTADOS UNIDOS SUSPENDE VUELOS NACIONALES POR FALLO EN CONTROL AÉREO",
-      "normalizedTokens": [
-        "estados",
-        "unidos",
-        "suspende",
-        "vuelos",
-        "nacionales",
-        "fallo",
-        "control",
-        "aereo"
-      ],
-      "date": "2026-11-13T21:51:21.559Z"
-    },
-    {
-      "title": "US grounds all flights after ‘communication issue’",
-      "normalizedTokens": [
-        "grounds",
-        "all",
-        "flights",
-        "after",
-        "communication",
-        "issue"
-      ],
-      "date": "2026-11-13T21:51:21.557Z"
     }
   ]
 }
