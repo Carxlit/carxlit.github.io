@@ -2128,5 +2128,10 @@
     "relevant": true,
     "reason": "Muestra a personas evacuadas en la calle tras la activación de la alerta sísmica por el terremoto en México.",
     "at": "2026-12-01T05:01:46.934Z"
+  },
+  "7dbca71a4677ef83:zc5h6u072": {
+    "relevant": false,
+    "reason": "La imagen muestra a un político con la bandera de EE.UU. y militares, pero el sujeto y la cara no corresponden al presidente Donald Trump (es un montaje o figura diferente) ni ilus",
+    "at": "2026-12-01T05:16:23.237Z"
   }
 }
