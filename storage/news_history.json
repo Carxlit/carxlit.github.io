@@ -422,9 +422,41 @@
     "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRDVONFBlQ0FKYmoxcWNibkZOWVFVQld5YmZxUzhpRlhaQWVlQmlhbWJBdm5jZVNWS0o1WVZKaWt6TVVKcjd2TGZHZHZZLWp1QXk2MzVTa1dIcTA1OHNEd1JTeGRZUEVkRVJ1a19ZX1pOUkhpN0VvNHowWFpXLWVRdjRBQkV6bk04aGYyZ1BpajdFdy1KU3FKX3Q3Zl8zamZ2X0tRU3k3YTNJMlRCZ0NCZy0xSHJMRU1QX2tuOEY5SEpmOFR6Nkt6QldRa0tzaHE5bkM1OTVHU2lBS3d2LXhFcU9walhoVzUtMDBCR2FXaWVKY2x2dFhYeWZud2NrX3J3NXk5UtIBnwJBVV95cUxNSUdsRmFJM3lmemNScWJjN0VkWWFTZ3FkZGFRdWdHZWEzRUFEdTNPZjhkSjEyNkhLcG4xdEZxSUNyMUkxZEoxMnZlRW1ZU3ROc2RaSVEtZ0FwaHl6U1liS1liaW52SUhESmJjaGlvLWFBTldrNTJCUUpZaXdxZGhEbWJfN2hIVFRPNXJ2UnNxREZncENIeWtOdEN0NDdubU9YRUhIbDRCeEJyOS1kd0tyenNQTEVtNGFxTFhKN2s2cm0tVXRKQy1OYmxGbXRzUVVJT2pHNHVoUmMzNUYtNElfNmVEVzVOOFdMTHI1WjRubFlxZE84M2hNY3hUekdiR1VNZG1QTnpmUHNLZDFZeGJXU0d1MVI4bXJycTk1Y3FrUQ?oc=5",
     "https://www.bbc.com/mundo/articles/cqevr1nykxg7o?at_medium=RSS&at_campaign=rss",
     "https://www.europapress.es/internacional/noticia-menos-seis-supuestos-narcoterroristas-muertos-nuevo-bombardeo-eeuu-contra-embarcacion-mar-caribe-20261201033124.html",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcWNxYlVJdHhIM2h6bVJxM20wVVhLY25pYlRpbEdWYXVhSEF1RmRycm9rYXVzejV4bTNiMTdaZUJBb2RqSEk3NkNtVzQwdUtxM214NGF4NmpBWkhtNkFWem1iZUxoTDE4WWdXbEJwXzZWbXFuMnR3MUs2S3JGc0FlVnBGSF9KYnVBSktMbno3d1owcjFUWDU4?oc=5"
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcWNxYlVJdHhIM2h6bVJxM20wVVhLY25pYlRpbEdWYXVhSEF1RmRycm9rYXVzejV4bTNiMTdaZUJBb2RqSEk3NkNtVzQwdUtxM214NGF4NmpBWkhtNkFWem1iZUxoTDE4WWdXbEJwXzZWbXFuMnR3MUs2S3JGc0FlVnBGSF9KYnVBSktMbno3d1owcjFUWDU4?oc=5",
+    "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
   ],
   "processedSignatures": [
+    {
+      "title": "CANADÁ ADVIERTE APAGONES DIGITALES TRAS CIBERATAQUE CON INTELIGENCIA ARTIFICIAL",
+      "normalizedTokens": [
+        "canada",
+        "advierte",
+        "apagones",
+        "digitales",
+        "ciberataque",
+        "inteligencia",
+        "artificial"
+      ],
+      "date": "2026-12-01T07:02:01.228Z"
+    },
+    {
+      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+      "normalizedTokens": [
+        "canada",
+        "warns",
+        "some",
+        "public",
+        "websites",
+        "may",
+        "offline",
+        "after",
+        "detecting",
+        "enabled",
+        "cyber",
+        "attack"
+      ],
+      "date": "2026-12-01T07:02:01.223Z"
+    },
     {
       "title": "SISMO DE MAGNITUD 6.8 SACUDE EL SUR DE MÉXICO",
       "normalizedTokens": [
@@ -7454,29 +7486,6 @@
         "chiapas"
       ],
       "date": "2026-11-13T17:51:06.859Z"
-    },
-    {
-      "title": "MICROSOFT DESCARTA UN CIBERATAQUE EN SU ÚLTIMA CAÍDA GLOBAL",
-      "normalizedTokens": [
-        "microsoft",
-        "descarta",
-        "ciberataque",
-        "ultima",
-        "caida",
-        "global"
-      ],
-      "date": "2026-11-13T16:33:28.928Z"
-    },
-    {
-      "title": "Microsoft ha descartado un ciberataque. Enlace en comentarios. 👇",
-      "normalizedTokens": [
-        "microsoft",
-        "descartado",
-        "ciberataque",
-        "enlace",
-        "comentarios"
-      ],
-      "date": "2026-11-13T16:33:28.926Z"
     }
   ]
 }
