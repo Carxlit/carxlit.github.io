@@ -1,5 +1,79 @@
 [
   {
+    "slug": "vulnerabilidad-sistemica-sistema-financiero-ante-inteligencia-p2mb",
+    "path": "noticias/vulnerabilidad-sistemica-sistema-financiero-ante-inteligencia-p2mb/",
+    "title": "La vulnerabilidad sistémica del sistema financiero ante la inteligencia artificial",
+    "headline": "EL BANCO CENTRAL DE AUSTRALIA  SOBRE CIBERATAQUES CON IA",
+    "dek": "El Banco Central de Australia advierte que el uso de inteligencia artificial en ataques cibernéticos amenaza con desbordar la capacidad de respuesta de las instituciones financieras. El análisis sugiere que nos enfrentamos a un cambio de paradigma en la seguridad económica global.",
+    "category": "ECONOMÍA GLOBAL",
+    "sourceName": "IDNFinancials",
+    "image": "img/vulnerabilidad-sistemica-sistema-financiero-ante-inteligencia-p2mb.jpg",
+    "photo": "img/vulnerabilidad-sistemica-sistema-financiero-ante-inteligencia-p2mb-foto.jpg",
+    "publishedAt": "2026-12-01T00:01:50.458Z",
+    "article": {
+      "slug": "vulnerabilidad-sistemica-sistema-financiero-ante-inteligencia-p2mb",
+      "title": "La vulnerabilidad sistémica del sistema financiero ante la inteligencia artificial",
+      "dek": "El Banco Central de Australia advierte que el uso de inteligencia artificial en ataques cibernéticos amenaza con desbordar la capacidad de respuesta de las instituciones financieras. El análisis sugiere que nos enfrentamos a un cambio de paradigma en la seguridad económica global.",
+      "keyFacts": [
+        "El Banco Central de Australia emitió una advertencia formal sobre la creciente amenaza de ataques cibernéticos mediante IA.",
+        "La entidad destaca que la velocidad de estos ataques supera los mecanismos de defensa tradicionales del sector financiero.",
+        "El riesgo se extiende a la posible desestabilización de infraestructuras críticas del mercado."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El Banco Central de Australia ha publicado un informe crítico donde señala que la inteligencia artificial está transformando el panorama de amenazas para el sistema financiero nacional. La advertencia es clara: la integración de estas tecnologías en manos de actores malintencionados ha elevado el nivel de riesgo a una escala sin precedentes.",
+            "Según la institución, la capacidad de la IA para ejecutar ataques automatizados y a gran escala supone un desafío directo para las medidas de ciberseguridad actuales, que fueron diseñadas para un entorno de amenazas mucho más lento y predecible."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El sector financiero ha estado adoptando la IA para optimizar procesos y mejorar la detección de fraudes, pero esta misma tecnología es la que ahora está siendo utilizada por atacantes para identificar vulnerabilidades con una precisión quirúrgica.",
+            "La interconexión de los mercados globales significa que un incidente en Australia no permanece aislado. La preocupación de las autoridades es que la velocidad de un ataque automatizado pueda provocar un efecto dominó que afecte la liquidez y la confianza en los mercados financieros antes de que los reguladores tengan oportunidad de intervenir."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Lo que el discurso institucional suele omitir es que la brecha de seguridad no es solo un fallo de software, sino una falla de arquitectura sistémica. Hemos construido un sistema bancario global interconectado que depende de la confianza y la inmediatez, pero la IA permite a los atacantes explotar la latencia de respuesta de los sistemas de defensa humana.",
+            "El verdadero punto ciego es la falsa sensación de seguridad que proporcionan las soluciones de ciberseguridad basadas en IA. Al intentar combatir el fuego con fuego, las instituciones están creando una carrera armamentista tecnológica donde la victoria es temporal y el riesgo de un colapso sistémico aumenta con cada actualización de algoritmo."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este escenario, los ganadores son las firmas de ciberseguridad de élite, que verán un incremento masivo en la demanda de sus servicios y presupuestos de consultoría. La soberanía digital se convierte en un activo de lujo.",
+            "Los perdedores son las instituciones financieras de mediano tamaño y los consumidores finales, que cargarán con los costos de esta nueva infraestructura de seguridad, mientras ven cómo su privacidad y sus activos quedan expuestos a una amenaza que, en esencia, no puede ser totalmente contenida."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "La próxima fase será la implementación de regulaciones más estrictas sobre el uso de IA en entornos financieros y la posible creación de protocolos de respuesta rápida coordinados entre bancos centrales. Es necesario observar si estas medidas realmente aumentan la seguridad o si solo sirven para centralizar aún más el control sobre la infraestructura digital."
+          ]
+        }
+      ],
+      "tags": [
+        "Ciberseguridad",
+        "IA",
+        "Banca Central",
+        "Australia",
+        "Riesgo Sistémico"
+      ],
+      "sources": [
+        {
+          "name": "IDNFinancials",
+          "title": "Banco Central de Australia advierte sobre el riesgo de ataques cibernéticos impulsados por IA",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZFFFM292RzFrTEx4UmZfSTlqLXdTQ181NXVBck5RT1V3OE1yM0FqS3EwR3ZGTDZZeTliRlN5XzQ2N1lUV3lZekttS0ZKTWhmdnNUUnhXUHFLN283ZG9odkdyWlFXeUM0M1c2VkNYbmVkTHQzcWJCTTMyaVViVU1KbGRGLXBLckpsYnAzd3VLcFVFSmZXTnY5Q1dLWkwwWDR2YW1oWjFTQjlMdno4YUcxcUNmQVhhM3BFdVNSbWg4dlNmV29vMV9NVmo3RmtBM1AyeUZlbjV4Tlo3dw?oc=5"
+        }
+      ],
+      "wordCount": 471
+    },
+    "blindSpot": "Más allá de la seguridad técnica, la IA está descentralizando la capacidad de ataque, permitiendo que actores menores desestabilicen infraestructuras críticas. El punto ciego es que los sistemas de defensa actuales, diseñados para amenazas centralizadas, son ineficaces ante la velocidad de procesamiento de los ataques automatizados."
+  },
+  {
     "slug": "cyber-monday-revela-transicion-hardware-suscripcion-linl",
     "path": "noticias/cyber-monday-revela-transicion-hardware-suscripcion-linl/",
     "title": "El Cyber Monday revela la transición del hardware a la suscripción obligatoria",

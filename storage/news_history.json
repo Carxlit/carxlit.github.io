@@ -415,9 +415,34 @@
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONGFLTFFlYTNxNVRTMERGUHlhVkVmcFExbnpuTDk3YXN3eXBMMHVyazY3ZlJtaTdnU0pBbU5YZlItUW5zVUVHcVZGLWNsTWl3WjFnVkF6aWliTWhHUFZFclo2RDhTZGVCQmhWT1luQTBlVmR4Y2JUcnh2VldySUxBNTI5b0lSR0FqbmRvcGpVb0xMNFhwNzByVnk2TjViVnpYb25LQzBlblI3ZUY5ZnlkSERmR182UFNQT2k4dEZ2Tm1jZw?oc=5",
     "https://www.xataka.com/seleccion/rtx-5080-intel-core-ultra-9-pantalla-brutal-asi-portatil-gaming-a-precio-minimo-que-destaca-cyber-monday-amazon",
     "https://www.infobae.com/mexico/2026/11/30/gobierno-de-mexico-activa-protocolos-de-revision-en-todos-los-estados-tras-sismo-de-68-en-chiapas/",
-    "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas"
+    "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZFFFM292RzFrTEx4UmZfSTlqLXdTQ181NXVBck5RT1V3OE1yM0FqS3EwR3ZGTDZZeTliRlN5XzQ2N1lUV3lZekttS0ZKTWhmdnNUUnhXUHFLN283ZG9odkdyWlFXeUM0M1c2VkNYbmVkTHQzcWJCTTMyaVViVU1KbGRGLXBLckpsYnAzd3VLcFVFSmZXTnY5Q1dLWkwwWDR2YW1oWjFTQjlMdno4YUcxcUNmQVhhM3BFdVNSbWg4dlNmV29vMV9NVmo3RmtBM1AyeUZlbjV4Tlo3dw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "EL BANCO CENTRAL DE AUSTRALIA  SOBRE CIBERATAQUES CON IA",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "australia",
+        "ciberataques"
+      ],
+      "date": "2026-12-01T00:01:50.686Z"
+    },
+    {
+      "title": "Banco Central de Australia advierte sobre el riesgo de ataques cibernéticos impulsados por IA",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "australia",
+        "advierte",
+        "riesgo",
+        "ataques",
+        "ciberneticos",
+        "impulsados"
+      ],
+      "date": "2026-12-01T00:01:50.683Z"
+    },
     {
       "title": "CYBER MONDAY ENMASCARA EL ENCARECIMIENTO DE LA TECNOLOGÍA GLOBAL",
       "normalizedTokens": [
@@ -7485,35 +7510,6 @@
         "provocado"
       ],
       "date": "2026-11-13T11:02:51.700Z"
-    },
-    {
-      "title": "EL CUERPO DE LA GUARDIA REVOLUCIONARIA DE IRÁN DESTRUYE RADAR DE EEUU EN BARÉIN",
-      "normalizedTokens": [
-        "cuerpo",
-        "guardia",
-        "revolucionaria",
-        "iran",
-        "destruye",
-        "radar",
-        "eeuu",
-        "barein"
-      ],
-      "date": "2026-11-13T10:19:47.658Z"
-    },
-    {
-      "title": "IRGC says it destroyed US radar in Bahrain after attack on southern Iran",
-      "normalizedTokens": [
-        "irgc",
-        "says",
-        "destroyed",
-        "radar",
-        "bahrain",
-        "after",
-        "attack",
-        "southern",
-        "iran"
-      ],
-      "date": "2026-11-13T10:19:47.656Z"
     }
   ]
 }
