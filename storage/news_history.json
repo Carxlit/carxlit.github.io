@@ -423,9 +423,41 @@
     "https://www.bbc.com/mundo/articles/cqevr1nykxg7o?at_medium=RSS&at_campaign=rss",
     "https://www.europapress.es/internacional/noticia-menos-seis-supuestos-narcoterroristas-muertos-nuevo-bombardeo-eeuu-contra-embarcacion-mar-caribe-20261201033124.html",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcWNxYlVJdHhIM2h6bVJxM20wVVhLY25pYlRpbEdWYXVhSEF1RmRycm9rYXVzejV4bTNiMTdaZUJBb2RqSEk3NkNtVzQwdUtxM214NGF4NmpBWkhtNkFWem1iZUxoTDE4WWdXbEJwXzZWbXFuMnR3MUs2S3JGc0FlVnBGSF9KYnVBSktMbno3d1owcjFUWDU4?oc=5",
-    "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+    "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+    "https://es.wired.com/articulos/trump-media-la-matriz-de-truth-social-tiene-una-crisis-financiera-y-apuesta-por-la-fusion-nuclear-para-salvarse"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP MEDIA AFRONTA CRISIS FINANCIERA Y APUESTA POR FUSIÓN NUCLEAR",
+      "normalizedTokens": [
+        "trump",
+        "media",
+        "afronta",
+        "crisis",
+        "financiera",
+        "apuesta",
+        "fusion",
+        "nuclear"
+      ],
+      "date": "2026-12-01T11:07:01.319Z"
+    },
+    {
+      "title": "Trump Media, la matriz de Truth Social, tiene una crisis financiera y apuesta por la fusión nuclear para salvarse",
+      "normalizedTokens": [
+        "trump",
+        "media",
+        "matriz",
+        "truth",
+        "social",
+        "crisis",
+        "financiera",
+        "apuesta",
+        "fusion",
+        "nuclear",
+        "salvarse"
+      ],
+      "date": "2026-12-01T11:07:01.317Z"
+    },
     {
       "title": "CANADÁ ADVIERTE APAGONES DIGITALES TRAS CIBERATAQUE CON INTELIGENCIA ARTIFICIAL",
       "normalizedTokens": [
@@ -7462,30 +7494,6 @@
         "cyberattack"
       ],
       "date": "2026-11-13T18:54:55.307Z"
-    },
-    {
-      "title": "SISMO DE MAGNITUD 4.1 SACUDE LA FRONTERA SUR MEXICANA",
-      "normalizedTokens": [
-        "sismo",
-        "magnitud",
-        "sacude",
-        "frontera",
-        "sur",
-        "mexicana"
-      ],
-      "date": "2026-11-13T17:51:06.862Z"
-    },
-    {
-      "title": "Se registra sismo de 4.1 de magnitud en Ciudad Hidalgo, Chiapas",
-      "normalizedTokens": [
-        "registra",
-        "sismo",
-        "magnitud",
-        "ciudad",
-        "hidalgo",
-        "chiapas"
-      ],
-      "date": "2026-11-13T17:51:06.859Z"
     }
   ]
 }
