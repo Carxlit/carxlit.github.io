@@ -1,5 +1,94 @@
 [
   {
+    "slug": "sismo-magnitud-6-8-chiapas-pone-agoh",
+    "path": "noticias/sismo-magnitud-6-8-chiapas-pone-agoh/",
+    "title": "Un sismo de magnitud 6,8 en Chiapas pone a prueba la resiliencia del sur mexicano",
+    "headline": "TERREMOTO DE MAGNITUD 6,8 EN CHIAPAS PONDRÁ A PRUEBA LA INFRAESTRUCTURA DEL SUR",
+    "dek": "El movimiento telúrico de 124 kilómetros de profundidad generó evacuaciones en Ciudad de México y Guatemala. Las autoridades reportan siete heridos y afectaciones menores en la zona del epicentro.",
+    "category": "PODER & SOCIEDAD",
+    "sourceName": "BBC Mundo",
+    "image": "img/sismo-magnitud-6-8-chiapas-pone-agoh.jpg",
+    "photo": "img/sismo-magnitud-6-8-chiapas-pone-agoh-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "r6u4Y9d_Lm8",
+      "title": "Sismo de magnitud 6,8 sacude México",
+      "channel": "JP+"
+    },
+    "publishedAt": "2026-12-01T05:01:50.804Z",
+    "article": {
+      "slug": "sismo-magnitud-6-8-chiapas-pone-agoh",
+      "title": "Un sismo de magnitud 6,8 en Chiapas pone a prueba la resiliencia del sur mexicano",
+      "dek": "El movimiento telúrico de 124 kilómetros de profundidad generó evacuaciones en Ciudad de México y Guatemala. Las autoridades reportan siete heridos y afectaciones menores en la zona del epicentro.",
+      "keyFacts": [
+        "El Servicio Sismológico Nacional registró el sismo a las 07:36 hora local (13:36 GMT) con magnitud 6,8 y epicentro a 15 kilómetros de Arriaga, Chiapas.",
+        "La profundidad del temblor se situó en 124 kilómetros según el informe de la Universidad Nacional Autónoma de México.",
+        "Se registraron 15 réplicas hasta las 14:00 hora local, alcanzando la mayor una magnitud de 4,0.",
+        "Radio Fórmula reportó siete personas lesionadas en Chiapas, mientras que Protección Civil atendió a cuatro heridos en Tuxtla Gutiérrez.",
+        "La conferencia matutina de la presidenta Claudia Sheinbaum en el Palacio Nacional debió ser evacuada de forma preventiva."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "La mañana de este lunes, un sismo de magnitud 6,8 sacudió el estado de Chiapas, en el sur de México, según reportó el Servicio Sismológico Nacional. El evento se registró a las 07:36 hora local (13:36 GMT) con epicentro localizado a 15 kilómetros al noreste de Arriaga y a una profundidad de 124 kilómetros, según estimaciones de la Universidad Nacional Autónoma de México.",
+            "El movimiento fue percibido con claridad en la capital del país y en partes del territorio de Guatemala. En Ciudad de México, la alerta sísmica provocó la evacuación preventiva de edificios residenciales en el barrio de Roma Sur, así como la interrupción momentánea de la conferencia matutina de la presidenta Claudia Sheinbaum en el Palacio Nacional.",
+            "De acuerdo con los datos recopilados por las autoridades, el balance preliminar en Chiapas incluye siete personas heridas reportadas por la emisora Radio Fórmula, cuatro de las cuales recibieron atención médica en Tuxtla Gutiérrez. La Secretaría de Protección Civil local, a cargo de Mauricio Cordero, confirmó daños leves en recintos religiosos de las comunidades de Zinacantán y San Andrés Larráinzar, además de afectaciones menores en una vía carretera."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El estado de Chiapas es una de las regiones con mayor actividad telúrica del país debido a la interacción de las placas tectónicas de Cocos y del Caribe. El epicentro en Arriaga se sitúa cerca del corredor costero que conecta el sur con el centro de la República Mexicana, una zona históricamente expuesta a temblores de intensidad media y alta.",
+            "Durante las horas posteriores al evento principal, el Servicio Sismológico Nacional contabilizó 15 réplicas hasta las 14:00 hora local. La replica de mayor magnitud alcanzó 4,0 a las 08:28 horas, manteniéndose en la misma área de Arriaga.",
+            "Tanto la presidenta Sheinbaum como el gobernador de Chiapas, Eduardo Ramírez, informaron en sus primeras comparecencias que no se registraron pérdidas humanas ni colapsos estructurales graves, atribuyendo la baja letalidad a la elevada profundidad del hipocentro sismológico."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La respuesta de las autoridades se ha centrado en comunicar tranquilidad y destacar la efectividad de las alertas sonoras y los protocolos de evacuación. Sin embargo, el foco en la capital oculta una realidad más compleja en las zonas rurales e indígenas del sur.",
+            "El informe de grietas en iglesias de Zinacantán y San Andrés Larráinzar expone la vulnerabilidad permanente de edificaciones históricas y de mampostería no reforzada que abundan en los municipios de los Altos de Chiapas. Estas construcciones suelen carecer de inspecciones técnicas rigurosas tras eventos telúricos.",
+            "Asimismo, la evaluación de la infraestructura vial se limita en las primeras horas a las arterias principales, dejando en un punto ciego el estado real de caminos secundarios y puentes que conectan a comunidades aisladas donde los servicios de emergencia tienen un acceso limitado."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el plano político institucional, la administración federal logra validar la operatividad de los sistemas de evacuación rápida en recintos clave como el Palacio Nacional, manteniendo la percepción de control gubernamental ante emergencias naturales.",
+            "Por otro lado, la población de los municipios cercanos al epicentro asume el costo directo de los desperfectos estructurales en viviendas y templos locales. Las pequeñas economías comunitarias enfrentan el reto de reparar infraestructuras dañadas sin contar con presupuestos inmediatos de contingencia.",
+            "Las aseguradoras y las empresas de logística que transitan por la red vial del sur de México deben reevaluar los márgenes de riesgo operacional ante eventuales cierres de carreteras causados por derrumbes menores o grietas asfálticas."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Será determinante dar seguimiento a la actualización de los partes de la Coordinación Nacional de Protección Civil respecto al estado técnico de los puentes y tramos carreteros en el cuadrante Arriaga-Tuxtla Gutiérrez.",
+            "Conviene observar si el gobierno estatal desplegará fondos de emergencia específicos para la restauración del patrimonio cultural en Zinacantán y San Andrés Larráinzar o si los daños quedarán relegados en el balance de pérdidas menores.",
+            "Finalmente, el comportamiento sísmico en el golfo de Tehuantepec y la frecuencia de las réplicas en los próximos días servirán como indicador para descartar liberaciones de energía adicionales en la falla tectónica regional."
+          ]
+        }
+      ],
+      "tags": [
+        "Sismo",
+        "Chiapas",
+        "Mexico",
+        "ProteccionCivil",
+        "Infraestructura",
+        "ClaudiaSheinbaum"
+      ],
+      "sources": [
+        {
+          "name": "BBC Mundo",
+          "title": "Un terremoto de magnitud 6,8 sacude el sur de México y se siente en la capital",
+          "url": "https://www.bbc.com/mundo/articles/cqevr1nykxg7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "wordCount": 695
+    },
+    "blindSpot": "Mientras las comunicaciones oficiales minimizan el impacto inicial destacando que solo hubo siete heridos y daños menores en iglesias de Zinacantán y San Andrés Larráinzar, la vulnerabilidad estructural del sur de México sigue bajo opacidad. La concentración de infraestructura crítica e iniciativas de desarrollo en esta franja geográfica convierte cualquier evento telúrico significativo en un riesgo acumulativo no diagnosticado por los informes preliminares."
+  },
+  {
     "slug": "encrucijada-banco-republica-inflacion-salarios-peso-7edv",
     "path": "noticias/encrucijada-banco-republica-inflacion-salarios-peso-7edv/",
     "title": "La encrucijada del Banco de la República: inflación, salarios y el peso de la reforma fiscal",
