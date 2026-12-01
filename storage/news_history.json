@@ -425,9 +425,36 @@
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcWNxYlVJdHhIM2h6bVJxM20wVVhLY25pYlRpbEdWYXVhSEF1RmRycm9rYXVzejV4bTNiMTdaZUJBb2RqSEk3NkNtVzQwdUtxM214NGF4NmpBWkhtNkFWem1iZUxoTDE4WWdXbEJwXzZWbXFuMnR3MUs2S3JGc0FlVnBGSF9KYnVBSktMbno3d1owcjFUWDU4?oc=5",
     "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
     "https://es.wired.com/articulos/trump-media-la-matriz-de-truth-social-tiene-una-crisis-financiera-y-apuesta-por-la-fusion-nuclear-para-salvarse",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0MxajBJMTNLU3Q1cDR4QUgzQ2lsTUlHZXR2TXJGTEhRZ3ZuS0RuSUc3SmNoeWROTVVRYzlkQ1FXM1kzSFhSaVNITVFNUlJsdGJtR0JMM1lKV2tEZ3YtZ1lyQ291cXZ3ZGt5WXdsLV9mZWcwa1VDRnRKTG4yLXpUQ1hPSjRkcjhQaTZ2eTFNR3JEck5IRXMtNTZpTXNZMnpKV2FHX2ZQZ25maG8wdGNF0gG0AUFVX3lxTE96UWVmaHU1dkVaNDk3Mm40VlJRbFJDUTBPZ2tJUjJJblFKN3g1ZUhaTUJPVFVYOVBmcFZGWmtJUXM0ckNxRnJabzhITlNiUThuN1BremgzYWV0NGtBSVlRWlJ0NXc4REUwa1RGUUZRblhvR0xmUlh4VGEzWXJkZmRCVUs5VHZrWlBMeXZockotNDNvSTJKSXd0eUtMTmNvX0dwWXVVWEU5YTQ4LUNFYlBqeGFEcg?oc=5"
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0MxajBJMTNLU3Q1cDR4QUgzQ2lsTUlHZXR2TXJGTEhRZ3ZuS0RuSUc3SmNoeWROTVVRYzlkQ1FXM1kzSFhSaVNITVFNUlJsdGJtR0JMM1lKV2tEZ3YtZ1lyQ291cXZ3ZGt5WXdsLV9mZWcwa1VDRnRKTG4yLXpUQ1hPSjRkcjhQaTZ2eTFNR3JEck5IRXMtNTZpTXNZMnpKV2FHX2ZQZ25maG8wdGNF0gG0AUFVX3lxTE96UWVmaHU1dkVaNDk3Mm40VlJRbFJDUTBPZ2tJUjJJblFKN3g1ZUhaTUJPVFVYOVBmcFZGWmtJUXM0ckNxRnJabzhITlNiUThuN1BremgzYWV0NGtBSVlRWlJ0NXc4REUwa1RGUUZRblhvR0xmUlh4VGEzWXJkZmRCVUs5VHZrWlBMeXZockotNDNvSTJKSXd0eUtMTmNvX0dwWXVVWEU5YTQ4LUNFYlBqeGFEcg?oc=5",
+    "https://www.infobae.com/mexico/2026/12/01/capturan-a-presunto-responsable-de-la-explosion-del-coche-bomba-en-villanueva-zacatecas/"
   ],
   "processedSignatures": [
+    {
+      "title": "CAPTURA EN ZACATECAS REVELA ESCALADA DE NARCOTERRORISMO REPRESALIA",
+      "normalizedTokens": [
+        "captura",
+        "zacatecas",
+        "revela",
+        "escalada",
+        "narcoterrorismo",
+        "represalia"
+      ],
+      "date": "2026-12-01T23:05:23.842Z"
+    },
+    {
+      "title": "Capturan a presunto responsable de la explosión del coche bomba en Villanueva, Zacatecas",
+      "normalizedTokens": [
+        "capturan",
+        "presunto",
+        "responsable",
+        "explosion",
+        "coche",
+        "bomba",
+        "villanueva",
+        "zacatecas"
+      ],
+      "date": "2026-12-01T23:05:23.840Z"
+    },
     {
       "title": "CHRISTINE LAGARDE ASUMIRÁ LA PRESIDENCIA DEL FORO ECONÓMICO MUNDIAL",
       "normalizedTokens": [
@@ -7474,33 +7501,6 @@
         "iran"
       ],
       "date": "2026-11-14T08:47:00.988Z"
-    },
-    {
-      "title": "FONDO MILAGRO EN COLOMBIA DESATA CRISIS POR LENTA RECONSTRUCCIÓN",
-      "normalizedTokens": [
-        "fondo",
-        "milagro",
-        "colombia",
-        "desata",
-        "crisis",
-        "lenta",
-        "reconstruccion"
-      ],
-      "date": "2026-11-14T05:02:23.746Z"
-    },
-    {
-      "title": "Colombia: el Fondo Milagro y la reconstrucción del terremoto ponen presión a De la Espriella",
-      "normalizedTokens": [
-        "colombia",
-        "fondo",
-        "milagro",
-        "reconstruccion",
-        "terremoto",
-        "ponen",
-        "presion",
-        "espriella"
-      ],
-      "date": "2026-11-14T05:02:23.745Z"
     }
   ]
 }
