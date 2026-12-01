@@ -429,6 +429,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "BANCO DE LA REPÚBLICA CONDICIONA EL SALARIO MÍNIMO A LA INFLACIÓN",
+      "normalizedTokens": [
+        "banco",
+        "republica",
+        "condiciona",
+        "salario",
+        "minimo",
+        "inflacion"
+      ],
+      "date": "2026-12-01T13:47:29.116Z"
+    },
+    {
+      "title": "Banco de la República pide tener en cuenta la meta de inflación de 2027 para el aumento del salario mínimo: alertó por los precios",
+      "normalizedTokens": [
+        "banco",
+        "republica",
+        "pide",
+        "tener",
+        "cuenta",
+        "meta",
+        "inflacion",
+        "2027",
+        "aumento",
+        "salario",
+        "minimo",
+        "alerto",
+        "precios"
+      ],
+      "date": "2026-12-01T13:47:29.114Z"
+    },
+    {
       "title": "CHRISTINE LAGARDE ASUMIRÁ LA PRESIDENCIA DEL FORO ECONÓMICO MUNDIAL",
       "normalizedTokens": [
         "christine",
@@ -7467,35 +7498,6 @@
         "issue"
       ],
       "date": "2026-11-13T21:51:21.557Z"
-    },
-    {
-      "title": "LEÓN XIV CONSOLIDA EL PODER PASTORAL EN PERÚ TRAS SU GIRA",
-      "normalizedTokens": [
-        "leon",
-        "xiv",
-        "consolida",
-        "poder",
-        "pastoral",
-        "peru",
-        "gira"
-      ],
-      "date": "2026-11-13T20:34:30.092Z"
-    },
-    {
-      "title": "\"Esta es la ciudad del Papa, del Papa peruano\": la emotiva vuelta a casa de León XIV a Chiclayo",
-      "normalizedTokens": [
-        "ciudad",
-        "papa",
-        "papa",
-        "peruano",
-        "emotiva",
-        "vuelta",
-        "casa",
-        "leon",
-        "xiv",
-        "chiclayo"
-      ],
-      "date": "2026-11-13T20:34:30.091Z"
     }
   ]
 }
