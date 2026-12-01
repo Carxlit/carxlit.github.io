@@ -421,9 +421,37 @@
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
     "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRDVONFBlQ0FKYmoxcWNibkZOWVFVQld5YmZxUzhpRlhaQWVlQmlhbWJBdm5jZVNWS0o1WVZKaWt6TVVKcjd2TGZHZHZZLWp1QXk2MzVTa1dIcTA1OHNEd1JTeGRZUEVkRVJ1a19ZX1pOUkhpN0VvNHowWFpXLWVRdjRBQkV6bk04aGYyZ1BpajdFdy1KU3FKX3Q3Zl8zamZ2X0tRU3k3YTNJMlRCZ0NCZy0xSHJMRU1QX2tuOEY5SEpmOFR6Nkt6QldRa0tzaHE5bkM1OTVHU2lBS3d2LXhFcU9walhoVzUtMDBCR2FXaWVKY2x2dFhYeWZud2NrX3J3NXk5UtIBnwJBVV95cUxNSUdsRmFJM3lmemNScWJjN0VkWWFTZ3FkZGFRdWdHZWEzRUFEdTNPZjhkSjEyNkhLcG4xdEZxSUNyMUkxZEoxMnZlRW1ZU3ROc2RaSVEtZ0FwaHl6U1liS1liaW52SUhESmJjaGlvLWFBTldrNTJCUUpZaXdxZGhEbWJfN2hIVFRPNXJ2UnNxREZncENIeWtOdEN0NDdubU9YRUhIbDRCeEJyOS1kd0tyenNQTEVtNGFxTFhKN2s2cm0tVXRKQy1OYmxGbXRzUVVJT2pHNHVoUmMzNUYtNElfNmVEVzVOOFdMTHI1WjRubFlxZE84M2hNY3hUekdiR1VNZG1QTnpmUHNLZDFZeGJXU0d1MVI4bXJycTk1Y3FrUQ?oc=5",
     "https://www.bbc.com/mundo/articles/cqevr1nykxg7o?at_medium=RSS&at_campaign=rss",
-    "https://www.europapress.es/internacional/noticia-menos-seis-supuestos-narcoterroristas-muertos-nuevo-bombardeo-eeuu-contra-embarcacion-mar-caribe-20261201033124.html"
+    "https://www.europapress.es/internacional/noticia-menos-seis-supuestos-narcoterroristas-muertos-nuevo-bombardeo-eeuu-contra-embarcacion-mar-caribe-20261201033124.html",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcWNxYlVJdHhIM2h6bVJxM20wVVhLY25pYlRpbEdWYXVhSEF1RmRycm9rYXVzejV4bTNiMTdaZUJBb2RqSEk3NkNtVzQwdUtxM214NGF4NmpBWkhtNkFWem1iZUxoTDE4WWdXbEJwXzZWbXFuMnR3MUs2S3JGc0FlVnBGSF9KYnVBSktMbno3d1owcjFUWDU4?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "SISMO DE MAGNITUD 6.8 SACUDE EL SUR DE MÉXICO",
+      "normalizedTokens": [
+        "sismo",
+        "magnitud",
+        "sacude",
+        "sur",
+        "mexico"
+      ],
+      "date": "2026-12-01T05:32:00.989Z"
+    },
+    {
+      "title": "Powerful 6.8 magnitude earthquake rocks southern Mexico, with no major damage reported",
+      "normalizedTokens": [
+        "powerful",
+        "magnitude",
+        "earthquake",
+        "rocks",
+        "southern",
+        "mexico",
+        "with",
+        "major",
+        "damage",
+        "reported"
+      ],
+      "date": "2026-12-01T05:32:00.987Z"
+    },
     {
       "title": "BOMBARDEO DE EEUU EN EL CARIBE ELEVA VÍCTIMAS",
       "normalizedTokens": [
@@ -7449,37 +7477,6 @@
         "comentarios"
       ],
       "date": "2026-11-13T16:33:28.926Z"
-    },
-    {
-      "title": "VENEZUELA DEFIENDE SU PETRÓLEO EN LA COP31 DE ANTALYA",
-      "normalizedTokens": [
-        "venezuela",
-        "defiende",
-        "petroleo",
-        "cop31",
-        "antalya"
-      ],
-      "date": "2026-11-13T15:00:48.097Z"
-    },
-    {
-      "title": "Delcy Rodríguez defiende ante la COP31 el derecho de Venezuela a producir más petróleo pese a los llamados para abandonar los combustibles fósiles",
-      "normalizedTokens": [
-        "delcy",
-        "rodriguez",
-        "defiende",
-        "cop31",
-        "derecho",
-        "venezuela",
-        "producir",
-        "mas",
-        "petroleo",
-        "pese",
-        "llamados",
-        "abandonar",
-        "combustibles",
-        "fosiles"
-      ],
-      "date": "2026-11-13T15:00:48.096Z"
     }
   ]
 }

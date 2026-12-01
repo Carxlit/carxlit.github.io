@@ -2133,5 +2133,10 @@
     "relevant": false,
     "reason": "La imagen muestra a un político con la bandera de EE.UU. y militares, pero el sujeto y la cara no corresponden al presidente Donald Trump (es un montaje o figura diferente) ni ilus",
     "at": "2026-12-01T05:16:23.237Z"
+  },
+  "9a947cbf77fb3b1b:3b6w6gkxt": {
+    "relevant": true,
+    "reason": "Muestra a personas evacuadas en la calle junto a un gráfico interactivo del mapa sísmico de México.",
+    "at": "2026-12-01T05:31:58.700Z"
   }
 }
