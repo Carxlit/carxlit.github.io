@@ -418,9 +418,41 @@
     "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZFFFM292RzFrTEx4UmZfSTlqLXdTQ181NXVBck5RT1V3OE1yM0FqS3EwR3ZGTDZZeTliRlN5XzQ2N1lUV3lZekttS0ZKTWhmdnNUUnhXUHFLN283ZG9odkdyWlFXeUM0M1c2VkNYbmVkTHQzcWJCTTMyaVViVU1KbGRGLXBLckpsYnAzd3VLcFVFSmZXTnY5Q1dLWkwwWDR2YW1oWjFTQjlMdno4YUcxcUNmQVhhM3BFdVNSbWg4dlNmV29vMV9NVmo3RmtBM1AyeUZlbjV4Tlo3dw?oc=5",
     "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5"
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
+    "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRDVONFBlQ0FKYmoxcWNibkZOWVFVQld5YmZxUzhpRlhaQWVlQmlhbWJBdm5jZVNWS0o1WVZKaWt6TVVKcjd2TGZHZHZZLWp1QXk2MzVTa1dIcTA1OHNEd1JTeGRZUEVkRVJ1a19ZX1pOUkhpN0VvNHowWFpXLWVRdjRBQkV6bk04aGYyZ1BpajdFdy1KU3FKX3Q3Zl8zamZ2X0tRU3k3YTNJMlRCZ0NCZy0xSHJMRU1QX2tuOEY5SEpmOFR6Nkt6QldRa0tzaHE5bkM1OTVHU2lBS3d2LXhFcU9walhoVzUtMDBCR2FXaWVKY2x2dFhYeWZud2NrX3J3NXk5UtIBnwJBVV95cUxNSUdsRmFJM3lmemNScWJjN0VkWWFTZ3FkZGFRdWdHZWEzRUFEdTNPZjhkSjEyNkhLcG4xdEZxSUNyMUkxZEoxMnZlRW1ZU3ROc2RaSVEtZ0FwaHl6U1liS1liaW52SUhESmJjaGlvLWFBTldrNTJCUUpZaXdxZGhEbWJfN2hIVFRPNXJ2UnNxREZncENIeWtOdEN0NDdubU9YRUhIbDRCeEJyOS1kd0tyenNQTEVtNGFxTFhKN2s2cm0tVXRKQy1OYmxGbXRzUVVJT2pHNHVoUmMzNUYtNElfNmVEVzVOOFdMTHI1WjRubFlxZE84M2hNY3hUekdiR1VNZG1QTnpmUHNLZDFZeGJXU0d1MVI4bXJycTk1Y3FrUQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "BANCO DE LA REPÚBLICA CONDICIONA EL SALARIO MÍNIMO A LA INFLACIÓN",
+      "normalizedTokens": [
+        "banco",
+        "republica",
+        "condiciona",
+        "salario",
+        "minimo",
+        "inflacion"
+      ],
+      "date": "2026-12-01T02:45:05.995Z"
+    },
+    {
+      "title": "Banco de la República pide tener en cuenta la meta de inflación de 2027 para el aumento del salario mínimo: alertó por los precios",
+      "normalizedTokens": [
+        "banco",
+        "republica",
+        "pide",
+        "tener",
+        "cuenta",
+        "meta",
+        "inflacion",
+        "2027",
+        "aumento",
+        "salario",
+        "minimo",
+        "alerto",
+        "precios"
+      ],
+      "date": "2026-12-01T02:45:05.994Z"
+    },
     {
       "title": "JUEZ DE EEUU APLAZA EJECUCIÓN DEL ATENTANTE DE FORT HOOD NIDAL HASAN",
       "normalizedTokens": [
@@ -7468,33 +7500,6 @@
         "services"
       ],
       "date": "2026-11-13T12:18:55.796Z"
-    },
-    {
-      "title": "JENSEN HUANG DIMITI COMO CEO DE NVIDIA TRAS ESCÁNDALO DE ESPIONAJE",
-      "normalizedTokens": [
-        "jensen",
-        "huang",
-        "dimiti",
-        "ceo",
-        "nvidia",
-        "escandalo",
-        "espionaje"
-      ],
-      "date": "2026-11-13T11:32:19.163Z"
-    },
-    {
-      "title": "¿Cómo Jensen Huang, que proviene de una familia común, construyó el imperio de NVIDIA?",
-      "normalizedTokens": [
-        "jensen",
-        "huang",
-        "proviene",
-        "familia",
-        "comun",
-        "construyo",
-        "imperio",
-        "nvidia"
-      ],
-      "date": "2026-11-13T11:32:19.161Z"
     }
   ]
 }

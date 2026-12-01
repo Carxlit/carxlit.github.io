@@ -2118,5 +2118,10 @@
     "relevant": true,
     "reason": "La imagen muestra el edificio de Fort Hood y a Nidal Hasan, los protagonistas centrales de la noticia sobre su ejecución.",
     "at": "2026-12-01T01:52:08.048Z"
+  },
+  "5fd471cb1d337107:l61068nks": {
+    "relevant": true,
+    "reason": "Muestra la fachada de la sede del Banco de la República, que es la institución protagonista del titular.",
+    "at": "2026-12-01T02:45:01.745Z"
   }
 }
