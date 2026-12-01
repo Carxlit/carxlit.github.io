@@ -429,6 +429,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "CHRISTINE LAGARDE ASUMIRÁ LA PRESIDENCIA DEL FORO ECONÓMICO MUNDIAL",
+      "normalizedTokens": [
+        "christine",
+        "lagarde",
+        "asumira",
+        "presidencia",
+        "foro",
+        "economico",
+        "mundial"
+      ],
+      "date": "2026-12-01T16:20:27.938Z"
+    },
+    {
+      "title": "Christine Lagarde será presidenta del Foro Económico Mundial de Davos",
+      "normalizedTokens": [
+        "christine",
+        "lagarde",
+        "sera",
+        "presidenta",
+        "foro",
+        "economico",
+        "mundial",
+        "davos"
+      ],
+      "date": "2026-12-01T16:20:27.936Z"
+    },
+    {
       "title": "TRUMP MEDIA AFRONTA CRISIS FINANCIERA Y APUESTA POR FUSIÓN NUCLEAR",
       "normalizedTokens": [
         "trump",
@@ -7474,35 +7501,6 @@
         "espriella"
       ],
       "date": "2026-11-14T05:02:23.745Z"
-    },
-    {
-      "title": "ESCÁNDALO EN NVIDIA DESTAPA GRIETAS EN LA ESTRATEGIA TECNOLÓGICA ESTADOUNIDENSE",
-      "normalizedTokens": [
-        "escandalo",
-        "nvidia",
-        "destapa",
-        "grietas",
-        "estrategia",
-        "tecnologica",
-        "estadounidense"
-      ],
-      "date": "2026-11-13T23:30:31.177Z"
-    },
-    {
-      "title": "El escándalo de Nvidia abre una guerra interna en la Casa Blanca por la fuga de microchips a China",
-      "normalizedTokens": [
-        "escandalo",
-        "nvidia",
-        "abre",
-        "guerra",
-        "interna",
-        "casa",
-        "blanca",
-        "fuga",
-        "microchips",
-        "china"
-      ],
-      "date": "2026-11-13T23:30:31.176Z"
     }
   ]
 }
