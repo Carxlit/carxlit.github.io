@@ -2113,5 +2113,10 @@
     "relevant": true,
     "reason": "Muestra la ubicación geográfica y la información del sismo registrado en Hermosa Beach, California.",
     "at": "2026-12-01T01:02:54.382Z"
+  },
+  "60c93b1d04a1d6c2:p7mk2g5f0": {
+    "relevant": true,
+    "reason": "La imagen muestra el edificio de Fort Hood y a Nidal Hasan, los protagonistas centrales de la noticia sobre su ejecución.",
+    "at": "2026-12-01T01:52:08.048Z"
   }
 }

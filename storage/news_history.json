@@ -417,9 +417,39 @@
     "https://www.infobae.com/mexico/2026/11/30/gobierno-de-mexico-activa-protocolos-de-revision-en-todos-los-estados-tras-sismo-de-68-en-chiapas/",
     "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZFFFM292RzFrTEx4UmZfSTlqLXdTQ181NXVBck5RT1V3OE1yM0FqS3EwR3ZGTDZZeTliRlN5XzQ2N1lUV3lZekttS0ZKTWhmdnNUUnhXUHFLN283ZG9odkdyWlFXeUM0M1c2VkNYbmVkTHQzcWJCTTMyaVViVU1KbGRGLXBLckpsYnAzd3VLcFVFSmZXTnY5Q1dLWkwwWDR2YW1oWjFTQjlMdno4YUcxcUNmQVhhM3BFdVNSbWg4dlNmV29vMV9NVmo3RmtBM1AyeUZlbjV4Tlo3dw?oc=5",
-    "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168"
+    "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "JUEZ DE EEUU APLAZA EJECUCIÓN DEL ATENTANTE DE FORT HOOD NIDAL HASAN",
+      "normalizedTokens": [
+        "juez",
+        "eeuu",
+        "aplaza",
+        "ejecucion",
+        "atentante",
+        "fort",
+        "hood",
+        "nidal",
+        "hasan"
+      ],
+      "date": "2026-12-01T01:52:10.250Z"
+    },
+    {
+      "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
+      "normalizedTokens": [
+        "judge",
+        "delays",
+        "execution",
+        "fort",
+        "hood",
+        "shooter",
+        "nidal",
+        "hasan"
+      ],
+      "date": "2026-12-01T01:52:10.242Z"
+    },
     {
       "title": "ENJAMBRE SÍSMICO EN CALIFORNIA REVELA VULNERABILIDAD EN INFRAESTRUCTURA COSTERA",
       "normalizedTokens": [
@@ -7465,45 +7495,6 @@
         "nvidia"
       ],
       "date": "2026-11-13T11:32:19.161Z"
-    },
-    {
-      "title": "BANCO CENTRAL DE VENEZUELA REPORTA CRECIMIENTO DEL 7,42 POR CIENTO",
-      "normalizedTokens": [
-        "banco",
-        "central",
-        "venezuela",
-        "reporta",
-        "crecimiento",
-        "ciento"
-      ],
-      "date": "2026-11-13T11:19:13.717Z"
-    },
-    {
-      "title": "#EnFoto📷| El Banco Central de Venezuela (BCV) informó que la economía venezolana creció 7,42 % en el tercer trimestre de 2026, sumando 22 trimestres consecutivos de expansión productiva. El balance destaca el avance de la construcción (35,75 %), se",
-      "normalizedTokens": [
-        "enfoto",
-        "banco",
-        "central",
-        "venezuela",
-        "bcv",
-        "informo",
-        "economia",
-        "venezolana",
-        "crecio",
-        "tercer",
-        "trimestre",
-        "2026",
-        "sumando",
-        "trimestres",
-        "consecutivos",
-        "expansion",
-        "productiva",
-        "balance",
-        "destaca",
-        "avance",
-        "construccion"
-      ],
-      "date": "2026-11-13T11:19:13.715Z"
     }
   ]
 }
