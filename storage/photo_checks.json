@@ -2108,5 +2108,10 @@
     "relevant": true,
     "reason": "La imagen muestra a Michele Bullock, gobernadora del Banco Central de Australia, hablando en un estrado con el logotipo de la institución.",
     "at": "2026-12-01T00:01:45.124Z"
+  },
+  "c22c9323b328c906:cqm12xl2i": {
+    "relevant": true,
+    "reason": "Muestra la ubicación geográfica y la información del sismo registrado en Hermosa Beach, California.",
+    "at": "2026-12-01T01:02:54.382Z"
   }
 }

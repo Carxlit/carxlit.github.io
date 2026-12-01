@@ -416,9 +416,32 @@
     "https://www.xataka.com/seleccion/rtx-5080-intel-core-ultra-9-pantalla-brutal-asi-portatil-gaming-a-precio-minimo-que-destaca-cyber-monday-amazon",
     "https://www.infobae.com/mexico/2026/11/30/gobierno-de-mexico-activa-protocolos-de-revision-en-todos-los-estados-tras-sismo-de-68-en-chiapas/",
     "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZFFFM292RzFrTEx4UmZfSTlqLXdTQ181NXVBck5RT1V3OE1yM0FqS3EwR3ZGTDZZeTliRlN5XzQ2N1lUV3lZekttS0ZKTWhmdnNUUnhXUHFLN283ZG9odkdyWlFXeUM0M1c2VkNYbmVkTHQzcWJCTTMyaVViVU1KbGRGLXBLckpsYnAzd3VLcFVFSmZXTnY5Q1dLWkwwWDR2YW1oWjFTQjlMdno4YUcxcUNmQVhhM3BFdVNSbWg4dlNmV29vMV9NVmo3RmtBM1AyeUZlbjV4Tlo3dw?oc=5"
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZFFFM292RzFrTEx4UmZfSTlqLXdTQ181NXVBck5RT1V3OE1yM0FqS3EwR3ZGTDZZeTliRlN5XzQ2N1lUV3lZekttS0ZKTWhmdnNUUnhXUHFLN283ZG9odkdyWlFXeUM0M1c2VkNYbmVkTHQzcWJCTTMyaVViVU1KbGRGLXBLckpsYnAzd3VLcFVFSmZXTnY5Q1dLWkwwWDR2YW1oWjFTQjlMdno4YUcxcUNmQVhhM3BFdVNSbWg4dlNmV29vMV9NVmo3RmtBM1AyeUZlbjV4Tlo3dw?oc=5",
+    "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168"
   ],
   "processedSignatures": [
+    {
+      "title": "ENJAMBRE SÍSMICO EN CALIFORNIA REVELA VULNERABILIDAD EN INFRAESTRUCTURA COSTERA",
+      "normalizedTokens": [
+        "enjambre",
+        "sismico",
+        "california",
+        "revela",
+        "vulnerabilidad",
+        "infraestructura",
+        "costera"
+      ],
+      "date": "2026-12-01T01:02:59.270Z"
+    },
+    {
+      "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
+      "normalizedTokens": [
+        "wsw",
+        "hermosa",
+        "beach"
+      ],
+      "date": "2026-12-01T01:02:59.264Z"
+    },
     {
       "title": "EL BANCO CENTRAL DE AUSTRALIA  SOBRE CIBERATAQUES CON IA",
       "normalizedTokens": [
@@ -7481,35 +7504,6 @@
         "construccion"
       ],
       "date": "2026-11-13T11:19:13.715Z"
-    },
-    {
-      "title": "FALLO MASIVO DE MICROSOFT REVELA LA FRAGILIDAD DIGITAL CORPORATIVA GLOBAL",
-      "normalizedTokens": [
-        "fallo",
-        "masivo",
-        "microsoft",
-        "revela",
-        "fragilidad",
-        "digital",
-        "corporativa",
-        "global"
-      ],
-      "date": "2026-11-13T11:02:51.702Z"
-    },
-    {
-      "title": "Más de 16 horas de caída de Outlook y Teams, y Microsoft todavía no sabe qué la ha provocado",
-      "normalizedTokens": [
-        "mas",
-        "horas",
-        "caida",
-        "outlook",
-        "teams",
-        "microsoft",
-        "todavia",
-        "sabe",
-        "provocado"
-      ],
-      "date": "2026-11-13T11:02:51.700Z"
     }
   ]
 }

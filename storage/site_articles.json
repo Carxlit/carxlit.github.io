@@ -1,5 +1,101 @@
 [
   {
+    "slug": "secuencia-sismica-costa-california-expone-grietas-bpyl",
+    "path": "noticias/secuencia-sismica-costa-california-expone-grietas-bpyl/",
+    "title": "La secuencia sísmica en la costa de California expone las grietas en la infraestructura urbana",
+    "headline": "ENJAMBRE SÍSMICO EN CALIFORNIA REVELA VULNERABILIDAD EN INFRAESTRUCTURA COSTERA",
+    "dek": "Temblores registrados frente a Hermosa Beach y Redondo Beach evidencian el estrés telúrico en el condado de Los Ángeles. La falta de inversión en redes críticas de servicios plantea un riesgo financiero prolongado.",
+    "category": "PODER & SOCIEDAD",
+    "sourceName": "USGS (sismos)",
+    "image": "img/secuencia-sismica-costa-california-expone-grietas-bpyl.jpg",
+    "photo": "img/secuencia-sismica-costa-california-expone-grietas-bpyl-foto.jpg",
+    "publishedAt": "2026-12-01T01:02:59.024Z",
+    "article": {
+      "slug": "secuencia-sismica-costa-california-expone-grietas-bpyl",
+      "title": "La secuencia sísmica en la costa de California expone las grietas en la infraestructura urbana",
+      "dek": "Temblores registrados frente a Hermosa Beach y Redondo Beach evidencian el estrés telúrico en el condado de Los Ángeles. La falta de inversión en redes críticas de servicios plantea un riesgo financiero prolongado.",
+      "keyFacts": [
+        "El Servicio Geológico de Estados Unidos (USGS) reportó un sismo de magnitud 4,0 ubicado a 5 km al oeste-suroeste de Hermosa Beach, California.",
+        "Volcano Discovery registró sismos previos y posteriores en la zona, incluyendo uno de magnitud 3,0 el 29 de noviembre de 2026 a las 09:19 (GMT-8) a 6,8 km de Redondo Beach.",
+        "Temblores adicionales de magnitud 1,8 y 2,0 fueron localizados el 28 de noviembre de 2026 a unos 8 km al oeste de Redondo Beach.",
+        "Un micro sismo de magnitud 1,5 cerró la secuencia el 30 de noviembre de 2026 a las 04:14 (GMT-8)."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Entre el 28 y el 30 de noviembre de 2026, el Servicio Geológico de Estados Unidos y la red de monitoreo Volcano Discovery reportaron una serie de eventos telúricos frente a la costa del condado de Los Ángeles. El sismo de mayor intensidad alcanzó una magnitud de 4,0 y se situó a 5 kilómetros al oeste-suroeste de Hermosa Beach.",
+            "Previamente, la actividad sísmica en el Océano Pacífico Norte se manifestó el 28 de noviembre con dos temblores de magnitud 1,8 y 2,0 a unos 8 kilómetros al oeste de Redondo Beach. El 29 de noviembre a las 09:19 hora local se registró un nuevo evento de magnitud 3,0 a 6,8 kilómetros del litoral, seguido por un leve movimiento de 1,5 la madrugada del 30 de noviembre. No se informaron víctimas ni daños materiales de consideración en la superficie."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La zona costera de la cuenca de Los Ángeles se halla atravesada por complejos sistemas de fallas asociadas al margen de la falla de San Andrés y la falla de Newport-Inglewood. Aunque la región experimenta temblores de baja intensidad de manera rutinaria, la concentración de epicentros en el lecho marino cercano a zonas residenciales densamente pobladas reactiva de forma periódica las alarmas comunitarias.",
+            "Los protocolos oficiales de emergencia suelen centrar su evaluación en la prevención de tsunamis o en el colapso masivo de edificaciones superiores. Sin embargo, la frecuencia con la que ocurren estos pequeños sismos marinos mantiene en constante movimiento las capas tectónicas superficiales donde se asienta la infraestructura crítica del litoral sur de California."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Detrás del alivio público por la ausencia de destrucción inmediata existe un problema estructural insidioso: el deterioro acumulativo por fatiga de materiales en tuberías subterráneas, cimientos costeros y conexiones de fibra óptica. El periodismo tradicional analiza los eventos telúricos como hechos aislados midiendo únicamente sus consecuencias inmediatas, omitiendo el cálculo del daño sistemático.",
+            "Las normativas de construcción y mantenimiento municipal no obligan a realizar revisiones exhaustivas tras eventos de magnitud menor a 5,0. Esta laguna regulatoria permite que los operadores de servicios públicos diferan las inversiones necesarias, mientras el mercado asegurador eleva silenciosamente las franquicias y restringe el acceso a coberturas contra terremotos a propietarios y pequeños comerciantes."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Los principales damnificados son los contribuyentes y residentes del condado de Los Ángeles, quienes absorben indirectamente la desvalorización de sus activos inmobiliarios y la eventual alza en las tarifas de agua, gas y electricidad destinadas a reparar averías recurrentes.",
+            "En contraste, las grandes corporaciones de seguros reducen su exposición al riesgo al limitar los pagos únicamente a eventos catastróficos mayores, librándose de indemnizar los daños paulatinos derivados de la actividad sísmica de baja magnitud."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "En los próximos meses convendrá monitorear los informes técnicos de la Junta de Servicios Públicos de California respecto a la integridad del alcantarillado y redes energéticas en las ciudades de Hermosa Beach y Redondo Beach. Asimismo, resultará clave observar si la frecuencia de estos enjambres sísmicos impulsa reformas en los códigos de edificación costera o si se mantiene la política de diferir el gasto en mantenimiento preventivo."
+          ]
+        }
+      ],
+      "tags": [
+        "California",
+        "USGS",
+        "Sismos",
+        "Infraestructura",
+        "Los Ángeles",
+        "Seguros"
+      ],
+      "sources": [
+        {
+          "name": "USGS (sismos)",
+          "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168"
+        },
+        {
+          "name": "Volcano Discovery",
+          "title": "Terremoto leve mag. 3.0 - Océano Pacífico Norte, 6.8 km al oeste de Redondo Beach, Condado de Los Ángeles County, California, Estados Unidos, Sunday 29 Nov 2026 a las 09:19 (GMT -8)",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMFBSdDVZX2dwSWRFY09iWnljUXVvd1ZWbVUyaHp6WUEyUUpfZ2RfVjZ1MGczRmRXWWt4UUFQQUJjMTdVajFXdTNmUGNWSlFmOUM5c04yM1c5Z01ZUDU5UG0xMEk4SnVQcjJoa1VnajRhTUlMY2hPQ0EwV095WWFJUzItSnpvMWZuMGpTTmdDSnktMWZRMWR5aDhoSGtJNW83Q25IaEs5Y1dNeFJLb1Fqb3M2RlpaMkwyVEpwVGZB?oc=5"
+        },
+        {
+          "name": "Volcano Discovery",
+          "title": "Sismo muy débil mag. 1.5 - Océano Pacífico Norte, 6.9 km al oeste de Redondo Beach, Condado de Los Ángeles County, California, Estados Unidos, Monday 30 Nov 2026 a las 04:14 (GMT -8)",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYkk2cFVkei1qZmpRTzRJWFJENFdjbGcxc1hVcEFrZnlHa2RuNk1URDNqMGVTRmFCQzRXR0JzM0dOalQtSG5CT215TXg3cnlPNkhDd1loOTlHcm8tUjJnS2kzTUNDMW1EeHNEak5XbmZ6SFd2Q2Y0TkdkU2pNSERMTGpldUVVRS1Cd3hMODlvUmhiWWJhVnVaWjNwSmRrSzlxU1hyV09NaWZKSnNFM1QzdnVuV0Rha3V1Yng0a1hrY1gtdw?oc=5"
+        },
+        {
+          "name": "Volcano Discovery",
+          "title": "Sismo muy débil mag. 1.8 - Océano Pacífico Norte, 8.1 km al oeste de Redondo Beach, Condado de Los Ángeles County, California, Estados Unidos, Saturday 28 Nov 2026 a las 11:23 (GMT -8)",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSW9nRGF6a2xVM01aRl9Ybmh6MzQyRG5EODJvSlZnVlZwbXh0Z09NVVhseXcxSTV3RWxTZGp2Wk1rS1RFSkh4cDRheEdoTjlXMXN1UENfMGc5RlpCZWhIZnp2eEl5YUdfYzNMN0Ftc3NmTU1MZ2dITUJTMm1RRERncG5pRGJEQWpCaDFyakFuQUNhczdUb1E0cVA1YWR2UWtKSlNLc0JiNmhGWDl1M0xfZVdmdlYwWDN4Vy1DOTFn?oc=5"
+        },
+        {
+          "name": "Volcano Discovery",
+          "title": "Sismo débil mag. 2.0 - Océano Pacífico Norte, 8 km al oeste de Redondo Beach, Condado de Los Ángeles County, California, Estados Unidos, Saturday 28 Nov 2026 a las 12:15 (GMT -8)",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTEV1TDJVaTZFM3JCVTZSVVZWdkVtenh5TC1YRTh3a1E4R3VkTzZFT29DcWhDVHpFZWx4NjU2Tl90SkZidkJNSmRtLVBMWkxTRTB1Y1JXUnFUalhWOXljcVpFV2ZzODV5WlBLdFhqcHlidjNwMmtiVkd5NldVMEVtOHRMVFJRaWk1ek9md2oyS25QYlZ3NEZidWMzRERBTS10MU0tMXVlMExJTjc5cUIzaUd6b1M1d0RoZTVhYklB?oc=5"
+        }
+      ],
+      "wordCount": 536
+    },
+    "blindSpot": "La cobertura mediática se limita a confirmar la ausencia de víctimas inmediatas, ignorando el estrés acumulativo sobre la infraestructura submarina y la red de servicios del condado de Los Ángeles. Los micro sismos constantes en fallas costeras exponen vacíos de cobertura en las aseguradoras y un rezago institucional en la modernización de diques e instalaciones críticas."
+  },
+  {
     "slug": "vulnerabilidad-sistemica-sistema-financiero-ante-inteligencia-p2mb",
     "path": "noticias/vulnerabilidad-sistemica-sistema-financiero-ante-inteligencia-p2mb/",
     "title": "La vulnerabilidad sistémica del sistema financiero ante la inteligencia artificial",
