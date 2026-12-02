@@ -438,6 +438,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "CHINA PRUEBA UN ARMA CINÉTICA EN ÓRBITA TERRESTRE BAJA",
+      "normalizedTokens": [
+        "china",
+        "prueba",
+        "arma",
+        "cinetica",
+        "orbita",
+        "terrestre",
+        "baja"
+      ],
+      "date": "2026-12-02T11:27:26.727Z"
+    },
+    {
+      "title": "China ha probado un arma en órbita y ha encendido las alarmas en EEUU, según Reuters",
+      "normalizedTokens": [
+        "china",
+        "probado",
+        "arma",
+        "orbita",
+        "encendido",
+        "alarmas",
+        "eeuu",
+        "segun",
+        "reuters"
+      ],
+      "date": "2026-12-02T11:27:26.725Z"
+    },
+    {
       "title": "ATAQUES CON DRONES EN MELITÓPOL IMPACTAN RUTAS LOGÍSTICAS EN ZAPORIYIA",
       "normalizedTokens": [
         "ataques",
@@ -7463,40 +7491,6 @@
         "salmon"
       ],
       "date": "2026-11-14T15:02:10.071Z"
-    },
-    {
-      "title": "LA ENERGÍA SOLAR SUPERA LA GENERACIÓN NUCLEAR A NIVEL MUNDIAL",
-      "normalizedTokens": [
-        "energia",
-        "solar",
-        "supera",
-        "generacion",
-        "nuclear",
-        "nivel",
-        "mundial"
-      ],
-      "date": "2026-11-14T14:02:11.997Z"
-    },
-    {
-      "title": "La energía solar ya produce más electricidad que todas las centrales nucleares del mundo juntas, cuando hace diez años apenas representaba el 1%",
-      "normalizedTokens": [
-        "energia",
-        "solar",
-        "produce",
-        "mas",
-        "electricidad",
-        "todas",
-        "centrales",
-        "nucleares",
-        "mundo",
-        "juntas",
-        "hace",
-        "diez",
-        "anos",
-        "apenas",
-        "representaba"
-      ],
-      "date": "2026-11-14T14:02:11.995Z"
     }
   ]
 }
