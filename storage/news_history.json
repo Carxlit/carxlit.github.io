@@ -438,6 +438,36 @@
   ],
   "processedSignatures": [
     {
+      "title": "EXPLOSIÓN NUCLEAR EN ÓRBITA INUTILIZARÍA EL 98% DE SATÉLITES",
+      "normalizedTokens": [
+        "explosion",
+        "nuclear",
+        "orbita",
+        "inutilizaria",
+        "satelites"
+      ],
+      "date": "2026-12-02T12:26:28.453Z"
+    },
+    {
+      "title": "Unos científicos han calculado qué pasa si estalla una bomba nuclear en órbita: el 98% de los satélites, fuera de combate en una semana",
+      "normalizedTokens": [
+        "unos",
+        "cientificos",
+        "han",
+        "calculado",
+        "pasa",
+        "estalla",
+        "bomba",
+        "nuclear",
+        "orbita",
+        "satelites",
+        "fuera",
+        "combate",
+        "semana"
+      ],
+      "date": "2026-12-02T12:26:28.451Z"
+    },
+    {
       "title": "CHINA PRUEBA UN ARMA CINÉTICA EN ÓRBITA TERRESTRE BAJA",
       "normalizedTokens": [
         "china",
@@ -7464,33 +7494,6 @@
         "otan"
       ],
       "date": "2026-11-14T16:06:27.438Z"
-    },
-    {
-      "title": "ROBOTS CON LÁSER Y IA BLINDAN LAS GRANJAS DE SALMÓN EN NORUEGA",
-      "normalizedTokens": [
-        "robots",
-        "laser",
-        "blindan",
-        "granjas",
-        "salmon",
-        "noruega"
-      ],
-      "date": "2026-11-14T15:02:10.073Z"
-    },
-    {
-      "title": "Noruega tiene 3.500 robots con IA armados con láser cazando piojos en sus granjas de salmón",
-      "normalizedTokens": [
-        "noruega",
-        "500",
-        "robots",
-        "armados",
-        "laser",
-        "cazando",
-        "piojos",
-        "granjas",
-        "salmon"
-      ],
-      "date": "2026-11-14T15:02:10.071Z"
     }
   ]
 }
