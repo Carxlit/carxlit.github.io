@@ -433,9 +433,39 @@
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JQkM4NWttOE9DNDUxREowdmpXWl9GTU5yVTlya0hNMi1yOE5obUM0ME5Va2MwX2V6WUdjNlhYUEVyRDliOTU0a1p2YlZVdURTSVNXV2VpdU5SSWs0aHRtd3dwekM0c0Vmb3VMajZndEtLSE9BOUtzZQ?oc=5",
     "https://www.dw.com/es/más-de-50-muertos-dejan-brutales-ataques-de-bandas-armadas-en-aldeas-de-la-zona-centro-de-nigeria/a-80112775?maca=spa-rss-sp-all-1122-rdf",
     "https://www.infobae.com/espana/agencias/2026/12/02/cuatro-muertos-y-11-heridos-en-un-incendio-de-un-edificio-de-sant-boi-barcelona/",
-    "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+    "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    "https://www.infobae.com/america/agencias/2026/12/02/autoridades-prorrusas-de-zaporiyia-anuncian-varios-muertos-en-ataques-con-drones-contra-un-autobus-y-una-parada/"
   ],
   "processedSignatures": [
+    {
+      "title": "ATAQUES CON DRONES EN MELITÓPOL IMPACTAN RUTAS LOGÍSTICAS EN ZAPORIYIA",
+      "normalizedTokens": [
+        "ataques",
+        "drones",
+        "melitopol",
+        "impactan",
+        "rutas",
+        "logisticas",
+        "zaporiyia"
+      ],
+      "date": "2026-12-02T07:22:24.100Z"
+    },
+    {
+      "title": "Autoridades prorrusas de Zaporiyia anuncian varios muertos en ataques con drones contra un autobús y una parada",
+      "normalizedTokens": [
+        "autoridades",
+        "prorrusas",
+        "zaporiyia",
+        "anuncian",
+        "varios",
+        "muertos",
+        "ataques",
+        "drones",
+        "autobus",
+        "parada"
+      ],
+      "date": "2026-12-02T07:22:24.098Z"
+    },
     {
       "title": "EL LEGADO DE WARREN BUFFETT Y EL FUTURO DE BERKSHIRE HATHAWAY",
       "normalizedTokens": [
@@ -7467,32 +7497,6 @@
         "representaba"
       ],
       "date": "2026-11-14T14:02:11.995Z"
-    },
-    {
-      "title": "ESPAÑA SE CONVIERTE EN EL SEGUNDO MERCADO MUNDIAL DE TEQUILA",
-      "normalizedTokens": [
-        "espana",
-        "convierte",
-        "segundo",
-        "mercado",
-        "mundial",
-        "tequila"
-      ],
-      "date": "2026-11-14T12:43:41.590Z"
-    },
-    {
-      "title": "España está dejando de beber todos los alcoholes que solía beber excepto uno: el tequila",
-      "normalizedTokens": [
-        "espana",
-        "dejando",
-        "beber",
-        "alcoholes",
-        "solia",
-        "beber",
-        "excepto",
-        "tequila"
-      ],
-      "date": "2026-11-14T12:43:41.588Z"
     }
   ]
 }
