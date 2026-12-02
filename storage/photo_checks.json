@@ -2158,5 +2158,10 @@
     "relevant": true,
     "reason": "La imagen muestra un vehículo incendiado tras una explosión, lo cual ilustra directamente el atentado con un coche bomba mencionado en el contexto de la noticia.",
     "at": "2026-12-01T23:05:19.624Z"
+  },
+  "d50ed69927fe5466:2zwqbingp": {
+    "relevant": true,
+    "reason": "La imagen muestra claramente a Warren Buffett, quien es el protagonista principal de la noticia.",
+    "at": "2026-12-02T00:17:40.406Z"
   }
 }

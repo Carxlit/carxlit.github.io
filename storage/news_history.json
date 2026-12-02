@@ -426,9 +426,37 @@
     "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
     "https://es.wired.com/articulos/trump-media-la-matriz-de-truth-social-tiene-una-crisis-financiera-y-apuesta-por-la-fusion-nuclear-para-salvarse",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0MxajBJMTNLU3Q1cDR4QUgzQ2lsTUlHZXR2TXJGTEhRZ3ZuS0RuSUc3SmNoeWROTVVRYzlkQ1FXM1kzSFhSaVNITVFNUlJsdGJtR0JMM1lKV2tEZ3YtZ1lyQ291cXZ3ZGt5WXdsLV9mZWcwa1VDRnRKTG4yLXpUQ1hPSjRkcjhQaTZ2eTFNR3JEck5IRXMtNTZpTXNZMnpKV2FHX2ZQZ25maG8wdGNF0gG0AUFVX3lxTE96UWVmaHU1dkVaNDk3Mm40VlJRbFJDUTBPZ2tJUjJJblFKN3g1ZUhaTUJPVFVYOVBmcFZGWmtJUXM0ckNxRnJabzhITlNiUThuN1BremgzYWV0NGtBSVlRWlJ0NXc4REUwa1RGUUZRblhvR0xmUlh4VGEzWXJkZmRCVUs5VHZrWlBMeXZockotNDNvSTJKSXd0eUtMTmNvX0dwWXVVWEU5YTQ4LUNFYlBqeGFEcg?oc=5",
-    "https://www.infobae.com/mexico/2026/12/01/capturan-a-presunto-responsable-de-la-explosion-del-coche-bomba-en-villanueva-zacatecas/"
+    "https://www.infobae.com/mexico/2026/12/01/capturan-a-presunto-responsable-de-la-explosion-del-coche-bomba-en-villanueva-zacatecas/",
+    "https://www.bbc.com/mundo/articles/crgqxz33pqy0o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "MUERE WARREN BUFFETT Y ABRE RESTRUCTURACIÓN EN BERKSHIRE HATHAWAY",
+      "normalizedTokens": [
+        "muere",
+        "warren",
+        "buffett",
+        "abre",
+        "restructuracion",
+        "berkshire",
+        "hathaway"
+      ],
+      "date": "2026-12-02T00:17:44.733Z"
+    },
+    {
+      "title": "Muere el reconocido inversor y filántropo estadounidense Warren Buffett a los 96 años",
+      "normalizedTokens": [
+        "muere",
+        "reconocido",
+        "inversor",
+        "filantropo",
+        "estadounidense",
+        "warren",
+        "buffett",
+        "anos"
+      ],
+      "date": "2026-12-02T00:17:44.731Z"
+    },
     {
       "title": "CAPTURA EN ZACATECAS REVELA ESCALADA DE NARCOTERRORISMO REPRESALIA",
       "normalizedTokens": [
@@ -7474,33 +7502,6 @@
         "advertencias"
       ],
       "date": "2026-11-14T09:01:46.523Z"
-    },
-    {
-      "title": "ONU CONFIRMA 25 MARINEROS MUERTOS EN EL ESTRECHO DE HORMUZ",
-      "normalizedTokens": [
-        "onu",
-        "confirma",
-        "marineros",
-        "muertos",
-        "estrecho",
-        "hormuz"
-      ],
-      "date": "2026-11-14T08:47:00.990Z"
-    },
-    {
-      "title": "UN says 25 seafarers killed in, around Hormuz since US-Israel war on Iran",
-      "normalizedTokens": [
-        "says",
-        "seafarers",
-        "killed",
-        "around",
-        "hormuz",
-        "since",
-        "israel",
-        "war",
-        "iran"
-      ],
-      "date": "2026-11-14T08:47:00.988Z"
     }
   ]
 }
