@@ -430,9 +430,38 @@
     "https://www.bbc.com/mundo/articles/crgqxz33pqy0o?at_medium=RSS&at_campaign=rss",
     "https://www.xataka.com/espacio/china-ha-probado-arma-orbita-ha-encendido-alarmas-eeuu-reuters",
     "https://www.xataka.com/espacio/unos-cientificos-han-calculado-que-pasa-estalla-bomba-nuclear-orbita-98-satelites-fuera-combate-semana",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JQkM4NWttOE9DNDUxREowdmpXWl9GTU5yVTlya0hNMi1yOE5obUM0ME5Va2MwX2V6WUdjNlhYUEVyRDliOTU0a1p2YlZVdURTSVNXV2VpdU5SSWs0aHRtd3dwekM0c0Vmb3VMajZndEtLSE9BOUtzZQ?oc=5"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JQkM4NWttOE9DNDUxREowdmpXWl9GTU5yVTlya0hNMi1yOE5obUM0ME5Va2MwX2V6WUdjNlhYUEVyRDliOTU0a1p2YlZVdURTSVNXV2VpdU5SSWs0aHRtd3dwekM0c0Vmb3VMajZndEtLSE9BOUtzZQ?oc=5",
+    "https://www.dw.com/es/más-de-50-muertos-dejan-brutales-ataques-de-bandas-armadas-en-aldeas-de-la-zona-centro-de-nigeria/a-80112775?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "MASACRE EN NIGERIA EXPONE EL VACÍO ESTATAL",
+      "normalizedTokens": [
+        "masacre",
+        "nigeria",
+        "expone",
+        "vacio",
+        "estatal"
+      ],
+      "date": "2026-12-02T05:01:41.684Z"
+    },
+    {
+      "title": "Más de 50 muertos dejan brutales ataques de bandas armadas en aldeas de la zona centro de Nigeria",
+      "normalizedTokens": [
+        "mas",
+        "muertos",
+        "dejan",
+        "brutales",
+        "ataques",
+        "bandas",
+        "armadas",
+        "aldeas",
+        "zona",
+        "centro",
+        "nigeria"
+      ],
+      "date": "2026-12-02T05:01:41.682Z"
+    },
     {
       "title": "LA INTELIGENCIA ARTIFICIAL FALLA AL INTERPRETAR EL SPANGLISH",
       "normalizedTokens": [
@@ -7468,35 +7497,6 @@
         "monitores"
       ],
       "date": "2026-11-14T11:31:39.965Z"
-    },
-    {
-      "title": "EL MITO DE LAS PENSIONES TRAS QUINCE AÑOS COTIZADOS",
-      "normalizedTokens": [
-        "mito",
-        "pensiones",
-        "quince",
-        "anos",
-        "cotizados"
-      ],
-      "date": "2026-11-14T11:17:37.445Z"
-    },
-    {
-      "title": "Alfonso Muñoz, funcionario: “Creen que por tener 15 años cotizados ya tienen derecho a toda su pensión y no es así”",
-      "normalizedTokens": [
-        "alfonso",
-        "munoz",
-        "funcionario",
-        "creen",
-        "tener",
-        "anos",
-        "cotizados",
-        "tienen",
-        "derecho",
-        "toda",
-        "pension",
-        "asi"
-      ],
-      "date": "2026-11-14T11:17:37.443Z"
     }
   ]
 }
