@@ -2163,5 +2163,20 @@
     "relevant": true,
     "reason": "La imagen muestra claramente a Warren Buffett, quien es el protagonista principal de la noticia.",
     "at": "2026-12-02T00:17:40.406Z"
+  },
+  "2d54abbfc37d9796:dtrvu3lhm": {
+    "relevant": false,
+    "reason": "la imagen muestra a personal de la Fuerza Espacial de EE. UU. en lugar de a China o el ensayo del arma cinética en órbita.",
+    "at": "2026-12-02T01:23:09.195Z"
+  },
+  "c7f44c5886674f97:dtrvu3lhm": {
+    "relevant": false,
+    "reason": "La imagen muestra al CEO de Nvidia (Jensen Huang) en el Congreso estadounidense, no una prueba de armamento espacial chino.",
+    "at": "2026-12-02T01:23:15.963Z"
+  },
+  "b4f41cf1ec25fd5c:dtrvu3lhm": {
+    "relevant": false,
+    "reason": "La imagen es el retrato de una persona y no representa a China, armas cinéticas ni ensayos espaciales.",
+    "at": "2026-12-02T01:23:22.879Z"
   }
 }

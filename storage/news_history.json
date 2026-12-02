@@ -427,9 +427,38 @@
     "https://es.wired.com/articulos/trump-media-la-matriz-de-truth-social-tiene-una-crisis-financiera-y-apuesta-por-la-fusion-nuclear-para-salvarse",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0MxajBJMTNLU3Q1cDR4QUgzQ2lsTUlHZXR2TXJGTEhRZ3ZuS0RuSUc3SmNoeWROTVVRYzlkQ1FXM1kzSFhSaVNITVFNUlJsdGJtR0JMM1lKV2tEZ3YtZ1lyQ291cXZ3ZGt5WXdsLV9mZWcwa1VDRnRKTG4yLXpUQ1hPSjRkcjhQaTZ2eTFNR3JEck5IRXMtNTZpTXNZMnpKV2FHX2ZQZ25maG8wdGNF0gG0AUFVX3lxTE96UWVmaHU1dkVaNDk3Mm40VlJRbFJDUTBPZ2tJUjJJblFKN3g1ZUhaTUJPVFVYOVBmcFZGWmtJUXM0ckNxRnJabzhITlNiUThuN1BremgzYWV0NGtBSVlRWlJ0NXc4REUwa1RGUUZRblhvR0xmUlh4VGEzWXJkZmRCVUs5VHZrWlBMeXZockotNDNvSTJKSXd0eUtMTmNvX0dwWXVVWEU5YTQ4LUNFYlBqeGFEcg?oc=5",
     "https://www.infobae.com/mexico/2026/12/01/capturan-a-presunto-responsable-de-la-explosion-del-coche-bomba-en-villanueva-zacatecas/",
-    "https://www.bbc.com/mundo/articles/crgqxz33pqy0o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.com/mundo/articles/crgqxz33pqy0o?at_medium=RSS&at_campaign=rss",
+    "https://www.xataka.com/espacio/china-ha-probado-arma-orbita-ha-encendido-alarmas-eeuu-reuters"
   ],
   "processedSignatures": [
+    {
+      "title": "CHINA PRUEBA UN ARMA CINÉTICA EN ÓRBITA TERRESTRE BAJA",
+      "normalizedTokens": [
+        "china",
+        "prueba",
+        "arma",
+        "cinetica",
+        "orbita",
+        "terrestre",
+        "baja"
+      ],
+      "date": "2026-12-02T01:23:26.217Z"
+    },
+    {
+      "title": "China ha probado un arma en órbita y ha encendido las alarmas en EEUU, según Reuters",
+      "normalizedTokens": [
+        "china",
+        "probado",
+        "arma",
+        "orbita",
+        "encendido",
+        "alarmas",
+        "eeuu",
+        "segun",
+        "reuters"
+      ],
+      "date": "2026-12-02T01:23:26.207Z"
+    },
     {
       "title": "MUERE WARREN BUFFETT Y ABRE RESTRUCTURACIÓN EN BERKSHIRE HATHAWAY",
       "normalizedTokens": [
@@ -7472,36 +7501,6 @@
         "muertos"
       ],
       "date": "2026-11-14T10:01:56.718Z"
-    },
-    {
-      "title": "IRÁN REFUERZA SU CONTROL EN ORMUZ TRAS EXPLOSIONES DE PETROLEROS",
-      "normalizedTokens": [
-        "iran",
-        "refuerza",
-        "control",
-        "ormuz",
-        "explosiones",
-        "petroleros"
-      ],
-      "date": "2026-11-14T09:01:46.528Z"
-    },
-    {
-      "title": "Irán informa de tres petroleros incendiados por la explosión de minas marinas en el estrecho de Ormuz y renueva sus advertencias",
-      "normalizedTokens": [
-        "iran",
-        "informa",
-        "tres",
-        "petroleros",
-        "incendiados",
-        "explosion",
-        "minas",
-        "marinas",
-        "estrecho",
-        "ormuz",
-        "renueva",
-        "advertencias"
-      ],
-      "date": "2026-11-14T09:01:46.523Z"
     }
   ]
 }
