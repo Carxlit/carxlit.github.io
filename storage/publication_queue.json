@@ -25842,5 +25842,128 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-02T02:23:54.794Z"
+  },
+  {
+    "id": "queue-1796183342296-uffai",
+    "news": {
+      "id": "jn78gmey7",
+      "originalUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JQkM4NWttOE9DNDUxREowdmpXWl9GTU5yVTlya0hNMi1yOE5obUM0ME5Va2MwX2V6WUdjNlhYUEVyRDliOTU0a1p2YlZVdURTSVNXV2VpdU5SSWs0aHRtd3dwekM0c0Vmb3VMajZndEtLSE9BOUtzZQ?oc=5",
+      "originalTitle": "Inteligencia artificial entiende muchos idiomas pero batalla con nuestro Spanglish",
+      "sourceName": "The State Press",
+      "category": "TECNOLOGÍA & IA",
+      "urgencyScore": 72,
+      "headline": "LA INTELIGENCIA ARTIFICIAL FALLA AL INTERPRETAR EL SPANGLISH",
+      "subHeadline": "Las grandes plataformas lingüísticas automatizadas muestran sesgos estructurales al procesar la alternancia de códigos y expresiones culturales bilingües.",
+      "blindSpotAngle": "Mientras las Big Tech promocionan sus modelos como multilingües y universales, el análisis técnico revela que la arquitectura neuronal está entrenada bajo parámetros anglosajones rígidos. Esto margina la comunicación orgánica de millones de hablantes y transforma el bilingüismo cotidiano en una fricción operativa.",
+      "facebookPost": "La narrativa corporativa nos vende asistentes de inteligencia artificial capaces de dominar cualquier idioma con fluidez absoluta. Sin embargo, al poner a prueba estas herramientas con el Spanglish cotidiano de millones de usuarios, los sistemas tropiezan con las sutilezas de la alternancia de códigos y el contexto cultural.\n\nEl verdadero problema no es una simple limitación técnica de traducción, sino un sesgo de diseño que asume la lengua como compartimentos estancos y puristas. Las empresas desarrolladoras priorizan un español corporativo y homogéneo, ignorando la realidad sociolingüística de su propia base de usuarios.\n\n¿Hasta qué punto la adopción masiva de estas tecnologías terminará esterilizando la riqueza expresiva de las comunidades bilingües?\n\nFuente: The State Press\n\n#Tecnología #InteligenciaArtificial #PuntoCiego",
+      "telegramPost": "<b>LA IA FRACASA ANTE EL LENGUAJE HÍBRIDO</b>\n\n• <b>Qué ocurrió:</b> Estudiantes y expertos señalan que herramientas como ChatGPT y Claude fallan al procesar expresiones en Spanglish y matices culturales bilingües.\n• <b>Por qué importa:</b> Los modelos de lenguaje están diseñados bajo estándares anglocéntricos que penalizan la alternancia natural de códigos lingüísticos.\n• <b>Qué sigue:</b> La necesidad de auditar los sesgos algorítmicos en sistemas de procesamiento de lenguaje natural utilizados masivamente en ámbitos académicos y laborales.",
+      "linkedInPost": "La integración acelerada de modelos de lenguaje en entornos corporativos y académicos expone un riesgo operativo subestimado: la incapacidad técnica para procesar variantes lingüísticas complejas como el Spanglish. Las empresas que adoptan estas herramientas asumen un rendimiento neutral que los datos contradicen.\n\nEl desarrollo de inteligencia artificial conversacional sigue cojeando en la comprensión del bilingüismo orgánico, lo que afecta directamente la productividad y la precisión en mercados multiculturales clave. La estandarización algorítmica es un factor de riesgo para la inclusión digital.\n\nFuente: The State Press\n\n#InteligenciaArtificial #Tecnología #EconomíaGlobal #PuntoCiego",
+      "blueskyPost": "La IA domina idiomas complejos pero tropieza con el Spanglish cotidiano. El sesgo anglocéntrico de los grandes modelos margina la realidad bilingüe. #PuntoCiego #Tecnología",
+      "copies": {
+        "facebook": "La narrativa corporativa nos vende asistentes de inteligencia artificial capaces de dominar cualquier idioma con fluidez absoluta. Sin embargo, al poner a prueba estas herramientas con el Spanglish cotidiano de millones de usuarios, los sistemas tropiezan con las sutilezas de la alternancia de códigos y el contexto cultural.\n\nEl verdadero problema no es una simple limitación técnica de traducción, sino un sesgo de diseño que asume la lengua como compartimentos estancos y puristas. Las empresas desarrolladoras priorizan un español corporativo y homogéneo, ignorando la realidad sociolingüística de su propia base de usuarios.\n\n¿Hasta qué punto la adopción masiva de estas tecnologías terminará esterilizando la riqueza expresiva de las comunidades bilingües? #Tecnología #InteligenciaArtificial #PuntoCiego",
+        "telegram": "<b>LA IA FRACASA ANTE EL LENGUAJE HÍBRIDO</b>\n\n• <b>Qué ocurrió:</b> Estudiantes y expertos señalan que herramientas como ChatGPT y Claude fallan al procesar expresiones en Spanglish y matices culturales bilingües.\n• <b>Por qué importa:</b> Los modelos de lenguaje están diseñados bajo estándares anglocéntricos que penalizan la alternancia natural de códigos lingüísticos.\n• <b>Qué sigue:</b> La necesidad de auditar los sesgos algorítmicos en sistemas de procesamiento de lenguaje natural utilizados masivamente en ámbitos académicos y laborales.",
+        "bluesky": "La IA domina idiomas complejos pero tropieza con el Spanglish cotidiano. El sesgo anglocéntrico de los grandes modelos margina la realidad bilingüe. #PuntoCiego #Tecnología",
+        "linkedIn": "La integración acelerada de modelos de lenguaje en entornos corporativos y académicos expone un riesgo operativo subestimado: la incapacidad técnica para procesar variantes lingüísticas complejas como el Spanglish. Las empresas que adoptan estas herramientas asumen un rendimiento neutral que los datos contradicen.\n\nEl desarrollo de inteligencia artificial conversacional sigue cojeando en la comprensión del bilingüismo orgánico, lo que afecta directamente la productividad y la precisión en mercados multiculturales clave. La estandarización algorítmica es un factor de riesgo para la inclusión digital.\n\n#InteligenciaArtificial #Tecnología #EconomíaGlobal #PuntoCiego"
+      },
+      "article": {
+        "slug": "inteligencia-artificial-tropieza-spanglish-cotidiano-n07h",
+        "title": "Por qué la inteligencia artificial tropieza con el Spanglish cotidiano",
+        "dek": "Las herramientas de lenguaje más avanzadas del mercado enfrentan barreras técnicas y culturales al procesar la alternancia de códigos lingüísticos entre el español y el inglés.",
+        "keyFacts": [
+          "Arianna Guzman es miembro del Hispanic Business Students Association y estudiante de tercer año en la W. P. Carey School of Business.",
+          "Marta Tecedor es profesora de lingüística española en la School of International Letters and Cultures y directora del AI and Multilingualism Lab.",
+          "El fenómeno de alternancia entre dos idiomas en una misma conversación se conoce técnicamente como code-switching."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "El uso cotidiano de herramientas de inteligencia artificial generativa como ChatGPT y Claude se ha integrado de forma profunda en la rutina académica y profesional de estudiantes universitarios. Sin embargo, la experiencia de uso cambia radicalmente cuando la comunicación deja atrás el inglés o el español formal para adentrarse en el Spanglish.",
+              "Usuarios bilingües reportan que, si bien estas plataformas responden con eficacia a requerimientos estructurados bajo un dialecto profesional estándar, fallan de manera sistemática al intentar captar expresiones idiomáticas, bromas o giros culturales propios de la mezcla de ambos idiomas."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "Según explicó Marta Tecedor, profesora de lingüística española y directora del AI and Multilingualism Lab, los sistemas de inteligencia artificial han mejorado su capacidad para reconocer el fenómeno conocido como code-switching, es decir, la alternancia entre dos idiomas durante una misma conversación.",
+              "No obstante, la experta advirtió que estos avances tecnológicos benefician principalmente a estudiantes que aprenden una segunda lengua en entornos formales, pero continúan mostrando deficiencias significativas al interpretar las variedades lingüísticas y culturales propias de comunidades bilingües nativas."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "La narrativa de la industria tecnológica presenta a los grandes modelos de lenguaje como sistemas universalmente multilingües y culturalmente neutrales. Detrás de esta fachada comercial se esconde una arquitectura neuronal entrenada con un sesgo estructural predominantemente anglosajón o basado en normativas lingüísticas rígidas.",
+              "Cuando una herramienta de IA requiere múltiples correcciones para entender un concepto básico en Spanglish, se evidencia que los algoritmos no están diseñados para reflejar la diversidad sociolingüística real, sino para forzar al usuario a adaptarse a los parámetros corporativos de la máquina."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "En este tablero tecnológico, los grandes desarrolladores de software y proveedores de infraestructura en la nube consolidan su control sobre los estándares de comunicación global, dictando cómo debe escribirse y procesarse la información.",
+              "Por el contrario, los usuarios bilingües y las comunidades hispanohablantes cargan con la fricción operativa, debiendo corregir constantemente los sesgos de herramientas que son presentadas comercialmente como soluciones integrales."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "Es necesario observar la evolución de las políticas de entrenamiento de datos en las próximas versiones de modelos conversacionales para determinar si las empresas emergentes y los gigantes tecnológicas invertirán recursos en corregir estos sesgos de diseño lingüístico.",
+              "Asimismo, la adopción institucional de estas herramientas en escuelas de negocios y entornos corporativos obligará a medir el impacto real de estas fallas en la productividad y la equidad comunicativa."
+            ]
+          }
+        ],
+        "tags": [
+          "Inteligencia Artificial",
+          "Tecnología",
+          "Lingüística",
+          "Innovación",
+          "Punto Ciego"
+        ],
+        "sources": [
+          {
+            "name": "The State Press",
+            "title": "Inteligencia artificial entiende muchos idiomas pero batalla con nuestro Spanglish",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JQkM4NWttOE9DNDUxREowdmpXWl9GTU5yVTlya0hNMi1yOE5obUM0ME5Va2MwX2V6WUdjNlhYUEVyRDliOTU0a1p2YlZVdURTSVNXV2VpdU5SSWs0aHRtd3dwekM0c0Vmb3VMajZndEtLSE9BOUtzZQ?oc=5"
+          },
+          {
+            "name": "Vanguardia Industrial",
+            "title": "General Motors integra Google Gemini en sus vehículos en México",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbjFlbHVhT2RQNzhnRXVGbkJ5SlJzUE5VdVdTUkdFZ01nM2lWdGZVU1U1MDhWbWM0MkRYRTVRbWRRdS1vM0l0UFVINHYtM1M4cjJyMDg2aEhYTnBWVlBhcEx3ZzVPU2lORF96eDNtemd3S25LMlAxeUotVmJ0TUZHQWNtTy1TdU1paVB6aFFoS01xUEt0TUtSN3czaDRaYlk?oc=5"
+          }
+        ],
+        "wordCount": 413
+      },
+      "videoScript": {
+        "hook": "La inteligencia artificial entiende docenas de idiomas pero fracasa con el Spanglish.",
+        "beats": [
+          "Estudiantes universitarios que usan herramientas como ChatGPT descubren que los sistemas fallan al interpretar expresiones bilingües cotidianas.",
+          "Expertos en lingüística señalan que las plataformas procesan bien el inglés y el español formal pero ignoran los matices culturales del code-switching.",
+          "La verdadera razón es que los modelos de lenguaje priorizan estándares rígidos que invisibilizan la realidad de millones de hablantes."
+        ],
+        "close": "Lee el análisis completo y descubre lo que nadie dice en nuestro enlace."
+      },
+      "rawImageUrl": "https://snworksceo.imgix.net/asp/d2a439a2-d44d-4dd3-a640-d462b65a8712.sized-1000x1000.png?w=800&dpr=2&ar=16%3A9&fit=crop&crop=faces",
+      "status": "pending",
+      "createdAt": "2026-12-02T03:48:59.989Z",
+      "cardImageUrl": "/news-cards/news-jn78gmey7-1796183339989.jpg",
+      "reelCoverUrl": "/news-cards/news-jn78gmey7-1796183340563-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-jn78gmey7-1796183341077-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/inteligencia-artificial-tropieza-spanglish-cotidiano-n07h/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-02T13:27:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-02T03:49:02.296Z"
   }
 ]

@@ -429,9 +429,35 @@
     "https://www.infobae.com/mexico/2026/12/01/capturan-a-presunto-responsable-de-la-explosion-del-coche-bomba-en-villanueva-zacatecas/",
     "https://www.bbc.com/mundo/articles/crgqxz33pqy0o?at_medium=RSS&at_campaign=rss",
     "https://www.xataka.com/espacio/china-ha-probado-arma-orbita-ha-encendido-alarmas-eeuu-reuters",
-    "https://www.xataka.com/espacio/unos-cientificos-han-calculado-que-pasa-estalla-bomba-nuclear-orbita-98-satelites-fuera-combate-semana"
+    "https://www.xataka.com/espacio/unos-cientificos-han-calculado-que-pasa-estalla-bomba-nuclear-orbita-98-satelites-fuera-combate-semana",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JQkM4NWttOE9DNDUxREowdmpXWl9GTU5yVTlya0hNMi1yOE5obUM0ME5Va2MwX2V6WUdjNlhYUEVyRDliOTU0a1p2YlZVdURTSVNXV2VpdU5SSWs0aHRtd3dwekM0c0Vmb3VMajZndEtLSE9BOUtzZQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "LA INTELIGENCIA ARTIFICIAL FALLA AL INTERPRETAR EL SPANGLISH",
+      "normalizedTokens": [
+        "inteligencia",
+        "artificial",
+        "falla",
+        "interpretar",
+        "spanglish"
+      ],
+      "date": "2026-12-02T03:49:02.327Z"
+    },
+    {
+      "title": "Inteligencia artificial entiende muchos idiomas pero batalla con nuestro Spanglish",
+      "normalizedTokens": [
+        "inteligencia",
+        "artificial",
+        "entiende",
+        "muchos",
+        "idiomas",
+        "batalla",
+        "nuestro",
+        "spanglish"
+      ],
+      "date": "2026-12-02T03:49:02.316Z"
+    },
     {
       "title": "EXPLOSIÓN NUCLEAR EN ÓRBITA INUTILIZARÍA EL 98% DE SATÉLITES",
       "normalizedTokens": [
@@ -7471,40 +7497,6 @@
         "asi"
       ],
       "date": "2026-11-14T11:17:37.443Z"
-    },
-    {
-      "title": "POLONIA ACELERA SU REARME MILITAR CON TANQUES ESTADOUNIDENSES Y SURCOREANOS",
-      "normalizedTokens": [
-        "polonia",
-        "acelera",
-        "rearme",
-        "militar",
-        "tanques",
-        "estadounidenses",
-        "surcoreanos"
-      ],
-      "date": "2026-11-14T11:03:06.750Z"
-    },
-    {
-      "title": "Una fila gigante de tanques Abrams avanza hasta donde alcanza la vista en EEUU. Su destino no es Ucrania, y lo que llega por mar es todavía más inquietante",
-      "normalizedTokens": [
-        "fila",
-        "gigante",
-        "tanques",
-        "abrams",
-        "avanza",
-        "alcanza",
-        "vista",
-        "eeuu",
-        "destino",
-        "ucrania",
-        "llega",
-        "mar",
-        "todavia",
-        "mas",
-        "inquietante"
-      ],
-      "date": "2026-11-14T11:03:06.748Z"
     }
   ]
 }

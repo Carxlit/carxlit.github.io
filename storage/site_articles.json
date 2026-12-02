@@ -1,5 +1,85 @@
 [
   {
+    "slug": "inteligencia-artificial-tropieza-spanglish-cotidiano-n07h",
+    "path": "noticias/inteligencia-artificial-tropieza-spanglish-cotidiano-n07h/",
+    "title": "Por qué la inteligencia artificial tropieza con el Spanglish cotidiano",
+    "headline": "LA INTELIGENCIA ARTIFICIAL FALLA AL INTERPRETAR EL SPANGLISH",
+    "dek": "Las herramientas de lenguaje más avanzadas del mercado enfrentan barreras técnicas y culturales al procesar la alternancia de códigos lingüísticos entre el español y el inglés.",
+    "category": "TECNOLOGÍA & IA",
+    "sourceName": "The State Press",
+    "image": "img/inteligencia-artificial-tropieza-spanglish-cotidiano-n07h.jpg",
+    "photo": "img/inteligencia-artificial-tropieza-spanglish-cotidiano-n07h-foto.jpg",
+    "publishedAt": "2026-12-02T03:49:02.093Z",
+    "article": {
+      "slug": "inteligencia-artificial-tropieza-spanglish-cotidiano-n07h",
+      "title": "Por qué la inteligencia artificial tropieza con el Spanglish cotidiano",
+      "dek": "Las herramientas de lenguaje más avanzadas del mercado enfrentan barreras técnicas y culturales al procesar la alternancia de códigos lingüísticos entre el español y el inglés.",
+      "keyFacts": [
+        "Arianna Guzman es miembro del Hispanic Business Students Association y estudiante de tercer año en la W. P. Carey School of Business.",
+        "Marta Tecedor es profesora de lingüística española en la School of International Letters and Cultures y directora del AI and Multilingualism Lab.",
+        "El fenómeno de alternancia entre dos idiomas en una misma conversación se conoce técnicamente como code-switching."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El uso cotidiano de herramientas de inteligencia artificial generativa como ChatGPT y Claude se ha integrado de forma profunda en la rutina académica y profesional de estudiantes universitarios. Sin embargo, la experiencia de uso cambia radicalmente cuando la comunicación deja atrás el inglés o el español formal para adentrarse en el Spanglish.",
+            "Usuarios bilingües reportan que, si bien estas plataformas responden con eficacia a requerimientos estructurados bajo un dialecto profesional estándar, fallan de manera sistemática al intentar captar expresiones idiomáticas, bromas o giros culturales propios de la mezcla de ambos idiomas."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Según explicó Marta Tecedor, profesora de lingüística española y directora del AI and Multilingualism Lab, los sistemas de inteligencia artificial han mejorado su capacidad para reconocer el fenómeno conocido como code-switching, es decir, la alternancia entre dos idiomas durante una misma conversación.",
+            "No obstante, la experta advirtió que estos avances tecnológicos benefician principalmente a estudiantes que aprenden una segunda lengua en entornos formales, pero continúan mostrando deficiencias significativas al interpretar las variedades lingüísticas y culturales propias de comunidades bilingües nativas."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La narrativa de la industria tecnológica presenta a los grandes modelos de lenguaje como sistemas universalmente multilingües y culturalmente neutrales. Detrás de esta fachada comercial se esconde una arquitectura neuronal entrenada con un sesgo estructural predominantemente anglosajón o basado en normativas lingüísticas rígidas.",
+            "Cuando una herramienta de IA requiere múltiples correcciones para entender un concepto básico en Spanglish, se evidencia que los algoritmos no están diseñados para reflejar la diversidad sociolingüística real, sino para forzar al usuario a adaptarse a los parámetros corporativos de la máquina."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este tablero tecnológico, los grandes desarrolladores de software y proveedores de infraestructura en la nube consolidan su control sobre los estándares de comunicación global, dictando cómo debe escribirse y procesarse la información.",
+            "Por el contrario, los usuarios bilingües y las comunidades hispanohablantes cargan con la fricción operativa, debiendo corregir constantemente los sesgos de herramientas que son presentadas comercialmente como soluciones integrales."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es necesario observar la evolución de las políticas de entrenamiento de datos en las próximas versiones de modelos conversacionales para determinar si las empresas emergentes y los gigantes tecnológicas invertirán recursos en corregir estos sesgos de diseño lingüístico.",
+            "Asimismo, la adopción institucional de estas herramientas en escuelas de negocios y entornos corporativos obligará a medir el impacto real de estas fallas en la productividad y la equidad comunicativa."
+          ]
+        }
+      ],
+      "tags": [
+        "Inteligencia Artificial",
+        "Tecnología",
+        "Lingüística",
+        "Innovación",
+        "Punto Ciego"
+      ],
+      "sources": [
+        {
+          "name": "The State Press",
+          "title": "Inteligencia artificial entiende muchos idiomas pero batalla con nuestro Spanglish",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JQkM4NWttOE9DNDUxREowdmpXWl9GTU5yVTlya0hNMi1yOE5obUM0ME5Va2MwX2V6WUdjNlhYUEVyRDliOTU0a1p2YlZVdURTSVNXV2VpdU5SSWs0aHRtd3dwekM0c0Vmb3VMajZndEtLSE9BOUtzZQ?oc=5"
+        },
+        {
+          "name": "Vanguardia Industrial",
+          "title": "General Motors integra Google Gemini en sus vehículos en México",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbjFlbHVhT2RQNzhnRXVGbkJ5SlJzUE5VdVdTUkdFZ01nM2lWdGZVU1U1MDhWbWM0MkRYRTVRbWRRdS1vM0l0UFVINHYtM1M4cjJyMDg2aEhYTnBWVlBhcEx3ZzVPU2lORF96eDNtemd3S25LMlAxeUotVmJ0TUZHQWNtTy1TdU1paVB6aFFoS01xUEt0TUtSN3czaDRaYlk?oc=5"
+        }
+      ],
+      "wordCount": 413
+    },
+    "blindSpot": "Mientras las Big Tech promocionan sus modelos como multilingües y universales, el análisis técnico revela que la arquitectura neuronal está entrenada bajo parámetros anglosajones rígidos. Esto margina la comunicación orgánica de millones de hablantes y transforma el bilingüismo cotidiano en una fricción operativa."
+  },
+  {
     "slug": "impacto-irreversible-detonacion-nuclear-orbita-terrestre-40ub",
     "path": "noticias/impacto-irreversible-detonacion-nuclear-orbita-terrestre-40ub/",
     "title": "El impacto irreversible de una detonación nuclear en la órbita terrestre baja",
