@@ -428,9 +428,40 @@
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0MxajBJMTNLU3Q1cDR4QUgzQ2lsTUlHZXR2TXJGTEhRZ3ZuS0RuSUc3SmNoeWROTVVRYzlkQ1FXM1kzSFhSaVNITVFNUlJsdGJtR0JMM1lKV2tEZ3YtZ1lyQ291cXZ3ZGt5WXdsLV9mZWcwa1VDRnRKTG4yLXpUQ1hPSjRkcjhQaTZ2eTFNR3JEck5IRXMtNTZpTXNZMnpKV2FHX2ZQZ25maG8wdGNF0gG0AUFVX3lxTE96UWVmaHU1dkVaNDk3Mm40VlJRbFJDUTBPZ2tJUjJJblFKN3g1ZUhaTUJPVFVYOVBmcFZGWmtJUXM0ckNxRnJabzhITlNiUThuN1BremgzYWV0NGtBSVlRWlJ0NXc4REUwa1RGUUZRblhvR0xmUlh4VGEzWXJkZmRCVUs5VHZrWlBMeXZockotNDNvSTJKSXd0eUtMTmNvX0dwWXVVWEU5YTQ4LUNFYlBqeGFEcg?oc=5",
     "https://www.infobae.com/mexico/2026/12/01/capturan-a-presunto-responsable-de-la-explosion-del-coche-bomba-en-villanueva-zacatecas/",
     "https://www.bbc.com/mundo/articles/crgqxz33pqy0o?at_medium=RSS&at_campaign=rss",
-    "https://www.xataka.com/espacio/china-ha-probado-arma-orbita-ha-encendido-alarmas-eeuu-reuters"
+    "https://www.xataka.com/espacio/china-ha-probado-arma-orbita-ha-encendido-alarmas-eeuu-reuters",
+    "https://www.xataka.com/espacio/unos-cientificos-han-calculado-que-pasa-estalla-bomba-nuclear-orbita-98-satelites-fuera-combate-semana"
   ],
   "processedSignatures": [
+    {
+      "title": "EXPLOSIÓN NUCLEAR EN ÓRBITA INUTILIZARÍA EL 98% DE SATÉLITES",
+      "normalizedTokens": [
+        "explosion",
+        "nuclear",
+        "orbita",
+        "inutilizaria",
+        "satelites"
+      ],
+      "date": "2026-12-02T02:23:54.811Z"
+    },
+    {
+      "title": "Unos científicos han calculado qué pasa si estalla una bomba nuclear en órbita: el 98% de los satélites, fuera de combate en una semana",
+      "normalizedTokens": [
+        "unos",
+        "cientificos",
+        "han",
+        "calculado",
+        "pasa",
+        "estalla",
+        "bomba",
+        "nuclear",
+        "orbita",
+        "satelites",
+        "fuera",
+        "combate",
+        "semana"
+      ],
+      "date": "2026-12-02T02:23:54.808Z"
+    },
     {
       "title": "CHINA PRUEBA UN ARMA CINÉTICA EN ÓRBITA TERRESTRE BAJA",
       "normalizedTokens": [
@@ -7474,33 +7505,6 @@
         "inquietante"
       ],
       "date": "2026-11-14T11:03:06.748Z"
-    },
-    {
-      "title": "VISITA PAPAL EN SUDAMÉRICA EXPONE GRIETAS EN SEGURIDAD SANITARIA REGIONAL",
-      "normalizedTokens": [
-        "visita",
-        "papal",
-        "sudamerica",
-        "expone",
-        "grietas",
-        "seguridad",
-        "sanitaria",
-        "regional"
-      ],
-      "date": "2026-11-14T10:01:56.720Z"
-    },
-    {
-      "title": "El viaje del Papa a Sudamérica coincide con el aumento del sarampión: 81 muertos",
-      "normalizedTokens": [
-        "viaje",
-        "papa",
-        "sudamerica",
-        "coincide",
-        "aumento",
-        "sarampion",
-        "muertos"
-      ],
-      "date": "2026-11-14T10:01:56.718Z"
     }
   ]
 }

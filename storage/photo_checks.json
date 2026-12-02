@@ -2178,5 +2178,20 @@
     "relevant": false,
     "reason": "La imagen es el retrato de una persona y no representa a China, armas cinéticas ni ensayos espaciales.",
     "at": "2026-12-02T01:23:22.879Z"
+  },
+  "ae957da3be0ee0bc:eds45cypl": {
+    "relevant": false,
+    "reason": "muestra una escena de ficción de Star Wars (la Estrella de la Muerte) en lugar de satélites reales o una representación científica en órbita terrestre.",
+    "at": "2026-12-02T02:23:05.808Z"
+  },
+  "4894881e41951b74:eds45cypl": {
+    "relevant": false,
+    "reason": "La imagen muestra una rana en un entorno seco, lo cual no tiene relación con una explosión nuclear en órbita o satélites espaciales.",
+    "at": "2026-12-02T02:23:13.272Z"
+  },
+  "1960bee07f56dc51:eds45cypl": {
+    "relevant": false,
+    "reason": "La imagen muestra un capibara a la orilla de un río y no guarda relación con una explosión nuclear en órbita ni con satélites.",
+    "at": "2026-12-02T02:23:51.541Z"
   }
 }
