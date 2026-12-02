@@ -435,9 +435,36 @@
     "https://www.infobae.com/espana/agencias/2026/12/02/cuatro-muertos-y-11-heridos-en-un-incendio-de-un-edificio-de-sant-boi-barcelona/",
     "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
     "https://www.infobae.com/america/agencias/2026/12/02/autoridades-prorrusas-de-zaporiyia-anuncian-varios-muertos-en-ataques-con-drones-contra-un-autobus-y-una-parada/",
-    "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html"
+    "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html",
+    "https://www.france24.com/en/over-100-feared-dead-on-migrant-boat-off-mauritania"
   ],
   "processedSignatures": [
+    {
+      "title": "NAUFRAGIO FRENTE A MAURITANIA EXPONE EL COSTO MIGRATORIO",
+      "normalizedTokens": [
+        "naufragio",
+        "frente",
+        "mauritania",
+        "expone",
+        "costo",
+        "migratorio"
+      ],
+      "date": "2026-12-02T23:14:58.249Z"
+    },
+    {
+      "title": "Over 100 feared dead on migrant boat off Mauritania",
+      "normalizedTokens": [
+        "over",
+        "100",
+        "feared",
+        "dead",
+        "migrant",
+        "boat",
+        "off",
+        "mauritania"
+      ],
+      "date": "2026-12-02T23:14:58.247Z"
+    },
     {
       "title": "MARCO RUBIO ADVIERTE RIESGO DE EXPANSIÓN BÉLICA EN OTAN",
       "normalizedTokens": [
@@ -7458,41 +7485,6 @@
         "nuclear"
       ],
       "date": "2026-11-14T18:39:42.644Z"
-    },
-    {
-      "title": "LA CAÍDA DEL CONTROL ÉTICO EN OPENAI REVELA LA FRAGILIDAD DE LA SEGURIDAD EN LA INTELIGENCIA ARTIFICIAL",
-      "normalizedTokens": [
-        "caida",
-        "control",
-        "etico",
-        "openai",
-        "revela",
-        "fragilidad",
-        "seguridad",
-        "inteligencia",
-        "artificial"
-      ],
-      "date": "2026-11-14T17:46:40.461Z"
-    },
-    {
-      "title": "The OpenAI board member who fired Sam Altman says we still can&#8217;t trust AI CEOs",
-      "normalizedTokens": [
-        "the",
-        "openai",
-        "board",
-        "member",
-        "who",
-        "fired",
-        "sam",
-        "altman",
-        "says",
-        "still",
-        "can",
-        "8217",
-        "trust",
-        "ceos"
-      ],
-      "date": "2026-11-14T17:46:40.460Z"
     }
   ]
 }
