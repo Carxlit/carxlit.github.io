@@ -431,9 +431,36 @@
     "https://www.xataka.com/espacio/china-ha-probado-arma-orbita-ha-encendido-alarmas-eeuu-reuters",
     "https://www.xataka.com/espacio/unos-cientificos-han-calculado-que-pasa-estalla-bomba-nuclear-orbita-98-satelites-fuera-combate-semana",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JQkM4NWttOE9DNDUxREowdmpXWl9GTU5yVTlya0hNMi1yOE5obUM0ME5Va2MwX2V6WUdjNlhYUEVyRDliOTU0a1p2YlZVdURTSVNXV2VpdU5SSWs0aHRtd3dwekM0c0Vmb3VMajZndEtLSE9BOUtzZQ?oc=5",
-    "https://www.dw.com/es/más-de-50-muertos-dejan-brutales-ataques-de-bandas-armadas-en-aldeas-de-la-zona-centro-de-nigeria/a-80112775?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/más-de-50-muertos-dejan-brutales-ataques-de-bandas-armadas-en-aldeas-de-la-zona-centro-de-nigeria/a-80112775?maca=spa-rss-sp-all-1122-rdf",
+    "https://www.infobae.com/espana/agencias/2026/12/02/cuatro-muertos-y-11-heridos-en-un-incendio-de-un-edificio-de-sant-boi-barcelona/"
   ],
   "processedSignatures": [
+    {
+      "title": "TRAGEDIA EN SANT BOI EXPONE VULNERABILIDAD URBANA",
+      "normalizedTokens": [
+        "tragedia",
+        "sant",
+        "boi",
+        "expone",
+        "vulnerabilidad",
+        "urbana"
+      ],
+      "date": "2026-12-02T06:16:26.463Z"
+    },
+    {
+      "title": "Cuatro muertos y 11 heridos en un incendio de un edificio de Sant Boi (Barcelona)",
+      "normalizedTokens": [
+        "cuatro",
+        "muertos",
+        "heridos",
+        "incendio",
+        "edificio",
+        "sant",
+        "boi",
+        "barcelona"
+      ],
+      "date": "2026-12-02T06:16:26.461Z"
+    },
     {
       "title": "MASACRE EN NIGERIA EXPONE EL VACÍO ESTATAL",
       "normalizedTokens": [
@@ -7468,35 +7495,6 @@
         "comunicaciones"
       ],
       "date": "2026-11-14T11:54:29.361Z"
-    },
-    {
-      "title": "LA EVOLUCIÓN DEL PANEL QD-OLED EN MONITORES GAMING",
-      "normalizedTokens": [
-        "evolucion",
-        "panel",
-        "oled",
-        "monitores",
-        "gaming"
-      ],
-      "date": "2026-11-14T11:31:39.966Z"
-    },
-    {
-      "title": "AOC Agon Pro AGP346UCSD, análisis: un monitor ultrapanorámico que me ha hecho olvidarme de mis dos monitores",
-      "normalizedTokens": [
-        "aoc",
-        "agon",
-        "pro",
-        "agp346ucsd",
-        "analisis",
-        "monitor",
-        "ultrapanoramico",
-        "hecho",
-        "olvidarme",
-        "mis",
-        "dos",
-        "monitores"
-      ],
-      "date": "2026-11-14T11:31:39.965Z"
     }
   ]
 }

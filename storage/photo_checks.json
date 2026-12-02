@@ -2203,5 +2203,15 @@
     "relevant": true,
     "reason": "Muestra a un soldado en un vehículo militar en Nigeria, representando la presencia de las fuerzas de seguridad estatales en el contexto de violencia del país.",
     "at": "2026-12-02T05:01:37.377Z"
+  },
+  "b649aa3fc961d398:0qpstryv7": {
+    "relevant": false,
+    "reason": "La imagen muestra una zona devastada por un tornado o catástrofe natural a gran escala, no un edificio residencial afectado por un incendio urbano.",
+    "at": "2026-12-02T06:16:15.528Z"
+  },
+  "ae2ba751a51a82a4:0qpstryv7": {
+    "relevant": true,
+    "reason": "La imagen muestra un incendio urbano de gran magnitud en un edificio, lo que ilustra directamente la tragedia y la intervención de servicios de emergencia mencionadas en el titular",
+    "at": "2026-12-02T06:16:19.933Z"
   }
 }

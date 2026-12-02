@@ -1,5 +1,82 @@
 [
   {
+    "slug": "incendio-sant-boi-llobregat-cuatro-muertos-17lp",
+    "path": "noticias/incendio-sant-boi-llobregat-cuatro-muertos-17lp/",
+    "title": "Incendio en Sant Boi de Llobregat: cuatro muertos y once heridos en un edificio residencial",
+    "headline": "TRAGEDIA EN SANT BOI EXPONE VULNERABILIDAD URBANA",
+    "dek": "Un trágico incendio en la planta baja de un inmueble en Sant Boi de Llobregat deja un saldo de cuatro fallecidos y once heridos, evidenciando los riesgos estructurales en zonas residenciales.",
+    "category": "SEGURIDAD & DEFENSA",
+    "sourceName": "Infobae América",
+    "image": "img/incendio-sant-boi-llobregat-cuatro-muertos-17lp.jpg",
+    "photo": "img/incendio-sant-boi-llobregat-cuatro-muertos-17lp-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "xi9dy6zxhCA",
+      "title": "Cuatro muertos y 11 heridos en un incendio en Sant Boi (Barcelona)",
+      "channel": "BCNLEGENDS"
+    },
+    "publishedAt": "2026-12-02T06:16:26.259Z",
+    "article": {
+      "slug": "incendio-sant-boi-llobregat-cuatro-muertos-17lp",
+      "title": "Incendio en Sant Boi de Llobregat: cuatro muertos y once heridos en un edificio residencial",
+      "dek": "Un trágico incendio en la planta baja de un inmueble en Sant Boi de Llobregat deja un saldo de cuatro fallecidos y once heridos, evidenciando los riesgos estructurales en zonas residenciales.",
+      "keyFacts": [
+        "Cuatro personas fallecidas en el siniestro.",
+        "Once personas heridas, una de ellas de gravedad.",
+        "El herido grave fue trasladado al Hospital Vall d'Hebron en Barcelona.",
+        "Seis personas resultaron heridas leves sin requerir traslado hospitalario."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Un incendio de madrugada en una vivienda situada en la planta baja de un edificio de dos alturas en la calle Camps Blancs de Sant Boi de Llobregat, en Barcelona, ha provocado la muerte de cuatro personas y ha dejado a otras once heridas. Según la información proporcionada por los Bomberos de la Generalitat, el operativo de emergencia movilizó recursos sanitarios inmediatos para atender el alcance del siniestro."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La complejidad del rescate requirió la movilización de diversos dispositivos médicos en la zona. Cuatro de los heridos, clasificados con pronóstico menos grave, fueron derivados a distintos centros hospitalarios de la región. Asimismo, seis personas sufrieron heridas de carácter leve que no precisaron de su ingreso en un centro sanitario, mientras que el caso de mayor gravedad obligó al traslado urgente al Hospital Vall d'Hebron en Barcelona."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Más allá de la respuesta inmediata de los servicios de emergencia y el recuento de afectados, el incidente pone de relieve la falta de inspecciones rigurosas y la vulnerabilidad ante incendios en plantas bajas de edificios residenciales antiguos en áreas metropolitanas. La atención mediática se concentra en el balance luctuoso, opacando la discusión sobre la escasez de planes de prevención de incendios estructurales en zonas de alta densidad habitacional."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este escenario, las administraciones locales y los propietarios de inmuebles quedan bajo el escrutinio público por la posible falta de adaptación a normativas estrictas de seguridad contra incendios. Los residentes de zonas periféricas asumen el costo directo en términos de seguridad habitacional, mientras los organismos de control enfrentan cuestionamientos sobre la eficacia de sus inspecciones preventivas."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los peritajes técnicos de los Bomberos de la Generalitat y la investigación judicial serán determinantes para esclarecer el origen exacto del fuego. Conviene seguir de cerca si este suceso cataloga una revisión exhaustiva de las licencias y condiciones de seguridad en edificios de similares características en la provincia de Barcelona."
+          ]
+        }
+      ],
+      "tags": [
+        "Sant Boi",
+        "Incendio",
+        "Barcelona",
+        "Seguridad Urbana",
+        "Bomberos de la Generalitat"
+      ],
+      "sources": [
+        {
+          "name": "Infobae América",
+          "title": "Cuatro muertos y 11 heridos en un incendio de un edificio de Sant Boi (Barcelona)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/02/cuatro-muertos-y-11-heridos-en-un-incendio-de-un-edificio-de-sant-boi-barcelona/"
+        }
+      ],
+      "wordCount": 342
+    },
+    "blindSpot": "Mientras la cobertura oficial se limita al recuento de víctimas y heridos trasladados, se omite el análisis profundo sobre las condiciones estructurales de los edificios de baja altura en la periferia catalana y la respuesta de los servicios de emergencia en zonas de alta densidad."
+  },
+  {
     "slug": "masacre-centro-nigeria-expone-fragilidad-estatal-804u",
     "path": "noticias/masacre-centro-nigeria-expone-fragilidad-estatal-804u/",
     "title": "La masacre en el centro de Nigeria expone la fragilidad estatal ante el colapso territorial",
