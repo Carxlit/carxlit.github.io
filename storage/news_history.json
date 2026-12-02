@@ -432,9 +432,36 @@
     "https://www.xataka.com/espacio/unos-cientificos-han-calculado-que-pasa-estalla-bomba-nuclear-orbita-98-satelites-fuera-combate-semana",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JQkM4NWttOE9DNDUxREowdmpXWl9GTU5yVTlya0hNMi1yOE5obUM0ME5Va2MwX2V6WUdjNlhYUEVyRDliOTU0a1p2YlZVdURTSVNXV2VpdU5SSWs0aHRtd3dwekM0c0Vmb3VMajZndEtLSE9BOUtzZQ?oc=5",
     "https://www.dw.com/es/más-de-50-muertos-dejan-brutales-ataques-de-bandas-armadas-en-aldeas-de-la-zona-centro-de-nigeria/a-80112775?maca=spa-rss-sp-all-1122-rdf",
-    "https://www.infobae.com/espana/agencias/2026/12/02/cuatro-muertos-y-11-heridos-en-un-incendio-de-un-edificio-de-sant-boi-barcelona/"
+    "https://www.infobae.com/espana/agencias/2026/12/02/cuatro-muertos-y-11-heridos-en-un-incendio-de-un-edificio-de-sant-boi-barcelona/",
+    "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
   ],
   "processedSignatures": [
+    {
+      "title": "EL LEGADO DE WARREN BUFFETT Y EL FUTURO DE BERKSHIRE HATHAWAY",
+      "normalizedTokens": [
+        "legado",
+        "warren",
+        "buffett",
+        "futuro",
+        "berkshire",
+        "hathaway"
+      ],
+      "date": "2026-12-02T07:05:05.706Z"
+    },
+    {
+      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "normalizedTokens": [
+        "warren",
+        "buffett",
+        "the",
+        "billionaire",
+        "sage",
+        "investing",
+        "dies",
+        "age"
+      ],
+      "date": "2026-12-02T07:05:05.704Z"
+    },
     {
       "title": "TRAGEDIA EN SANT BOI EXPONE VULNERABILIDAD URBANA",
       "normalizedTokens": [
@@ -7466,35 +7493,6 @@
         "tequila"
       ],
       "date": "2026-11-14T12:43:41.588Z"
-    },
-    {
-      "title": "LA PARALIZACIÓN AÉREA EN ESTADOS UNIDOS EXPONE VULNERABILIDAD CRÍTICA",
-      "normalizedTokens": [
-        "paralizacion",
-        "aerea",
-        "estados",
-        "unidos",
-        "expone",
-        "vulnerabilidad",
-        "critica"
-      ],
-      "date": "2026-11-14T11:54:29.363Z"
-    },
-    {
-      "title": "EEUU afirma que suspensión de vuelos no se debió a un ataque terrorista sino a un fallo de comunicaciones",
-      "normalizedTokens": [
-        "eeuu",
-        "afirma",
-        "suspension",
-        "vuelos",
-        "debio",
-        "ataque",
-        "terrorista",
-        "sino",
-        "fallo",
-        "comunicaciones"
-      ],
-      "date": "2026-11-14T11:54:29.361Z"
     }
   ]
 }

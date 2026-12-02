@@ -1,5 +1,86 @@
 [
   {
+    "slug": "fin-era-financiera-impacto-real-muerte-ffi0",
+    "path": "noticias/fin-era-financiera-impacto-real-muerte-ffi0/",
+    "title": "El fin de una era financiera: el impacto real de la muerte de Warren Buffett en Berkshire Hathaway",
+    "headline": "EL LEGADO DE WARREN BUFFETT Y EL FUTURO DE BERKSHIRE HATHAWAY",
+    "dek": "Warren Buffett muere a los 96 años dejando un conglomerado valorado en 1,2 billones de dólares. Su marcha pone a prueba la supervivencia de un modelo de inversión único.",
+    "category": "ECONOMÍA GLOBAL",
+    "sourceName": "CNBC World",
+    "image": "img/fin-era-financiera-impacto-real-muerte-ffi0.jpg",
+    "photo": "img/fin-era-financiera-impacto-real-muerte-ffi0-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "FJG7tcdkl2k",
+      "title": "Warren Buffett, the billionaire sage of investing, has died at 96",
+      "channel": "The Daily Sizzle Report"
+    },
+    "publishedAt": "2026-12-02T07:05:05.547Z",
+    "article": {
+      "slug": "fin-era-financiera-impacto-real-muerte-ffi0",
+      "title": "El fin de una era financiera: el impacto real de la muerte de Warren Buffett en Berkshire Hathaway",
+      "dek": "Warren Buffett muere a los 96 años dejando un conglomerado valorado en 1,2 billones de dólares. Su marcha pone a prueba la supervivencia de un modelo de inversión único.",
+      "keyFacts": [
+        "Warren Buffett falleció a los 96 años, según anunció Berkshire Hathaway.",
+        "Su fortuna personal alcanzó los 160.000 millones de dólares y destinó más de 60.000 millones a la filantropía desde 2006.",
+        "Generó un rendimiento anual compuesto cercano al 20% durante seis décadas al frente de Berkshire Hathaway.",
+        "Berkshire Hathaway alcanzó una capitalización de mercado de 1,2 billones de dólares."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Warren Buffett, considerado uno de los inversores más respetados del mundo, falleció a los 96 años, según comunicó oficialmente Berkshire Hathaway. El ejecutivo y filántropo acumuló una fortuna personal estimada en 160.000 millones de dólares a lo largo de una trayectoria que abarcó desde la compra de su primera acción a los 11 años hasta la dirección de un conglomerado con participaciones en aerolíneas, banca, energía y tecnología.",
+            "La transición en la cúpula ya se había puesto en marcha en los últimos años. Buffett dejó el cargo de director ejecutivo a finales de 2025, siendo sucedido por Greg Abel, quien operaba como vicepresidente de operaciones no aseguradoras. Asimismo, en septiembre de 2026 abandonó la presidencia para asumir un rol emérito, momento en el cual su hijo Howard Buffett pasó a ocupar la presidencia del consejo de administración."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Bajo la dirección de Buffett, Berkshire Hathaway generó una rentabilidad anual compuesta de casi el 20% durante seis décadas, duplicando prácticamente el rendimiento histórico del índice S&P 500. En agosto de 2024, la compañía se convirtió en la primera empresa no tecnológica en superar una capitalización de mercado de un billón de dólares, cerrando recientemente con un valor de 1,2 billones.",
+            "Además de su destreza financiera, Buffett consolidó un modelo de reuniones anuales de accionistas en Omaha que congregaba a decenas de miles de personas, ganándose el apodo del Oráculo de Omaha. En el plano filantrópico, tras comprometerse en 2006 a donar el 99% de su riqueza, aceleró sus entregas en 2026 con el objetivo de distribuir todos sus fondos en Berkshire hacia cuatro fundaciones familiares antes de 2034."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La cobertura mediática global se ha centrado en los homenajes a su trayectoria y en la confirmación de una sucesión ya planificada con Greg Abel y Howard Buffett. Sin embargo, el análisis profundo obvia la dificultad estructural de replicar un liderazgo basado en la intuición personal de un inversor irrepetible.",
+            "Berkshire Hathaway opera como un gigantesco fondo que depende de la asignación eficiente de enormes cantidades de efectivo. La verdadera prueba para la compañía no radica en la continuidad administrativa, sino en si los nuevos directivos podrán mantener las ventajas competitivas de la empresa en un entorno macroeconómico radicalmente distinto al que vio nacer el mito de Buffett."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el tablero financiero, los herederos de su legado filantrópico y las cuatro fundaciones designadas ganan un flujo acelerado de capital, proyectado en miles de millones anuales. Por otro lado, los inversores minoristas e institucionales de Berkshire asumen el coste de la incertidumbre a largo plazo.",
+            "El mercado global pierde la figura moderadora que representaba el inversor tradicional frente a la especulación algorítmica y el cortoplacismo de los mercados modernos."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los analistas económicos deben seguir de cerca los próximos movimientos de efectivo de Berkshire Hathaway bajo la batuta de Greg Abel. La capacidad del nuevo equipo directivo para realizar grandes adquisiciones sin la supervisión directa de Buffett determinará el rumbo del conglomerado en la próxima década."
+          ]
+        }
+      ],
+      "tags": [
+        "Warren Buffett",
+        "Berkshire Hathaway",
+        "Economía Global",
+        "Wall Street",
+        "Inversión"
+      ],
+      "sources": [
+        {
+          "name": "CNBC World",
+          "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+        }
+      ],
+      "wordCount": 519
+    },
+    "blindSpot": "Mientras los mercados rinden tributo a su figura y se centran en la transición ya ejecutada hacia Greg Abel y Howard Buffett, se ignora la verdadera prueba de estrés: si una estructura corporativa tan personalizada podrá mantener su ventaja competitiva sin el aura y la asignación de capital intuitiva del Oráculo de Omaha."
+  },
+  {
     "slug": "incendio-sant-boi-llobregat-cuatro-muertos-17lp",
     "path": "noticias/incendio-sant-boi-llobregat-cuatro-muertos-17lp/",
     "title": "Incendio en Sant Boi de Llobregat: cuatro muertos y once heridos en un edificio residencial",
