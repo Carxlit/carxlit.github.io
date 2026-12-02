@@ -434,9 +434,37 @@
     "https://www.dw.com/es/más-de-50-muertos-dejan-brutales-ataques-de-bandas-armadas-en-aldeas-de-la-zona-centro-de-nigeria/a-80112775?maca=spa-rss-sp-all-1122-rdf",
     "https://www.infobae.com/espana/agencias/2026/12/02/cuatro-muertos-y-11-heridos-en-un-incendio-de-un-edificio-de-sant-boi-barcelona/",
     "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-    "https://www.infobae.com/america/agencias/2026/12/02/autoridades-prorrusas-de-zaporiyia-anuncian-varios-muertos-en-ataques-con-drones-contra-un-autobus-y-una-parada/"
+    "https://www.infobae.com/america/agencias/2026/12/02/autoridades-prorrusas-de-zaporiyia-anuncian-varios-muertos-en-ataques-con-drones-contra-un-autobus-y-una-parada/",
+    "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html"
   ],
   "processedSignatures": [
+    {
+      "title": "MARCO RUBIO ADVIERTE RIESGO DE EXPANSIÓN BÉLICA EN OTAN",
+      "normalizedTokens": [
+        "marco",
+        "rubio",
+        "advierte",
+        "riesgo",
+        "expansion",
+        "belica",
+        "otan"
+      ],
+      "date": "2026-12-02T13:29:29.273Z"
+    },
+    {
+      "title": "Marco Rubio alerta de la posibilidad de que la guerra en Ucrania se extienda a otros países",
+      "normalizedTokens": [
+        "marco",
+        "rubio",
+        "alerta",
+        "posibilidad",
+        "guerra",
+        "ucrania",
+        "extienda",
+        "paises"
+      ],
+      "date": "2026-12-02T13:29:29.264Z"
+    },
     {
       "title": "EXPLOSIÓN NUCLEAR EN ÓRBITA INUTILIZARÍA EL 98% DE SATÉLITES",
       "normalizedTokens": [
@@ -7465,35 +7493,6 @@
         "ceos"
       ],
       "date": "2026-11-14T17:46:40.460Z"
-    },
-    {
-      "title": "ESTADOS UNIDOS PLANTEA CEDER EL DONBÁS A CAMBIO DE LA OTAN",
-      "normalizedTokens": [
-        "estados",
-        "unidos",
-        "plantea",
-        "ceder",
-        "donbas",
-        "cambio",
-        "otan"
-      ],
-      "date": "2026-11-14T16:06:27.446Z"
-    },
-    {
-      "title": "Zelensky asegura que EE.UU. propuso a Ucrania ceder el Donbás a Rusia a cambio de ingresar en la OTAN",
-      "normalizedTokens": [
-        "zelensky",
-        "asegura",
-        "propuso",
-        "ucrania",
-        "ceder",
-        "donbas",
-        "rusia",
-        "cambio",
-        "ingresar",
-        "otan"
-      ],
-      "date": "2026-11-14T16:06:27.438Z"
     }
   ]
 }
