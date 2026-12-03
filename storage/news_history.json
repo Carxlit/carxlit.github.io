@@ -442,9 +442,37 @@
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZTZBN1VBRlVDejZ5RXpQbFpOUkpWS1l4TzZ0Wlp1Znd0U1NRNWVSWVZxSjByZ2xvaGk0c01vVDRISFlGVGl0REZDcVVQR1QxdlJNcEhVR3Q0VW4yN0VXZzZlbVc3ME5wTmRBV0FxVGtLRXFnMFNtNGxXaVJnanVLMmNGUkZ5UQ?oc=5",
     "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183?maca=en-rss-en-all-1573-rdf",
-    "https://es.euronews.com/video/2026/12/03/ucrania-ataques-de-drones-rusos-de-dia-matan-a-10-y-hieren-a-decenas-en-kiev"
+    "https://es.euronews.com/video/2026/12/03/ucrania-ataques-de-drones-rusos-de-dia-matan-a-10-y-hieren-a-decenas-en-kiev",
+    "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships"
   ],
   "processedSignatures": [
+    {
+      "title": "ESCALADA DE ATAQUES TRANSFRONTERIZOS ENTRE RUSIA Y UCRANIA",
+      "normalizedTokens": [
+        "escalada",
+        "ataques",
+        "transfronterizos",
+        "rusia",
+        "ucrania"
+      ],
+      "date": "2026-12-03T09:01:59.432Z"
+    },
+    {
+      "title": "Russian strike kills four in Kyiv as Ukraine launches massive drone attack",
+      "normalizedTokens": [
+        "russian",
+        "strike",
+        "kills",
+        "four",
+        "kyiv",
+        "ukraine",
+        "launches",
+        "massive",
+        "drone",
+        "attack"
+      ],
+      "date": "2026-12-03T09:01:59.430Z"
+    },
     {
       "title": "ACTUALIZACIÓN: ATAQUES DIURNOS CON DRONES EN KIEV IMPACTAN INFRAESTRUCTURA Y DIPLOMACIA ALEMANA",
       "normalizedTokens": [
@@ -7486,31 +7514,6 @@
         "2026"
       ],
       "date": "2026-11-15T11:02:09.727Z"
-    },
-    {
-      "title": "JORDANIA CONDENA A MUERTE A TRES ATACANTES DE IGLESIA",
-      "normalizedTokens": [
-        "jordania",
-        "condena",
-        "muerte",
-        "tres",
-        "atacantes",
-        "iglesia"
-      ],
-      "date": "2026-11-15T09:01:36.181Z"
-    },
-    {
-      "title": "Three sentenced to death over Jordan church attack",
-      "normalizedTokens": [
-        "three",
-        "sentenced",
-        "death",
-        "over",
-        "jordan",
-        "church",
-        "attack"
-      ],
-      "date": "2026-11-15T09:01:36.179Z"
     }
   ]
 }

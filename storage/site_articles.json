@@ -1,5 +1,86 @@
 [
   {
+    "slug": "guerra-desgaste-alcanza-punto-critico-mar-03kp",
+    "path": "noticias/guerra-desgaste-alcanza-punto-critico-mar-03kp/",
+    "title": "La guerra de desgaste alcanza un punto crítico en el Mar Negro",
+    "headline": "ESCALADA DE ATAQUES TRANSFRONTERIZOS ENTRE RUSIA Y UCRANIA",
+    "dek": "El intercambio masivo de ataques entre Rusia y Ucrania revela una nueva fase de confrontación centrada en la saturación defensiva y la logística comercial. Kiev y Moscú redoblan apuestas mientras el suministro militar se convierte en el epicentro del conflicto.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "France 24",
+    "image": "img/guerra-desgaste-alcanza-punto-critico-mar-03kp.jpg",
+    "photo": "img/guerra-desgaste-alcanza-punto-critico-mar-03kp-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "4Xm3G3xihu8",
+      "title": "Russian strikes kill four, wound more than 40 in Ukraine’s capital Kyiv",
+      "channel": "Al Jazeera English"
+    },
+    "publishedAt": "2026-12-03T09:01:59.286Z",
+    "article": {
+      "slug": "guerra-desgaste-alcanza-punto-critico-mar-03kp",
+      "title": "La guerra de desgaste alcanza un punto crítico en el Mar Negro",
+      "dek": "El intercambio masivo de ataques entre Rusia y Ucrania revela una nueva fase de confrontación centrada en la saturación defensiva y la logística comercial. Kiev y Moscú redoblan apuestas mientras el suministro militar se convierte en el epicentro del conflicto.",
+      "keyFacts": [
+        "Cuatro personas fallecieron en Kiev tras un ataque ruso, según el alcalde Vitali Klitschko.",
+        "Ucrania lanzó 918 drones en una operación nocturna a gran escala.",
+        "El Ministerio de Defensa de Rusia afirmó haber interceptado la oleada de drones.",
+        "Rusia justificó ataques a buques de carga en el Mar Negro alegando transporte de material militar."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "La intensidad del conflicto entre Rusia y Ucrania escaló tras una jornada marcada por ataques directos en la capital ucraniana y una respuesta sin precedentes desde Kiev. Según confirmó el alcalde Vitali Klitschko, cuatro personas perdieron la vida en Kiev como consecuencia de una ofensiva rusa.",
+            "Casi simultáneamente, el Ministerio de Defensa ruso informó de una operación masiva ucraniana que involucró 918 drones. Según Moscú, la totalidad de los aparatos fueron neutralizados por sus sistemas de defensa antiaérea, aunque el alcance del operativo demuestra un cambio en la capacidad de despliegue de las fuerzas ucranianas."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El trasfondo de esta escalada radica en la disputa por el control de las rutas del Mar Negro. Moscú ha señalado que sus acciones contra buques de carga responden a la sospecha de que dichas embarcaciones son utilizadas para transportar equipo militar hacia el puerto de Odesa.",
+            "Esta narrativa busca justificar el bloqueo de facto sobre la infraestructura logística ucraniana. Al vincular los barcos comerciales con el esfuerzo bélico, Rusia intenta legitimar ataques contra activos que, bajo leyes internacionales, deberían ser civiles."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Más allá del impacto mediático de los drones, la verdadera batalla es económica y de recursos. El despliegue de 918 drones por parte de Ucrania obliga a Rusia a utilizar munición antiaérea de alto coste para neutralizar dispositivos de bajo coste, generando una asimetría insostenible a largo plazo.",
+            "El riesgo real no es solo la destrucción de carga, sino el incremento exponencial de los seguros marítimos. Si la navegación en el Mar Negro se vuelve prohibitiva, el impacto en la economía ucraniana será mayor que el daño físico de los bombardeos directos."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Rusia gana terreno en su objetivo de aislamiento comercial de Ucrania al convertir el Mar Negro en una zona de alta peligrosidad para los inversores. Ucrania, por su parte, logra forzar a Moscú a una postura defensiva que desgasta sus reservas de intercepción.",
+            "Quienes pierden son los operadores logísticos y los mercados energéticos y alimentarios globales, que enfrentan una incertidumbre renovada sobre la seguridad de las rutas de exportación."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es necesario monitorear la capacidad de Ucrania para mantener el ritmo de saturación de drones y la respuesta de las aseguradoras internacionales ante la creciente amenaza contra buques de carga. La estabilidad de los precios de exportación desde Odesa será el indicador clave de las próximas semanas."
+          ]
+        }
+      ],
+      "tags": [
+        "Geopolítica",
+        "Guerra",
+        "Ucrania",
+        "Rusia",
+        "Logística"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "Russian strike kills four in Kyiv as Ukraine launches massive drone attack",
+          "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships"
+        }
+      ],
+      "wordCount": 425
+    },
+    "blindSpot": "El volumen de 918 drones ucranianos sugiere una capacidad de saturación que trasciende la simple represalia, forzando a Rusia a gastar munición de defensa antiaérea de alto costo contra activos de bajo presupuesto. Este intercambio asimétrico altera la logística de suministros en el Mar Negro, convirtiendo la navegación comercial en un objetivo militar directo."
+  },
+  {
     "slug": "rusia-intensifica-ataques-diurnos-drones-sobre-yjcg",
     "path": "noticias/rusia-intensifica-ataques-diurnos-drones-sobre-yjcg/",
     "title": "Rusia intensifica ataques diurnos con drones sobre Kiev y alcanza la embajada alemana",
