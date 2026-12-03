@@ -1,5 +1,83 @@
 [
   {
+    "slug": "rusia-intensifica-ataques-diurnos-drones-sobre-yjcg",
+    "path": "noticias/rusia-intensifica-ataques-diurnos-drones-sobre-yjcg/",
+    "title": "Rusia intensifica ataques diurnos con drones sobre Kiev y alcanza la embajada alemana",
+    "headline": "ACTUALIZACIÓN: ATAQUES DIURNOS CON DRONES EN KIEV IMPACTAN INFRAESTRUCTURA Y DIPLOMACIA ALEMANA",
+    "dek": "Nuevas incursiones aéreas durante la jornada causaron diez muertos en la capital ucraniana y afectaron infraestructuras diplomáticas y energéticas. El balance nacional de las agresiones asciende a 24 víctimas mortales.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "Euronews en Español",
+    "image": "img/rusia-intensifica-ataques-diurnos-drones-sobre-yjcg.jpg",
+    "photo": "img/rusia-intensifica-ataques-diurnos-drones-sobre-yjcg-foto.jpg",
+    "publishedAt": "2026-12-03T07:31:51.069Z",
+    "article": {
+      "slug": "rusia-intensifica-ataques-diurnos-drones-sobre-yjcg",
+      "title": "Rusia intensifica ataques diurnos con drones sobre Kiev y alcanza la embajada alemana",
+      "dek": "Nuevas incursiones aéreas durante la jornada causaron diez muertos en la capital ucraniana y afectaron infraestructuras diplomáticas y energéticas. El balance nacional de las agresiones asciende a 24 víctimas mortales.",
+      "keyFacts": [
+        "El ministro del Interior de Ucrania, Ivan Vyhivskyi, confirmó al menos 24 muertos y más de 90 heridos a nivel nacional tras los ataques del miércoles.",
+        "En Kiev, un ataque con drones a plena luz del día provocó diez fallecidos y daños en viviendas e infraestructura energética.",
+        "La embajada de Alemania en Kiev sufrió destrozos en sus ventanas y fachada, según confirmó el ministro de Exteriores germano, Johann Wadephul.",
+        "Entre las víctimas registradas en la capital figura una joven de 16 años fallecida y un menor de dos años herido."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "A diferencia de las operaciones predominantemente nocturnas, fuerzas rusas lanzaron una serie de ataques con drones a plena luz del día sobre Kiev. Las incursiones provocaron incendios en edificios residenciales, infraestructura de energía y sectores próximos a la Ópera Nacional. Registros en el lugar mostraron vehículos destruidos por el fuego y unidades de emergencia brindando asistencia médica en las calles.",
+            "El ministro del Interior, Ivan Vyhivskyi, informó que el recuento consolidado de las agresiones del miércoles en todo el país dejó al menos 24 muertos y más de 90 heridos. En la capital, entre las víctimas fatales se confirmó el deceso de una chica de 16 años, mientras que un niño de dos años resultó herido. Asimismo, la fachada y los ventanales de la embajada de Alemania sufrieron impactos directos. El ministro de Asuntos Exteriores alemán, Johann Wadephul, precisó que el personal de la sede permaneció en el refugio y no se reportaron heridos dentro del equipo diplomático."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La ofensiva se produjo apenas un día después de otra incursión letal contra la capital ucraniana, consolidando dos jornadas consecutivas de intensos bombardeos. El cambio hacia incursiones diurnas altera las rutinas de protección civil y sobrecarga los protocolos de emergencia urbana.",
+            "El presidente Volodímir Zelenski calificó la oleada de ataques como un acto despreciable de terror ruso, reiterando la urgencia de fortalecer los sistemas defensivos sobre los centros urbanos más poblados."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El elemento estratégico relevante en este episodio radica en la elección del horario diurno para ejecutar los bombardeos. Al operar con visibilidad plena, la aviación no tripulada rusa busca maximizar la interrupción social, saturar los sistemas de intercepción en momentos de alta densidad de tránsito y generar un impacto visual inmediato ante la comunidad internacional.",
+            "Adicionalmente, los daños sufridos por la embajada germana ponen de relieve el nivel de exposición de las delegaciones de la OTAN que operan en la capital. El hecho de que proyectiles o esquirlas alcancen sedes diplomáticas aliadas sitúa a las cancillerías europeas ante un dilema político sobre cómo garantizar la seguridad de su personal sin escalar el conflicto."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Moscú demuestra capacidad para sostener operaciones de desgaste continuo sobre la infraestructura crítica ucraniana a un costo operativo reducido mediante el uso de aviación no tripulada, trasladando la tensión directamente al casco diplomático de Kiev.",
+            "Ucrania asume el costo directo en vidas humanas y daños a su red energética, sumando 24 fallecidos en la jornada. Por su parte, el gobierno alemán enfrenta presiones internas para emitir una respuesta política y diplomática ante la afectación de su representación oficial en suelo ucraniano."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Será fundamental dar seguimiento a los comunicados que emita el Ministerio de Exteriores de Alemania respecto a las medidas de seguridad para su personal en Kiev tras las declaraciones de Johann Wadephul. Asimismo, se evaluará si las fuerzas armadas rusas mantendrán el patrón de incursiones diurnas en los próximos días.",
+            "En el ámbito internacional, la atención se enfoca en si este ataque sobre instalaciones diplomáticas impulsará la aceleración de nuevos envíos de sistemas de defensa antiaérea por parte de las potencias occidentales."
+          ]
+        }
+      ],
+      "tags": [
+        "Ucrania",
+        "Rusia",
+        "Kiev",
+        "Alemania",
+        "Drones",
+        "Geopolítica"
+      ],
+      "sources": [
+        {
+          "name": "Euronews en Español",
+          "title": "Un ataque ruso con drones a plena luz del día deja 10 muertos y decenas de heridos en Kiev",
+          "url": "https://es.euronews.com/video/2026/12/03/ucrania-ataques-de-drones-rusos-de-dia-matan-a-10-y-hieren-a-decenas-en-kiev"
+        }
+      ],
+      "wordCount": 535
+    },
+    "blindSpot": "La transición táctica hacia bombardeos diurnos busca sobrecargar la defensa antiaérea durante horas de mayor actividad civil y aumentar la vulnerabilidad de las delegaciones diplomáticas occidentales en Kiev. Al golpear perímetros protegidos, Moscú pone a prueba los límites de la contención diplomática europea.",
+    "updateOf": "ataque-ruso-kiev-dana-embajada-alemana-27wg"
+  },
+  {
     "slug": "crisis-invisible-detras-miles-muertos-riada-6r0a",
     "path": "noticias/crisis-invisible-detras-miles-muertos-riada-6r0a/",
     "title": "La crisis invisible detrás de los miles de muertos por la riada en el Himalaya",
@@ -174,7 +252,8 @@
       ],
       "wordCount": 555
     },
-    "blindSpot": "Mientras la cobertura mediática se concentra en el impacto simbólico sobre la embajada alemana y la histórica Ópera de Kiev, el verdadero punto ciego radica en la vulnerabilidad de las infraestructuras de transporte secundarias y terminales de autobuses en regiones como Kharkiv, lo que erosiona la logística interna ucraniana de forma silenciosa. Este desgaste sostenido busca colapsar la capacidad de resistencia civil a largo plazo sin necesidad de grandes ofensivas terrestres."
+    "blindSpot": "Mientras la cobertura mediática se concentra en el impacto simbólico sobre la embajada alemana y la histórica Ópera de Kiev, el verdadero punto ciego radica en la vulnerabilidad de las infraestructuras de transporte secundarias y terminales de autobuses en regiones como Kharkiv, lo que erosiona la logística interna ucraniana de forma silenciosa. Este desgaste sostenido busca colapsar la capacidad de resistencia civil a largo plazo sin necesidad de grandes ofensivas terrestres.",
+    "updatedBy": "rusia-intensifica-ataques-diurnos-drones-sobre-yjcg"
   },
   {
     "slug": "renuncia-rosanna-costa-banco-central-enciende-mym5",
