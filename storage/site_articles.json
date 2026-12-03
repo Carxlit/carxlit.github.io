@@ -1,5 +1,101 @@
 [
   {
+    "slug": "asedio-diurno-rusia-sobre-kiev-jarkov-6k0l",
+    "path": "noticias/asedio-diurno-rusia-sobre-kiev-jarkov-6k0l/",
+    "title": "El asedio diurno de Rusia sobre Kiev y Járkov expone la fragilidad de la defensa ucraniana",
+    "headline": "MOSCÚ GOLPEA KIEV Y JÁRKOV DEJANDO DIEZ Y SEIS MUERTOS",
+    "dek": "Una ofensiva masiva con veintinueve drones a reacción golpeó zonas residenciales e infraestructura clave, dejando al menos dieciséis muertos y ocho regiones sin electricidad.",
+    "category": "PODER & SOCIEDAD",
+    "sourceName": "El País Internacional",
+    "image": "img/asedio-diurno-rusia-sobre-kiev-jarkov-6k0l.jpg",
+    "photo": "img/asedio-diurno-rusia-sobre-kiev-jarkov-6k0l-foto.jpg",
+    "publishedAt": "2026-12-03T11:04:02.279Z",
+    "article": {
+      "slug": "asedio-diurno-rusia-sobre-kiev-jarkov-6k0l",
+      "title": "El asedio diurno de Rusia sobre Kiev y Járkov expone la fragilidad de la defensa ucraniana",
+      "dek": "Una ofensiva masiva con veintinueve drones a reacción golpeó zonas residenciales e infraestructura clave, dejando al menos dieciséis muertos y ocho regiones sin electricidad.",
+      "keyFacts": [
+        "Al menos 16 personas murieron en los bombardeos simultáneos contra Kiev y Járkov.",
+        "Solo contra la capital se lanzaron 29 drones a reacción entre la mañana y la tarde del miércoles.",
+        "La estación de autobuses de Járkov registró seis muertos y 13 heridos tras un impacto directo.",
+        "Ocho regiones de Ucrania se quedaron sin suministro eléctrico durante la noche debido a los ataques a la red energética."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Rusia ejecutó una serie de ataques a plena luz del día contra las dos principales ciudades de Ucrania, dejando un saldo preliminar de al menos dieciséis muertos. En Kiev, un dron impactó en el centro histórico junto al edificio de la Ópera, a escasos metros de la Embajada de Alemania, mientras las víctimas mortales en la capital ascendían a diez tras una ofensiva contra zonas residenciales e infraestructura energética.",
+            "En Járkov, la segunda ciudad del país, un bombardeo mató a seis personas y dejó al menos trece heridas en la estación de autobuses cuando numerosos ciudadanos esperaban transporte. Según las autoridades locales, la explosión destruyó la terminal y arrasó con decenas de vehículos particulares y autobuses."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Según fuentes militares ucranias citadas por El País Internacional, Moscú lanzó veintinueve drones a reacción —similares a misiles— únicamente contra el área de Kiev durante la jornada. La ofensiva se extendió también a la región de Zaporiyia, donde un edificio residencial sufrió daños fatales con un saldo de tres muertos, además de un fallecido adicional en la región de Poltava tras un ataque contra una gasolinera.",
+            "El presidente Volodímir Zelenski, quien se encontraba de visita a las tropas en los frentes de Donetsk y Zaporiyia, denunció a través de sus redes sociales el uso sistemático del terror mediante vehículos aéreos no tripulados Shahed. Por su parte, el Ministerio de Energía confirmó que ocho regiones del país sufrieron cortes totales de electricidad durante la noche a raíz de los daños en la red eléctrica."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Más allá de la contabilidad macabra de los impactos y el dramatismo de las imágenes en las zonas afectadas, el verdadero núcleo de la crisis reside en la normalización internacional de la vulnerabilidad ucraniana. La embajadora de la Unión Europea en el país, Katarina Mathernova, lamentó el ataque en llamas junto a la legación diplomática alemana, pero la respuesta de los socios occidentales sigue atrapada en declaraciones de condena sin efectos prácticos.",
+            "El propio Zelenski señaló la contradicción de mantener lazos diplomáticos y comerciales tolerantes con Moscú, recordando indirectamente las recientes declaraciones del presidente estadounidense Donald Trump al referirse a Vladímir Putin en términos amistosos. La incapacidad de Occidente para cortar de raíz el financiamiento de la maquinaria bélica rusa convierte cada paquete de ayuda militar en un paliativo temporal frente al deterioro estructural del Estado ucraniano."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el plano estrictamente militar, el Kremlin consolida su capacidad de saturar los sistemas de defensa aérea en los centros urbanos más custodiados de Ucrania, demostrando que ninguna zona del país está exenta de ataques destructivos a cualquier hora del día.",
+            "Por el contrario, la población civil ucraniana asume el coste humano y material absoluto de la agresión, mientras que las instituciones europeas y estadounidenses absorben el desgaste político derivado de su ineficacia para detener el colapso de la infraestructura energética nacional."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los analistas internacionales deben seguir de cerca la evolución de la red eléctrica ucraniana y la capacidad de reparación de emergencia ante la llegada de temperaturas más rigurosas. Asimismo, resulta imperativo observar si la presión ejercida por el defensor del pueblo ucranio, Dmitró Lubinets, logra traducirse en acciones punitivas reales por parte de los tribunales internacionales respecto a los ataques deliberados contra infraestructura civil."
+          ]
+        }
+      ],
+      "tags": [
+        "Ucrania",
+        "Rusia",
+        "Kiev",
+        "Járkov",
+        "Guerra",
+        "Infraestructura"
+      ],
+      "sources": [
+        {
+          "name": "El País Internacional",
+          "title": "Rusia causa al menos 16 muertos en bombardeos contra Kiev y la estación de autobuses de Járkov",
+          "url": "https://elpais.com/internacional/2026-12-02/rusia-causa-14-muertos-en-bombardeos-contra-kiev-y-la-estacion-de-autobuses-de-jarkov.html"
+        },
+        {
+          "name": "EL PAÍS",
+          "title": "Rusia causa al menos 16 muertos en bombardeos contra Kiev y la estación de autobuses de Járkov",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVdKZzBVNFZYaUNjdk9HT2FhR01CZGJpaTFpS3llZzBYWXFhUnc0OTF6S3FqYWh6YVd0dmc1VE9BSTdPWEVrSVo0NHU5UnBtOVlMYmdmdnN5cHBKejdZOXVPOGNmZWRjdmVEbTcwbmJhcFNGUGlxQjJoSEdGTkhXNE5GWWNxdEc1WFE1QjJxYUV4VG0tMjZzMm4zYWVobTJibkd2dTVuYTB6OHk4Z0dkY1lTejNDSi1xVGdNUDRfMWl1Mlpickp1aS1faGJXQm_SAeMBQVVfeXFMUHVZR0hnMVVGb2NBcUZXUjJlTlFOMjQ3U3JDNnFYYXFESUMxYnkxOXZpMTZKOXhGeXpCUi13SW4tdTk0VFVESW41QnJNNEc1ekE4clRCZlEzZmRkVUtBeG1UZlJva3F4S0hnWXJuaWd5N1ZNUjN3NUtmdnJHeEpLNXVXd2o0NWdacnlVUFcyUnFHQTlHNzVoLUlybnBnUDRBeVJEMVVXYVMtY3I1Qm1DR0U1RjBRYjhjSkF0R0ktNVFVYThhc0o4VXd1NmtnTWx4cFBScVU5R1kweWJCdnJCSmFRMm8?oc=5"
+        },
+        {
+          "name": "Yahoo",
+          "title": "Rusia ataca Ucrania en pleno día y causa al menos cinco muertos en Kiev",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNazZkWW5oMlE1NTJoT3ZsZWpuT0ljNFMtemNsNUZZVUZ6TFFtZEtXUmtsNksxRjJyV0xsMWdYTWNBbHVoc2tmRkFDYXB0REJ0RHg5cFhHWFNJYnduRGYtSm5oczcyS3A1ZmJtbzZNQS1DWUdxMEI5dVZyWnVxNFFiWHF2QVA0MEd6Ymc?oc=5"
+        },
+        {
+          "name": "Torrijos Today",
+          "title": "Al menos cinco muertos y 14 heridos en dos ataques aéreos rusos en la provincia ucraniana de Zaporiyia",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZHlkelRLcXZqRXVnLTNjVENndzFUOFlXbmw4MV9QbkdsTm54allHNWh6cUNFUzdrRjVnLThRakdwTDNzMVlmMng1UnkwQTRzQjcwN3BQYmJjNnZLMkdKaERLa1hVM1NqWnZEQmd0dENXQkxobVZLMV8tTVpNYnJrVUpsWHlKaTBseHc3QzVfTnVJcVVoenoxZ0s3OUtpRUR5RHJvRGpVWDIzRmFyRVhqZjBkaHZzSVJWMWU4Qm9CRlJGTE5qVDNIV1ljNkp3cDdSMTExQUJOdEl1Ymc?oc=5"
+        },
+        {
+          "name": "UDG TV",
+          "title": "Ataques rusos dejan 17 muertos en Ucrania y dañan la embajada alemana en Kiev",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2VfbDlla1FOdDIwOXhWY3lIeWtqMUtDakJKSzI5WXZBMklVeFJEdkRiZnVnbzdRS0t1MUVEY0R0ZU02NWpiaGRVbnNibElLc00yZGY2LUNsV0tiR29nbThQOTR6YW5KV0pkOXYyQTJ2QnJBT2F1Tkk4ODNZYWRTUg?oc=5"
+        }
+      ],
+      "wordCount": 556
+    },
+    "blindSpot": "Mientras la atención mediática se concentra en el número de bajas y el daño material en la Ópera de Kiev, la verdadera fractura radica en la sincronización de los ataques diurnos con la indiferencia de los socios occidentales, evidenciada en el silencio cómplice de Washington frente al rearme financiero ruso."
+  },
+  {
     "slug": "fusilamiento-nidal-hasan-rompe-seis-decadas-6jjr",
     "path": "noticias/fusilamiento-nidal-hasan-rompe-seis-decadas-6jjr/",
     "title": "El fusilamiento de Nidal Hasan rompe seis décadas de inactividad militar",

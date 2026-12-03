@@ -444,9 +444,39 @@
     "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183?maca=en-rss-en-all-1573-rdf",
     "https://es.euronews.com/video/2026/12/03/ucrania-ataques-de-drones-rusos-de-dia-matan-a-10-y-hieren-a-decenas-en-kiev",
     "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
-    "https://www.europapress.es/internacional/noticia-ejercito-eeuu-fija-sabado-ejecucion-fusilamiento-autor-masacre-fort-hood-20261203053752.html"
+    "https://www.europapress.es/internacional/noticia-ejercito-eeuu-fija-sabado-ejecucion-fusilamiento-autor-masacre-fort-hood-20261203053752.html",
+    "https://elpais.com/internacional/2026-12-02/rusia-causa-14-muertos-en-bombardeos-contra-kiev-y-la-estacion-de-autobuses-de-jarkov.html"
   ],
   "processedSignatures": [
+    {
+      "title": "MOSCÚ GOLPEA KIEV Y JÁRKOV DEJANDO DIEZ Y SEIS MUERTOS",
+      "normalizedTokens": [
+        "moscu",
+        "golpea",
+        "kiev",
+        "jarkov",
+        "dejando",
+        "diez",
+        "seis",
+        "muertos"
+      ],
+      "date": "2026-12-03T11:04:02.465Z"
+    },
+    {
+      "title": "Rusia causa al menos 16 muertos en bombardeos contra Kiev y la estación de autobuses de Járkov",
+      "normalizedTokens": [
+        "rusia",
+        "causa",
+        "menos",
+        "muertos",
+        "bombardeos",
+        "kiev",
+        "estacion",
+        "autobuses",
+        "jarkov"
+      ],
+      "date": "2026-12-03T11:04:02.463Z"
+    },
     {
       "title": "EJÉRCITO DE EEUU EJECUTARÁ A NIDAL HASAN ESTE SÁBADO",
       "normalizedTokens": [
@@ -7489,32 +7519,6 @@
         "business"
       ],
       "date": "2026-11-15T11:31:50.439Z"
-    },
-    {
-      "title": "DECLARAN  ROJA EN CHONCHI POR INCENDIO FORESTAL",
-      "normalizedTokens": [
-        "declaran",
-        "roja",
-        "chonchi",
-        "incendio",
-        "forestal"
-      ],
-      "date": "2026-11-15T11:25:19.517Z"
-    },
-    {
-      "title": "Alerta Roja en Chonchi por incendio forestal cercano al Parque Nacional Chiloé",
-      "normalizedTokens": [
-        "alerta",
-        "roja",
-        "chonchi",
-        "incendio",
-        "forestal",
-        "cercano",
-        "parque",
-        "nacional",
-        "chiloe"
-      ],
-      "date": "2026-11-15T11:25:19.516Z"
     }
   ]
 }
