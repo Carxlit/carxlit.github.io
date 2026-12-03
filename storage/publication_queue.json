@@ -25774,5 +25774,122 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-03T00:15:24.500Z"
+  },
+  {
+    "id": "queue-1796260111928-6fnzh",
+    "news": {
+      "id": "i35e3sqn8",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeTlJalhrRUVNd0Q4b1ZkNDJCS1Y1X0g5SUJjYi16STFoU3FQTjJkWTNjZkU2cWRNN1dYZXFiNzVsUXRFb29IbmhFOURPU1hjZ3FBREV4aDhuaFVveG9MellHRFJ0RVhCR2dPaVB0NDAwcmhRSURhWFcxci1rYlRHQzdmMmxqR0tERy0zUXZuQVFncUpXY2JIVEo1VDVSTEJYbjVZNFFXT0dvZFl0MWIwa1lvTmQ1UlpFZzVSb09JUnUxZw?oc=5",
+      "originalTitle": "Países de la región aprobaron en Brasil la Agenda Digital y de Inteligencia Artificial para América Latina y el Caribe (eLAC2028)",
+      "sourceName": "Comisión Económica para América Latina y el Caribe",
+      "category": "TECNOLOGÍA & IA",
+      "urgencyScore": 72,
+      "headline": "AMÉRICA LATINA APRUEBA NUEVA AGENDA DIGITAL Y DE INTELIGENCIA ARTIFICIAL",
+      "subHeadline": "Los países de la región ratificaron en Brasil la denominada Agenda eLAC2028 bajo la coordinación de la Comisión Económica para América Latina y el Caribe.",
+      "blindSpotAngle": "La retórica de cooperación regional oculta la profunda asimetría tecnológica y la dependencia de infraestructura extranjera que sufren los países firmantes. Sin capacidad de cómputo local ni soberanía sobre centros de datos, la agenda corre el riesgo de convertirse en un marco normativo vacío que terceriza el desarrollo digital en grandes potencias tecnológicas.",
+      "facebookPost": "La aprobación de la Agenda eLAC2028 en Brasil por parte de los países de la región, bajo el paraguas de la Comisión Económica para América Latina y el Caribe, se presenta como un hito de integración tecnológica. La narrativa oficial celebra el compromiso con la transformación digital y el desarrollo de la inteligencia artificial en el sur global.\n\nSin embargo, el punto ciego de este acuerdo radica en la ausencia de capacidades materiales reales para competir en el ecosistema global de datos. Firmar marcos regulatorios sin infraestructura de supercomputación propia ni soberanía sobre el hardware significa adoptar reglas dictadas desde los centros de poder financiero y tecnológico.\n\n¿Puede una región con alta dependencia tecnológica liderar su propio futuro digital o solo está homologando su subordinación bajo un nuevo marco normativo?\n\nFuente: Comisión Económica para América Latina y el Caribe\n\n#InteligenciaArtificial #Tecnología #PuntoCiego",
+      "telegramPost": "<b>AMÉRICA LATINA BLINDA SU NUEVA HOJA DE RUTA DIGITAL</b>\n\n• <b>Qué ocurrió:</b> Los países de la región aprobaron en Brasil la Agenda Digital y de Inteligencia Artificial para América Latina y el Caribe, conocida como eLAC2028, impulsada por la Comisión Económica para América Latina y el Caribe.\n\n• <b>Por qué importa:</b> Establece un marco regional de cooperación tecnológica, pero carece de compromisos vinculantes sobre infraestructura y soberanía de datos frente a las grandes potencias.\n\n• <b>Qué sigue:</b> La implementación de los lineamientos en cada legislación nacional y la disputa por el financiamiento de los proyectos tecnológicos asociados.",
+      "linkedInPost": "La reciente ratificación de la agenda eLAC2028 en Brasil marca un esfuerzo de coordinación multilateral en materia tecnológica para América Latina y el Caribe. No obstante, el análisis de riesgo macroestratégico revela una desconexión crítica entre las metas regulatorias y la realidad industrial de los países firmantes.\n\nLa dependencia de cadenas de suministro extranjeras para semiconductores, la falta de centros de datos locales de escala y la escasez de inversión en I+D sitúan a la región en una posición de vulnerabilidad sistémica. Las políticas públicas que ignoran estas brechas estructurales terminan por consolidar un modelo de consumo tecnológico en lugar de soberanía productiva.\n\nFuente: Comisión Económica para América Latina y el Caribe\n\n#Tecnología #Geopolítica #PuntoCiego",
+      "blueskyPost": "La nueva agenda digital aprobada en Brasil busca ordenar la inteligencia artificial en la región, pero ignora la profunda dependencia de infraestructura extranjera. #Tecnología #PuntoCiego",
+      "copies": {
+        "facebook": "La aprobación de la Agenda eLAC2028 en Brasil por parte de los países de la región, bajo el paraguas de la Comisión Económica para América Latina y el Caribe, se presenta como un hito de integración tecnológica. La narrativa oficial celebra el compromiso con la transformación digital y el desarrollo de la inteligencia artificial en el sur global.\n\nSin embargo, el punto ciego de este acuerdo radica en la ausencia de capacidades materiales reales para competir en el ecosistema global de datos. Firmar marcos regulatorios sin infraestructura de supercomputación propia ni soberanía sobre el hardware significa adoptar reglas dictadas desde los centros de poder financiero y tecnológico.\n\n¿Puede una región con alta dependencia tecnológica liderar su propio futuro digital o solo está homologando su subordinación bajo un nuevo marco normativo? \n\n#InteligenciaArtificial #Tecnología #PuntoCiego",
+        "telegram": "<b>AMÉRICA LATINA BLINDA SU NUEVA HOJA DE RUTA DIGITAL</b>\n\n• <b>Qué ocurrió:</b> Los países de la región aprobaron en Brasil la Agenda Digital y de Inteligencia Artificial para América Latina y el Caribe, conocida como eLAC2028, impulsada por la Comisión Económica para América Latina y el Caribe.\n\n• <b>Por qué importa:</b> Establece un marco regional de cooperación tecnológica, pero carece de compromisos vinculantes sobre infraestructura y soberanía de datos frente a las grandes potencias.\n\n• <b>Qué sigue:</b> La implementación de los lineamientos en cada legislación nacional y la disputa por el financiamiento de los proyectos tecnológicos asociados.",
+        "bluesky": "La nueva agenda digital aprobada en Brasil busca ordenar la inteligencia artificial en la región, pero ignora la profunda dependencia de infraestructura extranjera. #Tecnología #PuntoCiego",
+        "linkedIn": "La reciente ratificación de la agenda eLAC2028 en Brasil marca un esfuerzo de coordinación multilateral en materia tecnológica para América Latina y el Caribe. No obstante, el análisis de riesgo macroestratégico revela una desconexión crítica entre las metas regulatorias y la realidad industrial de los países firmantes.\n\nLa dependencia de cadenas de suministro extranjeras para semiconductores, la falta de centros de datos locales de escala y la escasez de inversión en I+D sitúan a la región en una posición de vulnerabilidad sistémica. Las políticas públicas que ignoran estas brechas estructurales terminan por consolidar un modelo de consumo tecnológico en lugar de soberanía productiva.\n\n#Tecnología #Geopolítica #PuntoCiego"
+      },
+      "article": {
+        "slug": "trampa-nueva-agenda-digital-inteligencia-artificial-9coi",
+        "title": "La trampa de la nueva agenda digital y de inteligencia artificial en América Latina",
+        "dek": "La región ratificó en Brasil la hoja de ruta eLAC2028 coordinada por la Comisión Económica para América Latina y el Caribe. Detrás del discurso de integración tecnológica se esconde una profunda dependencia de infraestructura extranjera.",
+        "keyFacts": [
+          "La aprobación de la agenda eLAC2028 tuvo lugar en un encuentro oficial celebrado en Brasil.",
+          "La iniciativa fue coordinada y respaldada por la Comisión Económica para América Latina y el Caribe.",
+          "El acuerdo abarca tanto la digitalización general como el desarrollo de la inteligencia artificial."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "Los países de América Latina y el Caribe aprobaron formalmente la Agenda Digital y de Inteligencia Artificial para América Latina y el Caribe, conocida como eLAC2028. La adopción de este documento estratégico se concretó en territorio brasileño en el marco de las reuniones coordinadas por la Comisión Económica para América Latina y el Caribe.",
+              "El texto busca fijar prioridades comunes para acelerar la transformación digital de los gobiernos, promover el uso ético de la inteligencia artificial y reducir las brechas de conectividad que afectan a diversos sectores sociales en los países firmantes."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "La formulación de marcos regionales de cooperación tecnológica no es un ejercicio nuevo, pero adquiere urgencia en un momento donde la inteligencia artificial generativa y la concentración de datos reconfiguran la economía global. Según los reportes institucionales, la región arrastra rezagos históricos en materia de productividad digital e inversión en investigación científica.",
+              "Los gobiernos buscan mediante esta plataforma unificar criterios normativos que faciliten el comercio electrónico transfronterizo y la interoperabilidad de los sistemas estatales, intentando ganar capacidad de negociación frente a los gigantes tecnológicos globales."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "A pesar del optimismo diplomático que rodea a la agenda eLAC2028, el análisis crítico revela una omisión fundamental: la absoluta falta de soberanía sobre la infraestructura física que sustenta la economía digital. La región carece de capacidad de fabricación de semiconductores, depende de nubes informáticas extranjeras y alberga una fracción mínima de los centros de datos de alto rendimiento.",
+              "Firmar un pacto sobre inteligencia artificial sin poseer el control sobre el hardware, los algoritmos base y las fuentes de energía necesarias para operar la infraestructura equivale a una declaración de intenciones sin respaldo material. Las directrices aprobadas corren el riesgo de convertirse en un ejercicio burocrático que legitima la extracción de datos locales por parte de corporaciones multinacionales."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "En este tablero, los principales beneficiados a corto plazo son las grandes tecnológicas internacionales y los proveedores de servicios en la nube, que obtienen un marco regulatorio previsible y homogéneo para expandir sus operaciones sin fricciones regulatorias locales severas.",
+              "Por otro lado, los Estados latinoamericanos asumen el costo de implementar normativas costosas sin retornos claros en términos de desarrollo industrial autónomo, profundizando su rol como consumidores pasivos de tecnología importada."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "El verdadero indicador del éxito o fracaso de la agenda eLAC2028 no serán las declaraciones ministeriales, sino la asignación real de presupuestos nacionales para infraestructura tecnológica propia y la resistencia efectiva frente a monopolios digitales externos.",
+              "Conviene observar qué países logran articular políticas industriales vinculadas a los semiconductores y al software soberano, y cuáles se limitan a aplicar normativas diseñadas en otras latitudes."
+            ]
+          }
+        ],
+        "tags": [
+          "Inteligencia Artificial",
+          "Tecnología",
+          "América Latina",
+          "Economía Global",
+          "Geopolítica"
+        ],
+        "sources": [
+          {
+            "name": "Comisión Económica para América Latina y el Caribe",
+            "title": "Países de la región aprobaron en Brasil la Agenda Digital y de Inteligencia Artificial para América Latina y el Caribe (eLAC2028)",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeTlJalhrRUVNd0Q4b1ZkNDJCS1Y1X0g5SUJjYi16STFoU3FQTjJkWTNjZkU2cWRNN1dYZXFiNzVsUXRFb29IbmhFOURPU1hjZ3FBREV4aDhuaFVveG9MellHRFJ0RVhCR2dPaVB0NDAwcmhRSURhWFcxci1rYlRHQzdmMmxqR0tERy0zUXZuQVFncUpXY2JIVEo1VDVSTEJYbjVZNFFXT0dvZFl0MWIwa1lvTmQ1UlpFZzVSb09JUnUxZw?oc=5"
+          }
+        ],
+        "wordCount": 463
+      },
+      "videoScript": {
+        "hook": "América Latina aprueba su nueva agenda de inteligencia artificial, pero hay un detalle clave que nadie menciona.",
+        "beats": [
+          "Los países de la región ratificaron en Brasil la nueva agenda digital coordinada por la Comisión Económica para América Latina y el Caribe.",
+          "El acuerdo busca unificar normativas y acelerar la transformación tecnológica en todo el territorio.",
+          "El punto ciego es que la región carece de infraestructura propia y depende totalmente de tecnología extranjera."
+        ],
+        "close": "Lee el análisis completo y sin filtros en nuestro perfil."
+      },
+      "status": "pending",
+      "createdAt": "2026-12-03T01:08:30.184Z",
+      "cardImageUrl": "/news-cards/news-i35e3sqn8-1796260110184.jpg",
+      "reelCoverUrl": "/news-cards/news-i35e3sqn8-1796260110734-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-i35e3sqn8-1796260111228-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/trampa-nueva-agenda-digital-inteligencia-artificial-9coi/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-03T11:01:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-03T01:08:31.928Z"
   }
 ]

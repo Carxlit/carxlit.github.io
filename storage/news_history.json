@@ -437,9 +437,42 @@
     "https://www.infobae.com/america/agencias/2026/12/02/autoridades-prorrusas-de-zaporiyia-anuncian-varios-muertos-en-ataques-con-drones-contra-un-autobus-y-una-parada/",
     "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html",
     "https://www.france24.com/en/over-100-feared-dead-on-migrant-boat-off-mauritania",
-    "https://www.eltiempo.com/mundo/europa/ucrania-prepara-nueva-ronda-de-paz-con-europeos-pero-la-otan-sigue-dividida-sobre-derribar-misiles-rusos-3606432"
+    "https://www.eltiempo.com/mundo/europa/ucrania-prepara-nueva-ronda-de-paz-con-europeos-pero-la-otan-sigue-dividida-sobre-derribar-misiles-rusos-3606432",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeTlJalhrRUVNd0Q4b1ZkNDJCS1Y1X0g5SUJjYi16STFoU3FQTjJkWTNjZkU2cWRNN1dYZXFiNzVsUXRFb29IbmhFOURPU1hjZ3FBREV4aDhuaFVveG9MellHRFJ0RVhCR2dPaVB0NDAwcmhRSURhWFcxci1rYlRHQzdmMmxqR0tERy0zUXZuQVFncUpXY2JIVEo1VDVSTEJYbjVZNFFXT0dvZFl0MWIwa1lvTmQ1UlpFZzVSb09JUnUxZw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "AMÉRICA LATINA APRUEBA NUEVA AGENDA DIGITAL Y DE INTELIGENCIA ARTIFICIAL",
+      "normalizedTokens": [
+        "america",
+        "latina",
+        "aprueba",
+        "nueva",
+        "agenda",
+        "digital",
+        "inteligencia",
+        "artificial"
+      ],
+      "date": "2026-12-03T01:08:31.949Z"
+    },
+    {
+      "title": "Países de la región aprobaron en Brasil la Agenda Digital y de Inteligencia Artificial para América Latina y el Caribe (eLAC2028)",
+      "normalizedTokens": [
+        "paises",
+        "region",
+        "aprobaron",
+        "brasil",
+        "agenda",
+        "digital",
+        "inteligencia",
+        "artificial",
+        "america",
+        "latina",
+        "caribe",
+        "elac2028"
+      ],
+      "date": "2026-12-03T01:08:31.947Z"
+    },
     {
       "title": "UCRANIA PREPARA NUEVA RONDA DE PAZ CON EUROPA",
       "normalizedTokens": [
@@ -7459,35 +7492,6 @@
         "1984"
       ],
       "date": "2026-11-14T22:09:42.029Z"
-    },
-    {
-      "title": "APPLE Y BANCOS IMPULSAN SUBSIDIOS EN EL BUEN FIN 2026",
-      "normalizedTokens": [
-        "apple",
-        "bancos",
-        "impulsan",
-        "subsidios",
-        "buen",
-        "fin",
-        "2026"
-      ],
-      "date": "2026-11-14T20:28:21.882Z"
-    },
-    {
-      "title": "La MacBook calidad-precio del mercado sí tiene ofertas en el Buen Fin 2026. Este es su mejor precio",
-      "normalizedTokens": [
-        "macbook",
-        "calidad",
-        "precio",
-        "mercado",
-        "ofertas",
-        "buen",
-        "fin",
-        "2026",
-        "mejor",
-        "precio"
-      ],
-      "date": "2026-11-14T20:28:21.880Z"
     }
   ]
 }
