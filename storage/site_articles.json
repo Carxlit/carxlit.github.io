@@ -1,5 +1,90 @@
 [
   {
+    "slug": "europa-intenta-romper-dependencia-tecnologica-alianza-jokj",
+    "path": "noticias/europa-intenta-romper-dependencia-tecnologica-alianza-jokj/",
+    "title": "Europa intenta romper su dependencia tecnológica con una alianza de gigantes industriales",
+    "headline": "GIGANTES INDUSTRIALES EUROPEOS UNEN FUERZAS CONTRA LA DEPENDENCIA DIGITAL",
+    "dek": "Airbus, ASML y BMW lideran un frente común en París para unificar la demanda de semiconductores e infraestructura digital. El objetivo es reducir una vulnerabilidad exterior que supera el 80% en toda la Unión Europea.",
+    "category": "TECNOLOGÍA & IA",
+    "sourceName": "Xataka",
+    "image": "img/europa-intenta-romper-dependencia-tecnologica-alianza-jokj.jpg",
+    "photo": "img/europa-intenta-romper-dependencia-tecnologica-alianza-jokj-foto.jpg",
+    "publishedAt": "2026-12-03T23:54:53.356Z",
+    "article": {
+      "slug": "europa-intenta-romper-dependencia-tecnologica-alianza-jokj",
+      "title": "Europa intenta romper su dependencia tecnológica con una alianza de gigantes industriales",
+      "dek": "Airbus, ASML y BMW lideran un frente común en París para unificar la demanda de semiconductores e infraestructura digital. El objetivo es reducir una vulnerabilidad exterior que supera el 80% en toda la Unión Europea.",
+      "keyFacts": [
+        "La Unión Europea depende de proveedores extracomunitarios para más del 80% de sus productos, servicios, infraestructuras y propiedad intelectual digitales, según cifras de la Comisión Europea.",
+        "Ocho grupos empresariales presentaron ocho proyectos conjuntos en París durante una cumbre copresidida por Emmanuel Macron y Rob Jetten.",
+        "El calendario propuesto por Jim Hagemann Snabe plantea constituir una alianza empresarial en enero de 2027 y tener los primeros diseños de chips en 2028."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Representantes de Airbus, ASML, BMW, Ericsson, Mistral, Nokia, SAP y Siemens se reunieron en París en el marco del Tech Creators Summit, copresidido por el presidente francés, Emmanuel Macron, y el primer ministro neerlandés, Rob Jetten. El encuentro, que contó con el respaldo de la presidenta de la Comisión Europea, Ursula von der Leyen, sirvió para formalizar ocho proyectos conjuntos orientados a reducir la dependencia tecnológica exterior de Europa.",
+            "Los trabajos de colaboración comenzaron en febrero de 2025 y buscan abordar de manera conjunta los desafíos en semiconductores, infraestructuras de computación a gran escala y redes móviles inteligentes. Christophe Fouquet, consejero delegado de ASML, resumió la urgencia del sector al señalar que los informes y discursos debían dar paso a la ejecución práctica."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La industria europea arrastra una vulnerabilidad estructural en su tejido digital. De acuerdo con los datos de la Comisión Europea, el bloque depende de proveedores externos para más del 80% de sus soluciones tecnológicas. A esto se suma el impacto de la irrupción de fabricantes chinos en sectores clave como el vehículo eléctrico, la industria espacial y los semiconductores.",
+            "Para amortiguar esta presión, la estrategia impulsada por Jim Hagemann Snabe, enviado especial de la Comisión Europea para la inteligencia artificial industrial, propone agrupar la demanda de sectores como la automoción, la aeronáutica, la defensa y la robótica. De esta forma, las compañías pretenden compartir los elevados costes de desarrollo que implica diseñar procesadores avanzados cuando el volumen de producción previsto es reducido."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Detrás del optimismo institucional se esconde un problema de asimetría financiera y descoordinación histórica entre los Estados miembros. La propuesta sobre la mesa contempla crear una entidad europea especializada en el diseño de chips de alto rendimiento con financiación liderada por la industria y una participación minoritaria de capital público.",
+            "Sin embargo, la iniciativa llega tras décadas de diagnósticos compartidos y escasos avances tangibles. El verdadero motor de esta alianza no es una repentina vocación de integración comunitaria, sino la constatación de que la debilidad en infraestructuras de IA y chips avanzados deja a los colosos europeos expuestos a las tensiones geopolíticas globales y al dominio de potencias rivales."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este nuevo tablero, los grandes ganadores teóricos son los conglomerados industriales que lideran la iniciativa, como ASML, Airbus y BMW, los cuales obtendrán herramientas para asegurar su cadena de suministro y definir las especificaciones técnicas de los componentes que consumen. El sector público europeo también busca recuperar relevancia estratégica en un sector dominado por actores extranjeros.",
+            "Por otro lado, los perdedores potenciales son los proveedores medianos y pequeños que no participen en el núcleo de la alianza y queden relegados a un mercado cautivo, así como aquellos Estados miembros con menor capacidad de cofinanciación industrial que observarán cómo las decisiones tecnológicas se concentran en un grupo reducido de corporaciones."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "El calendario establecido por el enviado especial de la Comisión Europea marca hitos exigentes: la constitución formal de la alianza empresarial en enero de 2027, la concreción de los compromisos financieros en el segundo trimestre de ese mismo año y la obtención de los primeros diseños para 2028.",
+            "Los analistas deberán vigilar si las empresas cumplen con los plazos de inversión y si los estudios sobre la viabilidad de establecer una planta de fabricación avanzada en Europa logran materializarse más allá de las declaraciones de intenciones."
+          ]
+        }
+      ],
+      "tags": [
+        "Tecnología",
+        "Semiconductores",
+        "Europa",
+        "Industria",
+        "Inteligencia Artificial"
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "title": "Europa lleva años hablando de su dependencia tecnológica: Airbus, ASML y BMW quieren empezar a resolverla juntos",
+          "url": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-hablando-su-dependencia-tecnologica-airbus-asml-bmw-quieren-empezar-a-resolverla-juntos"
+        },
+        {
+          "name": "El Ecosistema Startup",
+          "title": "Airbus, ASML y BMW unen fuerzas por los chips de Europa",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZlRRVHlJdUZPUjdzTmxHUjNTakFXd1BhZ1JUWXVtZmNNTWJVeEpBY1l5YXZlUzY1eDh4amVEbm9pMmkwM2lqTUtUUkE1NVV6VFhMVDBzaGw3dHdWUHV2QVdwRFJPcmIxQ0lMNUhXaUg5M3BkNE4wUUplZ0NKMHhkUm5PTG1wUFd4N21Xalln?oc=5"
+        },
+        {
+          "name": "The Objective",
+          "title": "De Guindos alerta de la dependencia migratoria de España y reclama más productividad",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNFFaSTJzOHpFNG1TQkRJcHM2RnJ3eENGRTJDTTRSSFJvYm5NWmMtNXlPSERSWk9ld0JDejBUWUxZdTJaSU5iMDRRbDFaOE9qaWcyNFVRXzJaSzBaOGRkMUV4LUoxdWN6TWZ5SFR0RjllV2hrVXpNQnpNZWRwZVNfUDduNlVDZV8zekpiZmJCbDDSAZYBQVVfeXFMTm0xb1hfYkVjZ003TzJaZl83NElvd0dmUzRucnBXVTdJUThOc3Y0STVJQ2ZiVVp6ZU1lVUFKVFl6SFlTS003a0V5VS1CN05HcUVCdDNyTk12YXhkOUd1YkZJS09PNVR0eDRCRXROdUM0bGxWUFE5YkYzNjVteV84b3N0QS1URC1YZXhZTEFDdUdjdlQ4YXVn?oc=5"
+        }
+      ],
+      "wordCount": 585
+    },
+    "blindSpot": "La retórica comunitaria oculta que la creación de esta entidad de diseño de chips y la unificación de la demanda industrial llegan tras años de fracasos burocráticos y un desinterés histórico del sector privado por asumir riesgos de capital conjunto. El verdadero motor de esta alianza no es la visión estratégica, sino el temor visceral a quedar marginados frente al avance de los fabricantes chinos y estadounidenses."
+  },
+  {
     "slug": "mexico-extiende-decreto-importar-autos-estados-q8o1",
     "path": "noticias/mexico-extiende-decreto-importar-autos-estados-q8o1/",
     "title": "México extiende el decreto para importar autos de Estados Unidos sin rescatar a los vehículos irregulares",

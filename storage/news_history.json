@@ -446,9 +446,42 @@
     "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
     "https://www.europapress.es/internacional/noticia-ejercito-eeuu-fija-sabado-ejecucion-fusilamiento-autor-masacre-fort-hood-20261203053752.html",
     "https://elpais.com/internacional/2026-12-02/rusia-causa-14-muertos-en-bombardeos-contra-kiev-y-la-estacion-de-autobuses-de-jarkov.html",
-    "https://www.xataka.com.mx/automovil/mexico-extiende-2027-decreto-para-importar-autos-usados-estados-unidos-deja-fuera-a-autos-chuecos"
+    "https://www.xataka.com.mx/automovil/mexico-extiende-2027-decreto-para-importar-autos-usados-estados-unidos-deja-fuera-a-autos-chuecos",
+    "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-hablando-su-dependencia-tecnologica-airbus-asml-bmw-quieren-empezar-a-resolverla-juntos"
   ],
   "processedSignatures": [
+    {
+      "title": "GIGANTES INDUSTRIALES EUROPEOS UNEN FUERZAS CONTRA LA DEPENDENCIA DIGITAL",
+      "normalizedTokens": [
+        "gigantes",
+        "industriales",
+        "europeos",
+        "unen",
+        "fuerzas",
+        "dependencia",
+        "digital"
+      ],
+      "date": "2026-12-03T23:54:53.586Z"
+    },
+    {
+      "title": "Europa lleva años hablando de su dependencia tecnológica: Airbus, ASML y BMW quieren empezar a resolverla juntos",
+      "normalizedTokens": [
+        "europa",
+        "lleva",
+        "anos",
+        "hablando",
+        "dependencia",
+        "tecnologica",
+        "airbus",
+        "asml",
+        "bmw",
+        "quieren",
+        "empezar",
+        "resolverla",
+        "juntos"
+      ],
+      "date": "2026-12-03T23:54:53.583Z"
+    },
     {
       "title": "MEXICO EXTIENDE DECRETO DE IMPORTACION DE AUTOS HASTA 2027",
       "normalizedTokens": [
@@ -7494,32 +7527,6 @@
         "sociales"
       ],
       "date": "2026-11-15T16:05:08.335Z"
-    },
-    {
-      "title": "PROTESTAS JUVENILES Y TENSIONES SOCIALES DESAFÍAN AL ESTADO ALEMÁN",
-      "normalizedTokens": [
-        "protestas",
-        "juveniles",
-        "tensiones",
-        "sociales",
-        "desafian",
-        "estado",
-        "aleman"
-      ],
-      "date": "2026-11-15T14:27:39.584Z"
-    },
-    {
-      "title": "Germany news: Germany holds national day of remembrance",
-      "normalizedTokens": [
-        "germany",
-        "news",
-        "germany",
-        "holds",
-        "national",
-        "day",
-        "remembrance"
-      ],
-      "date": "2026-11-15T14:27:39.582Z"
     }
   ]
 }
