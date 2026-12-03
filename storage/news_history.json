@@ -449,6 +449,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "ATAQUE RUSO EN UCRANIA DAÑA EMBAJADA ALEMANA Y DEJA 25 MUERTOS",
+      "normalizedTokens": [
+        "ataque",
+        "ruso",
+        "ucrania",
+        "dana",
+        "embajada",
+        "alemana",
+        "deja",
+        "muertos"
+      ],
+      "date": "2026-12-03T13:34:26.550Z"
+    },
+    {
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "normalizedTokens": [
+        "german",
+        "embassy",
+        "kyiv",
+        "damaged",
+        "killed",
+        "russian",
+        "attacks",
+        "across",
+        "ukraine",
+        "officials",
+        "say"
+      ],
+      "date": "2026-12-03T13:34:26.548Z"
+    },
+    {
       "title": "LA SALIDA DE ROSANNA COSTA DESATA PUJA POR LA SUCESIÓN DEL BANCO CENTRAL",
       "normalizedTokens": [
         "salida",
@@ -7487,34 +7518,6 @@
         "visit"
       ],
       "date": "2026-11-15T12:32:33.094Z"
-    },
-    {
-      "title": "NVIDIA Y TSMC PREPARAN SU PROPIA PRODUCCIÓN DE MEMORIA AVANZADA",
-      "normalizedTokens": [
-        "nvidia",
-        "tsmc",
-        "preparan",
-        "propia",
-        "produccion",
-        "memoria",
-        "avanzada"
-      ],
-      "date": "2026-11-15T11:46:59.124Z"
-    },
-    {
-      "title": "Nvidia se está planteando una decisión radical para dejar de depender de Samsung en la producción de memoria",
-      "normalizedTokens": [
-        "nvidia",
-        "planteando",
-        "decision",
-        "radical",
-        "dejar",
-        "depender",
-        "samsung",
-        "produccion",
-        "memoria"
-      ],
-      "date": "2026-11-15T11:46:59.122Z"
     }
   ]
 }
