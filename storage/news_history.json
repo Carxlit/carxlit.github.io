@@ -445,9 +445,41 @@
     "https://es.euronews.com/video/2026/12/03/ucrania-ataques-de-drones-rusos-de-dia-matan-a-10-y-hieren-a-decenas-en-kiev",
     "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
     "https://www.europapress.es/internacional/noticia-ejercito-eeuu-fija-sabado-ejecucion-fusilamiento-autor-masacre-fort-hood-20261203053752.html",
-    "https://elpais.com/internacional/2026-12-02/rusia-causa-14-muertos-en-bombardeos-contra-kiev-y-la-estacion-de-autobuses-de-jarkov.html"
+    "https://elpais.com/internacional/2026-12-02/rusia-causa-14-muertos-en-bombardeos-contra-kiev-y-la-estacion-de-autobuses-de-jarkov.html",
+    "https://www.xataka.com.mx/automovil/mexico-extiende-2027-decreto-para-importar-autos-usados-estados-unidos-deja-fuera-a-autos-chuecos"
   ],
   "processedSignatures": [
+    {
+      "title": "MEXICO EXTIENDE DECRETO DE IMPORTACION DE AUTOS HASTA 2027",
+      "normalizedTokens": [
+        "mexico",
+        "extiende",
+        "decreto",
+        "importacion",
+        "autos",
+        "2027"
+      ],
+      "date": "2026-12-03T23:05:06.889Z"
+    },
+    {
+      "title": "México extiende hasta 2027 el decreto para importar autos usados de Estados Unidos, pero deja fuera a los autos chuecos",
+      "normalizedTokens": [
+        "mexico",
+        "extiende",
+        "2027",
+        "decreto",
+        "importar",
+        "autos",
+        "usados",
+        "estados",
+        "unidos",
+        "deja",
+        "fuera",
+        "autos",
+        "chuecos"
+      ],
+      "date": "2026-12-03T23:05:06.886Z"
+    },
     {
       "title": "MOSCÚ GOLPEA KIEV Y JÁRKOV DEJANDO DIEZ Y SEIS MUERTOS",
       "normalizedTokens": [
@@ -7488,36 +7520,6 @@
         "remembrance"
       ],
       "date": "2026-11-15T14:27:39.582Z"
-    },
-    {
-      "title": "BANCOS TRASLADAN A USUARIOS PÉRDIDAS POR FRAUDES DIGITALES CRECIENTES",
-      "normalizedTokens": [
-        "bancos",
-        "trasladan",
-        "usuarios",
-        "perdidas",
-        "fraudes",
-        "digitales",
-        "crecientes"
-      ],
-      "date": "2026-11-15T13:27:16.738Z"
-    },
-    {
-      "title": "El drama de las víctimas de fraude que no pueden recuperar su dinero: “El banco me dijo que era culpa mía”",
-      "normalizedTokens": [
-        "drama",
-        "victimas",
-        "fraude",
-        "pueden",
-        "recuperar",
-        "dinero",
-        "banco",
-        "dijo",
-        "era",
-        "culpa",
-        "mia"
-      ],
-      "date": "2026-11-15T13:27:16.737Z"
     }
   ]
 }

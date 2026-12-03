@@ -2283,5 +2283,15 @@
     "relevant": true,
     "reason": "muestra a bomberos respondiendo a ataques con misiles en Kiev, relacionándose directamente con los bombardeos rusos en Ucrania.",
     "at": "2026-12-03T11:03:57.977Z"
+  },
+  "06ef3e66ad2c9b2f:tgcdcqsrl": {
+    "relevant": false,
+    "reason": "La imagen muestra un concesionario Ford genérico en Estados Unidos y no el contexto político o institucional del decreto de importación en México.",
+    "at": "2026-12-03T23:04:47.773Z"
+  },
+  "1832351b02af9c6c:tgcdcqsrl": {
+    "relevant": true,
+    "reason": "Muestra una calle con tráfico vehicular en México, lo cual ilustra visualmente el tema de la importación y circulación de autos.",
+    "at": "2026-12-03T23:05:01.299Z"
   }
 }
