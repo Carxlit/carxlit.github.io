@@ -2268,5 +2268,15 @@
     "relevant": true,
     "reason": "Muestra los daños y las labores de emergencia tras un ataque ruso en Kiev.",
     "at": "2026-12-03T09:01:54.600Z"
+  },
+  "95ec447fdb07458c:vb31qugxn": {
+    "relevant": false,
+    "reason": "La persona en la imagen es un oficial israelí y no Nidal Hasan.",
+    "at": "2026-12-03T09:17:22.571Z"
+  },
+  "b4f9f1b2b3387605:vb31qugxn": {
+    "relevant": true,
+    "reason": "La imagen muestra a Nidal Hasan, el protagonista del titular principal sobre su posible ejecución por la masacre de Fort Hood.",
+    "at": "2026-12-03T09:17:26.431Z"
   }
 }

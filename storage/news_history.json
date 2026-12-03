@@ -443,9 +443,38 @@
     "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183?maca=en-rss-en-all-1573-rdf",
     "https://es.euronews.com/video/2026/12/03/ucrania-ataques-de-drones-rusos-de-dia-matan-a-10-y-hieren-a-decenas-en-kiev",
-    "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships"
+    "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
+    "https://www.europapress.es/internacional/noticia-ejercito-eeuu-fija-sabado-ejecucion-fusilamiento-autor-masacre-fort-hood-20261203053752.html"
   ],
   "processedSignatures": [
+    {
+      "title": "EJÉRCITO DE EEUU EJECUTARÁ A NIDAL HASAN ESTE SÁBADO",
+      "normalizedTokens": [
+        "ejercito",
+        "eeuu",
+        "ejecutara",
+        "nidal",
+        "hasan",
+        "sabado"
+      ],
+      "date": "2026-12-03T09:17:30.046Z"
+    },
+    {
+      "title": "El Ejército de EEUU fija para este sábado la ejecución por fusilamiento del autor de la masacre de Fort Hood",
+      "normalizedTokens": [
+        "ejercito",
+        "eeuu",
+        "fija",
+        "sabado",
+        "ejecucion",
+        "fusilamiento",
+        "autor",
+        "masacre",
+        "fort",
+        "hood"
+      ],
+      "date": "2026-12-03T09:17:30.043Z"
+    },
     {
       "title": "ESCALADA DE ATAQUES TRANSFRONTERIZOS ENTRE RUSIA Y UCRANIA",
       "normalizedTokens": [
@@ -7486,34 +7515,6 @@
         "chiloe"
       ],
       "date": "2026-11-15T11:25:19.516Z"
-    },
-    {
-      "title": "ZOOMLION IMPULSA LA AUTOMATIZACIÓN INDUSTRIAL CHINA CON ROBÓTICA E IA",
-      "normalizedTokens": [
-        "zoomlion",
-        "impulsa",
-        "automatizacion",
-        "industrial",
-        "china",
-        "robotica"
-      ],
-      "date": "2026-11-15T11:02:09.728Z"
-    },
-    {
-      "title": "Zoomlion presentará equipos con inteligencia artificial y soluciones robóticas en bauma CHINA 2026",
-      "normalizedTokens": [
-        "zoomlion",
-        "presentara",
-        "equipos",
-        "inteligencia",
-        "artificial",
-        "soluciones",
-        "roboticas",
-        "bauma",
-        "china",
-        "2026"
-      ],
-      "date": "2026-11-15T11:02:09.727Z"
     }
   ]
 }
