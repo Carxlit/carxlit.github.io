@@ -439,9 +439,41 @@
     "https://www.france24.com/en/over-100-feared-dead-on-migrant-boat-off-mauritania",
     "https://www.eltiempo.com/mundo/europa/ucrania-prepara-nueva-ronda-de-paz-con-europeos-pero-la-otan-sigue-dividida-sobre-derribar-misiles-rusos-3606432",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeTlJalhrRUVNd0Q4b1ZkNDJCS1Y1X0g5SUJjYi16STFoU3FQTjJkWTNjZkU2cWRNN1dYZXFiNzVsUXRFb29IbmhFOURPU1hjZ3FBREV4aDhuaFVveG9MellHRFJ0RVhCR2dPaVB0NDAwcmhRSURhWFcxci1rYlRHQzdmMmxqR0tERy0zUXZuQVFncUpXY2JIVEo1VDVSTEJYbjVZNFFXT0dvZFl0MWIwa1lvTmQ1UlpFZzVSb09JUnUxZw?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZTZBN1VBRlVDejZ5RXpQbFpOUkpWS1l4TzZ0Wlp1Znd0U1NRNWVSWVZxSjByZ2xvaGk0c01vVDRISFlGVGl0REZDcVVQR1QxdlJNcEhVR3Q0VW4yN0VXZzZlbVc3ME5wTmRBV0FxVGtLRXFnMFNtNGxXaVJnanVLMmNGUkZ5UQ?oc=5"
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZTZBN1VBRlVDejZ5RXpQbFpOUkpWS1l4TzZ0Wlp1Znd0U1NRNWVSWVZxSjByZ2xvaGk0c01vVDRISFlGVGl0REZDcVVQR1QxdlJNcEhVR3Q0VW4yN0VXZzZlbVc3ME5wTmRBV0FxVGtLRXFnMFNtNGxXaVJnanVLMmNGUkZ5UQ?oc=5",
+    "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "ATAQUE RUSO EN UCRANIA DAÑA EMBAJADA ALEMANA Y DEJA 25 MUERTOS",
+      "normalizedTokens": [
+        "ataque",
+        "ruso",
+        "ucrania",
+        "dana",
+        "embajada",
+        "alemana",
+        "deja",
+        "muertos"
+      ],
+      "date": "2026-12-03T02:56:16.070Z"
+    },
+    {
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "normalizedTokens": [
+        "german",
+        "embassy",
+        "kyiv",
+        "damaged",
+        "killed",
+        "russian",
+        "attacks",
+        "across",
+        "ukraine",
+        "officials",
+        "say"
+      ],
+      "date": "2026-12-03T02:56:16.063Z"
+    },
     {
       "title": "LA SALIDA DE ROSANNA COSTA DESATA PUJA POR LA SUCESIÓN DEL BANCO CENTRAL",
       "normalizedTokens": [
@@ -7463,31 +7495,6 @@
         "ortodoxa"
       ],
       "date": "2026-11-15T08:31:57.653Z"
-    },
-    {
-      "title": "HAMAS CONFIRMA LA MUERTE DE SU COMANDANTE EN GAZA",
-      "normalizedTokens": [
-        "hamas",
-        "confirma",
-        "muerte",
-        "comandante",
-        "gaza"
-      ],
-      "date": "2026-11-15T05:46:33.733Z"
-    },
-    {
-      "title": "Hamas says senior armed commander killed in Israeli strike",
-      "normalizedTokens": [
-        "hamas",
-        "says",
-        "senior",
-        "armed",
-        "commander",
-        "killed",
-        "israeli",
-        "strike"
-      ],
-      "date": "2026-11-15T05:46:33.731Z"
     }
   ]
 }
