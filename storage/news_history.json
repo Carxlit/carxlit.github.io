@@ -440,9 +440,47 @@
     "https://www.eltiempo.com/mundo/europa/ucrania-prepara-nueva-ronda-de-paz-con-europeos-pero-la-otan-sigue-dividida-sobre-derribar-misiles-rusos-3606432",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeTlJalhrRUVNd0Q4b1ZkNDJCS1Y1X0g5SUJjYi16STFoU3FQTjJkWTNjZkU2cWRNN1dYZXFiNzVsUXRFb29IbmhFOURPU1hjZ3FBREV4aDhuaFVveG9MellHRFJ0RVhCR2dPaVB0NDAwcmhRSURhWFcxci1rYlRHQzdmMmxqR0tERy0zUXZuQVFncUpXY2JIVEo1VDVSTEJYbjVZNFFXT0dvZFl0MWIwa1lvTmQ1UlpFZzVSb09JUnUxZw?oc=5",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZTZBN1VBRlVDejZ5RXpQbFpOUkpWS1l4TzZ0Wlp1Znd0U1NRNWVSWVZxSjByZ2xvaGk0c01vVDRISFlGVGl0REZDcVVQR1QxdlJNcEhVR3Q0VW4yN0VXZzZlbVc3ME5wTmRBV0FxVGtLRXFnMFNtNGxXaVJnanVLMmNGUkZ5UQ?oc=5",
-    "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+    "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "NEPAL DECLARA TRES MIL NOVECIENTOS MUERTOS TRAS CRECIDA EN EL HIMALAYA",
+      "normalizedTokens": [
+        "nepal",
+        "declara",
+        "tres",
+        "mil",
+        "novecientos",
+        "muertos",
+        "crecida",
+        "himalaya"
+      ],
+      "date": "2026-12-03T06:31:42.596Z"
+    },
+    {
+      "title": "Nepal declares 3,915 people dead more than three months after a flash flood devastated its Himalayan border region",
+      "normalizedTokens": [
+        "nepal",
+        "declares",
+        "915",
+        "people",
+        "dead",
+        "more",
+        "than",
+        "three",
+        "months",
+        "after",
+        "flash",
+        "flood",
+        "devastated",
+        "its",
+        "himalayan",
+        "border",
+        "region"
+      ],
+      "date": "2026-12-03T06:31:42.585Z"
+    },
     {
       "title": "ATAQUE RUSO EN UCRANIA DAÑA EMBAJADA ALEMANA Y DEJA 25 MUERTOS",
       "normalizedTokens": [
@@ -7470,31 +7508,6 @@
         "ferroviario"
       ],
       "date": "2026-11-15T08:46:49.939Z"
-    },
-    {
-      "title": "JORDANIA CONDENA A MUERTE A AUTORES DEL ATENTADO CONTRA IGLESIA",
-      "normalizedTokens": [
-        "jordania",
-        "condena",
-        "muerte",
-        "autores",
-        "atentado",
-        "iglesia"
-      ],
-      "date": "2026-11-15T08:31:57.654Z"
-    },
-    {
-      "title": "Jordania condena a muerte a los autores del atentado contra una iglesia ortodoxa",
-      "normalizedTokens": [
-        "jordania",
-        "condena",
-        "muerte",
-        "autores",
-        "atentado",
-        "iglesia",
-        "ortodoxa"
-      ],
-      "date": "2026-11-15T08:31:57.653Z"
     }
   ]
 }
