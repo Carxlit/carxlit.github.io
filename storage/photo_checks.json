@@ -2243,5 +2243,10 @@
     "relevant": false,
     "reason": "Es un mapa de presupuestos estatales y gasto público, no sobre una agenda digital o de inteligencia artificial.",
     "at": "2026-12-03T01:08:26.752Z"
+  },
+  "cdb25dd1580f3727:vq9d69yo8": {
+    "relevant": true,
+    "reason": "La imagen muestra una sala de juntas ejecutiva que representa adecuadamente una reunión del directorio o alta dirección de un banco central.",
+    "at": "2026-12-03T02:02:55.323Z"
   }
 }

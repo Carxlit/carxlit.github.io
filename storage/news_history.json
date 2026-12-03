@@ -438,9 +438,37 @@
     "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html",
     "https://www.france24.com/en/over-100-feared-dead-on-migrant-boat-off-mauritania",
     "https://www.eltiempo.com/mundo/europa/ucrania-prepara-nueva-ronda-de-paz-con-europeos-pero-la-otan-sigue-dividida-sobre-derribar-misiles-rusos-3606432",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeTlJalhrRUVNd0Q4b1ZkNDJCS1Y1X0g5SUJjYi16STFoU3FQTjJkWTNjZkU2cWRNN1dYZXFiNzVsUXRFb29IbmhFOURPU1hjZ3FBREV4aDhuaFVveG9MellHRFJ0RVhCR2dPaVB0NDAwcmhRSURhWFcxci1rYlRHQzdmMmxqR0tERy0zUXZuQVFncUpXY2JIVEo1VDVSTEJYbjVZNFFXT0dvZFl0MWIwa1lvTmQ1UlpFZzVSb09JUnUxZw?oc=5"
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeTlJalhrRUVNd0Q4b1ZkNDJCS1Y1X0g5SUJjYi16STFoU3FQTjJkWTNjZkU2cWRNN1dYZXFiNzVsUXRFb29IbmhFOURPU1hjZ3FBREV4aDhuaFVveG9MellHRFJ0RVhCR2dPaVB0NDAwcmhRSURhWFcxci1rYlRHQzdmMmxqR0tERy0zUXZuQVFncUpXY2JIVEo1VDVSTEJYbjVZNFFXT0dvZFl0MWIwa1lvTmQ1UlpFZzVSb09JUnUxZw?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZTZBN1VBRlVDejZ5RXpQbFpOUkpWS1l4TzZ0Wlp1Znd0U1NRNWVSWVZxSjByZ2xvaGk0c01vVDRISFlGVGl0REZDcVVQR1QxdlJNcEhVR3Q0VW4yN0VXZzZlbVc3ME5wTmRBV0FxVGtLRXFnMFNtNGxXaVJnanVLMmNGUkZ5UQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "LA SALIDA DE ROSANNA COSTA DESATA PUJA POR LA SUCESIÓN DEL BANCO CENTRAL",
+      "normalizedTokens": [
+        "salida",
+        "rosanna",
+        "costa",
+        "desata",
+        "puja",
+        "sucesion",
+        "banco",
+        "central"
+      ],
+      "date": "2026-12-03T02:02:59.723Z"
+    },
+    {
+      "title": "Banco Central: renuncia de Costa abre debate por sucesión",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "renuncia",
+        "costa",
+        "abre",
+        "debate",
+        "sucesion"
+      ],
+      "date": "2026-12-03T02:02:59.720Z"
+    },
     {
       "title": "AMÉRICA LATINA APRUEBA NUEVA AGENDA DIGITAL Y DE INTELIGENCIA ARTIFICIAL",
       "normalizedTokens": [
@@ -7460,38 +7488,6 @@
         "strike"
       ],
       "date": "2026-11-15T05:46:33.731Z"
-    },
-    {
-      "title": "SAN JUANICO 1984: EL COSTO DE LA NEGLIGENCIA INDUSTRIAL ESTATAL",
-      "normalizedTokens": [
-        "san",
-        "juanico",
-        "1984",
-        "costo",
-        "negligencia",
-        "industrial",
-        "estatal"
-      ],
-      "date": "2026-11-14T22:09:42.031Z"
-    },
-    {
-      "title": "\"Las cortinas se pegaron al techo\": cómo sobreviví al desastre de San Juanico, la explosión que dejó 650 muertos en México en 1984",
-      "normalizedTokens": [
-        "cortinas",
-        "pegaron",
-        "techo",
-        "sobrevivi",
-        "desastre",
-        "san",
-        "juanico",
-        "explosion",
-        "dejo",
-        "650",
-        "muertos",
-        "mexico",
-        "1984"
-      ],
-      "date": "2026-11-14T22:09:42.029Z"
     }
   ]
 }
