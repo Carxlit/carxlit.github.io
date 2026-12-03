@@ -436,9 +436,40 @@
     "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
     "https://www.infobae.com/america/agencias/2026/12/02/autoridades-prorrusas-de-zaporiyia-anuncian-varios-muertos-en-ataques-con-drones-contra-un-autobus-y-una-parada/",
     "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html",
-    "https://www.france24.com/en/over-100-feared-dead-on-migrant-boat-off-mauritania"
+    "https://www.france24.com/en/over-100-feared-dead-on-migrant-boat-off-mauritania",
+    "https://www.eltiempo.com/mundo/europa/ucrania-prepara-nueva-ronda-de-paz-con-europeos-pero-la-otan-sigue-dividida-sobre-derribar-misiles-rusos-3606432"
   ],
   "processedSignatures": [
+    {
+      "title": "UCRANIA PREPARA NUEVA RONDA DE PAZ CON EUROPA",
+      "normalizedTokens": [
+        "ucrania",
+        "prepara",
+        "nueva",
+        "ronda",
+        "paz",
+        "europa"
+      ],
+      "date": "2026-12-03T00:15:24.514Z"
+    },
+    {
+      "title": "Ucrania prepara nueva ronda de paz con europeos; pero la OTÁN sigue dividida sobre derribar misiles rusos",
+      "normalizedTokens": [
+        "ucrania",
+        "prepara",
+        "nueva",
+        "ronda",
+        "paz",
+        "europeos",
+        "otan",
+        "sigue",
+        "dividida",
+        "derribar",
+        "misiles",
+        "rusos"
+      ],
+      "date": "2026-12-03T00:15:24.512Z"
+    },
     {
       "title": "NAUFRAGIO FRENTE A MAURITANIA EXPONE EL COSTO MIGRATORIO",
       "normalizedTokens": [
@@ -7457,34 +7488,6 @@
         "precio"
       ],
       "date": "2026-11-14T20:28:21.880Z"
-    },
-    {
-      "title": "TRUMP CONVOCA CUMBRE TRILATERAL CON PUTIN Y XI JINPING",
-      "normalizedTokens": [
-        "trump",
-        "convoca",
-        "cumbre",
-        "trilateral",
-        "putin",
-        "jinping"
-      ],
-      "date": "2026-11-14T18:39:42.646Z"
-    },
-    {
-      "title": "Trump reunirá a Putin y Xi Jinping en una histórica cumbre trilateral para negociar el desarme nuclear",
-      "normalizedTokens": [
-        "trump",
-        "reunira",
-        "putin",
-        "jinping",
-        "historica",
-        "cumbre",
-        "trilateral",
-        "negociar",
-        "desarme",
-        "nuclear"
-      ],
-      "date": "2026-11-14T18:39:42.644Z"
     }
   ]
 }

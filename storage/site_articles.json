@@ -1,5 +1,105 @@
 [
   {
+    "slug": "ucrania-prepara-nueva-ronda-negociaciones-paz-o28k",
+    "path": "noticias/ucrania-prepara-nueva-ronda-negociaciones-paz-o28k/",
+    "title": "Ucrania prepara una nueva ronda de negociaciones de paz con la participación de Europa",
+    "headline": "UCRANIA PREPARA NUEVA RONDA DE PAZ CON EUROPA",
+    "dek": "El canciller Andrí Sibiga confirmó que Kiev alista un nuevo ciclo de conversaciones diplomáticas junto a socios europeos, en medio de un escenario marcado por la necesidad de recalibrar las estrategias de seguridad en el continente.",
+    "category": "PODER & SOCIEDAD",
+    "sourceName": "El Tiempo",
+    "image": "img/ucrania-prepara-nueva-ronda-negociaciones-paz-o28k.jpg",
+    "photo": "img/ucrania-prepara-nueva-ronda-negociaciones-paz-o28k-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "2Yo_Jr7En2o",
+      "title": "¡EUROPA SE PREPARA PARA UNA NUEVA GU3RRA! ANDREI SERBIN ANALIZÓ LAS RAZONES",
+      "channel": "Liberalismo Al Palo"
+    },
+    "publishedAt": "2026-12-03T00:15:24.365Z",
+    "article": {
+      "slug": "ucrania-prepara-nueva-ronda-negociaciones-paz-o28k",
+      "title": "Ucrania prepara una nueva ronda de negociaciones de paz con la participación de Europa",
+      "dek": "El canciller Andrí Sibiga confirmó que Kiev alista un nuevo ciclo de conversaciones diplomáticas junto a socios europeos, en medio de un escenario marcado por la necesidad de recalibrar las estrategias de seguridad en el continente.",
+      "keyFacts": [
+        "El canciller de Ucrania, Andrí Sibiga, anunció los preparativos para la nueva ronda de negociaciones.",
+        "El proceso diplomático contemplará la participación de representantes europeos.",
+        "La cobertura sobre los preparativos fue corroborada por agencias y medios internacionales como Ukrinform y BioBioChile."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El gobierno de Ucrania confirmó que se encuentra preparando una nueva ronda de negociaciones de paz que contará con la participación de representantes europeos. El anuncio fue realizado por el canciller Andrí Sibiga, marcando un nuevo movimiento en la estrategia diplomática de Kiev frente al desarrollo del conflicto.",
+            "La iniciativa busca sumar formalmente a los socios del continente europeo en las conversaciones, abriendo un nuevo canal de interlocución política en un momento donde las conversaciones multilaterales enfrentan múltiples obstáculos estructurales."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Según la información difundida por diversos medios internacionales como BioBioChile, Enfoque Noticias y Noticias de Ukrinform, la preparación de estas negociaciones se produce en un momento de alta sensibilidad geopolítica. Los gobiernos europeos han intentado mantener un rol activo en la arquitectura de seguridad regional, buscando evitar quedar desplazados de las decisiones clave que afectan directamente al flanco oriental del continente.",
+            "La persistencia de debates sobre las capacidades de defensa y el alcance de las medidas de apoyo militar han evidenciado las complejidades internas de la alianza occidental para coordinar una respuesta unificada ante los escenarios de postguerra."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la atención mediática se concentra en los anuncios formales de diálogo, el verdadero trasfondo radica en la pugna por el control de la agenda diplomática. Para los socios europeos, participar en estas rondas no es solo un gesto de solidaridad con Kiev, sino una necesidad existencial para evitar que una eventual mesa de negociación bilateral entre las grandes potencias decida el futuro de la seguridad europea sin contar con sus intereses estratégicos.",
+            "La aparente apertura hacia la diplomacia también responde a la presión interna en varias capitales europeas por mostrar resultados tangibles en la gestión del conflicto, ante el desgaste económico y la fatiga social acumulada tras años de confrontación."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este tablero, el gobierno ucraniano busca diversificar sus apoyos políticos y asegurarse de que Europa mantenga su compromiso financiero y diplomático a largo plazo. Por otro lado, los líderes europeos intentan recuperar iniciativa política tras quedar relegados en varios momentos clave de la mediación internacional.",
+            "Quienes asumen el mayor riesgo son aquellos sectores que abogan por una solución estrictamente militar, ya que la apertura de vías negociadas debilita las posturas de confrontación prolongada y traslada el peso de la disputa al terreno de las concesiones diplomáticas."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "El desarrollo de los próximos contactos diplomáticos y el formato exacto que tendrá la participación de los representantes europeos serán los indicadores clave a seguir. Asimismo, será fundamental observar la reacción de Washington ante estos movimientos y si la diplomacia europea logra consolidar una postura autónoma dentro del proceso."
+          ]
+        }
+      ],
+      "tags": [
+        "Ucrania",
+        "Europa",
+        "Diplomacia",
+        "Negociaciones",
+        "Seguridad"
+      ],
+      "sources": [
+        {
+          "name": "El Tiempo",
+          "title": "Ucrania prepara nueva ronda de paz con europeos; pero la OTÁN sigue dividida sobre derribar misiles rusos",
+          "url": "https://www.eltiempo.com/mundo/europa/ucrania-prepara-nueva-ronda-de-paz-con-europeos-pero-la-otan-sigue-dividida-sobre-derribar-misiles-rusos-3606432"
+        },
+        {
+          "name": "BioBioChile",
+          "title": "Ucrania se prepara para nueva ronda de negociaciones de paz que \"probablemente\" incluya a los europeos",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQckJwck91ZHA5cjRXQlR1Z0UzZEJmU3V2dUphVUlNOWlUN2E2c1A4ZThoRlk4MHB4MmVfaHlTWGJLSFYzWEZGY2FTNzdqTTdDWXd6VktmeU1wSU42M1pYNUM2cFk2cEIxR0Yxczh1MzJMOU1DRXI3bE1pT2x2Mk1iTVZVaXRzY19JdWlGNnJ2djdRaUxldEYwaHNVUzFZLVBsMmROX29oczVld0NYcEs2Z0ZiLXoyREpNX1RyNUtWbE9YMFhuR2hLMENmeXNlZUNCYlFrSXFMeUR2YzVwOVlIWm9IVGVmLTBhaVBVUGowR3h1Y0hmSFgwRzY5MURJdXQ3RVR5bg?oc=5"
+        },
+        {
+          "name": "Enfoque Noticias",
+          "title": "Ucrania prepara nuevas negociaciones de paz con Europa: esto dijo el canciller Andrí Sibiga",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSlV1RGtUUTB1c3ZxNXd3UHpweTJEdTNRU3M3TVNldTdjS1RRSGVBbHRQdDVIY2ZYU254OWdlbzNCdm1DNkxYUTdqMWlxSXNLRFpJRmdnX2VuODlGMUdBb0ZOM1A4ZDA5Zm1rTUJEeG1OWHhscndqSV9aVU9JM29fa3JOWU5VTXJIaXo1SEpNYldnTl9PZ3JrWGZfSWY3dUNu?oc=5"
+        },
+        {
+          "name": "Noticias de Ukrinform",
+          "title": "Sybiha: Ucrania se prepara para una nueva ronda de negociaciones de paz en la que participarán representantes europeos",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPU3JxblNYc2xwTzhUOHprdXBaZF80a1F5UVlYaFhsbUpKeHFQLXkzMWZ2T01hSGpONy1ZZ2FLeXEyUU9oeGpUSzBia0RpaTh3WDdYVzhFSlZWbHJDTjA1WUlrX1hMd2s2bVNRZ2N6a0lEbkxQRF8zbWMzZVhqV1YzRFlTOFpDUEhRUWhXQ09xVFFiX1JLYkotLWdWbVZRa2dfTnlQWWlvcnFNZlhzQnhjODg4UzBlcFI5ZktWeVlzbUhCN3cxVW9LTUJ0ZVM2MExlTjJKMjM0S0t2ZFE2SEt2MV9fMmlnV0FLQ00yd204eHVpU3VGc0FTOVM0eHhhdVRM?oc=5"
+        },
+        {
+          "name": "Última Hora",
+          "title": "Ucrania se prepara para nueva ronda de negociaciones de paz que incluya a los europeos",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMVJLakxieEdHZ21ZRC00SG94TnNfSnd4V2wxazZHMDFLQkJtakRjMnoteFdEQzI1TTV2NFRsZ0NKQ1Z3bVpZbWRudnJNV2lzTzlQNU14SEVLZ21tcWZIMHlMeXNlVW41NTllbTlub3hFa1RMNHhINUhDYnlpVW5iWFQ0cmxBT0Jsc29GYVFWdDBoeGc4UG1VTzE5ZFVaVkdEVXR4RDFZaEhVQWlaalB3MFI4LTlQU2NrRHVuLW8wTkHSAcABQVVfeXFMTjFSS2pMYnhHR2dtWUQtNEhveE5zX0p3eFdsMWs2RzAxS0JCbWpEYzJ6LXhXREMyNU01djRUbGdDSkNWd21aWW1kbnZyTVdpc085UDVNeEhFS2dtbXFmSDB5THlzZVVuNTU5ZW05bm94RWtUTDR4SDVIQ2J5aVVuYlhUNHJsQU9CbHNvRmFRVnQwaHhnOFBtVU8xOWRVWlZHRFV0eEQxWWhIVUFpWmpQdzBSOC05UFNja0R1bi1vME5B?oc=5"
+        }
+      ],
+      "wordCount": 461
+    },
+    "blindSpot": "Detrás de los anuncios de nuevas negociaciones impulsadas por Kiev y actores europeos se esconde la urgencia de redefinir las garantías de seguridad ante la falta de consenso en la OTAN. Los gobiernos europeos buscan mantener protagonismo en la mesa diplomática para evitar quedar marginados de un eventual arreglo bilateral entre Washington y Moscú."
+  },
+  {
     "slug": "naufragio-frente-mauritania-costo-oculto-contencion-ahkv",
     "path": "noticias/naufragio-frente-mauritania-costo-oculto-contencion-ahkv/",
     "title": "El naufragio frente a Mauritania y el costo oculto de la contención migratoria atlántica",
