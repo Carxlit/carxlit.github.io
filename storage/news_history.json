@@ -449,6 +449,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "LA SALIDA DE ROSANNA COSTA DESATA PUJA POR LA SUCESIÓN DEL BANCO CENTRAL",
+      "normalizedTokens": [
+        "salida",
+        "rosanna",
+        "costa",
+        "desata",
+        "puja",
+        "sucesion",
+        "banco",
+        "central"
+      ],
+      "date": "2026-12-03T12:26:26.475Z"
+    },
+    {
+      "title": "Banco Central: renuncia de Costa abre debate por sucesión",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "renuncia",
+        "costa",
+        "abre",
+        "debate",
+        "sucesion"
+      ],
+      "date": "2026-12-03T12:26:26.473Z"
+    },
+    {
       "title": "MOSCÚ GOLPEA KIEV Y JÁRKOV DEJANDO DIEZ Y SEIS MUERTOS",
       "normalizedTokens": [
         "moscu",
@@ -7488,37 +7515,6 @@
         "memoria"
       ],
       "date": "2026-11-15T11:46:59.122Z"
-    },
-    {
-      "title": "MEGASPEED INVESTIGA SUS OPERACIONES TRAS CAÍDA DE NVIDIA",
-      "normalizedTokens": [
-        "megaspeed",
-        "investiga",
-        "operaciones",
-        "caida",
-        "nvidia"
-      ],
-      "date": "2026-11-15T11:31:50.441Z"
-    },
-    {
-      "title": "Megaspeed says Alice Huang left in 2025 as it launches internal probe into reports about its business",
-      "normalizedTokens": [
-        "megaspeed",
-        "says",
-        "alice",
-        "huang",
-        "left",
-        "2025",
-        "launches",
-        "internal",
-        "probe",
-        "into",
-        "reports",
-        "about",
-        "its",
-        "business"
-      ],
-      "date": "2026-11-15T11:31:50.439Z"
     }
   ]
 }
