@@ -449,6 +449,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "MOSCÚ GOLPEA KIEV Y JÁRKOV DEJANDO DIEZ Y SEIS MUERTOS",
+      "normalizedTokens": [
+        "moscu",
+        "golpea",
+        "kiev",
+        "jarkov",
+        "dejando",
+        "diez",
+        "seis",
+        "muertos"
+      ],
+      "date": "2026-12-03T14:32:30.035Z"
+    },
+    {
+      "title": "Rusia causa al menos 16 muertos en bombardeos contra Kiev y la estación de autobuses de Járkov",
+      "normalizedTokens": [
+        "rusia",
+        "causa",
+        "menos",
+        "muertos",
+        "bombardeos",
+        "kiev",
+        "estacion",
+        "autobuses",
+        "jarkov"
+      ],
+      "date": "2026-12-03T14:32:30.034Z"
+    },
+    {
       "title": "ATAQUE RUSO EN UCRANIA DAÑA EMBAJADA ALEMANA Y DEJA 25 MUERTOS",
       "normalizedTokens": [
         "ataque",
@@ -7489,35 +7518,6 @@
         "mia"
       ],
       "date": "2026-11-15T13:27:16.737Z"
-    },
-    {
-      "title": "PAPA LEÓN XIV RECONOCE LA ESCLAVITUD AFRICANA EN PERÚ",
-      "normalizedTokens": [
-        "papa",
-        "leon",
-        "xiv",
-        "reconoce",
-        "esclavitud",
-        "africana",
-        "peru"
-      ],
-      "date": "2026-11-15T12:32:33.096Z"
-    },
-    {
-      "title": "Pope Leo denounces suffering of African enslaved people during Peru visit",
-      "normalizedTokens": [
-        "pope",
-        "leo",
-        "denounces",
-        "suffering",
-        "african",
-        "enslaved",
-        "people",
-        "during",
-        "peru",
-        "visit"
-      ],
-      "date": "2026-11-15T12:32:33.094Z"
     }
   ]
 }
