@@ -454,9 +454,35 @@
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMk9sNTBRZHBMa2xHa19NLUhtd1FqclNkb3Y4TVd1WkVoeWlQVzdmbmlMeGJvaVB2LV9oTFdMSHloOHlFam9zV3pQTG44Q2RaSU04VDB6RXVTbmJEVmhuREh1RnJBUEREd3ZRX3NESWZFbGQtcFBDNUpIWnhTSDJNcDU5X3Jnb2NCWUZydG5xWUQ3TUlEWTZtTEx4NE9iR2VpbDRxVEI5LXVsYW5fS2c?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTVRHYnFSRjBZamE5NERNSUNWeXVnWUd5TVVSanhJalZlSkVlRjg2RjZJTnd6VU83WWpmUTc5REkyNXVOV2VodjFqOFBycWJEUjg3dHJPRmtrdG55RFNFTXBlREFvZmdEWXFITzNfRUtfMVBKRllkRnhWS1VFMXZ4cGh2dlRGY3Nja3BUeHVxNzdZd3EyLVA1X1RNaw?oc=5",
     "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-    "https://www.dw.com/en/indonesia-over-60-killed-in-riots-over-papua-independence/a-80138282?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/indonesia-over-60-killed-in-riots-over-papua-independence/a-80138282?maca=en-rss-en-all-1573-rdf",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzWGZFZlhjU19rUnZ1RlVMeFY5RjU4YzlsZHJTdmJGUVc4VHFqbXR6ZG41TlphYzVLb090YzAwaUs4aERMM05JaUtrTExqazJsWDNOdGRhWnhYV1RXVmFfaGdkTFY5Wm1vZzhUangtRVZjUGh3QmdHSg?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "MERCADO AJUSTA EXPECTATIVAS DE INFLACIÓN Y DÓLAR EN ARGENTINA",
+      "normalizedTokens": [
+        "mercado",
+        "ajusta",
+        "expectativas",
+        "inflacion",
+        "dolar",
+        "argentina"
+      ],
+      "date": "2026-12-04T23:04:40.761Z"
+    },
+    {
+      "title": "Inflación de Argentina terminaría 2026 en 31,1%: encuesta banco central",
+      "normalizedTokens": [
+        "inflacion",
+        "argentina",
+        "terminaria",
+        "2026",
+        "encuesta",
+        "banco",
+        "central"
+      ],
+      "date": "2026-12-04T23:04:40.759Z"
+    },
     {
       "title": "EL REGRESO DE EDMUNDO GONZÁLEZ REDISEÑA EL TABLERO VENEZOLANO",
       "normalizedTokens": [
@@ -7530,34 +7556,6 @@
         "historia"
       ],
       "date": "2026-11-16T11:31:41.300Z"
-    },
-    {
-      "title": "EEUU INCLUIRÁ A NVIDIA EN LISTA ESTRATÉGICA DE IA",
-      "normalizedTokens": [
-        "eeuu",
-        "incluira",
-        "nvidia",
-        "lista",
-        "estrategica"
-      ],
-      "date": "2026-11-16T11:20:04.261Z"
-    },
-    {
-      "title": "Nvidia sigue figurando en la lista de \"empresas líderes nacionales\" en inteligencia artificial a pesar del escándalo.",
-      "normalizedTokens": [
-        "nvidia",
-        "sigue",
-        "figurando",
-        "lista",
-        "empresas",
-        "lideres",
-        "nacionales",
-        "inteligencia",
-        "artificial",
-        "pesar",
-        "escandalo"
-      ],
-      "date": "2026-11-16T11:20:04.255Z"
     }
   ]
 }
