@@ -1,5 +1,82 @@
 [
   {
+    "slug": "espejismo-ipc-moderacion-precios-consolida-perdida-ezu5",
+    "path": "noticias/espejismo-ipc-moderacion-precios-consolida-perdida-ezu5/",
+    "title": "El espejismo del IPC: la moderación de precios consolida la pérdida de poder adquisitivo",
+    "headline": "LA FRENADA DE LA INFLACIÓN OCULTA EL IMPACTO ACUMULADO EN HOGARES",
+    "dek": "La caída del IPC al 4,1% en noviembre atenúa la estadística general pero no revierte el alza acumulada en los alimentos. El impacto asimétrico en las rentas bajas y los fallos en las ayudas públicas evidencian un desequilibrio estructural.",
+    "category": "PODER & SOCIEDAD",
+    "sourceName": "The Conversation",
+    "image": "img/espejismo-ipc-moderacion-precios-consolida-perdida-ezu5.jpg",
+    "photo": "img/espejismo-ipc-moderacion-precios-consolida-perdida-ezu5-foto.jpg",
+    "publishedAt": "2026-12-04T02:04:41.209Z",
+    "article": {
+      "slug": "espejismo-ipc-moderacion-precios-consolida-perdida-ezu5",
+      "title": "El espejismo del IPC: la moderación de precios consolida la pérdida de poder adquisitivo",
+      "dek": "La caída del IPC al 4,1% en noviembre atenúa la estadística general pero no revierte el alza acumulada en los alimentos. El impacto asimétrico en las rentas bajas y los fallos en las ayudas públicas evidencian un desequilibrio estructural.",
+      "keyFacts": [
+        "El IPC de noviembre en España retrocedió al 4,1% interanual frente al 4,9% de octubre, según el INE.",
+        "La cesta de la compra acumula una subida del 40% entre febrero de 2020 y octubre de 2026.",
+        "Las petroleras retuvieron más de 850 millones de euros de la bonificación pública al gasóleo concedida en 2022.",
+        "Los salarios pactados en convenio crecen cerca del 3%, por debajo de la inflación acumulada.",
+        "La inflación subyacente descendió en noviembre del 3,1% al 2,6%."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Según los datos del Instituto Nacional de Estadística (INE), el Índice de Precios de Consumo (IPC) en España moderó su avance en noviembre al 4,1% interanual, ocho décimas menos que el 4,9% anotado en octubre. Esta desescalada se debió fundamentalmente al comportamiento a la baja en los precios de los carburantes y la energía.",
+            "Por su parte, la inflación subyacente —que excluye del cómputo la energía y los alimentos no elaborados debido a su volatilidad— retrocedió del 3,1% al 2,6%. El dato ofrece un alivio formal en las series macroeconómicas tras el pico del 7,6% registrado por el indicador subyacente durante el año 2023."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El frenazo estadístico del último mes no anula la deriva inflacionaria de los últimos años. Entre febrero de 2020 y octubre de 2026, los precios generales experimentaron una subida acumulada del 29%, un porcentaje que escala hasta el 40% en el ámbito de la alimentación. Una cesta de productos básicos que costaba 100 euros antes de la crisis sanitaria supone hoy un gasto cercano a los 140 euros.",
+            "Este escenario convive con perturbaciones en las cadenas energéticas internacionales. Los flujos de crudo a través del estrecho de Ormuz cayeron entre julio y septiembre a menos de la mitad respecto a finales de 2025 según la Administración de Información de Energía de Estados Unidos (EIA), lo que mantuvo elevados los costes de abastecimiento global."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El uso de promedios nacionales enmascara la brecha de impacto entre niveles de renta. Estimaciones del Banco de España indican que en 2021 la tasa de inflación experimentada por los hogares con menores ingresos superó en 2 puntos porcentuales a la de los hogares de renta alta, al destinar la mayor parte de sus recursos a suministros básicos y alimentación.",
+            "A este sesgo regresivo se añade la captura indebida de subsidios estatales. Diversos análisis sobre la bonificación de los carburantes introducida en 2022 calculan que las petroleras retuvieron más de 850 millones de euros del descuento destinado al gasóleo. El auxilio público terminó reforzando márgenes empresariales mientras los ingresos salariales crecían al 3% en convenio, perdiendo terreno frente al coste de vida."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Los asalariados y los deudores hipotecarios asumen la mayor parte del coste. Las subidas de tipos aplicadas por el Banco Central Europeo pretenden enfriar la economía reduciendo la demanda interna, encarando un choque de oferta energético mediante la restricción del crédito doméstico. En las hipotecas a tipo variable, el incremento de las cuotas mensuales se materializa mucho antes de que se perciba una rebaja sustancial en la cesta de la compra.",
+            "En contraposición, los operadores con capacidad de fijación de precios en sectores estratégicos han logrado trasladar los incrementos de costes al consumidor final, preservando sus márgenes y absorbiendo incentivos fiscales no condicionados."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Será determinante comprobar si las demandas de actualización salarial intentan recuperar la capacidad de compra perdida y si las empresas responden trasladando de nuevo esos costes a sus tarifas finales. Aunque el Banco Central Europeo descarta de momento una espiral salarios-precios en la eurozona, la persistencia de precios elevados en origen prolongará la política de tipos altos.",
+            "Asimismo, la efectividad de las medidas gubernamentales dependerá de si los futuros esquemas de ayuda logran segmentar eficazmente a los beneficiarios por nivel de renta, evitando que las transferencias públicas vuelvan a beneficiar de forma desproporcionada a grandes corporaciones."
+          ]
+        }
+      ],
+      "tags": [
+        "inflacion",
+        "economia",
+        "precios",
+        "salarios",
+        "poderadquisitivo"
+      ],
+      "sources": [
+        {
+          "name": "The Conversation",
+          "title": "En noviembre, la inflación se contiene pero no borra el efecto de las subidas de los meses anteriores",
+          "url": "https://theconversation.com/en-noviembre-la-inflacion-se-contiene-pero-no-borra-el-efecto-de-las-subidas-de-los-meses-anteriores-297512"
+        }
+      ],
+      "wordCount": 587
+    },
+    "blindSpot": "La moderación puntual del índice general enmascara una transferencia de rentas hacia sectores energéticos y de distribución. Mientras las ayudas públicas como la bonificación al combustible permitieron a las petroleras retener más de 850 millones de euros, las familias con menores ingresos sufrieron una inflación hasta 2 puntos superior a las de mayor renta. La brecha de poder adquisitivo se consolida sin que los alzas salariales del 3% logren compensarla."
+  },
+  {
     "slug": "diplomacia-absurdo-rusia-acusa-europa-tramar-sfia",
     "path": "noticias/diplomacia-absurdo-rusia-acusa-europa-tramar-sfia/",
     "title": "La diplomacia del absurdo: Rusia acusa a Europa de tramar un conflicto nuclear con documentos falsos",

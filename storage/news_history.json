@@ -448,9 +448,36 @@
     "https://elpais.com/internacional/2026-12-02/rusia-causa-14-muertos-en-bombardeos-contra-kiev-y-la-estacion-de-autobuses-de-jarkov.html",
     "https://www.xataka.com.mx/automovil/mexico-extiende-2027-decreto-para-importar-autos-usados-estados-unidos-deja-fuera-a-autos-chuecos",
     "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-hablando-su-dependencia-tecnologica-airbus-asml-bmw-quieren-empezar-a-resolverla-juntos",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTk1HLXAxdHkwY29FSEwzNDNhcG5LNGRidzQxUW8wRV9WX1lNenVYLUVuNTR5eHd3ZWh4SE5XdDJqTTRYWEFUY3E3Zk9hTHAybENGWFR2UWZKS1VjenJ0WU9ZQVhjVk9aOWNWVEdLMkRWbm9EYTd6MmY3VTRjZHoxaWhaZksxS28?oc=5"
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTk1HLXAxdHkwY29FSEwzNDNhcG5LNGRidzQxUW8wRV9WX1lNenVYLUVuNTR5eHd3ZWh4SE5XdDJqTTRYWEFUY3E3Zk9hTHAybENGWFR2UWZKS1VjenJ0WU9ZQVhjVk9aOWNWVEdLMkRWbm9EYTd6MmY3VTRjZHoxaWhaZksxS28?oc=5",
+    "https://theconversation.com/en-noviembre-la-inflacion-se-contiene-pero-no-borra-el-efecto-de-las-subidas-de-los-meses-anteriores-297512"
   ],
   "processedSignatures": [
+    {
+      "title": "LA FRENADA DE LA INFLACIÓN OCULTA EL IMPACTO ACUMULADO EN HOGARES",
+      "normalizedTokens": [
+        "frenada",
+        "inflacion",
+        "oculta",
+        "impacto",
+        "acumulado",
+        "hogares"
+      ],
+      "date": "2026-12-04T02:04:41.440Z"
+    },
+    {
+      "title": "En noviembre, la inflación se contiene pero no borra el efecto de las subidas de los meses anteriores",
+      "normalizedTokens": [
+        "noviembre",
+        "inflacion",
+        "contiene",
+        "borra",
+        "efecto",
+        "subidas",
+        "meses",
+        "anteriores"
+      ],
+      "date": "2026-12-04T02:04:41.437Z"
+    },
     {
       "title": "MOSCÚ ACUSA A LONDRES Y PARÍS DE TRAMAR GUERRA NUCLEAR",
       "normalizedTokens": [
@@ -7509,34 +7536,6 @@
         "bahrain"
       ],
       "date": "2026-11-15T18:47:52.882Z"
-    },
-    {
-      "title": "ESTONIA CERRARÁ FRONTERA CON RUSIA TRAS SABOTAJE INDUSTRIAL ATRIBUIDO AL GRU",
-      "normalizedTokens": [
-        "estonia",
-        "cerrara",
-        "frontera",
-        "rusia",
-        "sabotaje",
-        "industrial",
-        "atribuido",
-        "gru"
-      ],
-      "date": "2026-11-15T17:39:14.287Z"
-    },
-    {
-      "title": "Estonia cerrará su frontera con Rusia tras un ataque fallido que atribuye al Kremlin",
-      "normalizedTokens": [
-        "estonia",
-        "cerrara",
-        "frontera",
-        "rusia",
-        "ataque",
-        "fallido",
-        "atribuye",
-        "kremlin"
-      ],
-      "date": "2026-11-15T17:39:14.285Z"
     }
   ]
 }
