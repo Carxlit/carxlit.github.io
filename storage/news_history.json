@@ -449,9 +449,43 @@
     "https://www.xataka.com.mx/automovil/mexico-extiende-2027-decreto-para-importar-autos-usados-estados-unidos-deja-fuera-a-autos-chuecos",
     "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-hablando-su-dependencia-tecnologica-airbus-asml-bmw-quieren-empezar-a-resolverla-juntos",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTk1HLXAxdHkwY29FSEwzNDNhcG5LNGRidzQxUW8wRV9WX1lNenVYLUVuNTR5eHd3ZWh4SE5XdDJqTTRYWEFUY3E3Zk9hTHAybENGWFR2UWZKS1VjenJ0WU9ZQVhjVk9aOWNWVEdLMkRWbm9EYTd6MmY3VTRjZHoxaWhaZksxS28?oc=5",
-    "https://theconversation.com/en-noviembre-la-inflacion-se-contiene-pero-no-borra-el-efecto-de-las-subidas-de-los-meses-anteriores-297512"
+    "https://theconversation.com/en-noviembre-la-inflacion-se-contiene-pero-no-borra-el-efecto-de-las-subidas-de-los-meses-anteriores-297512",
+    "https://www.bbc.com/mundo/articles/cmlyd9nyw34xo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "EL REGRESO DE EDMUNDO GONZÁLEZ REDISEÑA EL TABLERO VENEZOLANO",
+      "normalizedTokens": [
+        "regreso",
+        "edmundo",
+        "gonzalez",
+        "redisena",
+        "tablero",
+        "venezolano"
+      ],
+      "date": "2026-12-04T03:12:53.455Z"
+    },
+    {
+      "title": "\"Finalmente vuelvo a casa\": el excandidato opositor Edmundo González regresa a Venezuela tras exiliarse en España luego de las elecciones presidenciales de 2024",
+      "normalizedTokens": [
+        "finalmente",
+        "vuelvo",
+        "casa",
+        "excandidato",
+        "opositor",
+        "edmundo",
+        "gonzalez",
+        "regresa",
+        "venezuela",
+        "exiliarse",
+        "espana",
+        "luego",
+        "elecciones",
+        "presidenciales",
+        "2024"
+      ],
+      "date": "2026-12-04T03:12:53.452Z"
+    },
     {
       "title": "LA FRENADA DE LA INFLACIÓN OCULTA EL IMPACTO ACUMULADO EN HOGARES",
       "normalizedTokens": [
@@ -7510,32 +7544,6 @@
         "gasto"
       ],
       "date": "2026-11-15T20:31:52.957Z"
-    },
-    {
-      "title": "IRÁN ATACA BASE ESTADOUNIDENSE EN BAHRÉIN Y BLOQUEA HORMUZ",
-      "normalizedTokens": [
-        "iran",
-        "ataca",
-        "base",
-        "estadounidense",
-        "bahrein",
-        "bloquea",
-        "hormuz"
-      ],
-      "date": "2026-11-15T18:47:52.884Z"
-    },
-    {
-      "title": "Iran claims drone attack on US military base in Bahrain",
-      "normalizedTokens": [
-        "iran",
-        "claims",
-        "drone",
-        "attack",
-        "military",
-        "base",
-        "bahrain"
-      ],
-      "date": "2026-11-15T18:47:52.882Z"
     }
   ]
 }
