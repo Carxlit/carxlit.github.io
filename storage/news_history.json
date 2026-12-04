@@ -458,6 +458,39 @@
   ],
   "processedSignatures": [
     {
+      "title": "EL REGRESO DE EDMUNDO GONZÁLEZ REDISEÑA EL TABLERO VENEZOLANO",
+      "normalizedTokens": [
+        "regreso",
+        "edmundo",
+        "gonzalez",
+        "redisena",
+        "tablero",
+        "venezolano"
+      ],
+      "date": "2026-12-04T13:34:30.016Z"
+    },
+    {
+      "title": "\"Finalmente vuelvo a casa\": el excandidato opositor Edmundo González regresa a Venezuela tras exiliarse en España luego de las elecciones presidenciales de 2024",
+      "normalizedTokens": [
+        "finalmente",
+        "vuelvo",
+        "casa",
+        "excandidato",
+        "opositor",
+        "edmundo",
+        "gonzalez",
+        "regresa",
+        "venezuela",
+        "exiliarse",
+        "espana",
+        "luego",
+        "elecciones",
+        "presidenciales",
+        "2024"
+      ],
+      "date": "2026-12-04T13:34:30.013Z"
+    },
+    {
       "title": "LA FRENADA DE LA INFLACIÓN OCULTA EL IMPACTO ACUMULADO EN HOGARES",
       "normalizedTokens": [
         "frenada",
@@ -7525,34 +7558,6 @@
         "escandalo"
       ],
       "date": "2026-11-16T11:20:04.255Z"
-    },
-    {
-      "title": "DIRECTOR JURÍDICO DEL BANCO CENTRAL PARAGUAYO DETENIDO POR UENO BANK",
-      "normalizedTokens": [
-        "director",
-        "juridico",
-        "banco",
-        "central",
-        "paraguayo",
-        "detenido",
-        "ueno",
-        "bank"
-      ],
-      "date": "2026-11-16T11:02:36.508Z"
-    },
-    {
-      "title": "Crisis en Paraguay: Director jurídico del Banco Central se entrega a la justicia",
-      "normalizedTokens": [
-        "crisis",
-        "paraguay",
-        "director",
-        "juridico",
-        "banco",
-        "central",
-        "entrega",
-        "justicia"
-      ],
-      "date": "2026-11-16T11:02:36.500Z"
     }
   ]
 }
