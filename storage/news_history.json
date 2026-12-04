@@ -450,9 +450,36 @@
     "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-hablando-su-dependencia-tecnologica-airbus-asml-bmw-quieren-empezar-a-resolverla-juntos",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTk1HLXAxdHkwY29FSEwzNDNhcG5LNGRidzQxUW8wRV9WX1lNenVYLUVuNTR5eHd3ZWh4SE5XdDJqTTRYWEFUY3E3Zk9hTHAybENGWFR2UWZKS1VjenJ0WU9ZQVhjVk9aOWNWVEdLMkRWbm9EYTd6MmY3VTRjZHoxaWhaZksxS28?oc=5",
     "https://theconversation.com/en-noviembre-la-inflacion-se-contiene-pero-no-borra-el-efecto-de-las-subidas-de-los-meses-anteriores-297512",
-    "https://www.bbc.com/mundo/articles/cmlyd9nyw34xo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.com/mundo/articles/cmlyd9nyw34xo?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMk9sNTBRZHBMa2xHa19NLUhtd1FqclNkb3Y4TVd1WkVoeWlQVzdmbmlMeGJvaVB2LV9oTFdMSHloOHlFam9zV3pQTG44Q2RaSU04VDB6RXVTbmJEVmhuREh1RnJBUEREd3ZRX3NESWZFbGQtcFBDNUpIWnhTSDJNcDU5X3Jnb2NCWUZydG5xWUQ3TUlEWTZtTEx4NE9iR2VpbDRxVEI5LXVsYW5fS2c?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ATAQUE CON INTELIGENCIA ARTIFICIAL VULNERA DATOS DE DOORDASH",
+      "normalizedTokens": [
+        "ataque",
+        "inteligencia",
+        "artificial",
+        "vulnera",
+        "datos",
+        "doordash"
+      ],
+      "date": "2026-12-04T06:00:37.711Z"
+    },
+    {
+      "title": "DoorDash says AI-powered attack exposed user contact information",
+      "normalizedTokens": [
+        "doordash",
+        "says",
+        "powered",
+        "attack",
+        "exposed",
+        "user",
+        "contact",
+        "information"
+      ],
+      "date": "2026-12-04T06:00:37.708Z"
+    },
     {
       "title": "EL REGRESO DE EDMUNDO GONZÁLEZ REDISEÑA EL TABLERO VENEZOLANO",
       "normalizedTokens": [
@@ -7515,35 +7542,6 @@
         "espriella"
       ],
       "date": "2026-11-15T21:47:16.761Z"
-    },
-    {
-      "title": "EL ADELANTO NAVIDEÑO BUSCA ANULAR LA RESISTENCIA AL GASTO",
-      "normalizedTokens": [
-        "adelanto",
-        "navideno",
-        "busca",
-        "anular",
-        "resistencia",
-        "gasto"
-      ],
-      "date": "2026-11-15T20:31:52.959Z"
-    },
-    {
-      "title": "La psicología explica la Navidad en noviembre: adelantar los adornos no es prisa, es un truco para apagar tu resistencia al gasto",
-      "normalizedTokens": [
-        "psicologia",
-        "explica",
-        "navidad",
-        "noviembre",
-        "adelantar",
-        "adornos",
-        "prisa",
-        "truco",
-        "apagar",
-        "resistencia",
-        "gasto"
-      ],
-      "date": "2026-11-15T20:31:52.957Z"
     }
   ]
 }

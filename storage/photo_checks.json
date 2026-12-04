@@ -2313,5 +2313,15 @@
     "relevant": true,
     "reason": "La imagen muestra claramente a Edmundo González en un entorno público rodeado de prensa y seguidores, representando al protagonista del titular.",
     "at": "2026-12-04T03:12:48.414Z"
+  },
+  "472e5f95b678734d:u7vi4n03y": {
+    "relevant": false,
+    "reason": "La imagen es un montaje fotográfico poco realista que representa el estereotipo cinematográfico de un hacker con pasamontañas, en lugar de reflejar un ciberataque real a una empres",
+    "at": "2026-12-04T06:00:18.915Z"
+  },
+  "8997930ddb162a52:u7vi4n03y": {
+    "relevant": true,
+    "reason": "La imagen ilustra adecuadamente un ciberataque realizado con inteligencia artificial mediante la representación de un robot hacker rodeado de símbolos de seguridad y datos.",
+    "at": "2026-12-04T06:00:34.014Z"
   }
 }
