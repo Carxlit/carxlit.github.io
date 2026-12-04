@@ -451,9 +451,39 @@
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTk1HLXAxdHkwY29FSEwzNDNhcG5LNGRidzQxUW8wRV9WX1lNenVYLUVuNTR5eHd3ZWh4SE5XdDJqTTRYWEFUY3E3Zk9hTHAybENGWFR2UWZKS1VjenJ0WU9ZQVhjVk9aOWNWVEdLMkRWbm9EYTd6MmY3VTRjZHoxaWhaZksxS28?oc=5",
     "https://theconversation.com/en-noviembre-la-inflacion-se-contiene-pero-no-borra-el-efecto-de-las-subidas-de-los-meses-anteriores-297512",
     "https://www.bbc.com/mundo/articles/cmlyd9nyw34xo?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMk9sNTBRZHBMa2xHa19NLUhtd1FqclNkb3Y4TVd1WkVoeWlQVzdmbmlMeGJvaVB2LV9oTFdMSHloOHlFam9zV3pQTG44Q2RaSU04VDB6RXVTbmJEVmhuREh1RnJBUEREd3ZRX3NESWZFbGQtcFBDNUpIWnhTSDJNcDU5X3Jnb2NCWUZydG5xWUQ3TUlEWTZtTEx4NE9iR2VpbDRxVEI5LXVsYW5fS2c?oc=5"
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMk9sNTBRZHBMa2xHa19NLUhtd1FqclNkb3Y4TVd1WkVoeWlQVzdmbmlMeGJvaVB2LV9oTFdMSHloOHlFam9zV3pQTG44Q2RaSU04VDB6RXVTbmJEVmhuREh1RnJBUEREd3ZRX3NESWZFbGQtcFBDNUpIWnhTSDJNcDU5X3Jnb2NCWUZydG5xWUQ3TUlEWTZtTEx4NE9iR2VpbDRxVEI5LXVsYW5fS2c?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTVRHYnFSRjBZamE5NERNSUNWeXVnWUd5TVVSanhJalZlSkVlRjg2RjZJTnd6VU83WWpmUTc5REkyNXVOV2VodjFqOFBycWJEUjg3dHJPRmtrdG55RFNFTXBlREFvZmdEWXFITzNfRUtfMVBKRllkRnhWS1VFMXZ4cGh2dlRGY3Nja3BUeHVxNzdZd3EyLVA1X1RNaw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "NEPAL DECLARA MUERTOS A CASI CUATRO MIL DESAPARECIDOS POR RIADAS",
+      "normalizedTokens": [
+        "nepal",
+        "declara",
+        "muertos",
+        "casi",
+        "cuatro",
+        "mil",
+        "desaparecidos",
+        "riadas"
+      ],
+      "date": "2026-12-04T08:31:59.343Z"
+    },
+    {
+      "title": "Declararan oficialmente muertos en Nepal a miles de desaparecidos tras las catastróficas inundaciones de agosto",
+      "normalizedTokens": [
+        "declararan",
+        "oficialmente",
+        "muertos",
+        "nepal",
+        "miles",
+        "desaparecidos",
+        "catastroficas",
+        "inundaciones",
+        "agosto"
+      ],
+      "date": "2026-12-04T08:31:59.341Z"
+    },
     {
       "title": "ATAQUE CON INTELIGENCIA ARTIFICIAL VULNERA DATOS DE DOORDASH",
       "normalizedTokens": [
@@ -7517,31 +7547,6 @@
         "age"
       ],
       "date": "2026-11-16T05:01:34.759Z"
-    },
-    {
-      "title": "LOS CIEN DIAS DE DE LA ESPRIELLA EN COLOMBIA",
-      "normalizedTokens": [
-        "cien",
-        "dias",
-        "espriella",
-        "colombia"
-      ],
-      "date": "2026-11-15T21:47:16.763Z"
-    },
-    {
-      "title": "Un terremoto, incógnitas sobre las ayudas y una ola terrorista: los 100 días de gobierno de De la Espriella",
-      "normalizedTokens": [
-        "terremoto",
-        "incognitas",
-        "ayudas",
-        "ola",
-        "terrorista",
-        "100",
-        "dias",
-        "gobierno",
-        "espriella"
-      ],
-      "date": "2026-11-15T21:47:16.761Z"
     }
   ]
 }
