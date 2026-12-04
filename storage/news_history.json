@@ -453,9 +453,36 @@
     "https://www.bbc.com/mundo/articles/cmlyd9nyw34xo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMk9sNTBRZHBMa2xHa19NLUhtd1FqclNkb3Y4TVd1WkVoeWlQVzdmbmlMeGJvaVB2LV9oTFdMSHloOHlFam9zV3pQTG44Q2RaSU04VDB6RXVTbmJEVmhuREh1RnJBUEREd3ZRX3NESWZFbGQtcFBDNUpIWnhTSDJNcDU5X3Jnb2NCWUZydG5xWUQ3TUlEWTZtTEx4NE9iR2VpbDRxVEI5LXVsYW5fS2c?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTVRHYnFSRjBZamE5NERNSUNWeXVnWUd5TVVSanhJalZlSkVlRjg2RjZJTnd6VU83WWpmUTc5REkyNXVOV2VodjFqOFBycWJEUjg3dHJPRmtrdG55RFNFTXBlREFvZmdEWXFITzNfRUtfMVBKRllkRnhWS1VFMXZ4cGh2dlRGY3Nja3BUeHVxNzdZd3EyLVA1X1RNaw?oc=5",
-    "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+    "https://www.dw.com/en/indonesia-over-60-killed-in-riots-over-papua-independence/a-80138282?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "VIOLENCIA EN PAPUA DEJA MÁS DE 60 MUERTOS TRAS PROTESTAS INDEPENDENTISTAS",
+      "normalizedTokens": [
+        "violencia",
+        "papua",
+        "deja",
+        "mas",
+        "muertos",
+        "protestas",
+        "independentistas"
+      ],
+      "date": "2026-12-04T10:32:10.480Z"
+    },
+    {
+      "title": "Indonesia: Over 60 killed in riots over Papua independence",
+      "normalizedTokens": [
+        "indonesia",
+        "over",
+        "killed",
+        "riots",
+        "over",
+        "papua",
+        "independence"
+      ],
+      "date": "2026-12-04T10:32:10.478Z"
+    },
     {
       "title": "CINCO MUERTOS EN ACCIDENTE EN CENTRO NUCLEAR RUSO DE SAROV",
       "normalizedTokens": [
@@ -7517,34 +7544,6 @@
         "shophouse"
       ],
       "date": "2026-11-16T05:35:29.959Z"
-    },
-    {
-      "title": "ATENTADO CONTRA DIPUTADA AUSTRALIANA DESATA  POR VIOLENCIA POLÍTICA",
-      "normalizedTokens": [
-        "atentado",
-        "diputada",
-        "australiana",
-        "desata",
-        "violencia",
-        "politica"
-      ],
-      "date": "2026-11-16T05:16:22.042Z"
-    },
-    {
-      "title": "Australian MP 'full of gratitude' upon leaving hospital after alleged car attack",
-      "normalizedTokens": [
-        "australian",
-        "full",
-        "gratitude",
-        "upon",
-        "leaving",
-        "hospital",
-        "after",
-        "alleged",
-        "car",
-        "attack"
-      ],
-      "date": "2026-11-16T05:16:22.040Z"
     }
   ]
 }

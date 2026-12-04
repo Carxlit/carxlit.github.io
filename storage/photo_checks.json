@@ -2338,5 +2338,10 @@
     "relevant": false,
     "reason": "La imagen muestra policías tácticos de Estados Unidos (con parches de la policía de Minneapolis) y no tiene relación con un accidente en un centro nuclear en Rusia.",
     "at": "2026-12-04T09:02:40.916Z"
+  },
+  "0d8bd616f6997f26:ffbs5u77q": {
+    "relevant": true,
+    "reason": "Muestra disturbios y neumáticos ardiendo en una calle de Papúa durante las protestas violentas.",
+    "at": "2026-12-04T10:32:07.524Z"
   }
 }
