@@ -455,9 +455,35 @@
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTVRHYnFSRjBZamE5NERNSUNWeXVnWUd5TVVSanhJalZlSkVlRjg2RjZJTnd6VU83WWpmUTc5REkyNXVOV2VodjFqOFBycWJEUjg3dHJPRmtrdG55RFNFTXBlREFvZmdEWXFITzNfRUtfMVBKRllkRnhWS1VFMXZ4cGh2dlRGY3Nja3BUeHVxNzdZd3EyLVA1X1RNaw?oc=5",
     "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/en/indonesia-over-60-killed-in-riots-over-papua-independence/a-80138282?maca=en-rss-en-all-1573-rdf",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzWGZFZlhjU19rUnZ1RlVMeFY5RjU4YzlsZHJTdmJGUVc4VHFqbXR6ZG41TlphYzVLb090YzAwaUs4aERMM05JaUtrTExqazJsWDNOdGRhWnhYV1RXVmFfaGdkTFY5Wm1vZzhUangtRVZjUGh3QmdHSg?oc=5"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzWGZFZlhjU19rUnZ1RlVMeFY5RjU4YzlsZHJTdmJGUVc4VHFqbXR6ZG41TlphYzVLb090YzAwaUs4aERMM05JaUtrTExqazJsWDNOdGRhWnhYV1RXVmFfaGdkTFY5Wm1vZzhUangtRVZjUGh3QmdHSg?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeXlrekduS3JBcTQ5MDl3Q19EUTV1bkQ3Q2JMWE5XR19NRkk0bnpXczRKbk84UGVxODY3MTBQeF8yRkt1aTh4d2NJS0RiczEtajNOcUFvN0FaMHZRbk1BOTg0UjhjRzNBeGdWU2dSNEZ3akgtMENhX1hET21lNWpvWndhNTJOWmhZbU8ybjlDa2VNanVyYWo2dWt3QmdKV0x5NmtrU2tBLVJYdzFoZVkwOXplQlJSd9IBuwFBVV95cUxPMm40ZzJXUXB5d3dWaHhwWlN3Smx3ZFhOZTFXdFhLMW01RjVyQldJZHBmdzc0cE5hSmxuVFE5SExHTGszZU1COWtBV09Ncnc3ZFJteG5WVGhmWGhjVFpUNFp2NlE2TFZzY19CQkkwc1U2LUZyYWg0dk1jU3FycVRjUUNIay1vVzA3RGpzX2RWci10dmhJV3ppTkNKMEhPSkp6cU1sa2ZDcGVBU0ZXV2NPX1RLbGQxRGZPZWg4?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "LA INTELIGENCIA ARTIFICIAL FRENA EL EMPLEO JUVENIL EN ESTADOS UNIDOS",
+      "normalizedTokens": [
+        "inteligencia",
+        "artificial",
+        "frena",
+        "empleo",
+        "juvenil",
+        "estados",
+        "unidos"
+      ],
+      "date": "2026-12-04T23:56:45.711Z"
+    },
+    {
+      "title": "La inteligencia artificial transforma el mercado laboral en EEUU",
+      "normalizedTokens": [
+        "inteligencia",
+        "artificial",
+        "transforma",
+        "mercado",
+        "laboral",
+        "eeuu"
+      ],
+      "date": "2026-12-04T23:56:45.708Z"
+    },
     {
       "title": "MERCADO AJUSTA EXPECTATIVAS DE INFLACIÓN Y DÓLAR EN ARGENTINA",
       "normalizedTokens": [
@@ -7527,35 +7553,6 @@
         "crisis"
       ],
       "date": "2026-11-16T11:47:13.278Z"
-    },
-    {
-      "title": "YOLANDA DÍAZ RETIRA SU CANDIDATURA A DIRIGIR LA OIT",
-      "normalizedTokens": [
-        "yolanda",
-        "diaz",
-        "retira",
-        "candidatura",
-        "dirigir",
-        "oit"
-      ],
-      "date": "2026-11-16T11:31:41.302Z"
-    },
-    {
-      "title": "Yolanda Díaz retira su candidatura a la OIT y acusa a su dirección de provocar \"la peor crisis de su historia\"",
-      "normalizedTokens": [
-        "yolanda",
-        "diaz",
-        "retira",
-        "candidatura",
-        "oit",
-        "acusa",
-        "direccion",
-        "provocar",
-        "peor",
-        "crisis",
-        "historia"
-      ],
-      "date": "2026-11-16T11:31:41.300Z"
     }
   ]
 }
