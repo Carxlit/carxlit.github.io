@@ -458,6 +458,40 @@
   ],
   "processedSignatures": [
     {
+      "title": "MOSCÚ ACUSA A LONDRES Y PARÍS DE TRAMAR GUERRA NUCLEAR",
+      "normalizedTokens": [
+        "moscu",
+        "acusa",
+        "londres",
+        "paris",
+        "tramar",
+        "guerra",
+        "nuclear"
+      ],
+      "date": "2026-12-04T11:08:25.593Z"
+    },
+    {
+      "title": "Rusia acusa a los aliados de la OTAN de planear una guerra nuclear a raíz de una llamada telefónica que, según ellos, nunca tuvo lugar",
+      "normalizedTokens": [
+        "rusia",
+        "acusa",
+        "aliados",
+        "otan",
+        "planear",
+        "guerra",
+        "nuclear",
+        "raiz",
+        "llamada",
+        "telefonica",
+        "segun",
+        "ellos",
+        "nunca",
+        "tuvo",
+        "lugar"
+      ],
+      "date": "2026-12-04T11:08:25.589Z"
+    },
+    {
       "title": "VIOLENCIA EN PAPUA DEJA MÁS DE 60 MUERTOS TRAS PROTESTAS INDEPENDENTISTAS",
       "normalizedTokens": [
         "violencia",
@@ -7518,32 +7552,6 @@
         "island"
       ],
       "date": "2026-11-16T08:02:37.995Z"
-    },
-    {
-      "title": "INCENDIO EN PHUKET DEJA ELEVADO SALDO MORTAL Y EXPONE FALLAS DE SEGURIDAD",
-      "normalizedTokens": [
-        "incendio",
-        "phuket",
-        "deja",
-        "elevado",
-        "saldo",
-        "mortal",
-        "expone",
-        "fallas",
-        "seguridad"
-      ],
-      "date": "2026-11-16T05:35:29.960Z"
-    },
-    {
-      "title": "11 killed, 16 injured in fire at Phuket shophouse",
-      "normalizedTokens": [
-        "killed",
-        "injured",
-        "fire",
-        "phuket",
-        "shophouse"
-      ],
-      "date": "2026-11-16T05:35:29.959Z"
     }
   ]
 }
