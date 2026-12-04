@@ -2328,5 +2328,15 @@
     "relevant": true,
     "reason": "Muestra la devastación causada por riadas e inundaciones en una zona urbana cercana al río en Nepal.",
     "at": "2026-12-04T08:31:57.029Z"
+  },
+  "46247518777d92d3:txlyrgcoi": {
+    "relevant": false,
+    "reason": "muestra únicamente el logotipo de la corporación Rosatom en lugar de representar el accidente o el centro nuclear.",
+    "at": "2026-12-04T09:02:28.487Z"
+  },
+  "6f69fab0317f23b2:txlyrgcoi": {
+    "relevant": false,
+    "reason": "La imagen muestra policías tácticos de Estados Unidos (con parches de la policía de Minneapolis) y no tiene relación con un accidente en un centro nuclear en Rusia.",
+    "at": "2026-12-04T09:02:40.916Z"
   }
 }
