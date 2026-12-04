@@ -447,9 +447,44 @@
     "https://www.europapress.es/internacional/noticia-ejercito-eeuu-fija-sabado-ejecucion-fusilamiento-autor-masacre-fort-hood-20261203053752.html",
     "https://elpais.com/internacional/2026-12-02/rusia-causa-14-muertos-en-bombardeos-contra-kiev-y-la-estacion-de-autobuses-de-jarkov.html",
     "https://www.xataka.com.mx/automovil/mexico-extiende-2027-decreto-para-importar-autos-usados-estados-unidos-deja-fuera-a-autos-chuecos",
-    "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-hablando-su-dependencia-tecnologica-airbus-asml-bmw-quieren-empezar-a-resolverla-juntos"
+    "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-hablando-su-dependencia-tecnologica-airbus-asml-bmw-quieren-empezar-a-resolverla-juntos",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTk1HLXAxdHkwY29FSEwzNDNhcG5LNGRidzQxUW8wRV9WX1lNenVYLUVuNTR5eHd3ZWh4SE5XdDJqTTRYWEFUY3E3Zk9hTHAybENGWFR2UWZKS1VjenJ0WU9ZQVhjVk9aOWNWVEdLMkRWbm9EYTd6MmY3VTRjZHoxaWhaZksxS28?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "MOSCÚ ACUSA A LONDRES Y PARÍS DE TRAMAR GUERRA NUCLEAR",
+      "normalizedTokens": [
+        "moscu",
+        "acusa",
+        "londres",
+        "paris",
+        "tramar",
+        "guerra",
+        "nuclear"
+      ],
+      "date": "2026-12-04T01:12:38.286Z"
+    },
+    {
+      "title": "Rusia acusa a los aliados de la OTAN de planear una guerra nuclear a raíz de una llamada telefónica que, según ellos, nunca tuvo lugar",
+      "normalizedTokens": [
+        "rusia",
+        "acusa",
+        "aliados",
+        "otan",
+        "planear",
+        "guerra",
+        "nuclear",
+        "raiz",
+        "llamada",
+        "telefonica",
+        "segun",
+        "ellos",
+        "nunca",
+        "tuvo",
+        "lugar"
+      ],
+      "date": "2026-12-04T01:12:38.284Z"
+    },
     {
       "title": "GIGANTES INDUSTRIALES EUROPEOS UNEN FUERZAS CONTRA LA DEPENDENCIA DIGITAL",
       "normalizedTokens": [
@@ -7502,31 +7537,6 @@
         "kremlin"
       ],
       "date": "2026-11-15T17:39:14.285Z"
-    },
-    {
-      "title": "LA MILITARIZACIÓN Y EL ALINEAMIENTO DE COLOMBIA CON ESTADOS UNIDOS",
-      "normalizedTokens": [
-        "militarizacion",
-        "alineamiento",
-        "colombia",
-        "estados",
-        "unidos"
-      ],
-      "date": "2026-11-15T16:05:08.337Z"
-    },
-    {
-      "title": "Cien días de De la Espriella en Colombia: entre la guerra al crimen y las redes sociales",
-      "normalizedTokens": [
-        "cien",
-        "dias",
-        "espriella",
-        "colombia",
-        "guerra",
-        "crimen",
-        "redes",
-        "sociales"
-      ],
-      "date": "2026-11-15T16:05:08.335Z"
     }
   ]
 }
