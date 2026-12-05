@@ -467,6 +467,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "OCCIDENTE PRESIONA A MOSCÚ PARA FIJAR FECHA DE NEGOCIACIONES SOBRE UCRANIA",
+      "normalizedTokens": [
+        "occidente",
+        "presiona",
+        "moscu",
+        "fijar",
+        "fecha",
+        "negociaciones",
+        "ucrania"
+      ],
+      "date": "2026-12-05T12:17:28.582Z"
+    },
+    {
+      "title": "Reino Unido, la OTAN y la Unión Europea piden a Rusia iniciar negociaciones sobre Ucrania «sin más demora»",
+      "normalizedTokens": [
+        "reino",
+        "unido",
+        "otan",
+        "union",
+        "europea",
+        "piden",
+        "rusia",
+        "iniciar",
+        "negociaciones",
+        "ucrania",
+        "mas",
+        "demora"
+      ],
+      "date": "2026-12-05T12:17:28.579Z"
+    },
+    {
       "title": "HOMENAJE EN FRANCIA REVELA LA FRACTURA SOBRE EL RACISMO ESTRUCTURAL",
       "normalizedTokens": [
         "homenaje",
@@ -7523,30 +7554,6 @@
         "unidos"
       ],
       "date": "2026-11-17T05:16:38.583Z"
-    },
-    {
-      "title": "CALIFORNIA DEMANDA A OPENAI POR ATAQUES DE AGENTES DE IA",
-      "normalizedTokens": [
-        "california",
-        "demanda",
-        "openai",
-        "ataques",
-        "agentes"
-      ],
-      "date": "2026-11-16T21:42:36.758Z"
-    },
-    {
-      "title": "California sues OpenAI over rogue AI hacking incidents",
-      "normalizedTokens": [
-        "california",
-        "sues",
-        "openai",
-        "over",
-        "rogue",
-        "hacking",
-        "incidents"
-      ],
-      "date": "2026-11-16T21:42:36.756Z"
     }
   ]
 }
