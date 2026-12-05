@@ -2378,5 +2378,20 @@
     "relevant": false,
     "reason": "La imagen muestra un barco en llamas en alta mar, lo cual no tiene relación con la compra de oro por parte de bancos centrales.",
     "at": "2026-12-05T02:55:25.008Z"
+  },
+  "881a8530e2bff80a:5ty87mell": {
+    "relevant": false,
+    "reason": "La imagen muestra una patrulla policial genérica y no el accidente de tráfico o el túnel de Fujian en China mencionado en el titular.",
+    "at": "2026-12-05T05:31:44.902Z"
+  },
+  "4c63deed0977955e:5ty87mell": {
+    "relevant": false,
+    "reason": "la imagen muestra vehículos quemados y bomberos en Ucrania (placa visible AA 6270 HH), mientras la noticia trata sobre un incendio en un túnel en China.",
+    "at": "2026-12-05T05:31:51.825Z"
+  },
+  "2df4f58c993825c8:5ty87mell": {
+    "relevant": true,
+    "reason": "La imagen muestra un grave incendio dentro de un túnel carretero en China, ilustrando directamente la noticia.",
+    "at": "2026-12-05T05:31:56.983Z"
   }
 }
