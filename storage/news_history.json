@@ -463,9 +463,39 @@
     "https://www.dw.com/es/incendio-en-un-túnel-vial-causa-26-muertos-en-el-este-de-china/a-80147413?maca=spa-rss-sp-all-1122-rdf",
     "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
     "https://www.dw.com/es/mueren-23-migrantes-africanos-en-naufragio-frente-a-costas-de-túnez/a-80147249?maca=spa-rss-sp-all-1122-rdf",
-    "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
+    "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
+    "https://www.xataka.com.mx/cine-y-tv/angelina-jolie-a-sus-51-anos-cuando-me-miro-espejo-veo-que-me-parezco-a-mi-madre-me-reconforta-me-veo-envejecer-me-encanta"
   ],
   "processedSignatures": [
+    {
+      "title": "JOLIE RECHAZA LA INDUSTRIA DE LA ESTÉTICA EN HOLLYWOOD",
+      "normalizedTokens": [
+        "jolie",
+        "rechaza",
+        "industria",
+        "estetica",
+        "hollywood"
+      ],
+      "date": "2026-12-05T23:05:02.459Z"
+    },
+    {
+      "title": "Angelina Jolie a sus 51 años: \"Cuando me miro en el espejo y veo que me parezco a mi madre, me reconforta. Me veo envejecer y me encanta\"",
+      "normalizedTokens": [
+        "angelina",
+        "jolie",
+        "anos",
+        "miro",
+        "espejo",
+        "veo",
+        "parezco",
+        "madre",
+        "reconforta",
+        "veo",
+        "envejecer",
+        "encanta"
+      ],
+      "date": "2026-12-05T23:05:02.457Z"
+    },
     {
       "title": "BANCOS CENTRALES COMPRAN 40 TONELADAS DE ORO CON CHINA AL FRENTE",
       "normalizedTokens": [
@@ -7527,32 +7557,6 @@
         "says"
       ],
       "date": "2026-11-17T05:46:42.536Z"
-    },
-    {
-      "title": "ATAQUE DE COLONOS ISRAELÍES EN CISJORDANIA DEJA UNA MUJER MUERTA",
-      "normalizedTokens": [
-        "ataque",
-        "colonos",
-        "israelies",
-        "cisjordania",
-        "deja",
-        "mujer",
-        "muerta"
-      ],
-      "date": "2026-11-17T05:31:50.718Z"
-    },
-    {
-      "title": "Gunfire erupts in occupied West Bank settler attack",
-      "normalizedTokens": [
-        "gunfire",
-        "erupts",
-        "occupied",
-        "west",
-        "bank",
-        "settler",
-        "attack"
-      ],
-      "date": "2026-11-17T05:31:50.716Z"
     }
   ]
 }
