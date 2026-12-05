@@ -458,9 +458,38 @@
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzWGZFZlhjU19rUnZ1RlVMeFY5RjU4YzlsZHJTdmJGUVc4VHFqbXR6ZG41TlphYzVLb090YzAwaUs4aERMM05JaUtrTExqazJsWDNOdGRhWnhYV1RXVmFfaGdkTFY5Wm1vZzhUangtRVZjUGh3QmdHSg?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeXlrekduS3JBcTQ5MDl3Q19EUTV1bkQ3Q2JMWE5XR19NRkk0bnpXczRKbk84UGVxODY3MTBQeF8yRkt1aTh4d2NJS0RiczEtajNOcUFvN0FaMHZRbk1BOTg0UjhjRzNBeGdWU2dSNEZ3akgtMENhX1hET21lNWpvWndhNTJOWmhZbU8ybjlDa2VNanVyYWo2dWt3QmdKV0x5NmtrU2tBLVJYdzFoZVkwOXplQlJSd9IBuwFBVV95cUxPMm40ZzJXUXB5d3dWaHhwWlN3Smx3ZFhOZTFXdFhLMW01RjVyQldJZHBmdzc0cE5hSmxuVFE5SExHTGszZU1COWtBV09Ncnc3ZFJteG5WVGhmWGhjVFpUNFp2NlE2TFZzY19CQkkwc1U2LUZyYWg0dk1jU3FycVRjUUNIay1vVzA3RGpzX2RWci10dmhJV3ppTkNKMEhPSkp6cU1sa2ZDcGVBU0ZXV2NPX1RLbGQxRGZPZWg4?oc=5",
     "https://elpais.com/internacional/2026-12-04/la-presencia-del-partido-de-le-pen-en-el-homenaje-a-las-victimas-del-atentado-racista-de-trappes-indigna-a-los-familiares.html",
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMU9pbDVkYWpMazBpVkkzT213Z1dmVFUyaTZ0WDVLSkc0UHNSakVFeUFpeFNGVjRBdlpZWlRiNmEzRzF1Vmt0NG9ZRk1iVEE1el9xc3lnbFIwTWxVT253RHhwd2lQSTAtLUxhblAxVDgwbGw4ZGRVeFg2YWtrR0lackg0SjV5UDQyOWQ5VUYzdE9ueldmMHllS2hiQWF3cjh1dXNzQkZoNTU0ZVIyWEtVREhZQ1p1aDZEeHQ0OGFkSEJpOF9DcGE2Q0VaQ0dVOEFWanpGa2VUQUpkV2F3?oc=5"
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMU9pbDVkYWpMazBpVkkzT213Z1dmVFUyaTZ0WDVLSkc0UHNSakVFeUFpeFNGVjRBdlpZWlRiNmEzRzF1Vmt0NG9ZRk1iVEE1el9xc3lnbFIwTWxVT253RHhwd2lQSTAtLUxhblAxVDgwbGw4ZGRVeFg2YWtrR0lackg0SjV5UDQyOWQ5VUYzdE9ueldmMHllS2hiQWF3cjh1dXNzQkZoNTU0ZVIyWEtVREhZQ1p1aDZEeHQ0OGFkSEJpOF9DcGE2Q0VaQ0dVOEFWanpGa2VUQUpkV2F3?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV0daUFBhMU8yeDB5bXhCa3l4a3Q3bklELVRoOGNiVFBROHI5SDdDdjNiZjc3VFF0TVEtSmphU0Q1dy1KTXFRRWtSMGdxTVc1R1I4YU05YXF4ZF81NmZJNU9oSTR6aldOV1RZWkszMzBmZllSMl9VcG9Cc3o1T1VuV1VQS0xUYlBkUzhLTWctNlBXRnpSekMwYkFjS2ZDUlFJcGZUemNuMnNWLUdMeEpzcHpjSzg1aHJ4cUVJQ21n?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "BANCOS CENTRALES COMPRAN 40 TONELADAS DE ORO CON CHINA AL FRENTE",
+      "normalizedTokens": [
+        "bancos",
+        "centrales",
+        "compran",
+        "toneladas",
+        "oro",
+        "china",
+        "frente"
+      ],
+      "date": "2026-12-05T02:55:28.497Z"
+    },
+    {
+      "title": "Bancos centrales globales compran 40 toneladas de oro en octubre, China lidera",
+      "normalizedTokens": [
+        "bancos",
+        "centrales",
+        "globales",
+        "compran",
+        "toneladas",
+        "oro",
+        "octubre",
+        "china",
+        "lidera"
+      ],
+      "date": "2026-12-05T02:55:28.495Z"
+    },
     {
       "title": "OCCIDENTE PRESIONA A MOSCÚ PARA FIJAR FECHA DE NEGOCIACIONES SOBRE UCRANIA",
       "normalizedTokens": [
@@ -7518,43 +7547,6 @@
         "sangre"
       ],
       "date": "2026-11-16T14:33:28.027Z"
-    },
-    {
-      "title": "ESTADOS UNIDOS OFRECE RECOMPENSA PARA PROTEGER SU INFRAESTRUCTURA HIDRÁULICA",
-      "normalizedTokens": [
-        "estados",
-        "unidos",
-        "ofrece",
-        "recompensa",
-        "proteger",
-        "infraestructura",
-        "hidraulica"
-      ],
-      "date": "2026-11-16T13:21:45.543Z"
-    },
-    {
-      "title": "A finales de 1986, un buque vació su agua de lastre en los Grandes Lagos. Ahora EEUU ofrece 200.000 dólares a quien solucione la plaga de mejillones que ha provocado",
-      "normalizedTokens": [
-        "finales",
-        "1986",
-        "buque",
-        "vacio",
-        "agua",
-        "lastre",
-        "grandes",
-        "lagos",
-        "ahora",
-        "eeuu",
-        "ofrece",
-        "200",
-        "000",
-        "dolares",
-        "solucione",
-        "plaga",
-        "mejillones",
-        "provocado"
-      ],
-      "date": "2026-11-16T13:21:45.541Z"
     }
   ]
 }

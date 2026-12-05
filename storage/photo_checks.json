@@ -2363,5 +2363,20 @@
     "relevant": true,
     "reason": "Muestra la bandera de la OTAN, una de las principales organizaciones occidentales implicadas en la noticia.",
     "at": "2026-12-05T01:58:06.537Z"
+  },
+  "3b0e23b99ecd2bab:rxwlv8whq": {
+    "relevant": false,
+    "reason": "La imagen muestra a magnates de la tecnología en lugar de bancos centrales, reservas de oro o instituciones chinas.",
+    "at": "2026-12-05T02:55:17.237Z"
+  },
+  "0d93320e17cc83dd:rxwlv8whq": {
+    "relevant": false,
+    "reason": "La imagen muestra a figuras políticas en una reunión y no está relacionada con la compra de oro por parte de bancos centrales.",
+    "at": "2026-12-05T02:55:21.570Z"
+  },
+  "8bb15fdbdd841e11:rxwlv8whq": {
+    "relevant": false,
+    "reason": "La imagen muestra un barco en llamas en alta mar, lo cual no tiene relación con la compra de oro por parte de bancos centrales.",
+    "at": "2026-12-05T02:55:25.008Z"
   }
 }
