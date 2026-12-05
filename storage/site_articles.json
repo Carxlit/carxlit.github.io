@@ -1,5 +1,80 @@
 [
   {
+    "slug": "secuestro-reko-diq-expone-vulnerabilidad-mineria-eb54",
+    "path": "noticias/secuestro-reko-diq-expone-vulnerabilidad-mineria-eb54/",
+    "title": "El secuestro en Reko Diq expone la vulnerabilidad de la minería extranjera en Pakistán",
+    "headline": "MILITANTES SECUETRAN TRABAJADORES EN MINA REKO DIQ PAKISTÁN",
+    "dek": "La toma de al menos 30 trabajadores como rehenes en un proyecto canadiense en Baluchistán amenaza los planes de Islamabad para captar capital extranjero.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "France 24",
+    "image": "img/secuestro-reko-diq-expone-vulnerabilidad-mineria-eb54.jpg",
+    "photo": "img/secuestro-reko-diq-expone-vulnerabilidad-mineria-eb54-foto.jpg",
+    "publishedAt": "2026-12-05T06:46:33.539Z",
+    "article": {
+      "slug": "secuestro-reko-diq-expone-vulnerabilidad-mineria-eb54",
+      "title": "El secuestro en Reko Diq expone la vulnerabilidad de la minería extranjera en Pakistán",
+      "dek": "La toma de al menos 30 trabajadores como rehenes en un proyecto canadiense en Baluchistán amenaza los planes de Islamabad para captar capital extranjero.",
+      "keyFacts": [
+        "Al menos 30 trabajadores fueron tomados como rehenes, incluyendo al menos dos ciudadanos australianos.",
+        "El ataque ocurrió en el proyecto minero de cobre y oro de Reko Diq, operado por capital canadiense en Pakistán.",
+        "La información oficial sobre el asalto fue confirmada por las autoridades locales durante un sábado en desarrollo."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Al menos 30 trabajadores, entre los que figuran por lo menos dos ciudadanos de nacionalidad australiana, fueron retenidos en calidad de rehenes tras un ataque miliciano perpetrado contra la infraestructura del proyecto minero de Reko Diq.",
+            "La información fue confirmada por las autoridades locales, quienes señalaron el carácter violento de la incursión en uno de los enclaves extractivos más ambiciosos del país asiático."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El yacimiento de Reko Diq, centrado en la extracción de cobre y oro, cuenta con participación y operación de capital canadiense, constituyéndose como una pieza central en los esfuerzos de Islamabad por revitalizar su economía mediante la atracción masiva de inversión extranjera directa.",
+            "Sin embargo, la provincia de Baluchistán donde se localiza el proyecto opera desde hace décadas como un escenario de tensiones profundas, disputas territoriales y actividad insurgente que desafía de manera constante la autoridad central del Estado pakistaní."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la cobertura convencional de los medios internacionales se limita a registrar el número de rehenes y la nacionalidad de los afectados, la dimensión crítica del evento radica en su impacto sistémico sobre la doctrina económica del gobierno pakistaní.",
+            "El asalto demuestra que los corredores de recursos diseñados para la exportación y el desarrollo industrial carecen de un paraguas de seguridad real, evidenciando que las garantías estatales ofrecidas a las multinacionales occidentales son papel mojado frente a la capacidad de acción de los grupos armados locales."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este tablero, los grupos insurgentes locales ganan capacidad de presión política y disuasión al demostrar que pueden vulnerar proyectos estratégicos de alta visibilidad internacional con total impunidad.",
+            "Por el contrario, el Estado pakistaní y las corporaciones canadienses pierden margen de maniobra; Islamabad ve cómo se ahuyenta al capital extranjero que tanto necesita, y las empresas enfrentan costos de seguridad insostenibles o la necesidad de paralizar sus operaciones."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Resulta imperativo observar las respuestas diplomáticas y de seguridad que adoptarán el gobierno de Canadá y las autoridades de Australia ante la toma de sus ciudadanos como rehenes.",
+            "Asimismo, el desenlace de esta crisis marcará un precedente sobre el futuro de los megaproyectos mineros en regiones periféricas asediadas por la violencia armada y la inestabilidad institucional."
+          ]
+        }
+      ],
+      "tags": [
+        "Pakistán",
+        "Minería",
+        "Canadá",
+        "Baluchistán",
+        "Seguridad"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "At least 30 hostages taken at Canadian-run Reko Diq copper-gold mine in Pakistan",
+          "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
+        }
+      ],
+      "wordCount": 377
+    },
+    "blindSpot": "El secuestro masivo no es un mero incidente de seguridad local, sino un golpe directo a la viabilidad del corredor minero de Baluchistán y a la desesperada apuesta de Islamabad por atraer capital extranjero occidental en plena crisis económica."
+  },
+  {
     "slug": "naufragio-tunez-expone-limites-geopoliticos-control-h9cx",
     "path": "noticias/naufragio-tunez-expone-limites-geopoliticos-control-h9cx/",
     "title": "El naufragio en Túnez expone los límites geopolíticos del control fronterizo europeo",

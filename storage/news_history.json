@@ -462,9 +462,40 @@
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV0daUFBhMU8yeDB5bXhCa3l4a3Q3bklELVRoOGNiVFBROHI5SDdDdjNiZjc3VFF0TVEtSmphU0Q1dy1KTXFRRWtSMGdxTVc1R1I4YU05YXF4ZF81NmZJNU9oSTR6aldOV1RZWkszMzBmZllSMl9VcG9Cc3o1T1VuV1VQS0xUYlBkUzhLTWctNlBXRnpSekMwYkFjS2ZDUlFJcGZUemNuMnNWLUdMeEpzcHpjSzg1aHJ4cUVJQ21n?oc=5",
     "https://www.dw.com/es/incendio-en-un-túnel-vial-causa-26-muertos-en-el-este-de-china/a-80147413?maca=spa-rss-sp-all-1122-rdf",
     "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
-    "https://www.dw.com/es/mueren-23-migrantes-africanos-en-naufragio-frente-a-costas-de-túnez/a-80147249?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/mueren-23-migrantes-africanos-en-naufragio-frente-a-costas-de-túnez/a-80147249?maca=spa-rss-sp-all-1122-rdf",
+    "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
   ],
   "processedSignatures": [
+    {
+      "title": "MILITANTES SECUETRAN TRABAJADORES EN MINA REKO DIQ PAKISTÁN",
+      "normalizedTokens": [
+        "militantes",
+        "secuetran",
+        "trabajadores",
+        "mina",
+        "reko",
+        "diq",
+        "pakistan"
+      ],
+      "date": "2026-12-05T06:46:33.731Z"
+    },
+    {
+      "title": "At least 30 hostages taken at Canadian-run Reko Diq copper-gold mine in Pakistan",
+      "normalizedTokens": [
+        "least",
+        "hostages",
+        "taken",
+        "canadian",
+        "run",
+        "reko",
+        "diq",
+        "copper",
+        "gold",
+        "mine",
+        "pakistan"
+      ],
+      "date": "2026-12-05T06:46:33.729Z"
+    },
     {
       "title": "NAUFRAGIO EN TÚNEZ REVELA EL COSTO DE LA EXTERNALIZACIÓN FRONTERIZA",
       "normalizedTokens": [
@@ -7515,36 +7546,6 @@
         "europeos"
       ],
       "date": "2026-11-16T20:02:07.163Z"
-    },
-    {
-      "title": "TELEMUNDO ATLANTA  SOBRE PRIVACIDAD EN HERRAMIENTAS DE INTELIGENCIA ARTIFICIAL",
-      "normalizedTokens": [
-        "telemundo",
-        "atlanta",
-        "privacidad",
-        "herramientas",
-        "inteligencia",
-        "artificial"
-      ],
-      "date": "2026-11-16T18:58:34.520Z"
-    },
-    {
-      "title": "Telemundo Atlanta. . #VivirMejor | Cómo aprovechar la inteligencia artificial sin comprometer su información: https://tinyurl.com/uhjv8f4a",
-      "normalizedTokens": [
-        "telemundo",
-        "atlanta",
-        "vivirmejor",
-        "aprovechar",
-        "inteligencia",
-        "artificial",
-        "comprometer",
-        "informacion",
-        "https",
-        "tinyurl",
-        "com",
-        "uhjv8f4a"
-      ],
-      "date": "2026-11-16T18:58:34.518Z"
     }
   ]
 }
