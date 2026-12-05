@@ -456,9 +456,38 @@
     "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/en/indonesia-over-60-killed-in-riots-over-papua-independence/a-80138282?maca=en-rss-en-all-1573-rdf",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzWGZFZlhjU19rUnZ1RlVMeFY5RjU4YzlsZHJTdmJGUVc4VHFqbXR6ZG41TlphYzVLb090YzAwaUs4aERMM05JaUtrTExqazJsWDNOdGRhWnhYV1RXVmFfaGdkTFY5Wm1vZzhUangtRVZjUGh3QmdHSg?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeXlrekduS3JBcTQ5MDl3Q19EUTV1bkQ3Q2JMWE5XR19NRkk0bnpXczRKbk84UGVxODY3MTBQeF8yRkt1aTh4d2NJS0RiczEtajNOcUFvN0FaMHZRbk1BOTg0UjhjRzNBeGdWU2dSNEZ3akgtMENhX1hET21lNWpvWndhNTJOWmhZbU8ybjlDa2VNanVyYWo2dWt3QmdKV0x5NmtrU2tBLVJYdzFoZVkwOXplQlJSd9IBuwFBVV95cUxPMm40ZzJXUXB5d3dWaHhwWlN3Smx3ZFhOZTFXdFhLMW01RjVyQldJZHBmdzc0cE5hSmxuVFE5SExHTGszZU1COWtBV09Ncnc3ZFJteG5WVGhmWGhjVFpUNFp2NlE2TFZzY19CQkkwc1U2LUZyYWg0dk1jU3FycVRjUUNIay1vVzA3RGpzX2RWci10dmhJV3ppTkNKMEhPSkp6cU1sa2ZDcGVBU0ZXV2NPX1RLbGQxRGZPZWg4?oc=5"
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeXlrekduS3JBcTQ5MDl3Q19EUTV1bkQ3Q2JMWE5XR19NRkk0bnpXczRKbk84UGVxODY3MTBQeF8yRkt1aTh4d2NJS0RiczEtajNOcUFvN0FaMHZRbk1BOTg0UjhjRzNBeGdWU2dSNEZ3akgtMENhX1hET21lNWpvWndhNTJOWmhZbU8ybjlDa2VNanVyYWo2dWt3QmdKV0x5NmtrU2tBLVJYdzFoZVkwOXplQlJSd9IBuwFBVV95cUxPMm40ZzJXUXB5d3dWaHhwWlN3Smx3ZFhOZTFXdFhLMW01RjVyQldJZHBmdzc0cE5hSmxuVFE5SExHTGszZU1COWtBV09Ncnc3ZFJteG5WVGhmWGhjVFpUNFp2NlE2TFZzY19CQkkwc1U2LUZyYWg0dk1jU3FycVRjUUNIay1vVzA3RGpzX2RWci10dmhJV3ppTkNKMEhPSkp6cU1sa2ZDcGVBU0ZXV2NPX1RLbGQxRGZPZWg4?oc=5",
+    "https://elpais.com/internacional/2026-12-04/la-presencia-del-partido-de-le-pen-en-el-homenaje-a-las-victimas-del-atentado-racista-de-trappes-indigna-a-los-familiares.html"
   ],
   "processedSignatures": [
+    {
+      "title": "HOMENAJE EN FRANCIA REVELA LA FRACTURA SOBRE EL RACISMO ESTRUCTURAL",
+      "normalizedTokens": [
+        "homenaje",
+        "francia",
+        "revela",
+        "fractura",
+        "racismo",
+        "estructural"
+      ],
+      "date": "2026-12-05T00:53:26.726Z"
+    },
+    {
+      "title": "La presencia del partido de Le Pen en el homenaje a las víctimas del atentado racista de Trappes indigna a los familiares",
+      "normalizedTokens": [
+        "presencia",
+        "partido",
+        "pen",
+        "homenaje",
+        "victimas",
+        "atentado",
+        "racista",
+        "trappes",
+        "indigna",
+        "familiares"
+      ],
+      "date": "2026-12-05T00:53:26.724Z"
+    },
     {
       "title": "LA INTELIGENCIA ARTIFICIAL FRENA EL EMPLEO JUVENIL EN ESTADOS UNIDOS",
       "normalizedTokens": [
@@ -7526,33 +7555,6 @@
         "shows"
       ],
       "date": "2026-11-16T12:19:40.551Z"
-    },
-    {
-      "title": "ING PREVÉ DEBILITAMIENTO DEL DÓLAR EN 2027 POR LA FED",
-      "normalizedTokens": [
-        "ing",
-        "preve",
-        "debilitamiento",
-        "dolar",
-        "2027",
-        "fed"
-      ],
-      "date": "2026-11-16T11:47:13.283Z"
-    },
-    {
-      "title": "Dólar en 2027: ING anticipa una caída del 5% y advierte por la Fed y los riesgos de una crisis de IA",
-      "normalizedTokens": [
-        "dolar",
-        "2027",
-        "ing",
-        "anticipa",
-        "caida",
-        "advierte",
-        "fed",
-        "riesgos",
-        "crisis"
-      ],
-      "date": "2026-11-16T11:47:13.278Z"
     }
   ]
 }
