@@ -467,6 +467,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "HOMENAJE EN FRANCIA REVELA LA FRACTURA SOBRE EL RACISMO ESTRUCTURAL",
+      "normalizedTokens": [
+        "homenaje",
+        "francia",
+        "revela",
+        "fractura",
+        "racismo",
+        "estructural"
+      ],
+      "date": "2026-12-05T11:24:28.384Z"
+    },
+    {
+      "title": "La presencia del partido de Le Pen en el homenaje a las víctimas del atentado racista de Trappes indigna a los familiares",
+      "normalizedTokens": [
+        "presencia",
+        "partido",
+        "pen",
+        "homenaje",
+        "victimas",
+        "atentado",
+        "racista",
+        "trappes",
+        "indigna",
+        "familiares"
+      ],
+      "date": "2026-12-05T11:24:28.382Z"
+    },
+    {
       "title": "MILITANTES SECUETRAN TRABAJADORES EN MINA REKO DIQ PAKISTÁN",
       "normalizedTokens": [
         "militantes",
@@ -7519,33 +7547,6 @@
         "incidents"
       ],
       "date": "2026-11-16T21:42:36.756Z"
-    },
-    {
-      "title": "CINCO PAÍSES EUROPEOS IMPULSAN NUEVOS CENTROS DE DEPORTACIÓN EXTERNOS",
-      "normalizedTokens": [
-        "cinco",
-        "paises",
-        "europeos",
-        "impulsan",
-        "nuevos",
-        "centros",
-        "deportacion",
-        "externos"
-      ],
-      "date": "2026-11-16T20:02:07.165Z"
-    },
-    {
-      "title": "Deportaciones a Ruanda: el plan que impulsan cinco países europeos",
-      "normalizedTokens": [
-        "deportaciones",
-        "ruanda",
-        "plan",
-        "impulsan",
-        "cinco",
-        "paises",
-        "europeos"
-      ],
-      "date": "2026-11-16T20:02:07.163Z"
     }
   ]
 }
