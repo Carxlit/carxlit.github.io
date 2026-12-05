@@ -2393,5 +2393,10 @@
     "relevant": true,
     "reason": "La imagen muestra un grave incendio dentro de un túnel carretero en China, ilustrando directamente la noticia.",
     "at": "2026-12-05T05:31:56.983Z"
+  },
+  "20a44b15369ea7d1:5b3wwrhww": {
+    "relevant": true,
+    "reason": "Muestra los daños y escombros de un ataque en Kiev mencionados en el titular.",
+    "at": "2026-12-05T06:02:12.938Z"
   }
 }

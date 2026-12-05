@@ -1,5 +1,108 @@
 [
   {
+    "slug": "misiles-rusos-golpean-kiev-mientras-diplomacia-ypug",
+    "path": "noticias/misiles-rusos-golpean-kiev-mientras-diplomacia-ypug/",
+    "title": "Misiles rusos golpean Kiev mientras la diplomacia internacional entra en un callejón sin salida",
+    "headline": "MISILES RUSOS GOLPEAN KIEV MIENTRAS ESTADOS UNIDOS NEGOCIA",
+    "dek": "Un nuevo ataque balístico sobre la capital ucraniana deja al menos dos muertos y múltiples heridos. El episodio expone las tensiones de una guerra estancada y el giro en la postura de Washington.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "Al Jazeera",
+    "image": "img/misiles-rusos-golpean-kiev-mientras-diplomacia-ypug.jpg",
+    "photo": "img/misiles-rusos-golpean-kiev-mientras-diplomacia-ypug-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "jLxv7MGvFp0",
+      "title": "Russia Fires 40 Missiles at Kyiv, 5 Killed, 62 Hurt",
+      "channel": "Daily News Explained",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-05T06:02:15.812Z",
+    "article": {
+      "slug": "misiles-rusos-golpean-kiev-mientras-diplomacia-ypug",
+      "title": "Misiles rusos golpean Kiev mientras la diplomacia internacional entra en un callejón sin salida",
+      "dek": "Un nuevo ataque balístico sobre la capital ucraniana deja al menos dos muertos y múltiples heridos. El episodio expone las tensiones de una guerra estancada y el giro en la postura de Washington.",
+      "keyFacts": [
+        "Al menos dos personas murieron y once resultaron heridas en un ataque con misiles balísticos en Kiev, según la administración militar.",
+        "El alcalde Vitali Klitschko confirmó que doce personas sufrieron heridas, incluidos dos menores de 16 años.",
+        "Un ataque previo en el distrito norteño de Obolon dejó cuatro muertos y veinte hospitalizados tras impactar un centro comercial.",
+        "El secretario de Estado estadounidense, Marco Rubio, advirtió sobre el riesgo de expansión del conflicto a países vecinos como Polonia."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Al menos dos personas murieron y once resultaron heridas tras el impacto de misiles balísticos rusos en Kiev, de acuerdo con la información proporcionada por la administración militar de la capital ucraniana. El alcalde Vitali Klitschko elevó la cifra de heridos a doce e indicó que entre los afectados se encuentran dos adolescentes de 16 años.",
+            "Las autoridades locales confirmaron que se localizaron cuerpos bajo los escombros y se desplegaron labores de rescate en distintos puntos de la margen oriental del río Dnpró. Horas antes, los restos de un ataque con drones ya habían provocado daños materiales y cuatro heridos en el centro de la ciudad."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Estos episodios forman parte de una escalada sostenida de bombardeos rusos contra la capital y otras regiones ucranianas. Según los reportes oficiales, el pasado jueves un ataque contra un centro comercial en el distrito de Obolon, en el norte de Kiev, causó la muerte de al menos cuatro personas y dejó a veinte heridos hospitalizados.",
+            "La ofensiva aérea coincide con la llegada del invierno, un periodo en el cual las fuerzas rusas intensifican sistemáticamente sus ataques contra la red energética y las infraestructuras críticas del país para debilitar la resistencia civil."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La cobertura mediática tiende a enfocarse de manera exclusiva en el balance trágicas de víctimas y en la crudeza de los bombardeos urbanos. Sin embargo, el verdadero trasfondo geopolítico radica en el estancamiento de los esfuerzos de paz liderados por Estados Unidos, tras casi cinco años de conflicto abierto.",
+            "Mientras la administración estadounidense muestra señales de buscar un acercamiento en sus relaciones con Moscú, la mesa de negociación permanece bloqueada, dejando a Ucrania en una posición de extrema vulnerabilidad estratégica."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Moscú capitaliza la ventaja militar en el terreno y la fatiga de los aliados occidentales para consolidar su posición en cualquier futuro escenario de diálogo. Por el contrario, la población civil ucraniana asume el coste directo en vidas humanas y destrucción material.",
+            "En el plano internacional, Washington gestiona un delicado equilibrio diplomático mientras reconoce públicamente el riesgo de que el conflicto desborde las fronteras ucranianas, afectando a aliados directos en la OTAN como Polonia."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los analistas deben seguir de cerca los movimientos diplomáticos entre Washington y Moscú, así como la posible degradación definitiva de la infraestructura energética ucraniana ante la crudeza del invierno.",
+            "Asimismo, cualquier señal de spillover militar hacia países vecinos marcará un punto de inflexión en la escalada del conflicto."
+          ]
+        }
+      ],
+      "tags": [
+        "Ucrania",
+        "Rusia",
+        "Kiev",
+        "Geopolitica",
+        "Estados Unidos"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+          "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
+        },
+        {
+          "name": "eia.media",
+          "title": "Riots linked to Papua independence movement kill at least 64 in Indonesia · EIA",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd19ERlQ5QW8tbkNRZG91S1VsNXJmc3YxbTN2ald4QWQwb0JJZkw1YkJRUDAtZjJ1SU5ZXzhNaF9ZeHRrUlF0UTRvRFNuNGVKeEthYU01ZEtuZi1NMVBka29QdHZ0UkxZV1dnNXJZdU5mcnNkRGgxa3pvLTRkNXJiTUlLMng?oc=5"
+        },
+        {
+          "name": "Billboard",
+          "title": "Cómo ayudar a los afectados por los terremotos en Venezuela (Actualización)",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZFAydFFhNXJvdS02TWhPcUZ2c1BkLW5PMzRHMFoyc0dNZ0RpT29YbHpYdlktRXlVVzg0V3NIZVBWVDhBemNJcXdCV1FDbmdFUGtnN3NQYzR2MGdxZzllS1NkajBsUGJ4bUg5WjJpVmpNVnBGWVRna0NqcUVqT0diSER3WTE2Zw?oc=5"
+        },
+        {
+          "name": "AFP.com",
+          "title": "Ukraine says Russian strikes kill 15 in Kyiv region",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pN3hscWktU1hyOEpaWE51OEVSa3BNNmRBaEg4ZGEzREdrUk5aMlZnUWdhNkJEdGFUeFlOY2N2WWZMcW1IQi15N1k2UQ?oc=5"
+        },
+        {
+          "name": "eia.media",
+          "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUW9SRkh0d1h3ZGpsWnFrajhIdEp1MFZLakZUTE5IZU9BX2VOeXpiM3Y1eEdoSUZPZE1rMk1SUlhyNUl4bE83dlM3Q0R0MEZ0VEh6cHJnS2hFRkZTa0JOYXdoNVZFZExTSTZZeXpNcTBCbXlUU1ZOcThpOHpiSEllY09Hb1RwMjNTbUhmX1BzZU9zenBFa2c?oc=5"
+        }
+      ],
+      "wordCount": 432
+    },
+    "blindSpot": "Mientras la atención mediática se concentra en el balance de víctimas civiles, el verdadero trasfondo radica en el cambio de postura diplomática de Washington. La administración estadounidense busca acercar posturas con Moscú en paralelo al recrudecimiento de los bombardeos invernales sobre infraestructuras y zonas urbanas ucranianas."
+  },
+  {
     "slug": "incendio-tunel-fujian-expone-brechas-seguridad-rimz",
     "path": "noticias/incendio-tunel-fujian-expone-brechas-seguridad-rimz/",
     "title": "Incendio en un túnel de Fujian expone brechas de seguridad vial en China",
