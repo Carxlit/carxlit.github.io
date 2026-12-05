@@ -457,9 +457,41 @@
     "https://www.dw.com/en/indonesia-over-60-killed-in-riots-over-papua-independence/a-80138282?maca=en-rss-en-all-1573-rdf",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzWGZFZlhjU19rUnZ1RlVMeFY5RjU4YzlsZHJTdmJGUVc4VHFqbXR6ZG41TlphYzVLb090YzAwaUs4aERMM05JaUtrTExqazJsWDNOdGRhWnhYV1RXVmFfaGdkTFY5Wm1vZzhUangtRVZjUGh3QmdHSg?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeXlrekduS3JBcTQ5MDl3Q19EUTV1bkQ3Q2JMWE5XR19NRkk0bnpXczRKbk84UGVxODY3MTBQeF8yRkt1aTh4d2NJS0RiczEtajNOcUFvN0FaMHZRbk1BOTg0UjhjRzNBeGdWU2dSNEZ3akgtMENhX1hET21lNWpvWndhNTJOWmhZbU8ybjlDa2VNanVyYWo2dWt3QmdKV0x5NmtrU2tBLVJYdzFoZVkwOXplQlJSd9IBuwFBVV95cUxPMm40ZzJXUXB5d3dWaHhwWlN3Smx3ZFhOZTFXdFhLMW01RjVyQldJZHBmdzc0cE5hSmxuVFE5SExHTGszZU1COWtBV09Ncnc3ZFJteG5WVGhmWGhjVFpUNFp2NlE2TFZzY19CQkkwc1U2LUZyYWg0dk1jU3FycVRjUUNIay1vVzA3RGpzX2RWci10dmhJV3ppTkNKMEhPSkp6cU1sa2ZDcGVBU0ZXV2NPX1RLbGQxRGZPZWg4?oc=5",
-    "https://elpais.com/internacional/2026-12-04/la-presencia-del-partido-de-le-pen-en-el-homenaje-a-las-victimas-del-atentado-racista-de-trappes-indigna-a-los-familiares.html"
+    "https://elpais.com/internacional/2026-12-04/la-presencia-del-partido-de-le-pen-en-el-homenaje-a-las-victimas-del-atentado-racista-de-trappes-indigna-a-los-familiares.html",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMU9pbDVkYWpMazBpVkkzT213Z1dmVFUyaTZ0WDVLSkc0UHNSakVFeUFpeFNGVjRBdlpZWlRiNmEzRzF1Vmt0NG9ZRk1iVEE1el9xc3lnbFIwTWxVT253RHhwd2lQSTAtLUxhblAxVDgwbGw4ZGRVeFg2YWtrR0lackg0SjV5UDQyOWQ5VUYzdE9ueldmMHllS2hiQWF3cjh1dXNzQkZoNTU0ZVIyWEtVREhZQ1p1aDZEeHQ0OGFkSEJpOF9DcGE2Q0VaQ0dVOEFWanpGa2VUQUpkV2F3?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "OCCIDENTE PRESIONA A MOSCÚ PARA FIJAR FECHA DE NEGOCIACIONES SOBRE UCRANIA",
+      "normalizedTokens": [
+        "occidente",
+        "presiona",
+        "moscu",
+        "fijar",
+        "fecha",
+        "negociaciones",
+        "ucrania"
+      ],
+      "date": "2026-12-05T01:58:10.976Z"
+    },
+    {
+      "title": "Reino Unido, la OTAN y la Unión Europea piden a Rusia iniciar negociaciones sobre Ucrania «sin más demora»",
+      "normalizedTokens": [
+        "reino",
+        "unido",
+        "otan",
+        "union",
+        "europea",
+        "piden",
+        "rusia",
+        "iniciar",
+        "negociaciones",
+        "ucrania",
+        "mas",
+        "demora"
+      ],
+      "date": "2026-12-05T01:58:10.974Z"
+    },
     {
       "title": "HOMENAJE EN FRANCIA REVELA LA FRACTURA SOBRE EL RACISMO ESTRUCTURAL",
       "normalizedTokens": [
@@ -7523,38 +7555,6 @@
         "provocado"
       ],
       "date": "2026-11-16T13:21:45.541Z"
-    },
-    {
-      "title": "UCRANIA DESPLIEGA SU MAYOR ATAQUE MASIVO CON DRONES SOBRE RUSIA",
-      "normalizedTokens": [
-        "ucrania",
-        "despliega",
-        "mayor",
-        "ataque",
-        "masivo",
-        "drones",
-        "rusia"
-      ],
-      "date": "2026-11-16T12:19:40.561Z"
-    },
-    {
-      "title": "Ukraine launches biggest drone attack on Russia since war began, defence ministry data shows",
-      "normalizedTokens": [
-        "ukraine",
-        "launches",
-        "biggest",
-        "drone",
-        "attack",
-        "russia",
-        "since",
-        "war",
-        "began",
-        "defence",
-        "ministry",
-        "data",
-        "shows"
-      ],
-      "date": "2026-11-16T12:19:40.551Z"
     }
   ]
 }
