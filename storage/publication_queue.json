@@ -24776,11 +24776,52 @@
       "threads": true,
       "youtube": true
     },
-    "scheduledFor": "2026-12-05T13:23:00.000Z",
+    "scheduledFor": "2026-12-05T13:26:38.234Z",
     "status": "queued",
-    "attempts": 0,
+    "attempts": 1,
     "maxAttempts": 3,
-    "createdAt": "2026-12-05T02:55:28.484Z"
+    "createdAt": "2026-12-05T02:55:28.484Z",
+    "lastAttemptAt": "2026-12-05T13:23:15.155Z",
+    "results": {
+      "facebook": {
+        "success": true,
+        "postId": "122117693985532441",
+        "simulated": false
+      },
+      "telegram": {
+        "success": false,
+        "error": "fetch failed"
+      },
+      "bluesky": {
+        "success": true,
+        "simulated": false,
+        "uri": "at://did:plc:yuuycuqoj4oddtxoqs7qprnq/app.bsky.feed.post/3n3wfmumqyq2j"
+      },
+      "instagram": {
+        "success": false,
+        "skipped": true,
+        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: solo post con imagen"
+      },
+      "mastodon": {
+        "success": true,
+        "url": "https://mastodon.social/@PuntoCiego/117733917060078193"
+      },
+      "threads": {
+        "success": true,
+        "postId": "18116596730464057"
+      },
+      "youtube": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: no se sube a YouTube"
+      }
+    },
+    "error": "Reintento 1/3: telegram: fetch failed"
   },
   {
     "id": "queue-1796448720891-1p95v",
@@ -25773,6 +25814,145 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-05T12:17:28.558Z",
+    "igDeferred": true
+  },
+  {
+    "id": "queue-1796477004539-deniv",
+    "news": {
+      "id": "rxwlv8whq",
+      "originalUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV0daUFBhMU8yeDB5bXhCa3l4a3Q3bklELVRoOGNiVFBROHI5SDdDdjNiZjc3VFF0TVEtSmphU0Q1dy1KTXFRRWtSMGdxTVc1R1I4YU05YXF4ZF81NmZJNU9oSTR6aldOV1RZWkszMzBmZllSMl9VcG9Cc3o1T1VuV1VQS0xUYlBkUzhLTWctNlBXRnpSekMwYkFjS2ZDUlFJcGZUemNuMnNWLUdMeEpzcHpjSzg1aHJ4cUVJQ21n?oc=5",
+      "originalTitle": "Bancos centrales globales compran 40 toneladas de oro en octubre, China lidera",
+      "sourceName": "IDNFinancials",
+      "category": "ECONOMÍA GLOBAL",
+      "urgencyScore": 84,
+      "headline": "BANCOS CENTRALES COMPRAN 40 TONELADAS DE ORO CON CHINA AL FRENTE",
+      "subHeadline": "Las instituciones emisoras globales sumaron 40 toneladas de oro a sus arcas en octubre. Beijing encabeza el volumen de adquisiciones en una estrategia de diversificación de reservas.",
+      "blindSpotAngle": "La cobertura financiera convencional atribuye las compras masivas de oro a una simple búsqueda de refugio contra la inflación. El punto ciego estratégico es la aceleración de la desdolarización: los bancos centrales buscan reducir su exposición a la infraestructura de liquidación occidental y blindarse contra potenciales sanciones comerciales o financieras.",
+      "facebookPost": "En octubre, los bancos centrales de todo el mundo adquirieron 40 toneladas de oro, en una tendencia liderada de manera destacada por China. Mientras la narrativa oficial sugiere que estas instituciones simplemente buscan proteger el valor de sus activos frente a la volatilidad macroeconómica, el trasfondo real es mucho más complejo.\n\nEl punto ciego radica en la construcción deliberada de una arquitectura de reservas blindada frente a presiones geoeconómicas. Al acumular oro físico, las autoridades monetarias reducen su dependencia del dólar y atenúan el impacto de posibles restricciones en el sistema de pagos internacionales.\n\n¿Representa esta acumulación constante el inicio de un nuevo estándar de reservas al margen del dólar?\n\nFuente: IDNFinancials\n\n📖 Análisis completo y fuentes en el primer comentario 👇\n\n#EconomíaGlobal #China #PuntoCiego",
+      "telegramPost": "<b>BANCOS CENTRALES COMPRAN 40 TONELADAS DE ORO CON CHINA AL FRENTE</b>\n\n• <b>Qué ocurrió:</b> Los bancos centrales globales compraron 40 toneladas de oro durante octubre, con China como el mayor comprador reportado.\n• <b>Por qué importa:</b> Muestra la determinación de potencias clave por desvincular una porción de sus reservas soberanas del sistema fiduciario basado en el dólar.\n• <b>Qué sigue:</b> Mayor presión sobre la liquidez del mercado de metales y reconfiguración de la tenencia de deuda soberana internacional.",
+      "linkedInPost": "La compra neta de 40 toneladas de oro por parte de los bancos centrales globales en octubre, encabezada por China, marca un hito en la gestión de riesgo soberano. Este movimiento masivo hacia activos físicos sin riesgo de contraparte evidencia un cambio estructural en la composición de las reservas internacionales. Para los líderes de estrategia y finanzas corporativas, la acumulación continua de oro por parte de los reguladores sugiere tensiones latentes en las cadenas de pago transfronterizas y una progresiva fragmentación del sistema monetario internacional.\n\nFuente: IDNFinancials\n\nAnálisis completo: https://puntociegoglobal.pages.dev/noticias/carrera-oro-bancos-centrales-acumulan-reservas-yb7h/\n\n#EconomíaGlobal #Finanzas #PuntoCiego",
+      "blueskyPost": "Bancos centrales compraron 40 toneladas de oro en octubre, con China al frente. No es solo inflación: es desdolarización defensiva para evadir sanciones. #PuntoCiego #EconomíaGlobal",
+      "copies": {
+        "facebook": "En octubre, los bancos centrales de todo el mundo adquirieron 40 toneladas de oro, en una tendencia liderada de manera destacada por China. Mientras la narrativa oficial sugiere que estas instituciones simplemente buscan proteger el valor de sus activos frente a la volatilidad macroeconómica, el trasfondo real es mucho más complejo.\n\nEl punto ciego radica en la construcción deliberada de una arquitectura de reservas blindada frente a presiones geoeconómicas. Al acumular oro físico, las autoridades monetarias reducen su dependencia del dólar y atenúan el impacto de posibles restricciones en el sistema de pagos internacionales.\n\n¿Representa esta acumulación constante el inicio de un nuevo estándar de reservas al margen del dólar? #EconomíaGlobal #China #PuntoCiego",
+        "telegram": "<b>BANCOS CENTRALES COMPRAN 40 TONELADAS DE ORO CON CHINA AL FRENTE</b>\n\n• <b>Qué ocurrió:</b> Los bancos centrales globales compraron 40 toneladas de oro durante octubre, con China como el mayor comprador reportado.\n• <b>Por qué importa:</b> Muestra la determinación de potencias clave por desvincular una porción de sus reservas soberanas del sistema fiduciario basado en el dólar.\n• <b>Qué sigue:</b> Mayor presión sobre la liquidez del mercado de metales y reconfiguración de la tenencia de deuda soberana internacional.",
+        "bluesky": "Bancos centrales compraron 40 toneladas de oro en octubre, con China al frente. No es solo inflación: es desdolarización defensiva para evadir sanciones. #PuntoCiego #EconomíaGlobal",
+        "linkedIn": "La compra neta de 40 toneladas de oro por parte de los bancos centrales globales en octubre, encabezada por China, marca un hito en la gestión de riesgo soberano. Este movimiento masivo hacia activos físicos sin riesgo de contraparte evidencia un cambio estructural en la composición de las reservas internacionales. Para los líderes de estrategia y finanzas corporativas, la acumulación continua de oro por parte de los reguladores sugiere tensiones latentes en las cadenas de pago transfronterizas y una progresiva fragmentación del sistema monetario internacional. #EconomíaGlobal #Finanzas #PuntoCiego"
+      },
+      "article": {
+        "slug": "carrera-oro-bancos-centrales-acumulan-reservas-yb7h",
+        "title": "La carrera del oro: bancos centrales acumulan reservas con China a la cabeza",
+        "dek": "Las instituciones emisoras globales sumaron 40 toneladas de oro a sus reservas durante octubre. La maniobra evidencia una estrategia para reducir la dependencia de las divisas fiduciarias tradicionales.",
+        "keyFacts": [
+          "Los bancos centrales globales compraron 40 toneladas de oro en octubre según datos de IDNFinancials.",
+          "China figuró como el principal comprador en la acumulación mensual de lingotes.",
+          "Informes de mercado como Vietnam.vn destacan que la riqueza global de los multimillonarios alcanza casi 20 billones de dólares en activos."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "Durante el mes de octubre, los bancos centrales internacionales concretaron la compra neta de 40 toneladas de oro, reafirmando una tendencia de acumulación de metales preciosos que se ha mantenido constante a lo largo del año. De acuerdo con datos consolidados por IDNFinancials, la República Popular China encabezó estas adquisiciones, consolidándose como el principal actor comprador dentro de las instituciones emisoras globales.",
+              "Este volumen de compras refleja el renovado interés de los bancos centrales por incrementar la proporción de activos duros en sus balances monetarios. La cifra ratifica que las autoridades monetarias continúan desempeñando un papel determinante en la demanda global de oro."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "El mercado del oro ha experimentado fluctuaciones mientras los inversores globales evalúan los niveles de inflación, las decisiones sobre tipos de interés y la volatilidad en el valor de las principales divisas. Reportes adicionales del sector, difundidos por Editorial RN, señalan que el repunte en el precio del metal se enfrenta constantemente a pruebas de confianza por parte de los mercados de capitales.",
+              "Al mismo tiempo, la concentración global de capital ha alcanzado registros históricos. Datos de Vietnam.vn indican que los multimillonarios a nivel mundial poseen activos valorados en casi 20 billones de dólares. En este entorno de alta liquidez y marcada desigualdad de activos, los entes reguladores buscan estabilidad mediante la diversificación de sus arcas estatales."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "La lectura convencional del mercado interpreta las compras de oro como una mera estrategia de cobertura frente a las presiones inflacionarias o el debilitamiento cambiario. Sin embargo, el análisis incisivo de Punto Ciego revela un trasfondo geoeconómico mucho más ambicioso: la inmunización financiera contra eventuales medidas coercitivas o sanciones multilaterales.",
+              "Al convertir activos de reserva fiduciarios en lingotes de oro bajo jurisdicción nacional o almacenamiento estratégico, potencias como China disminuyen su exposición al sistema bancario dominado por Occidente. El objetivo final no es solo diversificar rendimiento, sino construir soberanía financiera ante eventuales desconexiones del sistema SWIFT o congelamiento de activos internacionales."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "En este escenario, los bancos centrales de las economías emergentes ganan un mayor margen de maniobra diplomática y comercial, al consolidar reservas que no pueden ser canceladas ni bloqueadas mediante decretos extranjeros. Asimismo, los tenedores de oro físico ven reforzado el valor estructural de sus activos.",
+              "Por el contrario, el Tesoro de los Estados Unidos y los emisores de liquidez fiduciaria pierden terreno como refugios exclusivos de reservas soberanas. Una menor demanda institucional de bonos soberanos reduce la capacidad de las potencias tradicionales para financiar sus déficits mediante la absorción de capital exterior."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "En los próximos trimestres será crucial monitorear si el ritmo de compras de 40 toneladas mensuales se sostiene o se acelera por parte del Banco Popular de China y otros emisores asiáticos. Asimismo, habrá que vigilar la liquidez en los mercados spot de lingotes y la respuesta de los organismos de regulación internacional.",
+              "Cualquier cambio en la política de reservas de los países en desarrollo servirá como indicador avanzado de las tensiones geopolíticas subyacentes y de la velocidad real con la que avanza la desdolarización del comercio internacional."
+            ]
+          }
+        ],
+        "tags": [
+          "Bancos Centrales",
+          "Oro",
+          "China",
+          "Desdolarización",
+          "Economía Global",
+          "Reservas Internacionales"
+        ],
+        "sources": [
+          {
+            "name": "IDNFinancials",
+            "title": "Bancos centrales globales compran 40 toneladas de oro en octubre, China lidera",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV0daUFBhMU8yeDB5bXhCa3l4a3Q3bklELVRoOGNiVFBROHI5SDdDdjNiZjc3VFF0TVEtSmphU0Q1dy1KTXFRRWtSMGdxTVc1R1I4YU05YXF4ZF81NmZJNU9oSTR6aldOV1RZWkszMzBmZllSMl9VcG9Cc3o1T1VuV1VQS0xUYlBkUzhLTWctNlBXRnpSekMwYkFjS2ZDUlFJcGZUemNuMnNWLUdMeEpzcHpjSzg1aHJ4cUVJQ21n?oc=5"
+          },
+          {
+            "name": "Vietnam.vn",
+            "title": "Los multimillonarios globales poseen activos por valor de casi 20 billones de dólares.",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xQ1IweXFHT2ZuTzZMSGJZcTBYNGhyNUtra3FJcWEyZXhqNWF3dW90MkFzTW04dElZZlZZN3Jva1FFVGRmZ1pZUEMzLUt1b0JiZXNCd2lCc1NJcUNyTy1iNk56cUQ3TjVuTkl6dWQ0akZpRFN1UFplRnIwSQ?oc=5"
+          },
+          {
+            "name": "Editorial RN",
+            "title": "El repunte del precio del oro se enfrenta a una prueba de confianza de los inversores",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0tZV09kUDRpb1FYZXduNm1pWVBiNjlubzBXa2NSZFVEaHFvSnZaaGJJUlpvOE1vbXdNVERrc1JIWUQtYmhrWXM1bXg1aHVqaXUxbzRtUGxvRkNOTlN3QjZnZUhQdnFhNm9RbGFpNHpoeWVMekJ2YUtPanhWVUdkNl96SWFMajV6amZyMVc5LW9GV1NXa1pVcEdCal9DUGhocUxFUHFiUk9NSUlneG1RLVJYQQ?oc=5"
+          },
+          {
+            "name": "Vietnam.vn",
+            "title": "Trump se pronuncia sobre la comparecencia del director ejecutivo de Nvidia.",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUnF2b0pmVU9CMl83c0NvZEJpMUF1OVJkd25wazBqWkE0MVZyZjZzZlduQUdjdjZhdXpCMmVNcENNbFAweFFsWnpwT29fV0NwY3FxQ1BVU212Z2dfWU1UZkQtVlVoTFJEOG9aSEY1SnlxR0FiVmtfcXp6NUZyV3R4WjREUXRkdw?oc=5"
+          },
+          {
+            "name": "Vietnam.vn",
+            "title": "Trump está cansado del acuerdo, e Irán amenaza con bloquear el petróleo de toda la región del Golfo.",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMEpnQmMwWmRyQmtqbmtjeXI0aFo2MldzOXpYY04zdGFuREQtYzNtc05MZjF0LVFYY1ZYS09yVUlLOF9vYTlwLS1NbmFLN0w1Z2lzaVpldDFTTmFsZUFMNThOdERaMnFBUmNRYm1YcjB3R2lqWmxrVHBnSzJqUmh2OFNscnZwbG1oRnl5eWxWVk1rc1U?oc=5"
+          }
+        ],
+        "wordCount": 530
+      },
+      "videoScript": {
+        "hook": "¿Por qué los bancos centrales acaban de comprar 40 toneladas de oro?",
+        "beats": [
+          "En octubre las reservas mundiales sumaron 40 toneladas de oro con China a la cabeza.",
+          "Ojo porque esto no es solo una estrategia para combatir la inflación global.",
+          "Lo que nadie dice es que buscan desdolarizar sus arcas y blindarse ante posibles sanciones."
+        ],
+        "close": "Lee el análisis completo sobre finanzas globales en el enlace de nuestro perfil."
+      },
+      "status": "pending",
+      "createdAt": "2026-12-05T02:55:26.903Z",
+      "cardImageUrl": "/news-cards/news-rxwlv8whq-1796439326903.jpg",
+      "reelCoverUrl": "/news-cards/news-rxwlv8whq-1796439327421-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-rxwlv8whq-1796439327884-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/carrera-oro-bancos-centrales-acumulan-reservas-yb7h/"
+    },
+    "channels": {
+      "facebook": false,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": false,
+      "mastodon": false,
+      "threads": false,
+      "youtube": false
+    },
+    "scheduledFor": "2026-12-05T23:00:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-05T13:23:24.539Z",
     "igDeferred": true
   }
 ]

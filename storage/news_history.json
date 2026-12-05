@@ -467,6 +467,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "BANCOS CENTRALES COMPRAN 40 TONELADAS DE ORO CON CHINA AL FRENTE",
+      "normalizedTokens": [
+        "bancos",
+        "centrales",
+        "compran",
+        "toneladas",
+        "oro",
+        "china",
+        "frente"
+      ],
+      "date": "2026-12-05T13:23:24.554Z"
+    },
+    {
+      "title": "Bancos centrales globales compran 40 toneladas de oro en octubre, China lidera",
+      "normalizedTokens": [
+        "bancos",
+        "centrales",
+        "globales",
+        "compran",
+        "toneladas",
+        "oro",
+        "octubre",
+        "china",
+        "lidera"
+      ],
+      "date": "2026-12-05T13:23:24.552Z"
+    },
+    {
       "title": "OCCIDENTE PRESIONA A MOSCÚ PARA FIJAR FECHA DE NEGOCIACIONES SOBRE UCRANIA",
       "normalizedTokens": [
         "occidente",
@@ -7525,35 +7553,6 @@
         "attack"
       ],
       "date": "2026-11-17T05:31:50.716Z"
-    },
-    {
-      "title": "TRES FALLECIDOS TRAS ESTRELLARSE AVIONETA EN EL GRAN CAÑÓN",
-      "normalizedTokens": [
-        "tres",
-        "fallecidos",
-        "estrellarse",
-        "avioneta",
-        "gran",
-        "canon"
-      ],
-      "date": "2026-11-17T05:16:38.585Z"
-    },
-    {
-      "title": "Mueren tres personas en un accidente aéreo en el Gran Cañón del Colorado, en Arizona, Estados Unidos",
-      "normalizedTokens": [
-        "mueren",
-        "tres",
-        "personas",
-        "accidente",
-        "aereo",
-        "gran",
-        "canon",
-        "colorado",
-        "arizona",
-        "estados",
-        "unidos"
-      ],
-      "date": "2026-11-17T05:16:38.583Z"
     }
   ]
 }
