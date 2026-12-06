@@ -476,6 +476,32 @@
   ],
   "processedSignatures": [
     {
+      "title": "EL PENTÁGONO EXIGE UN AUMENTO MASIVO DEL PRESUPUESTO MILITAR",
+      "normalizedTokens": [
+        "pentagono",
+        "exige",
+        "aumento",
+        "masivo",
+        "presupuesto",
+        "militar"
+      ],
+      "date": "2026-12-06T12:42:27.949Z"
+    },
+    {
+      "title": "US defense chief presses for massive Pentagon spending boost",
+      "normalizedTokens": [
+        "defense",
+        "chief",
+        "presses",
+        "for",
+        "massive",
+        "pentagon",
+        "spending",
+        "boost"
+      ],
+      "date": "2026-12-06T12:42:27.947Z"
+    },
+    {
       "title": "CHINA PROMETE IMPULSAR EL CONSUMO INTERNO TRAS INTERVENCION BANCARIA",
       "normalizedTokens": [
         "china",
@@ -7516,34 +7542,6 @@
         "rusia"
       ],
       "date": "2026-11-17T18:08:04.254Z"
-    },
-    {
-      "title": "DIMISIÓN EN NVIDIA REVELA RIESGO DE FINANCIACIÓN CIRCULAR EN LA IA",
-      "normalizedTokens": [
-        "dimision",
-        "nvidia",
-        "revela",
-        "riesgo",
-        "financiacion",
-        "circular"
-      ],
-      "date": "2026-11-17T16:33:36.271Z"
-    },
-    {
-      "title": "Nvidia es el Super Glue de la industria de la IA. Sin Huang al frente, temen que sea pegamento de barra",
-      "normalizedTokens": [
-        "nvidia",
-        "super",
-        "glue",
-        "industria",
-        "huang",
-        "frente",
-        "temen",
-        "sea",
-        "pegamento",
-        "barra"
-      ],
-      "date": "2026-11-17T16:33:36.266Z"
     }
   ]
 }
