@@ -466,9 +466,36 @@
     "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
     "https://www.xataka.com.mx/cine-y-tv/angelina-jolie-a-sus-51-anos-cuando-me-miro-espejo-veo-que-me-parezco-a-mi-madre-me-reconforta-me-veo-envejecer-me-encanta",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KcTJuUjNRS21vODZHa0hINmJhbkdaYnZNMFU3ZUYyY1lVcjdoVEtzNU1Cel9sSlhkb29DbTRCcktmRmtOVGoxVldocFFjSjltT3QzNnNyenU2cTE40gFiQVVfeXFMUGVTZVJaVjZvT0NRVUFVZ0x2NzlyUEc4cnQ4bkNFaEU2eXhiLUdtc3hsdEp0alI4bUZad2hPNGxHMFpvVzN2Znl5SjBTeEsyZVplaklUcXlCbktldE81SkZ2NGc?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oa3pZSU1yT2ZtQndSem9pYXRKSEwzZzdOeXQ3WmpRNTVBc2lGLU5VdVg5Nm55OTRITlZmcFRyNGstV29nRHZybkl6SzZRck5yMDl4ZlYzTEMzODNjbzNaTG1OMWtHcGVDT3NETllpalphSm9NT1gwOQ?oc=5"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oa3pZSU1yT2ZtQndSem9pYXRKSEwzZzdOeXQ3WmpRNTVBc2lGLU5VdVg5Nm55OTRITlZmcFRyNGstV29nRHZybkl6SzZRck5yMDl4ZlYzTEMzODNjbzNaTG1OMWtHcGVDT3NETllpalphSm9NT1gwOQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "EL PENTÁGONO EXIGE UN AUMENTO MASIVO DEL PRESUPUESTO MILITAR",
+      "normalizedTokens": [
+        "pentagono",
+        "exige",
+        "aumento",
+        "masivo",
+        "presupuesto",
+        "militar"
+      ],
+      "date": "2026-12-06T02:06:01.365Z"
+    },
+    {
+      "title": "US defense chief presses for massive Pentagon spending boost",
+      "normalizedTokens": [
+        "defense",
+        "chief",
+        "presses",
+        "for",
+        "massive",
+        "pentagon",
+        "spending",
+        "boost"
+      ],
+      "date": "2026-12-06T02:06:01.363Z"
+    },
     {
       "title": "CHINA PROMETE IMPULSAR EL CONSUMO INTERNO TRAS INTERVENCION BANCARIA",
       "normalizedTokens": [
@@ -7525,34 +7552,6 @@
         "ucrania"
       ],
       "date": "2026-11-17T11:28:54.765Z"
-    },
-    {
-      "title": "BRUSELAS MEJORA PREVISIONES MACROECONÓMICAS PARA ESPAÑA Y EUROZONA",
-      "normalizedTokens": [
-        "bruselas",
-        "mejora",
-        "previsiones",
-        "macroeconomicas",
-        "espana",
-        "eurozona"
-      ],
-      "date": "2026-11-17T11:02:56.028Z"
-    },
-    {
-      "title": "Bruselas mejora las previsiones económicas de la zona euro y España pese a la guerra y la inflación",
-      "normalizedTokens": [
-        "bruselas",
-        "mejora",
-        "previsiones",
-        "economicas",
-        "zona",
-        "euro",
-        "espana",
-        "pese",
-        "guerra",
-        "inflacion"
-      ],
-      "date": "2026-11-17T11:02:56.027Z"
     }
   ]
 }

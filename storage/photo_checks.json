@@ -2423,5 +2423,10 @@
     "relevant": false,
     "reason": "La imagen muestra a un presentador de televisión en un estudio de noticias y no a los funcionarios del Banco Popular de China mencionados en el titular.",
     "at": "2026-12-06T01:09:04.983Z"
+  },
+  "cc3b1632690170bf:aheh2nr1w": {
+    "relevant": true,
+    "reason": "Muestra a un líder de defensa de EE. UU. dando un discurso en el Foro de Defensa Nacional Reagan.",
+    "at": "2026-12-06T02:05:57.673Z"
   }
 }
