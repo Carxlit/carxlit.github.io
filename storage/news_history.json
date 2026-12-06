@@ -476,6 +476,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "CHINA PROMETE IMPULSAR EL CONSUMO INTERNO TRAS INTERVENCION BANCARIA",
+      "normalizedTokens": [
+        "china",
+        "promete",
+        "impulsar",
+        "consumo",
+        "interno",
+        "intervencion",
+        "bancaria"
+      ],
+      "date": "2026-12-06T11:04:28.351Z"
+    },
+    {
+      "title": "China seguirá impulsando la demanda interna, dice funcionario del banco central",
+      "normalizedTokens": [
+        "china",
+        "seguira",
+        "impulsando",
+        "demanda",
+        "interna",
+        "funcionario",
+        "banco",
+        "central"
+      ],
+      "date": "2026-12-06T11:04:28.349Z"
+    },
+    {
       "title": "MATANZA EN COMPLEJO MINERO EN BALOCHISTAN EXPONE FRÁGIL SEGURIDAD",
       "normalizedTokens": [
         "matanza",
@@ -7517,33 +7544,6 @@
         "barra"
       ],
       "date": "2026-11-17T16:33:36.266Z"
-    },
-    {
-      "title": "MIGRACIÓN Y POLARIZACIÓN EXTREMA MARCAN LA CAMPAÑA ESPAÑOLA",
-      "normalizedTokens": [
-        "migracion",
-        "polarizacion",
-        "extrema",
-        "marcan",
-        "campana",
-        "espanola"
-      ],
-      "date": "2026-11-17T14:32:07.609Z"
-    },
-    {
-      "title": "La \"invasión\" migratoria y la \"amenaza ultraderechista\" se meten de lleno en la campaña electoral de España",
-      "normalizedTokens": [
-        "invasion",
-        "migratoria",
-        "amenaza",
-        "ultraderechista",
-        "meten",
-        "lleno",
-        "campana",
-        "electoral",
-        "espana"
-      ],
-      "date": "2026-11-17T14:32:07.592Z"
     }
   ]
 }
