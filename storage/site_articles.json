@@ -1,5 +1,99 @@
 [
   {
+    "slug": "modelos-ia-anthropic-openai-exponen-vulnerabilidades-wy14",
+    "path": "noticias/modelos-ia-anthropic-openai-exponen-vulnerabilidades-wy14/",
+    "title": "Modelos de IA de Anthropic y OpenAI exponen vulnerabilidades en la criptografía que protege la red",
+    "headline": "MODELOS DE IA HALLAN FALLAS CRÍTICAS EN LA CRIPTOGRAFÍA GLOBAL",
+    "dek": "El hallazgo de fallas de cifrado por parte de modelos avanzados acelera la necesidad de una migración de seguridad para 2027. La capacidad defensiva de la IA plantea al mismo tiempo un severo desafío para la estabilidad digital global.",
+    "category": "TECNOLOGÍA & IA",
+    "sourceName": "Los Angeles Times",
+    "image": "img/modelos-ia-anthropic-openai-exponen-vulnerabilidades-wy14.jpg",
+    "photo": "img/modelos-ia-anthropic-openai-exponen-vulnerabilidades-wy14-foto.jpg",
+    "publishedAt": "2026-12-06T03:03:02.673Z",
+    "article": {
+      "slug": "modelos-ia-anthropic-openai-exponen-vulnerabilidades-wy14",
+      "title": "Modelos de IA de Anthropic y OpenAI exponen vulnerabilidades en la criptografía que protege la red",
+      "dek": "El hallazgo de fallas de cifrado por parte de modelos avanzados acelera la necesidad de una migración de seguridad para 2027. La capacidad defensiva de la IA plantea al mismo tiempo un severo desafío para la estabilidad digital global.",
+      "keyFacts": [
+        "Anthropic y OpenAI identificaron puntos débiles en los sistemas de protección de datos en línea según reportes de Los Angeles Times e Infobae.",
+        "La industria tecnológica proyecta una migración de estándares criptográficos clave para el año 2027.",
+        "El hallazgo abarca modelos de lenguaje avanzados capaces de analizar y detectar fallas estructurales en el cifrado de datos."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Los modelos de inteligencia artificial desarrollados por Anthropic y OpenAI detectaron vulnerabilidades en los métodos de cifrado que protegen la circulación de datos en internet, de acuerdo con informaciones difundidas por Los Angeles Times, Infobae y Portal Innova. La capacidad de estos sistemas para hallar puntos débiles en arquitecturas de seguridad consolidadas ha tomado por sorpresa a la industria de la ciberseguridad.",
+            "Los informes detallan que los descubrimientos obligan a la industria de la tecnología a plantear un calendario de migración criptográfica con fecha objetivo en 2027, con el fin de reforzar las defensas antes de que estas deficiencias sean explotadas a gran escala."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La protección de datos en línea depende de algoritmos matemáticos diseñados para hacer inviable la interceptación no autorizada de información confidencial. Durante décadas, la seguridad de las transacciones financieras, las comunicaciones gubernamentales y los registros personales ha descansado en la solidez de dichos estándares.",
+            "Sin embargo, el avance acelerado de los modelos de lenguaje y el análisis automatizado de código han cambiado las reglas del juego. La capacidad del software para procesar patrones a velocidades sin precedentes acorta los plazos en los que una técnica de cifrado se considera infranqueable."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La narrativa oficial enfatiza el valor defensivo de estos hallazgos: la IA ayuda a descubrir errores antes de que los criminales los utilicen. No obstante, el punto ciego estratégico radica en la simetría de la herramienta. Si las empresas privadas de inteligencia artificial pueden automatizar la detección de brechas criptográficas, los servicios de inteligencia estatales y los grupos de ciberdelincuencia cuentan con la misma capacidad tecnológica.",
+            "Además, fijar la migración de seguridad para 2027 crea una ventana de vulnerabilidad de tres años. Durante este periodo de transición, la infraestructura crítica global continuará operando sobre estándares que ya han sido identificados como defectuosos."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Ganan las firmas de seguridad cibernética y las grandes plataformas de software que lideran el desarrollo de la IA, al consolidarse como auditores de confianza indispensables para gobiernos y corporaciones.",
+            "Pierden las pequeñas y medianas empresas, así como las instituciones públicas con presupuestos limitados, que enfrentarán elevados costos de actualización tecnológica y un alto riesgo de exposición mientras se completa la migración."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Corresponde monitorear la rapidez con la que las autoridades regulatorias internacionales establezcan nuevos protocolos obligatorios de cifrado. Asimismo, será decisivo observar si surgen episodios de explotación cibernética no detectados antes de la fecha límite de 2027."
+          ]
+        }
+      ],
+      "tags": [
+        "Inteligencia Artificial",
+        "Ciberseguridad",
+        "Anthropic",
+        "OpenAI",
+        "Criptografía"
+      ],
+      "sources": [
+        {
+          "name": "Los Angeles Times",
+          "title": "Modelos de IA de Anthropic y OpenAI hallan puntos débiles en cómo se protegen datos en línea",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOanRQUnVnU0thd21KcFR1Z2FMd3RISFo4Uk1LdWV1ZTdqQTNSR3hFc3l3MW45N1VOUnN5bkw5UUNyRHFRcV9aVVo2WWdxQjFVRjFQMVk4dDk2bVFIZ2dxRnlsUV96Z3hyM19LY3ZUTDNwcFJBVTRmWmZMM0JUN3VzVHpocTluQ3lFTFI5RmVWemlkeFNFdFFlXzVtb1R4dkZRRGFuT2R3VzRoeU9SbFpra1VleEtZcVRKdDZWRU5JTTBBell6U1JTVHgxMlRId0EtdDBmazNmeGh3OE03X0VkeDltMA?oc=5"
+        },
+        {
+          "name": "Seattle Post-Intelligencer",
+          "title": "Modelos de IA de Anthropic y OpenAI hallan puntos débiles en cómo se protegen datos en línea",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ2llcS1za1U5T1dsUHpteU42YnJhLTlKZ1duTktMcmJPQjhuR1pHOGNfaEF3ODRZVlZuV1VmN19fMFdmaHp5TW9FMVpsd010cnZ3ejZkYXBMclZOaGZVUGdnTkROQjdSaU92Y2x4c3dzbThXUHZRajdMSzB2aVE0WE5XQUJpT0JLYnotZW1HemJrQ2l5cUtYQkxR?oc=5"
+        },
+        {
+          "name": "Portal Innova",
+          "title": "Anthropic y OpenAI hallan fallas criptográficas: migran en 2027",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOUlZcUE3UUhyeTRGZEwycDZVRnZXQURadHFHRWhlcGtLLWd4WnpxYm5sRm82Y0JTNnl0THY5TDNKWDU0SC1Pd2k0OU51RV9HWXFHaWw0UGtZSFlGUkQwODRIejFxOUhrWGs0N2RfZThrR3ZwMEZ1ejNHS01zLVU3Zi16OVFKSnBLcklTTXZDVk45STBZRmVRMEpOd3ZGcGlFb3c?oc=5"
+        },
+        {
+          "name": "Infobae",
+          "title": "OpenAI y Anthropic detectan vulnerabilidades en criptografía de internet y alertan",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR1FsYXhyRHMtTHdhaGhpYzlWRjVEVUZJOEhJNENOMUxHeXdqOVh6RlJfTTlpb0U5dVdDaTVEWERrb0xrTlg5QmQwd2F3WHpmd2N0WFIyTTRmcTRQbjcwcTNoNllLeWdhU2d3d0FsNldKTnZKa3ZNUjR4bG9XRDdJVXc3SjdIVTQ0Rm1RQThTQWFiUGowN3FIb1d0SFRGQ2xBN0RzYU1MVmR4bWpOTVgzek5sQlk2VlJYRFhXVFRIYjNpQdIB3AFBVV95cUxNdmhfMXVTZVFVZDF4ZllDSWlXSHYzVGstS1dnYW9TN2xPMnc2NkU0TEVfbkJKWFlsTV9WWi1ZRVhnREltWkZhYnZoeW9iWFdrQzdtT0FfRTQ3TVhGckd5Y1QxN1hqbUNiWW1aVFZaWGdiN1JkRTBnc1F0U0cwY1BoY2ZOYkZYcHpkX0RuZnkwZzBaWGpFUXVuVlVoTWVmZERyeExTWTdET0JKMW9DdGgzQnZNR3luSEVYNG1BM2dRSlQ1aUFSTWlWRlFaeFF3VG5nSDl4SUdNUml5blNH?oc=5"
+        },
+        {
+          "name": "El Ecosistema Startup",
+          "title": "OpenAI y Anthropic hallan fallas en la criptografía",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd2cwM0xUYUlWOW04VFdmemRtVnNsVTVOY3ZRMFFuRW1xdkF2aDlKZFV4ZWZfd1JUTlhUdXRpNDMyU1hkNXdvRG0yNVNSdVZRXzNaV21MQVNsM3lhOTlEbDJvU3lGMW9sUXVrOGxXZ0hoZlRhYWZzampRLWRJTXBSN0Vfa1BwdmxFSnc?oc=5"
+        }
+      ],
+      "wordCount": 433
+    },
+    "blindSpot": "El hallazgo desdibuja la frontera entre la auditoría defensiva y la capacidad ofensiva automatizada. Al demostrar que los modelos de lenguaje pueden descubrir fallas en esquemas criptográficos existentes, la infraestructura financiera y militar global queda expuesta antes de que los nuevos estándares postcuánticos se hayan desplegado completamente."
+  },
+  {
     "slug": "presion-pentagono-mayor-presupuesto-impacto-estrategico-i89y",
     "path": "noticias/presion-pentagono-mayor-presupuesto-impacto-estrategico-i89y/",
     "title": "La presión del Pentágono por mayor presupuesto y su impacto estratégico global",

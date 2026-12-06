@@ -2428,5 +2428,15 @@
     "relevant": true,
     "reason": "Muestra a un líder de defensa de EE. UU. dando un discurso en el Foro de Defensa Nacional Reagan.",
     "at": "2026-12-06T02:05:57.673Z"
+  },
+  "fa115889de51503d:b6bz7063o": {
+    "relevant": false,
+    "reason": "La imagen muestra un reflejo genérico en una ventana y cables, sin relación clara con la inteligencia artificial o la criptografía global.",
+    "at": "2026-12-06T03:02:51.195Z"
+  },
+  "c323d8b40937d4b8:b6bz7063o": {
+    "relevant": true,
+    "reason": "La imagen ilustra de forma conceptual la tecnología de inteligencia artificial y la criptografía mediante elementos visuales de circuitos, procesadores y llaves de seguridad digita",
+    "at": "2026-12-06T03:02:58.706Z"
   }
 }
