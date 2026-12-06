@@ -2418,5 +2418,10 @@
     "relevant": true,
     "reason": "Muestra a Jensen Huang, CEO de Nvidia, junto a un gráfico bursátil en caída y microchips que representan la crisis de valoración y liderazgo de la empresa.",
     "at": "2026-12-06T00:17:31.707Z"
+  },
+  "708f97233843f154:0k09lmhck": {
+    "relevant": false,
+    "reason": "La imagen muestra a un presentador de televisión en un estudio de noticias y no a los funcionarios del Banco Popular de China mencionados en el titular.",
+    "at": "2026-12-06T01:09:04.983Z"
   }
 }

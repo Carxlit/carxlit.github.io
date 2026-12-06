@@ -465,9 +465,37 @@
     "https://www.dw.com/es/mueren-23-migrantes-africanos-en-naufragio-frente-a-costas-de-túnez/a-80147249?maca=spa-rss-sp-all-1122-rdf",
     "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
     "https://www.xataka.com.mx/cine-y-tv/angelina-jolie-a-sus-51-anos-cuando-me-miro-espejo-veo-que-me-parezco-a-mi-madre-me-reconforta-me-veo-envejecer-me-encanta",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KcTJuUjNRS21vODZHa0hINmJhbkdaYnZNMFU3ZUYyY1lVcjdoVEtzNU1Cel9sSlhkb29DbTRCcktmRmtOVGoxVldocFFjSjltT3QzNnNyenU2cTE40gFiQVVfeXFMUGVTZVJaVjZvT0NRVUFVZ0x2NzlyUEc4cnQ4bkNFaEU2eXhiLUdtc3hsdEp0alI4bUZad2hPNGxHMFpvVzN2Znl5SjBTeEsyZVplaklUcXlCbktldE81SkZ2NGc?oc=5"
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KcTJuUjNRS21vODZHa0hINmJhbkdaYnZNMFU3ZUYyY1lVcjdoVEtzNU1Cel9sSlhkb29DbTRCcktmRmtOVGoxVldocFFjSjltT3QzNnNyenU2cTE40gFiQVVfeXFMUGVTZVJaVjZvT0NRVUFVZ0x2NzlyUEc4cnQ4bkNFaEU2eXhiLUdtc3hsdEp0alI4bUZad2hPNGxHMFpvVzN2Znl5SjBTeEsyZVplaklUcXlCbktldE81SkZ2NGc?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oa3pZSU1yT2ZtQndSem9pYXRKSEwzZzdOeXQ3WmpRNTVBc2lGLU5VdVg5Nm55OTRITlZmcFRyNGstV29nRHZybkl6SzZRck5yMDl4ZlYzTEMzODNjbzNaTG1OMWtHcGVDT3NETllpalphSm9NT1gwOQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "CHINA PROMETE IMPULSAR EL CONSUMO INTERNO TRAS INTERVENCION BANCARIA",
+      "normalizedTokens": [
+        "china",
+        "promete",
+        "impulsar",
+        "consumo",
+        "interno",
+        "intervencion",
+        "bancaria"
+      ],
+      "date": "2026-12-06T01:09:07.986Z"
+    },
+    {
+      "title": "China seguirá impulsando la demanda interna, dice funcionario del banco central",
+      "normalizedTokens": [
+        "china",
+        "seguira",
+        "impulsando",
+        "demanda",
+        "interna",
+        "funcionario",
+        "banco",
+        "central"
+      ],
+      "date": "2026-12-06T01:09:07.984Z"
+    },
     {
       "title": "NVIDIA ENFRONTA VULNERABILIDAD POLÍTICA TRAS CRISIS EN SU LIDERAZGO",
       "normalizedTokens": [
@@ -7525,39 +7553,6 @@
         "inflacion"
       ],
       "date": "2026-11-17T11:02:56.027Z"
-    },
-    {
-      "title": "UCRANIA GOLPEA EL PUENTE DE CRIMEA EN SU MAYOR ATAQUE CON DRONES",
-      "normalizedTokens": [
-        "ucrania",
-        "golpea",
-        "puente",
-        "crimea",
-        "mayor",
-        "ataque",
-        "drones"
-      ],
-      "date": "2026-11-17T08:17:06.763Z"
-    },
-    {
-      "title": "Russia says Ukraine struck its bridge to Crimea for second day in biggest drone attack of war",
-      "normalizedTokens": [
-        "russia",
-        "says",
-        "ukraine",
-        "struck",
-        "its",
-        "bridge",
-        "crimea",
-        "for",
-        "second",
-        "day",
-        "biggest",
-        "drone",
-        "attack",
-        "war"
-      ],
-      "date": "2026-11-17T08:17:06.760Z"
     }
   ]
 }
