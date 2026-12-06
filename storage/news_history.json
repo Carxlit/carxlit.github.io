@@ -469,9 +469,37 @@
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oa3pZSU1yT2ZtQndSem9pYXRKSEwzZzdOeXQ3WmpRNTVBc2lGLU5VdVg5Nm55OTRITlZmcFRyNGstV29nRHZybkl6SzZRck5yMDl4ZlYzTEMzODNjbzNaTG1OMWtHcGVDT3NETllpalphSm9NT1gwOQ?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5",
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOanRQUnVnU0thd21KcFR1Z2FMd3RISFo4Uk1LdWV1ZTdqQTNSR3hFc3l3MW45N1VOUnN5bkw5UUNyRHFRcV9aVVo2WWdxQjFVRjFQMVk4dDk2bVFIZ2dxRnlsUV96Z3hyM19LY3ZUTDNwcFJBVTRmWmZMM0JUN3VzVHpocTluQ3lFTFI5RmVWemlkeFNFdFFlXzVtb1R4dkZRRGFuT2R3VzRoeU9SbFpra1VleEtZcVRKdDZWRU5JTTBBell6U1JTVHgxMlRId0EtdDBmazNmeGh3OE03X0VkeDltMA?oc=5",
-    "https://www.france24.com/es/video/20261206-militantes-separatistas-del-baluchist%C3%A1n-reivindican-ataque-con-toma-de-rehenes-en-mina-en-pakist%C3%A1n"
+    "https://www.france24.com/es/video/20261206-militantes-separatistas-del-baluchist%C3%A1n-reivindican-ataque-con-toma-de-rehenes-en-mina-en-pakist%C3%A1n",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOWYzR0xNZ2JrWEtMSGFMQXoxUTJraHBEaEVieFp4elc1Z3laWXNBY09XQ1JWdG1iaGQzNjhCLVNtTUd3VXRYWEVjQzFNeTV1ZTg5a3lvZTd5Nm9sREh6dzFpamIxX0pVazdvQmhwRDYxdmdKS2Qwb3RValhzTFNQYnJ4U1htb1RqSU5PYWJoRzRobnc?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ACTUALIZACIÓN: ESCALADA LETAL EN PROYECTO MINERO CANADIENSE",
+      "normalizedTokens": [
+        "actualizacion",
+        "escalada",
+        "letal",
+        "proyecto",
+        "minero",
+        "canadiense"
+      ],
+      "date": "2026-12-06T05:16:19.120Z"
+    },
+    {
+      "title": "8 muertos, incluidos trabajadores extranjeros, tras una toma de rehenes en una mina canadiense en Pakistán",
+      "normalizedTokens": [
+        "muertos",
+        "incluidos",
+        "trabajadores",
+        "extranjeros",
+        "toma",
+        "rehenes",
+        "mina",
+        "canadiense",
+        "pakistan"
+      ],
+      "date": "2026-12-06T05:16:19.119Z"
+    },
     {
       "title": "SEPARATISTAS BALUCHES GOLPEAN EL PROYECTO MINERO REKO DIQ",
       "normalizedTokens": [
@@ -7524,34 +7552,6 @@
         "2gm"
       ],
       "date": "2026-11-17T12:39:11.872Z"
-    },
-    {
-      "title": "VENEZUELA QUEMA INGRESOS PETROLEROS TUTELADOS EN SOSTENER EL BOLÍVAR",
-      "normalizedTokens": [
-        "venezuela",
-        "quema",
-        "ingresos",
-        "petroleros",
-        "tutelados",
-        "sostener",
-        "bolivar"
-      ],
-      "date": "2026-11-17T11:48:11.330Z"
-    },
-    {
-      "title": "Venezuela destina a sostener su moneda los 12.000 millones de la venta tutelada de petróleo",
-      "normalizedTokens": [
-        "venezuela",
-        "destina",
-        "sostener",
-        "moneda",
-        "000",
-        "millones",
-        "venta",
-        "tutelada",
-        "petroleo"
-      ],
-      "date": "2026-11-17T11:48:11.328Z"
     }
   ]
 }
