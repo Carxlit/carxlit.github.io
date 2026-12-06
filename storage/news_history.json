@@ -464,9 +464,38 @@
     "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
     "https://www.dw.com/es/mueren-23-migrantes-africanos-en-naufragio-frente-a-costas-de-túnez/a-80147249?maca=spa-rss-sp-all-1122-rdf",
     "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
-    "https://www.xataka.com.mx/cine-y-tv/angelina-jolie-a-sus-51-anos-cuando-me-miro-espejo-veo-que-me-parezco-a-mi-madre-me-reconforta-me-veo-envejecer-me-encanta"
+    "https://www.xataka.com.mx/cine-y-tv/angelina-jolie-a-sus-51-anos-cuando-me-miro-espejo-veo-que-me-parezco-a-mi-madre-me-reconforta-me-veo-envejecer-me-encanta",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KcTJuUjNRS21vODZHa0hINmJhbkdaYnZNMFU3ZUYyY1lVcjdoVEtzNU1Cel9sSlhkb29DbTRCcktmRmtOVGoxVldocFFjSjltT3QzNnNyenU2cTE40gFiQVVfeXFMUGVTZVJaVjZvT0NRVUFVZ0x2NzlyUEc4cnQ4bkNFaEU2eXhiLUdtc3hsdEp0alI4bUZad2hPNGxHMFpvVzN2Znl5SjBTeEsyZVplaklUcXlCbktldE81SkZ2NGc?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "NVIDIA ENFRONTA VULNERABILIDAD POLÍTICA TRAS CRISIS EN SU LIDERAZGO",
+      "normalizedTokens": [
+        "nvidia",
+        "enfronta",
+        "vulnerabilidad",
+        "politica",
+        "crisis",
+        "liderazgo"
+      ],
+      "date": "2026-12-06T00:17:36.429Z"
+    },
+    {
+      "title": "Los gráficos que muestran cómo Nvidia se convirtió en una máquina de hacer dinero valorada en billones de dólares",
+      "normalizedTokens": [
+        "graficos",
+        "muestran",
+        "nvidia",
+        "convirtio",
+        "maquina",
+        "hacer",
+        "dinero",
+        "valorada",
+        "billones",
+        "dolares"
+      ],
+      "date": "2026-12-06T00:17:36.423Z"
+    },
     {
       "title": "JOLIE RECHAZA LA INDUSTRIA DE LA ESTÉTICA EN HOLLYWOOD",
       "normalizedTokens": [
@@ -7529,34 +7558,6 @@
         "war"
       ],
       "date": "2026-11-17T08:17:06.760Z"
-    },
-    {
-      "title": "MISILES RUSOS IMPACTAN DOS PUENTES CLAVE EN KIEV",
-      "normalizedTokens": [
-        "misiles",
-        "rusos",
-        "impactan",
-        "dos",
-        "puentes",
-        "clave",
-        "kiev"
-      ],
-      "date": "2026-11-17T05:46:42.538Z"
-    },
-    {
-      "title": "Two major Kyiv bridges hit in Russian attack, mayor says",
-      "normalizedTokens": [
-        "two",
-        "major",
-        "kyiv",
-        "bridges",
-        "hit",
-        "russian",
-        "attack",
-        "mayor",
-        "says"
-      ],
-      "date": "2026-11-17T05:46:42.536Z"
     }
   ]
 }
