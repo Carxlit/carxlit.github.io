@@ -476,6 +476,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "MODELOS DE IA HALLAN FALLAS CRÍTICAS EN LA CRIPTOGRAFÍA GLOBAL",
+      "normalizedTokens": [
+        "modelos",
+        "hallan",
+        "fallas",
+        "criticas",
+        "criptografia",
+        "global"
+      ],
+      "date": "2026-12-06T13:33:29.378Z"
+    },
+    {
+      "title": "Modelos de IA de Anthropic y OpenAI hallan puntos débiles en cómo se protegen datos en línea",
+      "normalizedTokens": [
+        "modelos",
+        "anthropic",
+        "openai",
+        "hallan",
+        "puntos",
+        "debiles",
+        "protegen",
+        "datos",
+        "linea"
+      ],
+      "date": "2026-12-06T13:33:29.376Z"
+    },
+    {
       "title": "EL PENTÁGONO EXIGE UN AUMENTO MASIVO DEL PRESUPUESTO MILITAR",
       "normalizedTokens": [
         "pentagono",
@@ -7514,34 +7541,6 @@
         "inflacion"
       ],
       "date": "2026-11-17T19:05:32.522Z"
-    },
-    {
-      "title": "UCRANIA GOLPEA EL PUENTE DE CRIMEA ANTES DE CUMBRE GLOBAL",
-      "normalizedTokens": [
-        "ucrania",
-        "golpea",
-        "puente",
-        "crimea",
-        "antes",
-        "cumbre",
-        "global"
-      ],
-      "date": "2026-11-17T18:08:04.259Z"
-    },
-    {
-      "title": "Ucrania destruye un tramo del puente de Crimea, símbolo de la anexión ilegal de Rusia",
-      "normalizedTokens": [
-        "ucrania",
-        "destruye",
-        "tramo",
-        "puente",
-        "crimea",
-        "simbolo",
-        "anexion",
-        "ilegal",
-        "rusia"
-      ],
-      "date": "2026-11-17T18:08:04.254Z"
     }
   ]
 }

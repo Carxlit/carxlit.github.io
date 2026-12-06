@@ -1,5 +1,124 @@
 [
   {
+    "id": "b6bz7063o",
+    "originalUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOanRQUnVnU0thd21KcFR1Z2FMd3RISFo4Uk1LdWV1ZTdqQTNSR3hFc3l3MW45N1VOUnN5bkw5UUNyRHFRcV9aVVo2WWdxQjFVRjFQMVk4dDk2bVFIZ2dxRnlsUV96Z3hyM19LY3ZUTDNwcFJBVTRmWmZMM0JUN3VzVHpocTluQ3lFTFI5RmVWemlkeFNFdFFlXzVtb1R4dkZRRGFuT2R3VzRoeU9SbFpra1VleEtZcVRKdDZWRU5JTTBBell6U1JTVHgxMlRId0EtdDBmazNmeGh3OE03X0VkeDltMA?oc=5",
+    "originalTitle": "Modelos de IA de Anthropic y OpenAI hallan puntos débiles en cómo se protegen datos en línea",
+    "sourceName": "Los Angeles Times",
+    "category": "TECNOLOGÍA & IA",
+    "urgencyScore": 88,
+    "headline": "MODELOS DE IA HALLAN FALLAS CRÍTICAS EN LA CRIPTOGRAFÍA GLOBAL",
+    "subHeadline": "Investigaciones de Anthropic y OpenAI revelaron vulnerabilidades en los estándares de protección de datos en línea, forzando una migración criptográfica proyectada para 2027.",
+    "blindSpotAngle": "El hallazgo desdibuja la frontera entre la auditoría defensiva y la capacidad ofensiva automatizada. Al demostrar que los modelos de lenguaje pueden descubrir fallas en esquemas criptográficos existentes, la infraestructura financiera y militar global queda expuesta antes de que los nuevos estándares postcuánticos se hayan desplegado completamente.",
+    "facebookPost": "Anthropic y OpenAI confirmaron que sus modelos de IA identificaron fallas de seguridad en los métodos actuales de cifrado en internet. La narrativa corporativa presenta este avance como una victoria para la ciberdefensa preventiva y la auditoría de código automatizada.\n\nEl punto ciego radica en la asimetría del riesgo. Si las herramientas comerciales de IA ya pueden descubrir vulnerabilidades criptográficas estructurales, los actores estatales y grupos cibercriminales disponen ahora de la misma capacidad para automatizar ataques a escala masiva antes de la migración fijada para 2027.\n\n¿Estamos ante la erosión definitiva de la confianza en la criptografía tradicional antes de que la infraestructura global esté lista para sustituirla?\n\nFuente: Los Angeles Times\n\n#Ciberseguridad #InteligenciaArtificial #PuntoCiego",
+    "telegramPost": "<b>MODELOS DE IA HALLAN FALLAS CRÍTICAS EN LA CRIPTOGRAFÍA GLOBAL</b>\n\n• <b>Qué ocurrió:</b> Anthropic y OpenAI revelaron que sus modelos de IA identificaron vulnerabilidades en la arquitectura criptográfica que protege los datos en línea, impulsando una migración de seguridad fijada para 2027.\n• <b>Por qué importa:</b> La capacidad de la IA para encontrar brechas en el cifrado acorta el tiempo de vida útil de los estándares vigentes, dejando expuesta la infraestructura digital global a ciberataques de alta sofisticación.\n• <b>Qué sigue:</b> Una carrera contra el reloj entre corporaciones tecnológicas y Estados para auditar sistemas críticos antes de que actores hostiles utilicen IA ofensiva para explotar las mismas vulnerabilidades.",
+    "linkedInPost": "El descubrimiento de vulnerabilidades criptográficas por parte de los modelos de Anthropic y OpenAI marca un hito crítico en la gestión del riesgo tecnológico global. La necesidad de migrar la infraestructura de protección de datos hacia 2027 exige repensar el cumplimiento regulatorio, la resiliencia operativa y la seguridad en las cadenas de suministro digitales. Para las organizaciones globales, esto implica acelerar la transición hacia algoritmos de mayor resistencia antes de que la automatización de exploits reduzca la eficacia de los sistemas vigentes.\n\nFuente: Los Angeles Times\n\n#Ciberseguridad #Tecnología #PuntoCiego",
+    "blueskyPost": "Modelos de IA de Anthropic y OpenAI hallan vulnerabilidades en la criptografía de internet. La migración está prevista para 2027, pero la automatización de fallas expone la red desde hoy. #PuntoCiego #Tecnología",
+    "copies": {
+      "facebook": "Anthropic y OpenAI confirmaron que sus modelos de IA identificaron fallas de seguridad en los métodos actuales de cifrado en internet. La narrativa corporativa presenta este avance como una victoria para la ciberdefensa preventiva y la auditoría de código automatizada.\n\nEl punto ciego radica en la asimetría del riesgo. Si las herramientas comerciales de IA ya pueden descubrir vulnerabilidades criptográficas estructurales, los actores estatales y grupos cibercriminales disponen ahora de la misma capacidad para automatizar ataques a escala masiva antes de la migración fijada para 2027.\n\n¿Estamos ante la erosión definitiva de la confianza en la criptografía tradicional antes de que la infraestructura global esté lista para sustituirla?\n\n#Ciberseguridad #InteligenciaArtificial #PuntoCiego",
+      "telegram": "<b>MODELOS DE IA HALLAN FALLAS CRÍTICAS EN LA CRIPTOGRAFÍA GLOBAL</b>\n\n• <b>Qué ocurrió:</b> Anthropic y OpenAI revelaron que sus modelos de IA identificaron vulnerabilidades en la arquitectura criptográfica que protege los datos en línea, impulsando una migración de seguridad fijada para 2027.\n• <b>Por qué importa:</b> La capacidad de la IA para encontrar brechas en el cifrado acorta el tiempo de vida útil de los estándares vigentes, dejando expuesta la infraestructura digital global a ciberataques de alta sofisticación.\n• <b>Qué sigue:</b> Una carrera contra el reloj entre corporaciones tecnológicas y Estados para auditar sistemas críticos antes de que actores hostiles utilicen IA ofensiva para explotar las mismas vulnerabilidades.",
+      "bluesky": "Modelos de IA de Anthropic y OpenAI hallan vulnerabilidades en la criptografía de internet. La migración está prevista para 2027, pero la automatización de fallas expone la red desde hoy. #PuntoCiego #Tecnología",
+      "linkedIn": "El descubrimiento de vulnerabilidades criptográficas por parte de los modelos de Anthropic y OpenAI marca un hito crítico en la gestión del riesgo tecnológico global. La necesidad de migrar la infraestructura de protección de datos hacia 2027 exige repensar el cumplimiento regulatorio, la resiliencia operativa y la seguridad en las cadenas de suministro digitales. Para las organizaciones globales, esto implica acelerar la transición hacia algoritmos de mayor resistencia antes de que la automatización de exploits reduzca la eficacia de los sistemas vigentes.\n\n#Ciberseguridad #Tecnología #PuntoCiego"
+    },
+    "article": {
+      "slug": "modelos-ia-anthropic-openai-exponen-vulnerabilidades-wy14",
+      "title": "Modelos de IA de Anthropic y OpenAI exponen vulnerabilidades en la criptografía que protege la red",
+      "dek": "El hallazgo de fallas de cifrado por parte de modelos avanzados acelera la necesidad de una migración de seguridad para 2027. La capacidad defensiva de la IA plantea al mismo tiempo un severo desafío para la estabilidad digital global.",
+      "keyFacts": [
+        "Anthropic y OpenAI identificaron puntos débiles en los sistemas de protección de datos en línea según reportes de Los Angeles Times e Infobae.",
+        "La industria tecnológica proyecta una migración de estándares criptográficos clave para el año 2027.",
+        "El hallazgo abarca modelos de lenguaje avanzados capaces de analizar y detectar fallas estructurales en el cifrado de datos."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Los modelos de inteligencia artificial desarrollados por Anthropic y OpenAI detectaron vulnerabilidades en los métodos de cifrado que protegen la circulación de datos en internet, de acuerdo con informaciones difundidas por Los Angeles Times, Infobae y Portal Innova. La capacidad de estos sistemas para hallar puntos débiles en arquitecturas de seguridad consolidadas ha tomado por sorpresa a la industria de la ciberseguridad.",
+            "Los informes detallan que los descubrimientos obligan a la industria de la tecnología a plantear un calendario de migración criptográfica con fecha objetivo en 2027, con el fin de reforzar las defensas antes de que estas deficiencias sean explotadas a gran escala."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La protección de datos en línea depende de algoritmos matemáticos diseñados para hacer inviable la interceptación no autorizada de información confidencial. Durante décadas, la seguridad de las transacciones financieras, las comunicaciones gubernamentales y los registros personales ha descansado en la solidez de dichos estándares.",
+            "Sin embargo, el avance acelerado de los modelos de lenguaje y el análisis automatizado de código han cambiado las reglas del juego. La capacidad del software para procesar patrones a velocidades sin precedentes acorta los plazos en los que una técnica de cifrado se considera infranqueable."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La narrativa oficial enfatiza el valor defensivo de estos hallazgos: la IA ayuda a descubrir errores antes de que los criminales los utilicen. No obstante, el punto ciego estratégico radica en la simetría de la herramienta. Si las empresas privadas de inteligencia artificial pueden automatizar la detección de brechas criptográficas, los servicios de inteligencia estatales y los grupos de ciberdelincuencia cuentan con la misma capacidad tecnológica.",
+            "Además, fijar la migración de seguridad para 2027 crea una ventana de vulnerabilidad de tres años. Durante este periodo de transición, la infraestructura crítica global continuará operando sobre estándares que ya han sido identificados como defectuosos."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Ganan las firmas de seguridad cibernética y las grandes plataformas de software que lideran el desarrollo de la IA, al consolidarse como auditores de confianza indispensables para gobiernos y corporaciones.",
+            "Pierden las pequeñas y medianas empresas, así como las instituciones públicas con presupuestos limitados, que enfrentarán elevados costos de actualización tecnológica y un alto riesgo de exposición mientras se completa la migración."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Corresponde monitorear la rapidez con la que las autoridades regulatorias internacionales establezcan nuevos protocolos obligatorios de cifrado. Asimismo, será decisivo observar si surgen episodios de explotación cibernética no detectados antes de la fecha límite de 2027."
+          ]
+        }
+      ],
+      "tags": [
+        "Inteligencia Artificial",
+        "Ciberseguridad",
+        "Anthropic",
+        "OpenAI",
+        "Criptografía"
+      ],
+      "sources": [
+        {
+          "name": "Los Angeles Times",
+          "title": "Modelos de IA de Anthropic y OpenAI hallan puntos débiles en cómo se protegen datos en línea",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOanRQUnVnU0thd21KcFR1Z2FMd3RISFo4Uk1LdWV1ZTdqQTNSR3hFc3l3MW45N1VOUnN5bkw5UUNyRHFRcV9aVVo2WWdxQjFVRjFQMVk4dDk2bVFIZ2dxRnlsUV96Z3hyM19LY3ZUTDNwcFJBVTRmWmZMM0JUN3VzVHpocTluQ3lFTFI5RmVWemlkeFNFdFFlXzVtb1R4dkZRRGFuT2R3VzRoeU9SbFpra1VleEtZcVRKdDZWRU5JTTBBell6U1JTVHgxMlRId0EtdDBmazNmeGh3OE03X0VkeDltMA?oc=5"
+        },
+        {
+          "name": "Seattle Post-Intelligencer",
+          "title": "Modelos de IA de Anthropic y OpenAI hallan puntos débiles en cómo se protegen datos en línea",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ2llcS1za1U5T1dsUHpteU42YnJhLTlKZ1duTktMcmJPQjhuR1pHOGNfaEF3ODRZVlZuV1VmN19fMFdmaHp5TW9FMVpsd010cnZ3ejZkYXBMclZOaGZVUGdnTkROQjdSaU92Y2x4c3dzbThXUHZRajdMSzB2aVE0WE5XQUJpT0JLYnotZW1HemJrQ2l5cUtYQkxR?oc=5"
+        },
+        {
+          "name": "Portal Innova",
+          "title": "Anthropic y OpenAI hallan fallas criptográficas: migran en 2027",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOUlZcUE3UUhyeTRGZEwycDZVRnZXQURadHFHRWhlcGtLLWd4WnpxYm5sRm82Y0JTNnl0THY5TDNKWDU0SC1Pd2k0OU51RV9HWXFHaWw0UGtZSFlGUkQwODRIejFxOUhrWGs0N2RfZThrR3ZwMEZ1ejNHS01zLVU3Zi16OVFKSnBLcklTTXZDVk45STBZRmVRMEpOd3ZGcGlFb3c?oc=5"
+        },
+        {
+          "name": "Infobae",
+          "title": "OpenAI y Anthropic detectan vulnerabilidades en criptografía de internet y alertan",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR1FsYXhyRHMtTHdhaGhpYzlWRjVEVUZJOEhJNENOMUxHeXdqOVh6RlJfTTlpb0U5dVdDaTVEWERrb0xrTlg5QmQwd2F3WHpmd2N0WFIyTTRmcTRQbjcwcTNoNllLeWdhU2d3d0FsNldKTnZKa3ZNUjR4bG9XRDdJVXc3SjdIVTQ0Rm1RQThTQWFiUGowN3FIb1d0SFRGQ2xBN0RzYU1MVmR4bWpOTVgzek5sQlk2VlJYRFhXVFRIYjNpQdIB3AFBVV95cUxNdmhfMXVTZVFVZDF4ZllDSWlXSHYzVGstS1dnYW9TN2xPMnc2NkU0TEVfbkJKWFlsTV9WWi1ZRVhnREltWkZhYnZoeW9iWFdrQzdtT0FfRTQ3TVhGckd5Y1QxN1hqbUNiWW1aVFZaWGdiN1JkRTBnc1F0U0cwY1BoY2ZOYkZYcHpkX0RuZnkwZzBaWGpFUXVuVlVoTWVmZERyeExTWTdET0JKMW9DdGgzQnZNR3luSEVYNG1BM2dRSlQ1aUFSTWlWRlFaeFF3VG5nSDl4SUdNUml5blNH?oc=5"
+        },
+        {
+          "name": "El Ecosistema Startup",
+          "title": "OpenAI y Anthropic hallan fallas en la criptografía",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd2cwM0xUYUlWOW04VFdmemRtVnNsVTVOY3ZRMFFuRW1xdkF2aDlKZFV4ZWZfd1JUTlhUdXRpNDMyU1hkNXdvRG0yNVNSdVZRXzNaV21MQVNsM3lhOTlEbDJvU3lGMW9sUXVrOGxXZ0hoZlRhYWZzampRLWRJTXBSN0Vfa1BwdmxFSnc?oc=5"
+        }
+      ],
+      "wordCount": 433
+    },
+    "videoScript": {
+      "hook": "¿Qué pasa cuando la inteligencia artificial descubre cómo romper la seguridad de internet?",
+      "beats": [
+        "Modelos de Anthropic y OpenAI hallaron fallas en el cifrado que protege los datos globales.",
+        "La industria tecnológica fija la migración de seguridad para 2027 ante el hallazgo.",
+        "Ojo, lo interesante es que la misma herramienta defensiva abre una ventana de vulnerabilidad masiva."
+      ],
+      "close": "Lee el análisis completo en el enlace de nuestro perfil."
+    },
+    "rawImageUrl": "https://portalinnova.cl/wp-content/uploads/2026/12/cifrado-post-cuantico-criptografia-cuantica-.jpg",
+    "status": "published",
+    "createdAt": "2026-12-06T03:03:00.255Z",
+    "cardImageUrl": "/news-cards/news-b6bz7063o-1796526180255.jpg",
+    "reelCoverUrl": "/news-cards/news-b6bz7063o-1796526180865-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-b6bz7063o-1796526181408-ig.jpg",
+    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/modelos-ia-anthropic-openai-exponen-vulnerabilidades-wy14/",
+    "publishedAt": "2026-12-06T13:33:44.343Z"
+  },
+  {
     "id": "aheh2nr1w",
     "originalUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5",
     "originalTitle": "US defense chief presses for massive Pentagon spending boost",
@@ -22680,124 +22799,5 @@
     "instagramCardUrl": "/news-cards/news-p5d0fcgfw-1795011063255-ig.jpg",
     "articleUrl": "https://puntociegoglobal.pages.dev/noticias/pugna-entre-estados-unidos-china-fentanilo-957s/",
     "publishedAt": "2026-11-18T17:45:11.370Z"
-  },
-  {
-    "id": "ed30yt8bc",
-    "originalUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdFYzRzlaT2NDVG5HaWJ1SldiR3BYd1pCOGpmdWFzNjBDVUhGcjkzUk8tNG01Mnp6TlhVYWpfOHg2RTBZRlRURXZqMzItVVZXZURDYUpoZVk0S05SV2M4M2VNWmxrVVc2TlBUZmtuY3h0eDA1cm5BeGlZa2dtU1VLNFJ1WXpqZEJDWElJUnB0WXd6THM?oc=5",
-    "originalTitle": "Waller de la Fed dice banco central debe adoptar postura más agresiva en su respuesta a inflación",
-    "sourceName": "Yahoo Finanzas",
-    "category": "ECONOMÍA GLOBAL",
-    "urgencyScore": 85,
-    "headline": "CHRISTOPHER WALLER EXIGE UNA RESPUESTA MÁS AGRESIVA DE LA FED",
-    "subHeadline": "El gobernador de la Reserva Federal aboga por un endurecimiento monetario, respaldando un alza de tasas de al menos 0,25 puntos para diciembre.",
-    "blindSpotAngle": "Más allá del control de precios, esta postura refleja una lucha interna en la Fed sobre cómo integrar la disrupción de la IA en los modelos de inflación. La urgencia de Waller no solo responde a datos macro, sino al temor de que la volatilidad tecnológica deje obsoletas las herramientas tradicionales de política monetaria.",
-    "facebookPost": "La Reserva Federal vuelve a agitar el tablero. Christopher Waller ha sido tajante: la lucha contra la inflación requiere una postura más agresiva, con un incremento de al menos 0,25 puntos en el horizonte de diciembre. La narrativa oficial se enfoca en la estabilidad de precios, pero la urgencia de este giro sugiere que la Fed está intentando recuperar el control ante variables que ya no entiende del todo.\n\nEl punto ciego aquí es el impacto de la inteligencia artificial en la política monetaria. Mientras los mercados miran los tipos de interés, el verdadero debate en los pasillos de Washington es cómo la IA está alterando la productividad y la inflación de maneras que las métricas tradicionales no alcanzan a medir. ¿Es esta política monetaria una respuesta a la realidad económica o un intento desesperado por mantenerse relevante ante la disrupción tecnológica?\n\nFuente: Yahoo Finanzas\n\n#EconomiaGlobal #ReservaFederal #PuntoCiego",
-    "telegramPost": "<b>CHRISTOPHER WALLER EXIGE UNA RESPUESTA MÁS AGRESIVA DE LA FED</b>\n\n• <b>Qué ocurrió:</b> El gobernador de la Fed, Christopher Waller, confirmó que apoyará un incremento de tasas de al menos 0,25 puntos en diciembre para contener la inflación.\n• <b>Por qué importa:</b> Esta declaración marca un endurecimiento en el discurso oficial del banco central, señalando que la paciencia institucional frente a la volatilidad ha llegado a su fin.\n• <b>Qué sigue:</b> El mercado deberá recalibrar sus expectativas de liquidez y costo de deuda, mientras la Fed comienza a integrar el impacto de la IA en sus proyecciones de política monetaria.",
-    "linkedInPost": "La Reserva Federal, a través de Christopher Waller, marca una hoja de ruta clara para diciembre: un alza de tasas de al menos 0,25 puntos. Este giro hacia una postura más agresiva no es un evento aislado; es la respuesta de un sistema que reconoce que las herramientas convencionales de política monetaria están siendo puestas a prueba por la disrupción tecnológica y la incertidumbre en la productividad.\n\nPara los decisores estratégicos, esto implica una presión sostenida sobre el costo del capital y una mayor volatilidad en los flujos de inversión. La integración de la IA en la ecuación macroeconómica ya no es teórica, es el factor que está definiendo la nueva ortodoxia en Washington. La pregunta real para los mercados no es solo cuánto subirán las tasas, sino cuánto tiempo podrá la Fed sostener esta rigidez antes de enfrentar un choque de oferta impulsado por la tecnología.\n\nFuente: Yahoo Finanzas\n\n#Macroeconomia #PoliticaMonetaria #PuntoCiego",
-    "blueskyPost": "Waller exige endurecer la política de la Fed con subidas de 0,25 puntos. El dato incómodo: la Fed admite que no sabe cómo medir el impacto real de la IA en la inflación. La política monetaria persigue sombras. #EconomiaGlobal #PuntoCiego",
-    "copies": {
-      "facebook": "La Reserva Federal vuelve a agitar el tablero. Christopher Waller ha sido tajante: la lucha contra la inflación requiere una postura más agresiva, con un incremento de al menos 0,25 puntos en el horizonte de diciembre. La narrativa oficial se enfoca en la estabilidad de precios, pero la urgencia de este giro sugiere que la Fed está intentando recuperar el control ante variables que ya no entiende del todo.\n\nEl punto ciego aquí es el impacto de la inteligencia artificial en la política monetaria. Mientras los mercados miran los tipos de interés, el verdadero debate en los pasillos de Washington es cómo la IA está alterando la productividad y la inflación de maneras que las métricas tradicionales no alcanzan a medir. ¿Es esta política monetaria una respuesta a la realidad económica o un intento desesperado por mantenerse relevante ante la disrupción tecnológica?\n\n#EconomiaGlobal #ReservaFederal #PuntoCiego",
-      "telegram": "<b>CHRISTOPHER WALLER EXIGE UNA RESPUESTA MÁS AGRESIVA DE LA FED</b>\n\n• <b>Qué ocurrió:</b> El gobernador de la Fed, Christopher Waller, confirmó que apoyará un incremento de tasas de al menos 0,25 puntos en diciembre para contener la inflación.\n• <b>Por qué importa:</b> Esta declaración marca un endurecimiento en el discurso oficial del banco central, señalando que la paciencia institucional frente a la volatilidad ha llegado a su fin.\n• <b>Qué sigue:</b> El mercado deberá recalibrar sus expectativas de liquidez y costo de deuda, mientras la Fed comienza a integrar el impacto de la IA en sus proyecciones de política monetaria.",
-      "bluesky": "Waller exige endurecer la política de la Fed con subidas de 0,25 puntos. El dato incómodo: la Fed admite que no sabe cómo medir el impacto real de la IA en la inflación. La política monetaria persigue sombras. #EconomiaGlobal #PuntoCiego",
-      "linkedIn": "La Reserva Federal, a través de Christopher Waller, marca una hoja de ruta clara para diciembre: un alza de tasas de al menos 0,25 puntos. Este giro hacia una postura más agresiva no es un evento aislado; es la respuesta de un sistema que reconoce que las herramientas convencionales de política monetaria están siendo puestas a prueba por la disrupción tecnológica y la incertidumbre en la productividad.\n\nPara los decisores estratégicos, esto implica una presión sostenida sobre el costo del capital y una mayor volatilidad en los flujos de inversión. La integración de la IA en la ecuación macroeconómica ya no es teórica, es el factor que está definiendo la nueva ortodoxia en Washington. La pregunta real para los mercados no es solo cuánto subirán las tasas, sino cuánto tiempo podrá la Fed sostener esta rigidez antes de enfrentar un choque de oferta impulsado por la tecnología.\n\n#Macroeconomia #PoliticaMonetaria #PuntoCiego"
-    },
-    "article": {
-      "slug": "fed-intensifica-presion-monetaria-ante-incertidumbre-43sw",
-      "title": "La Fed intensifica su presión monetaria ante la incertidumbre tecnológica",
-      "dek": "Christopher Waller defiende un endurecimiento de los tipos de interés en diciembre, mientras el debate interno sobre la inteligencia artificial y su impacto económico gana terreno.",
-      "keyFacts": [
-        "Christopher Waller ha confirmado su apoyo a una subida de tasas de al menos 0,25 puntos básicos para diciembre.",
-        "El gobernador de la Fed sostiene que el banco central debe adoptar una postura más agresiva ante la inflación actual.",
-        "El debate sobre el impacto de la IA en la política monetaria ha sido introducido por otros miembros del sistema, como Warsh, señalando cambios en la estructura económica."
-      ],
-      "sections": [
-        {
-          "heading": "Qué pasó",
-          "paragraphs": [
-            "El gobernador de la Reserva Federal, Christopher Waller, ha marcado una posición contundente respecto a la política monetaria de corto plazo. Según fuentes de Yahoo Finanzas y TradingView, el directivo ha señalado que el banco central debe adoptar una postura más agresiva en su respuesta a la inflación, concretando su apoyo a un incremento de tasas de al menos 0,25 puntos durante la reunión de diciembre.",
-            "Esta declaración busca disipar las dudas sobre la continuidad del ciclo restrictivo de la Fed, estableciendo un suelo para las expectativas del mercado de cara al cierre del año."
-          ]
-        },
-        {
-          "heading": "El contexto",
-          "paragraphs": [
-            "La Reserva Federal se encuentra en un equilibrio precario. Tras periodos de volatilidad en los mercados y datos de inflación que no terminan de consolidarse en el objetivo del 2%, el discurso de Waller intenta reafirmar la autoridad institucional. Sin embargo, no está solo en este proceso de reevaluación.",
-            "Bolsamania ha reportado que otros miembros, como Warsh, han comenzado a discutir cómo la inteligencia artificial tendrá importantes implicaciones para la política monetaria. Esto sugiere que el banco central no solo está lidiando con indicadores de consumo y empleo, sino con una transformación tecnológica que altera las variables tradicionales de productividad."
-          ]
-        },
-        {
-          "heading": "El punto ciego",
-          "paragraphs": [
-            "El verdadero debate que subyace bajo la exigencia de Waller es la obsolescencia de los modelos de previsión de la Fed. Al centrarse en la subida de tasas, el regulador intenta aplicar una solución analógica a un problema digital. La integración de la IA en la economía está creando dinámicas de oferta y demanda que los modelos actuales no logran capturar con precisión.",
-            "Mientras el mercado se obsesiona con el porcentaje de los 0,25 puntos, el punto ciego es la falta de claridad de la Fed sobre cómo la IA afectará la neutralidad de los tipos de interés a largo plazo. La agresividad de Waller es, en esencia, una medida de control de daños ante la incapacidad de predecir el impacto real de la tecnología en el valor del dinero."
-          ]
-        },
-        {
-          "heading": "Quién gana y quién pierde",
-          "paragraphs": [
-            "En este escenario, el dólar estadounidense se posiciona como el gran ganador a corto plazo, atrayendo capital global ante la perspectiva de tasas altas. Por el contrario, los mercados emergentes y las empresas altamente apalancadas asumen el costo, enfrentando condiciones de financiamiento más restrictivas y un entorno de mayor incertidumbre regulatoria.",
-            "La Fed asume el riesgo de frenar la economía más de lo necesario si su diagnóstico sobre la inflación no contempla correctamente los efectos deflacionarios de la automatización tecnológica."
-          ]
-        },
-        {
-          "heading": "Qué vigilar",
-          "paragraphs": [
-            "La atención debe centrarse en los próximos comunicados de la Fed tras la reunión de diciembre. Será crucial observar si el lenguaje sobre la IA y la productividad comienza a permear las minutas oficiales, lo que indicaría un cambio estructural en la forma en que se decide el costo del dinero en los Estados Unidos."
-          ]
-        }
-      ],
-      "tags": [
-        "Reserva Federal",
-        "Tasas de Interés",
-        "Inflación",
-        "Política Monetaria",
-        "Inteligencia Artificial"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo Finanzas",
-          "title": "Waller de la Fed dice banco central debe adoptar postura más agresiva en su respuesta a inflación",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdFYzRzlaT2NDVG5HaWJ1SldiR3BYd1pCOGpmdWFzNjBDVUhGcjkzUk8tNG01Mnp6TlhVYWpfOHg2RTBZRlRURXZqMzItVVZXZURDYUpoZVk0S05SV2M4M2VNWmxrVVc2TlBUZmtuY3h0eDA1cm5BeGlZa2dtU1VLNFJ1WXpqZEJDWElJUnB0WXd6THM?oc=5"
-        },
-        {
-          "name": "TradingView",
-          "title": "Waller de la Fed dice banco central debe adoptar postura más agresiva en su respuesta a inflación",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hMVNiS09RVjBGemN2aURTSktxZHlaZzBXVlRXOGpsaG5iY3ZUQThCQlUwLVhJcS1Ubml6SllLQzhXM19YWnkyTGNDdmRfaExNVUJCQ1l5SjBVaS1kN3g0c1NNbTcwNk9kdDRFUVBrLUkwaFlXc3N3?oc=5"
-        },
-        {
-          "name": "Bitfinanzas",
-          "title": "Christopher Waller de la Fed apoyará subir las tasas al menos 0,25 puntos en diciembre",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTUHFYQUVMZEEtV0ExYnNycFp0dGtFV0tNZ3lpa2pVVDJrVE1hQWtXMVR5dVBudFFXWUdCNm1uZ2UzYWp0ODdlMGtkR1dWQ3JOR1g4dnhnZUE5U1hIalE?oc=5"
-        },
-        {
-          "name": "CoinMarketCap",
-          "title": "El gobernador de la Fed Christopher Waller defiende el dinero de los bancos centrales",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSDh3ZzhlQjZjbGhudnAycWY4SWVVVVZ3MmdtZWlFT2F6UUt2LUVCd29JNkNaWHlzQ0phX2MyZFZKTzRpc3ZyM3lQUmRLRGdWbVItT1VNSWdnbG5vaXJ5YmZCQWpaY2w5WC1KWnA3bG1lTmpwdTlzN2JfcllSbUVJSEpWdjJEOFloWXJZS19Uc3c?oc=5"
-        },
-        {
-          "name": "Bolsamania",
-          "title": "Warsh (Fed) cree que la IA tendrá \"importantes implicaciones para la política monetaria\"",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT2dJQ0h5dVhTSjJIOVRTRndPZmZrUlB6aGVGSThGeHRjanE2UVZIRWdTZzBQTEtGdldQTVFKMklGTVJsMzVDLXpxRmtlZUNPR3BfM2UwSEZ3d0dxaFJRTGU4WWU2VXVsWEZmX2U3ZlJfcFVFeVpDWE1FMlhZNi1OR2tRYUVBUUFKcVI1Z1pEMS1jWGtIZGVwZ054RE9mYTJ3YnRiVzIzV1ZnQS1CalpDdlpwbnRFUG02NmZfcGJXR0hHbkE3Z0x4ckktSHR4QdIB0wFBVV95cUxPQWt5WXRvU2hHRXpfQUpBZDBXVzk3M3l2cFBZVms0Mm01Wkg0X1F6UjUzVWRzbklrcWI2a0x5azZidXk3TmpsaXg0dW9YZFVWa1QxdTFXMWJHV2dvZUx6enlEcTZ5SW1YRlNKSEtTZk9yRmZpUU1wS2FKaFBCYmV2NVVsQ01SRHUxSF9oMllHOFlGaEZoQy1SSXRPTXVzbS1aX2FSYzQ3emUxTzZQUGYxTm9sLUlGMUpTNVQxVDJ2ZHFnZTZ2ZVF3MmZ4MmZfZnE0OVAw?oc=5"
-        }
-      ],
-      "wordCount": 486
-    },
-    "videoScript": {
-      "hook": "La Reserva Federal prepara un golpe de timón en los tipos de interés",
-      "beats": [
-        "Christopher Waller ha sido claro al exigir una respuesta más agresiva contra la inflación.",
-        "El plan sobre la mesa es subir las tasas al menos 0,25 puntos este mismo diciembre.",
-        "Lo que nadie dice es que la Fed está intentando controlar una economía que la inteligencia artificial ya está transformando por completo."
-      ],
-      "close": "Lee el análisis completo sobre el futuro de la economía en nuestro perfil."
-    },
-    "rawImageUrl": "https://s.yimg.com/lo/mysterio/api/973221c92ba4575f5d7ef08a292c4f0386caeaa837622d3a334025045a11c3f3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Freuters.com%2F7813c475434ba85987e92379e558873b.jpg",
-    "status": "published",
-    "createdAt": "2026-11-18T13:19:07.836Z",
-    "cardImageUrl": "/news-cards/news-ed30yt8bc-1795007947836.jpg",
-    "reelCoverUrl": "/news-cards/news-ed30yt8bc-1795007948509-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-ed30yt8bc-1795007949068-ig.jpg",
-    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/fed-intensifica-presion-monetaria-ante-incertidumbre-43sw/",
-    "publishedAt": "2026-11-18T16:48:20.090Z"
   }
 ]
