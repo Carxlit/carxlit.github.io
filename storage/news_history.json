@@ -471,9 +471,42 @@
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOanRQUnVnU0thd21KcFR1Z2FMd3RISFo4Uk1LdWV1ZTdqQTNSR3hFc3l3MW45N1VOUnN5bkw5UUNyRHFRcV9aVVo2WWdxQjFVRjFQMVk4dDk2bVFIZ2dxRnlsUV96Z3hyM19LY3ZUTDNwcFJBVTRmWmZMM0JUN3VzVHpocTluQ3lFTFI5RmVWemlkeFNFdFFlXzVtb1R4dkZRRGFuT2R3VzRoeU9SbFpra1VleEtZcVRKdDZWRU5JTTBBell6U1JTVHgxMlRId0EtdDBmazNmeGh3OE03X0VkeDltMA?oc=5",
     "https://www.france24.com/es/video/20261206-militantes-separatistas-del-baluchist%C3%A1n-reivindican-ataque-con-toma-de-rehenes-en-mina-en-pakist%C3%A1n",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOWYzR0xNZ2JrWEtMSGFMQXoxUTJraHBEaEVieFp4elc1Z3laWXNBY09XQ1JWdG1iaGQzNjhCLVNtTUd3VXRYWEVjQzFNeTV1ZTg5a3lvZTd5Nm9sREh6dzFpamIxX0pVazdvQmhwRDYxdmdKS2Qwb3RValhzTFNQYnJ4U1htb1RqSU5PYWJoRzRobnc?oc=5",
-    "https://www.france24.com/es/am%C3%A9rica-latina/20261206-38-muertos-desde-agosto-inundaciones-por-el-fen%C3%B3meno-el-ni%C3%B1o-siguen-cobrando-vidas-en-ecuador"
+    "https://www.france24.com/es/am%C3%A9rica-latina/20261206-38-muertos-desde-agosto-inundaciones-por-el-fen%C3%B3meno-el-ni%C3%B1o-siguen-cobrando-vidas-en-ecuador",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "MATANZA EN COMPLEJO MINERO EN BALOCHISTAN EXPONE FRÁGIL SEGURIDAD",
+      "normalizedTokens": [
+        "matanza",
+        "complejo",
+        "minero",
+        "balochistan",
+        "expone",
+        "fragil",
+        "seguridad"
+      ],
+      "date": "2026-12-06T05:47:22.299Z"
+    },
+    {
+      "title": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages",
+      "normalizedTokens": [
+        "pakistan",
+        "says",
+        "all",
+        "attackers",
+        "are",
+        "dead",
+        "following",
+        "mining",
+        "camp",
+        "attack",
+        "that",
+        "killed",
+        "hostages"
+      ],
+      "date": "2026-12-06T05:47:22.296Z"
+    },
     {
       "title": "EL FENÓMENO EL NIÑO COBRA TREINTA Y OCHO VIDAS EN ECUADOR",
       "normalizedTokens": [
@@ -7511,39 +7544,6 @@
         "espana"
       ],
       "date": "2026-11-17T14:32:07.592Z"
-    },
-    {
-      "title": "JPMORGAN ATRIBUYE FALLA BANCARIA MASIVA A ERROR DE SOFTWARE",
-      "normalizedTokens": [
-        "jpmorgan",
-        "atribuye",
-        "falla",
-        "bancaria",
-        "masiva",
-        "error",
-        "software"
-      ],
-      "date": "2026-11-17T13:33:14.164Z"
-    },
-    {
-      "title": "JPMorgan Chase se pronunció tras fallas en plataformas digitales de bancos en Estados Unidos: descartó ciberataque y habló de 'error de software'",
-      "normalizedTokens": [
-        "jpmorgan",
-        "chase",
-        "pronuncio",
-        "fallas",
-        "plataformas",
-        "digitales",
-        "bancos",
-        "estados",
-        "unidos",
-        "descarto",
-        "ciberataque",
-        "hablo",
-        "error",
-        "software"
-      ],
-      "date": "2026-11-17T13:33:14.161Z"
     }
   ]
 }

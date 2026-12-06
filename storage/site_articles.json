@@ -1,5 +1,90 @@
 [
   {
+    "slug": "masacre-balochistan-expone-vulnerabilidad-estructural-pakistan-a2my",
+    "path": "noticias/masacre-balochistan-expone-vulnerabilidad-estructural-pakistan-a2my/",
+    "title": "La masacre en Balochistan expone la vulnerabilidad estructural de Pakistán frente al separatismo",
+    "headline": "MATANZA EN COMPLEJO MINERO EN BALOCHISTAN EXPONE FRÁGIL SEGURIDAD",
+    "dek": "Un ataque a un complejo minero en Pakistán cobró la vida de ocho rehenes y dejó a los agresores muertos, evidenciando los riesgos para la estabilidad regional.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "AP News",
+    "image": "img/masacre-balochistan-expone-vulnerabilidad-estructural-pakistan-a2my.jpg",
+    "photo": "img/masacre-balochistan-expone-vulnerabilidad-estructural-pakistan-a2my-foto.jpg",
+    "publishedAt": "2026-12-06T05:47:22.133Z",
+    "article": {
+      "slug": "masacre-balochistan-expone-vulnerabilidad-estructural-pakistan-a2my",
+      "title": "La masacre en Balochistan expone la vulnerabilidad estructural de Pakistán frente al separatismo",
+      "dek": "Un ataque a un complejo minero en Pakistán cobró la vida de ocho rehenes y dejó a los agresores muertos, evidenciando los riesgos para la estabilidad regional.",
+      "keyFacts": [
+        "Ocho rehenes muertos en el asalto al complejo minero",
+        "Ataque reivindicado por grupos separatistas en Balochistan",
+        "Fuerzas de seguridad abatieron a todos los atacantes",
+        "Cobertura corroborada por AP News, France 24 y La Nación"
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Un asalto coordinado contra un campamento minero ubicado en la provincia pakistaní de Balochistan dejó un saldo de ocho rehenes muertos. Según la información difundida por AP News y corroborada por agencias internacionales como France 24 y La Nación, el episodio concluyó cuando las fuerzas de seguridad intervinieron y abatieron a todos los atacantes en el lugar.",
+            "El ataque fue reivindicado por facciones separatistas que operan en la conflictiva región, un territorio históricamente marcado por tensiones con el gobierno central de Islamabad debido al control de los recursos naturales y la explotación económica local."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Balochistan es la provincia más extensa pero menos poblada de Pakistán, rica en minerales y gas natural, y constituye un punto neurálgico para los planes de desarrollo económico del país. Sin embargo, la región también alberga movimientos insurgentes que acusan al Estado de saquear los recursos locales sin reportar beneficios significativos para la población autóctona.",
+            "Los ataques contra instalaciones industriales y campamentos de trabajadores extranjeros o nacionales no son inéditos, pero la magnitud de esta incursión y el número de víctimas mortales subrayan la persistencia y letalidad de las milicias separatistas."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la cobertura mediática tradicional se limita a contabilizar las bajas y a detallar la operación táctica de las fuerzas gubernamentales para neutralizar a los agresores, el verdadero trasfondo pasa desapercibido. La incapacidad crónica del Estado para asegurar sus propias zonas de extracción pone en entredicho la viabilidad de los megaproyectos de infraestructura y transporte que atraviesan la provincia.",
+            "El riesgo no es meramente local: afecta de manera directa los intereses financieros y geopolíticos de potencias extranjeras que invierten en la región, transformando cada mina y cada carretera en un frente de batalla permanente donde el gobierno muestra costuras cada vez más débiles."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Los grupos separatistas obtienen un rédito propagandístico y táctico al demostrar que pueden golpear complejos fortificados y sostener acciones de alto impacto a pesar de la presencia militar. Por el contrario, el gobierno de Islamabad y las autoridades de seguridad cargan con el costo político e institucional de no poder blindar regiones estratégicas.",
+            "Las empresas operadoras y los trabajadores sobre el terreno asumen el costo humano y financiero más alto, quedando atrapados en una disputa territorial donde la protección estatal resulta intermitente e insuficiente."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es imperativo monitorear la respuesta militar del gobierno pakistaní en Balochistan y si esta crisis deriva en un endurecimiento de las medidas de control en toda la provincia. Asimismo, se debe observar el impacto de este episodio en la confianza de los inversionistas extranjeros y en la seguridad de los corredores económicos clave para la estabilidad del país."
+          ]
+        }
+      ],
+      "tags": [
+        "Pakistan",
+        "Balochistan",
+        "Geopolítica",
+        "Seguridad",
+        "Separatismo"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "title": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5"
+        },
+        {
+          "name": "France 24",
+          "title": "Al menos ocho muertos en un asalto a un complejo minero en Pakistán reivindicado por separatistas",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUVYycHk4SVY0a3UyNGZLY2JnNU5FQmpVekp4VnQ0MlIyTTNXYV9xR2dmb2NXdzJEWld3cFZvRUpZblhkQXZYQnlZVEpYU01YcjFVLWRSN2JoVVMweTg0RlhNWTlNUWFkNG1YQUxfSTZ4TnUzc0l3ejluSTRKaWhUUjFyejZ2NUFjZEw0RGhTZlk3ZTBuQ1YwREJEa1JkeWNVV0ZXejhVSDBOdXJWVDNvZzZDTFRQQVlZanlzeVlTNFd1Qi02UFlTa295M3JoV09OTWJ4Y0pxMGpSU293enVGM01FVXd3NExLeVkxcXoxMA?oc=5"
+        },
+        {
+          "name": "La Nación",
+          "title": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM2RyNDFSanVPQ1dCc3ROeVgwclBiMkZJSHpyNEhtZlpYY2FQelhralVJZHdSV0pSdVdDLVQzUmM2UzJBdjVQMG9Pemdmb0JsWUQ2Z0Zkc281OE50MXM4Rk8wdmU3dS15TDZfN3VMUkc1OHd4R3RIWkRKWDlmbFV3UHdmNWhYZ3NNLVl5VS0yYzhxRDBodGpBMF9oZUYySXc3cWtzUFROT3lNejRWblQtenQ3anV0akNaX3ZUS2ZJZEU2aUNfeTZJTmE3dzNRVEtRTmlhVmtR?oc=5"
+        }
+      ],
+      "wordCount": 457
+    },
+    "blindSpot": "La cobertura se concentra en el enfrentamiento táctico y el saldo de muertos, pero omite cómo la violencia crónica en Balochistan amenaza los corredores de inversión extranjera y el megaproyecto del corredor económico con China, revelando la vulnerabilidad estructural del Estado pakistaní en zonas periféricas."
+  },
+  {
     "slug": "crisis-olvidada-nino-treinta-ocho-muertos-t12c",
     "path": "noticias/crisis-olvidada-nino-treinta-ocho-muertos-t12c/",
     "title": "La crisis olvidada de El Niño: treinta y ocho muertos y vulnerabilidad estructural en Ecuador",
