@@ -472,9 +472,36 @@
     "https://www.france24.com/es/video/20261206-militantes-separatistas-del-baluchist%C3%A1n-reivindican-ataque-con-toma-de-rehenes-en-mina-en-pakist%C3%A1n",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOWYzR0xNZ2JrWEtMSGFMQXoxUTJraHBEaEVieFp4elc1Z3laWXNBY09XQ1JWdG1iaGQzNjhCLVNtTUd3VXRYWEVjQzFNeTV1ZTg5a3lvZTd5Nm9sREh6dzFpamIxX0pVazdvQmhwRDYxdmdKS2Qwb3RValhzTFNQYnJ4U1htb1RqSU5PYWJoRzRobnc?oc=5",
     "https://www.france24.com/es/am%C3%A9rica-latina/20261206-38-muertos-desde-agosto-inundaciones-por-el-fen%C3%B3meno-el-ni%C3%B1o-siguen-cobrando-vidas-en-ecuador",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5"
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5",
+    "https://elpais.com/argentina/2026-12-06/la-recesion-castiga-otra-vez-a-argentina-hoy-estamos-en-modo-supervivencia.html"
   ],
   "processedSignatures": [
+    {
+      "title": "LA RECESIÓN VUELVE A GOLPEAR LA ECONOMÍA DE ARGENTINA",
+      "normalizedTokens": [
+        "recesion",
+        "vuelve",
+        "golpear",
+        "economia",
+        "argentina"
+      ],
+      "date": "2026-12-06T23:04:43.234Z"
+    },
+    {
+      "title": "La recesión castiga otra vez a Argentina: “Hoy estamos en modo supervivencia”",
+      "normalizedTokens": [
+        "recesion",
+        "castiga",
+        "otra",
+        "vez",
+        "argentina",
+        "hoy",
+        "estamos",
+        "modo",
+        "supervivencia"
+      ],
+      "date": "2026-12-06T23:04:43.232Z"
+    },
     {
       "title": "MODELOS DE IA HALLAN FALLAS CRÍTICAS EN LA CRIPTOGRAFÍA GLOBAL",
       "normalizedTokens": [
@@ -7509,38 +7536,6 @@
         "salvarnos"
       ],
       "date": "2026-11-17T20:38:43.427Z"
-    },
-    {
-      "title": "BANXICO MANTIENE CAUTELA ANTE INCERTIDUMBRE INFLACIONARIA Y GEOPOLÍTICA",
-      "normalizedTokens": [
-        "banxico",
-        "mantiene",
-        "cautela",
-        "incertidumbre",
-        "inflacionaria",
-        "geopolitica"
-      ],
-      "date": "2026-11-17T19:05:32.525Z"
-    },
-    {
-      "title": "Subgobernadora banco central México Borja afirma no está clara duración de pausa en tasa de interés, advierte riesgos para inflación",
-      "normalizedTokens": [
-        "subgobernadora",
-        "banco",
-        "central",
-        "mexico",
-        "borja",
-        "afirma",
-        "clara",
-        "duracion",
-        "pausa",
-        "tasa",
-        "interes",
-        "advierte",
-        "riesgos",
-        "inflacion"
-      ],
-      "date": "2026-11-17T19:05:32.522Z"
     }
   ]
 }
