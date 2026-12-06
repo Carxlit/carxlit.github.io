@@ -470,9 +470,38 @@
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5",
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOanRQUnVnU0thd21KcFR1Z2FMd3RISFo4Uk1LdWV1ZTdqQTNSR3hFc3l3MW45N1VOUnN5bkw5UUNyRHFRcV9aVVo2WWdxQjFVRjFQMVk4dDk2bVFIZ2dxRnlsUV96Z3hyM19LY3ZUTDNwcFJBVTRmWmZMM0JUN3VzVHpocTluQ3lFTFI5RmVWemlkeFNFdFFlXzVtb1R4dkZRRGFuT2R3VzRoeU9SbFpra1VleEtZcVRKdDZWRU5JTTBBell6U1JTVHgxMlRId0EtdDBmazNmeGh3OE03X0VkeDltMA?oc=5",
     "https://www.france24.com/es/video/20261206-militantes-separatistas-del-baluchist%C3%A1n-reivindican-ataque-con-toma-de-rehenes-en-mina-en-pakist%C3%A1n",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOWYzR0xNZ2JrWEtMSGFMQXoxUTJraHBEaEVieFp4elc1Z3laWXNBY09XQ1JWdG1iaGQzNjhCLVNtTUd3VXRYWEVjQzFNeTV1ZTg5a3lvZTd5Nm9sREh6dzFpamIxX0pVazdvQmhwRDYxdmdKS2Qwb3RValhzTFNQYnJ4U1htb1RqSU5PYWJoRzRobnc?oc=5"
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOWYzR0xNZ2JrWEtMSGFMQXoxUTJraHBEaEVieFp4elc1Z3laWXNBY09XQ1JWdG1iaGQzNjhCLVNtTUd3VXRYWEVjQzFNeTV1ZTg5a3lvZTd5Nm9sREh6dzFpamIxX0pVazdvQmhwRDYxdmdKS2Qwb3RValhzTFNQYnJ4U1htb1RqSU5PYWJoRzRobnc?oc=5",
+    "https://www.france24.com/es/am%C3%A9rica-latina/20261206-38-muertos-desde-agosto-inundaciones-por-el-fen%C3%B3meno-el-ni%C3%B1o-siguen-cobrando-vidas-en-ecuador"
   ],
   "processedSignatures": [
+    {
+      "title": "EL FENÓMENO EL NIÑO COBRA TREINTA Y OCHO VIDAS EN ECUADOR",
+      "normalizedTokens": [
+        "fenomeno",
+        "nino",
+        "cobra",
+        "treinta",
+        "ocho",
+        "vidas",
+        "ecuador"
+      ],
+      "date": "2026-12-06T05:31:28.510Z"
+    },
+    {
+      "title": "38 muertos desde agosto: inundaciones por el fenómeno El Niño siguen cobrando vidas en Ecuador",
+      "normalizedTokens": [
+        "muertos",
+        "agosto",
+        "inundaciones",
+        "fenomeno",
+        "nino",
+        "siguen",
+        "cobrando",
+        "vidas",
+        "ecuador"
+      ],
+      "date": "2026-12-06T05:31:28.507Z"
+    },
     {
       "title": "ACTUALIZACIÓN: ESCALADA LETAL EN PROYECTO MINERO CANADIENSE",
       "normalizedTokens": [
@@ -7515,43 +7544,6 @@
         "software"
       ],
       "date": "2026-11-17T13:33:14.161Z"
-    },
-    {
-      "title": "HALLAZGO DEL TONNANT EXPONE FRACTURAS OLVIDADAS DE LA SEGUNDA GUERRA MUNDIAL",
-      "normalizedTokens": [
-        "hallazgo",
-        "tonnant",
-        "expone",
-        "fracturas",
-        "olvidadas",
-        "segunda",
-        "guerra",
-        "mundial"
-      ],
-      "date": "2026-11-17T12:39:11.874Z"
-    },
-    {
-      "title": "En 1942, EEUU y Francia protagonizaron una batalla surrealista. La última pieza del puzle estaba hundida frente a Cádiz y reveló un episodio olvidado de la 2GM",
-      "normalizedTokens": [
-        "1942",
-        "eeuu",
-        "francia",
-        "protagonizaron",
-        "batalla",
-        "surrealista",
-        "ultima",
-        "pieza",
-        "puzle",
-        "estaba",
-        "hundida",
-        "frente",
-        "cadiz",
-        "revelo",
-        "episodio",
-        "olvidado",
-        "2gm"
-      ],
-      "date": "2026-11-17T12:39:11.872Z"
     }
   ]
 }
