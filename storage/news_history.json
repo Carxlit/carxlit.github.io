@@ -479,9 +479,37 @@
     "https://www.clarin.com/mundo/fuerzas-armadas-estados-unidos-mataron-personas-ataque-presunta-embarcacion-narco-caribe_0_wnrQwygMiv.html",
     "https://www.semana.com/mundo/articulo/aseguran-que-autores-de-operacion-contra-nicolas-maduro-estan-ahora-en-cuba-esto-revelo-john-ratcliffe-director-de-la-cia/202645/",
     "https://www.dw.com/es/al-menos-80-personas-han-muerto-en-ataques-contra-aldeas-en-nigeria/a-80154012?maca=spa-rss-sp-all-1122-rdf",
-    "https://www.france24.com/es/%C3%A1frica/20261207-somalia-varios-muertos-tras-combates-entre-el-ej%C3%A9rcito-y-partidarios-del-l%C3%ADder-local-laftagareen"
+    "https://www.france24.com/es/%C3%A1frica/20261207-somalia-varios-muertos-tras-combates-entre-el-ej%C3%A9rcito-y-partidarios-del-l%C3%ADder-local-laftagareen",
+    "https://www.france24.com/es/am%C3%A9rica-latina/20261207-colombia-tres-personas-mueren-por-disparos-en-una-zona-rural-del-valle-del-cauca"
   ],
   "processedSignatures": [
+    {
+      "title": "MASACRE EN PALMIRA DESAFÍA LA SEGURIDAD RURAL COLOMBIANA",
+      "normalizedTokens": [
+        "masacre",
+        "palmira",
+        "desafia",
+        "seguridad",
+        "rural",
+        "colombiana"
+      ],
+      "date": "2026-12-07T05:32:16.537Z"
+    },
+    {
+      "title": "Colombia: tres personas mueren por disparos en una zona rural del Valle del Cauca",
+      "normalizedTokens": [
+        "colombia",
+        "tres",
+        "personas",
+        "mueren",
+        "disparos",
+        "zona",
+        "rural",
+        "valle",
+        "cauca"
+      ],
+      "date": "2026-12-07T05:32:16.535Z"
+    },
     {
       "title": "COMBATES EN BAIDOA REVELAN LA FRACTURA FEDERAL EN SOMALIA",
       "normalizedTokens": [
@@ -7520,30 +7548,6 @@
         "vias"
       ],
       "date": "2026-11-18T11:18:06.010Z"
-    },
-    {
-      "title": "UCRANIA ACELERA EL USO DE IA EN EL CONFLICTO",
-      "normalizedTokens": [
-        "ucrania",
-        "acelera",
-        "uso",
-        "conflicto"
-      ],
-      "date": "2026-11-18T11:02:45.372Z"
-    },
-    {
-      "title": "Ucrania acelera su despliegue en inteligencia artificial a raíz de la invasión rusa",
-      "normalizedTokens": [
-        "ucrania",
-        "acelera",
-        "despliegue",
-        "inteligencia",
-        "artificial",
-        "raiz",
-        "invasion",
-        "rusa"
-      ],
-      "date": "2026-11-18T11:02:45.364Z"
     }
   ]
 }
