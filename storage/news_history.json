@@ -478,9 +478,37 @@
     "https://www.eltiempo.com/mundo/europa/rusia-desplegaria-un-arma-nuclear-en-el-espacio-capaz-de-provocar-un-apagon-mundial-3607457",
     "https://www.clarin.com/mundo/fuerzas-armadas-estados-unidos-mataron-personas-ataque-presunta-embarcacion-narco-caribe_0_wnrQwygMiv.html",
     "https://www.semana.com/mundo/articulo/aseguran-que-autores-de-operacion-contra-nicolas-maduro-estan-ahora-en-cuba-esto-revelo-john-ratcliffe-director-de-la-cia/202645/",
-    "https://www.dw.com/es/al-menos-80-personas-han-muerto-en-ataques-contra-aldeas-en-nigeria/a-80154012?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/al-menos-80-personas-han-muerto-en-ataques-contra-aldeas-en-nigeria/a-80154012?maca=spa-rss-sp-all-1122-rdf",
+    "https://www.france24.com/es/%C3%A1frica/20261207-somalia-varios-muertos-tras-combates-entre-el-ej%C3%A9rcito-y-partidarios-del-l%C3%ADder-local-laftagareen"
   ],
   "processedSignatures": [
+    {
+      "title": "COMBATES EN BAIDOA REVELAN LA FRACTURA FEDERAL EN SOMALIA",
+      "normalizedTokens": [
+        "combates",
+        "baidoa",
+        "revelan",
+        "fractura",
+        "federal",
+        "somalia"
+      ],
+      "date": "2026-12-07T05:16:39.342Z"
+    },
+    {
+      "title": "Somalia: varios muertos tras combates entre el ejército y partidarios del líder local Laftagareen",
+      "normalizedTokens": [
+        "somalia",
+        "varios",
+        "muertos",
+        "combates",
+        "ejercito",
+        "partidarios",
+        "lider",
+        "local",
+        "laftagareen"
+      ],
+      "date": "2026-12-07T05:16:39.339Z"
+    },
     {
       "title": "MASACRE EN NIGERIA DEJA OCHENTA MUERTOS POR CONFLICTO AGRARIO",
       "normalizedTokens": [
@@ -7516,36 +7544,6 @@
         "rusa"
       ],
       "date": "2026-11-18T11:02:45.364Z"
-    },
-    {
-      "title": "TRUMP ADVIERTE SOBRE SUPUESTO COMPLOT IRANÍ CON BOMBA SUCIA",
-      "normalizedTokens": [
-        "trump",
-        "advierte",
-        "supuesto",
-        "complot",
-        "irani",
-        "bomba",
-        "sucia"
-      ],
-      "date": "2026-11-18T10:35:45.424Z"
-    },
-    {
-      "title": "Trump says ‘taking seriously’ reports Iran planning Washington dirty-bomb attack",
-      "normalizedTokens": [
-        "trump",
-        "says",
-        "taking",
-        "seriously",
-        "reports",
-        "iran",
-        "planning",
-        "washington",
-        "dirty",
-        "bomb",
-        "attack"
-      ],
-      "date": "2026-11-18T10:35:45.422Z"
     }
   ]
 }
