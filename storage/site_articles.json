@@ -1,5 +1,106 @@
 [
   {
+    "slug": "tragedia-silenciosa-cinturon-central-nigeria-tras-s7p9",
+    "path": "noticias/tragedia-silenciosa-cinturon-central-nigeria-tras-s7p9/",
+    "title": "La tragedia silenciosa del cinturón central en Nigeria tras los ataques mortales",
+    "headline": "MASACRE EN NIGERIA DEJA OCHENTA MUERTOS POR CONFLICTO AGRARIO",
+    "dek": "Una nueva oleada de violencia en el estado de Plateau deja al menos 80 muertos, evidenciando las consecuencias extremas de la presión ambiental y la ausencia del Estado.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "Deutsche Welle (DW)",
+    "image": "img/tragedia-silenciosa-cinturon-central-nigeria-tras-s7p9.jpg",
+    "photo": "img/tragedia-silenciosa-cinturon-central-nigeria-tras-s7p9-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "7v3ysC1vkcU",
+      "title": "Al menos 80 muertos en ataques en Plateau, Nigeria | Noticias al Día",
+      "channel": "Noticias al Día"
+    },
+    "publishedAt": "2026-12-07T05:01:48.642Z",
+    "article": {
+      "slug": "tragedia-silenciosa-cinturon-central-nigeria-tras-s7p9",
+      "title": "La tragedia silenciosa del cinturón central en Nigeria tras los ataques mortales",
+      "dek": "Una nueva oleada de violencia en el estado de Plateau deja al menos 80 muertos, evidenciando las consecuencias extremas de la presión ambiental y la ausencia del Estado.",
+      "keyFacts": [
+        "Al menos 80 personas murieron en ataques armados llevados a cabo esta semana en el estado de Plateau.",
+        "El gobierno local de Barkin Ladi registró 52 cadáveres en Gindi Akwati y entre 27 y 28 en Kakuri.",
+        "Un balance preliminar de la Cruz Roja estimó inicialmente las víctimas mortales en 64.",
+        "Los enfrentamientos involucran históricamente a pastores nómadas fulani musulmanes y agricultores locales, mayoritariamente cristianos."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El balance de los ataques armados perpetrados contra varias aldeas en el centro de Nigeria aumentó a al menos 80 muertos, según confirmaron las autoridades locales este domingo. Las agresiones tuvieron lugar durante el jueves y el viernes de esta semana en la región del estado de Plateau.",
+            "Stephen Gyang Pwajok, representante del gobierno local de Barkin Ladi, detalló las cifras durante una visita oficial del gobernador del estado, Caleb Mutfwang, quien acudió a la zona para constatar la situación y reunirse con los afectados. Las autoridades locales registraron 52 cuerpos en la localidad de Gindi Akwati y entre 27 y 28 cadáveres en Kakuri. Un cálculo preliminar previo, ofrecido por un integrante de la Cruz Roja bajo anonimato, había situado el número de fallecidos en 64."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La región es escenario desde hace varios años de una confrontación persistente entre los pastores nómadas fulani, de confesión musulmana, y los agricultores locales, muchos de ellos cristianos. El motivo central de la disputa radica en el acceso a la tierra y a los recursos naturales necesarios para la subsistencia de ambas comunidades.",
+            "Hasta el momento de los comunicados oficiales, las autoridades no habían podido determinar con certeza la autoría de los ataques ni los motivos específicos detrás de esta última incursión violenta, lo que mantiene abiertas diversas hipótesis sobre la escalada en la zona."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la cobertura informativa internacional suele simplificar estos eventos bajo la etiqueta de conflictos étnicos o religiosos inevitables, el análisis de fondo apunta hacia una crisis multifactorial. Las tierras utilizadas tanto por agricultores como por pastores soportan una presión severa y combinada derivada del cambio climático y del rápido crecimiento demográfico.",
+            "Este fenómeno reduce drásticamente el espacio disponible para el pastoreo y la agricultura, transformando los recursos naturales en bienes extremadamente disputados. La falta de políticas públicas de adaptación climática y de una presencia policial y militar efectiva en las zonas rurales del cinturón central nigeriano permite que la competencia económica derive sistemáticamente en masacres sin que el gobierno central logre contener la dinámica."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este escenario de violencia descontrolada, las comunidades rurales de agricultores y pastores son las principales perdedoras, al sufrir pérdidas humanas irreparables y la destrucción de sus medios de vida. Las economías locales quedan devastadas ante la imposibilidad de cultivar o pastorear con seguridad.",
+            "Por otro lado, la incapacidad institucional erosiona la legitimidad del gobierno federal, mientras que grupos armados locales y redes oportunistas aprovechan el vacío de poder y la polarización comunitaria para consolidar influencia territorial a expensas de la estabilidad civil."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Resulta imperativo observar si la administración del gobernador Caleb Mutfwang y el gobierno federal implementan medidas reales de seguridad y mediación en Barkin Ladi y sus alrededores. La evolución de las políticas de uso de suelo y la respuesta estatal ante el desplazamiento forzado en el centro de Nigeria marcarán el pulso de futuras crisis en la región."
+          ]
+        }
+      ],
+      "tags": [
+        "Nigeria",
+        "Geopolitica",
+        "Conflictos",
+        "Africa",
+        "Seguridad"
+      ],
+      "sources": [
+        {
+          "name": "Deutsche Welle (DW)",
+          "title": "Al menos 80 personas han muerto en ataques contra aldeas en Nigeria",
+          "url": "https://www.dw.com/es/al-menos-80-personas-han-muerto-en-ataques-contra-aldeas-en-nigeria/a-80154012?maca=spa-rss-sp-all-1122-rdf"
+        },
+        {
+          "name": "DW.com",
+          "title": "Al menos 80 personas han muerto en ataques contra aldeas en Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOemFzOFE0Y1VjcWJrM3hibGtTSHdzRDl4VlVvNGNKUF9yNEVHSkdOalBGcm1TS0RBaXo2UHo1WWxCclVZZklIbDhrNlhITkZmQ0xRcDBfNm1iMG9lNzlFNHJJRWNkSTJHcF9QbmxaOFdQcW43UnhRV0xxMU9WakF2aUZKcEtYZF9wSFJwb1p4VXBoREJmUVVPYWJLRzFRejVBTFHSAaIBQVVfeXFMTmRoTWk5ajctOV9RaFQ0eGl4U0NtaVpCRnBaUTVBSHFlSl9QcW9iNTJQczRHUFJ4amFlR2tHYVVwQlZmVmlNbVNLWUZEUTE3UjNkeXNnNnhnUS1GWE53UzdDWEhPOUs4a1IzRUFmVGpHRmEzQ0VRZUdPeGthR3RRSGdraEpXeDN6UkFNOFpBbmlidXgxQm42MmdBREdTQ2lNZ3Rn?oc=5"
+        },
+        {
+          "name": "América TeVé",
+          "title": "Al menos 72 muertos en ataques en el centro-norte de Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTGk5ODBzUWV1WnY3LWNFVE5TczJtQjBzRVFnNFlUbVpUa2dFVmFDWm5ySjYxMVBWREVFT3llYmNEWlV5WjdUbW9fdk05alNaTlFiWWZwVkRtbTlTQ0hDRGp0OHNXbVI4azVDZ2ptQTQ3NjlYMU04Y1FsWGVEZmJnM0IzUmRfakt4ZVZwQkYtOS1yVDdobmVF0gGXAUFVX3lxTE9MaTk4MHNRZXVadjctY0VUTlNzMm1CMHNFUWc0WVRtWlRrZ0VWYUNabnJKNjExUFZERUVPeWViY0RaVXlaN1Rtb192TTlqU1pOUWJZZnBWRG1tOVNDSENEanQ4c1dtUjhrNUNnam1BNDc2OVgxTThjUWxYZURmYmczQjNSZF9qS3hlVnBCRi05LXJUN2huZUU?oc=5"
+        },
+        {
+          "name": "LatinUS",
+          "title": "Ataques armados en Nigeria dejan al menos 72 muertos en tres días de violencia",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRFlhQXI4c09SUWxaRVNFMnJ1TGw1WnQyYmxfOFBUM0ljTE1QZjVxWVNOTXF6dElPYXBoOF9ud1hUR2pPRHo0cUpIbGlCZ0FOOHdlbmU5TnhJMUowZmdqX2tHdDY5Uk1HdXlBc1MyQTc0Sy1iVndMcjdkR3RkRy1NZHFnTFBEenRtS0ZoLTJaczlOYTl4ZmVNd3pVcW12SElzRXZMODhabGtMeDNKRm5GVGpYZGE3X212RWNDbVVWTEVYZnc?oc=5"
+        },
+        {
+          "name": "The Objective",
+          "title": "Masacre en Nigeria: al menos 80 muertos tras una oleada de ataques contra civiles",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ3RuNlE4YjVKUXJ0V3dvYXowQkJmbVVTRUFCWVlHTGNlQVAxQUk0b1dPWGRfNWdHazhGUkQtUTV1RXJDVHVwcDNzZ1UzUFRCSXB0Vk9YODRPdng5LTlTb1FUT05sVS1qenBrWGRCSEhxUFM2MVZHMEFIOW1OWTZwYWdURW5KNGRoRXVIRU1BX1piVzQzODRGcW1yTG82Z9IBngFBVV95cUxQQ3RuNlE4YjVKUXJ0V3dvYXowQkJmbVVTRUFCWVlHTGNlQVAxQUk0b1dPWGRfNWdHazhGUkQtUTV1RXJDVHVwcDNzZ1UzUFRCSXB0Vk9YODRPdng5LTlTb1FUT05sVS1qenBrWGRCSEhxUFM2MVZHMEFIOW1OWTZwYWdURW5KNGRoRXVIRU1BX1piVzQzODRGcW1yTG82Zw?oc=5"
+        }
+      ],
+      "wordCount": 505
+    },
+    "blindSpot": "La cobertura internacional simplifica la masacre como un enfrentamiento étnico-religioso espontáneo entre pastores fulani y agricultores, omitiendo cómo la degradación ambiental acelerada y la inacción crónica del Estado central convierten el centro de Nigeria en una zona de sacrificio desatendida."
+  },
+  {
     "slug": "reasignacion-tactica-cia-marca-fase-maxima-ynmi",
     "path": "noticias/reasignacion-tactica-cia-marca-fase-maxima-ynmi/",
     "title": "La reasignación táctica de la CIA marca la fase de máxima presión sobre Cuba",

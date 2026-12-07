@@ -477,9 +477,36 @@
     "https://www.eltiempo.com/mundo/medio-oriente/emblematico-rascacielos-en-riad-arabia-saudita-es-impactado-por-un-proyectil-durante-ataque-de-rebeldes-huties-en-yemen-3607422",
     "https://www.eltiempo.com/mundo/europa/rusia-desplegaria-un-arma-nuclear-en-el-espacio-capaz-de-provocar-un-apagon-mundial-3607457",
     "https://www.clarin.com/mundo/fuerzas-armadas-estados-unidos-mataron-personas-ataque-presunta-embarcacion-narco-caribe_0_wnrQwygMiv.html",
-    "https://www.semana.com/mundo/articulo/aseguran-que-autores-de-operacion-contra-nicolas-maduro-estan-ahora-en-cuba-esto-revelo-john-ratcliffe-director-de-la-cia/202645/"
+    "https://www.semana.com/mundo/articulo/aseguran-que-autores-de-operacion-contra-nicolas-maduro-estan-ahora-en-cuba-esto-revelo-john-ratcliffe-director-de-la-cia/202645/",
+    "https://www.dw.com/es/al-menos-80-personas-han-muerto-en-ataques-contra-aldeas-en-nigeria/a-80154012?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "MASACRE EN NIGERIA DEJA OCHENTA MUERTOS POR CONFLICTO AGRARIO",
+      "normalizedTokens": [
+        "masacre",
+        "nigeria",
+        "deja",
+        "ochenta",
+        "muertos",
+        "conflicto",
+        "agrario"
+      ],
+      "date": "2026-12-07T05:01:48.789Z"
+    },
+    {
+      "title": "Al menos 80 personas han muerto en ataques contra aldeas en Nigeria",
+      "normalizedTokens": [
+        "menos",
+        "personas",
+        "han",
+        "muerto",
+        "ataques",
+        "aldeas",
+        "nigeria"
+      ],
+      "date": "2026-12-07T05:01:48.788Z"
+    },
     {
       "title": "EE.UU. REASIGNA AL EQUIPO DE VENEZUELA PARA OPERACIONES EN CUBA",
       "normalizedTokens": [
@@ -7519,34 +7546,6 @@
         "attack"
       ],
       "date": "2026-11-18T10:35:45.422Z"
-    },
-    {
-      "title": "PUTIN SE REÚNE CON TRUMP Y XI TRAS ATAQUE A PUENTE RUSO",
-      "normalizedTokens": [
-        "putin",
-        "reune",
-        "trump",
-        "ataque",
-        "puente",
-        "ruso"
-      ],
-      "date": "2026-11-18T10:04:02.541Z"
-    },
-    {
-      "title": "Putin to meet with Trump and Xi after Ukrainian attack on Russian bridge",
-      "normalizedTokens": [
-        "putin",
-        "meet",
-        "with",
-        "trump",
-        "and",
-        "after",
-        "ukrainian",
-        "attack",
-        "russian",
-        "bridge"
-      ],
-      "date": "2026-11-18T10:04:02.539Z"
     }
   ]
 }
