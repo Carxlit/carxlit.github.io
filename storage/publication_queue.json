@@ -25667,5 +25667,144 @@
     "maxAttempts": 3,
     "createdAt": "2026-12-07T13:35:26.563Z",
     "igDeferred": true
+  },
+  {
+    "id": "queue-1796684747674-c4jkc",
+    "news": {
+      "id": "udnrpu5mo",
+      "originalUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2ZlVThFVnJDQm0tdkM0SHJRVUpiXzRTYlEwdk8xME9hZ2lxTmRHX0Vla0JBdUc2SW16SlZSNTM0bTByVElRclhCM1A3X2kyWTZ6SXd1RktyT1psMDZ5eUxScmxUTDNaM0JfbVRxZlBRNWgtdGstTkltdFh4WFFieHZWMU1NaUZjTWhfY1VNcWZNRnlpNjRScS1xMmdWR1NVLS1TTDRjWllZYXRpcUVhbW1KSGoxNTg?oc=5",
+      "originalTitle": "El gobierno de Nigeria declara al país libre de ébola tras 42 días sin nuevos casos",
+      "sourceName": "Hartford Courant",
+      "category": "PODER & SOCIEDAD",
+      "urgencyScore": 78,
+      "headline": "NIGERIA LOGRA CONTENER EL ÉBOLA PERO ÁFRICA ENFRENTA AMENAZA SIN VACUNA",
+      "subHeadline": "El ministro de Salud, Muhammad Pate, confirmó 42 días sin contagios tras aislar el primer caso de la cepa Bundibugyo. Mientras tanto, en la República Democrática del Congo la epidemia acumula más de 12.600 infectados.",
+      "blindSpotAngle": "La rápida contención en Lagos contrasta con la parálisis estructural en el este del Congo, donde la violencia armada y el asesinato de personal sanitario impiden frenar un virus que carece de vacuna o tratamiento aprobado. La verdadera vulnerabilidad de la seguridad sanitaria regional no radica únicamente en la letalidad de la cepa, sino en la erosión del control territorial del Estado.",
+      "facebookPost": "El gobierno de Nigeria declaró oficialmente al país libre de ébola tras registrar 42 días consecutivos sin nuevos contagios. La respuesta rápida del CDC de Nigeria y el aislamiento inmediato del primer caso importado —la esposa de un diplomático suizo contagiada con la cepa Bundibugyo— permitieron evitar una catástrofe en la nación más poblada del continente.\n\nSin embargo, el optimismo de Abuya disimula un abismo regional. El virus Bundibugyo carece de vacunas o tratamientos aprobados, y al otro lado del continente, en la República Democrática del Congo, el mismo brote ya deja más de 6.000 muertos y 12.600 casos. La contención exitosa en Nigeria dependió exclusivamente de la capacidad de rastreo institucional, una herramienta inútil en zonas devastadas por la violencia armada y la desconfianza comunitaria.\n\n¿Demuestra el caso nigeriano que la bioseguridad depende más de la solvencia estatal que del desarrollo de nuevos fármacos?\n\nFuente: Hartford Courant\n\n#PuntoCiego #SaludPublica #PoderYSociedad",
+      "telegramPost": "<b>NIGERIA LOGRA CONTENER EL ÉBOLA PERO ÁFRICA ENFRENTA AMENAZA SIN VACUNA</b>\n\n• <b>Qué ocurrió:</b> El ministro Muhammad Pate declaró a Nigeria libre de ébola tras 42 días sin casos de la cepa Bundibugyo.\n• <b>Por qué importa:</b> A diferencia de la variante Zaire, esta cepa carece de vacuna aprobada; el éxito radicó en el rastreo institucional frente a la crisis desbordada en la RDC.\n• <b>Qué sigue:</b> La publicación de los resultados del ensayo clínico de la nueva vacuna en las próximas semanas determinará el blindaje de la región.",
+      "linkedInPost": "La declaración de Nigeria como país libre de ébola tras 42 días sin infecciones ofrece una lección decisiva sobre resiliencia institucional y gestión del riesgo biológico en mercados emergentes. Tras detectar un caso importado el 20 de octubre, el Ministerio de Salud encabezado por Muhammad Pate y el CDC nigeriano activaron protocolos de contención que evitaron el colapso operativo.\n\nEl factor crítico de este episodio es la naturaleza de la amenaza: la variante Bundibugyo carece de vacuna o tratamiento comercial aprobado. Mientras que la República Democrática del Congo sufre la interrupción de cadenas logísticas e inseguridad que ha dejado más de 6.000 muertos y trabajadores sanitarios asesinados, Nigeria demostró que la disciplina de vigilancia epidemiológica es la principal salvaguarda para la estabilidad económica y la continuidad operacional.\n\nFuente: Hartford Courant\n\n#PuntoCiego #RiesgoPaís #SaludPública",
+      "blueskyPost": "Nigeria frenó el ébola tras 42 días sin contagios. Pero la variante Bundibugyo no tiene vacuna y en RDC suma 6.000 muertos: el riesgo biológico depende de la estabilidad del Estado, no de fármacos. #PuntoCiego #SaludPublica",
+      "copies": {
+        "facebook": "El gobierno de Nigeria declaró oficialmente al país libre de ébola tras registrar 42 días consecutivos sin nuevos contagios. La respuesta rápida del CDC de Nigeria y el aislamiento inmediato del primer caso importado —la esposa de un diplomático suizo contagiada con la cepa Bundibugyo— permitieron evitar una catástrofe en la nación más poblada del continente.\n\nSin embargo, el optimismo de Abuya disimula un abismo regional. El virus Bundibugyo carece de vacunas o tratamientos aprobados, y al otro lado del continente, en la República Democrática del Congo, el mismo brote ya deja más de 6.000 muertos y 12.600 casos. La contención exitosa en Nigeria dependió exclusivamente de la capacidad de rastreo institucional, una herramienta inútil en zonas devastadas por la violencia armada y la desconfianza comunitaria.\n\n¿Demuestra el caso nigeriano que la bioseguridad depende más de la solvencia estatal que del desarrollo de nuevos fármacos?\n\n#PuntoCiego #SaludPublica #PoderYSociedad",
+        "telegram": "<b>NIGERIA LOGRA CONTENER EL ÉBOLA PERO ÁFRICA ENFRENTA AMENAZA SIN VACUNA</b>\n\n• <b>Qué ocurrió:</b> El ministro Muhammad Pate declaró a Nigeria libre de ébola tras 42 días sin casos de la cepa Bundibugyo.\n• <b>Por qué importa:</b> A diferencia de la variante Zaire, esta cepa carece de vacuna aprobada; el éxito radicó en el rastreo institucional frente a la crisis desbordada en la RDC.\n• <b>Qué sigue:</b> La publicación de los resultados del ensayo clínico de la nueva vacuna en las próximas semanas determinará el blindaje de la región.",
+        "bluesky": "Nigeria frenó el ébola tras 42 días sin contagios. Pero la variante Bundibugyo no tiene vacuna y en RDC suma 6.000 muertos: el riesgo biológico depende de la estabilidad del Estado, no de fármacos. #PuntoCiego #SaludPublica",
+        "linkedIn": "La declaración de Nigeria como país libre de ébola tras 42 días sin infecciones ofrece una lección decisiva sobre resiliencia institucional y gestión del riesgo biológico en mercados emergentes. Tras detectar un caso importado el 20 de octubre, el Ministerio de Salud encabezado por Muhammad Pate y el CDC nigeriano activaron protocolos de contención que evitaron el colapso operativo.\n\nEl factor crítico de este episodio es la naturaleza de la amenaza: la variante Bundibugyo carece de vacuna o tratamiento comercial aprobado. Mientras que la República Democrática del Congo sufre la interrupción de cadenas logísticas e inseguridad que ha dejado más de 6.000 muertos y trabajadores sanitarios asesinados, Nigeria demostró que la disciplina de vigilancia epidemiológica es la principal salvaguarda para la estabilidad económica y la continuidad operacional.\n\n#PuntoCiego #RiesgoPaís #SaludPública"
+      },
+      "article": {
+        "slug": "nigeria-contiene-ebola-sin-vacuna-pero-1p1b",
+        "title": "Nigeria contiene el ébola sin vacuna pero la brecha estatal perpetúa la epidemia en África",
+        "dek": "La erradicación del brote en Nigeria tras 42 días demuestra el valor de la respuesta epidemiológica rápida. Sin embargo, la falta de fármacos aprobados contra el virus Bundibugyo deja a la región a merced de la inestabilidad armada en la RDC.",
+        "keyFacts": [
+          "El ministro de Salud de Nigeria, Muhammad Pate, anunció el fin del brote en Abuya tras 42 días sin nuevos casos.",
+          "El primer caso importado se detectó el 20 de octubre en la esposa de un diplomático suizo que viajó a África oriental.",
+          "El brote de la cepa Bundibugyo en la República Democrática del Congo suma más de 12.600 casos y 6.000 muertes.",
+          "Actualmente no existen vacunas ni tratamientos aprobados contra la variante Bundibugyo."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "El gobierno de Nigeria declaró oficialmente a la nación libre de ébola este lunes, al cumplirse 42 días sin registrar nuevas infecciones. El anuncio fue realizado en Abuya por el ministro de Salud, Muhammad Pate, quien destacó la efectividad de los protocolos de contención epidemiológica implementados en el territorio nacional.",
+              "El brote en Nigeria comenzó el 20 de octubre tras la llegada de un caso importado: la esposa, nacida en Uganda, de un diplomático suizo que había visitado África oriental. El director general de la Organización Mundial de la Salud, Tedros Ghebreyesus, felicitó la rápida intervención del Ministerio de Salud y del CDC de Nigeria para detener la cadena de transmisión."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "La contención nigeriana contrasta severamente con la evolución de la epidemia en el resto del continente. Las autoridades de la República Democrática del Congo notificaron la reactivación del brote a mediados de mayo, acumulando desde entonces más de 12.600 casos y superando las 6.000 muertes en ocho de sus 26 provincias, convirtiéndose en la extensión geográfica de ébola más amplia registrada.",
+              "El elemento de mayor riesgo biológico es que la epidemia actual está impulsada por la cepa Bundibugyo. A diferencia de brotes anteriores causados por otras variantes, el virus Bundibugyo no posee vacunas ni tratamientos terapéuticos aprobados por los organismos reguladores internacionales, aunque hay un ensayo clínico en marcha cuyos primeros resultados se prevén en pocas semanas."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "El análisis superficial atribuye el éxito o fracaso sanitario únicamente a la tecnología médica. Sin embargo, el caso de Nigeria evidencia que ante virus carentes de solución farmacológica, el factor determinante es la capacidad de fiscalización y gobernabilidad del Estado.",
+              "Mientras Abuya logró aislar al paciente y rastrear los contactos de manera estricta, en el este de la República Democrática del Congo la inseguridad estructural invalida los esfuerzos sanitarios. La presencia de grupos armados, el asesinato de dos trabajadores que transportaban insumos médicos el pasado sábado y el desplazamiento masivo de población destruyen cualquier barrera epidemiológica, transformando los vacíos de soberanía estatal en incubadoras de patógenos globales."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "Nigeria refuerza su perfil como potencia institucional y referente de bioseguridad en África subsahariana, demostrando que sus agencias de salud pública pueden blindar la economía nacional ante conmociones externas. La OMS también convalida sus esquemas de seguimiento y alerta temprana.",
+              "En contrapartida, las comunidades del este de la República Democrática del Congo sufren el mayor impacto humano y económico. La combinación de sistemas de salud débiles, desconfianza comunitaria y violencia armada condena a la población civil a enfrentar sin escudo biológico ni protección estatal una de las cepas de ébola más complejas."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "El foco prioritario de los próximos meses estará en los datos preliminares del ensayo clínico sobre la vacuna candidata contra la variante Bundibugyo. Si los resultados son desfavorables, la contención del virus continuará dependiendo exclusivamente del aislamiento físico de los focos de infección.",
+              "Asimismo, el comportamiento de la epidemia en Kenia y Uganda determinará si el cerco de bioseguridad de Nigeria puede sostenerse a largo plazo o si la porosidad fronteriza volverá a poner a prueba las capacidades de la región."
+            ]
+          }
+        ],
+        "tags": [
+          "Ebola",
+          "Nigeria",
+          "SaludPublica",
+          "Geopolitica",
+          "Africa"
+        ],
+        "sources": [
+          {
+            "name": "Hartford Courant",
+            "title": "El gobierno de Nigeria declara al país libre de ébola tras 42 días sin nuevos casos",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2ZlVThFVnJDQm0tdkM0SHJRVUpiXzRTYlEwdk8xME9hZ2lxTmRHX0Vla0JBdUc2SW16SlZSNTM0bTByVElRclhCM1A3X2kyWTZ6SXd1RktyT1psMDZ5eUxScmxUTDNaM0JfbVRxZlBRNWgtdGstTkltdFh4WFFieHZWMU1NaUZjTWhfY1VNcWZNRnlpNjRScS1xMmdWR1NVLS1TTDRjWllZYXRpcUVhbW1KSGoxNTg?oc=5"
+          },
+          {
+            "name": "San Antonio Express-News",
+            "title": "El gobierno de Nigeria declara al país libre de ébola tras 42 días sin nuevos contagios",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVDE1czBYWGlmT001SG5DQ3pweHg5OUtUUm45c3pUZC1ndTBTbEN2aUNvVTIzSm5DcUVMZmZDSWRfbXZmUzVPMmFCLVNXLUdyaEVPaF9MWDlTZ3ptSnpuSFNTZWE4N2VJdUxRcWZrd09YRUZYRWtZUGdFSHVsN0IwMGJJS1hpX0Z0WlVKZC1UMU9BQkR2Q3RtUXlsWDVhLWNwYm94WFo2cl9Hcmc?oc=5"
+          },
+          {
+            "name": "América TeVé",
+            "title": "El gobierno de Nigeria declara al país libre de ébola tras 42 días sin nuevos contagios",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlBXdVRaclBUUTBqUzloMFVReVZKWlp1em9sOTRuQkZVdGQ5U3NZbEtQajZJalB2R1dvZFpMOHlHRm9udVdLbGctbFgxcUNhTzZ6ZjFISkpJckdnSG0zVEdhU1BXaEVGOHJRNl9rUEljS1ZGdC10NHRSUE04b3RJMURsX2kxd0hFX3UtUi1HeVFsa1hBWVV5cUUwLTllWi1sLWZfRnZjTURCZHY5UmZKNnhZY9IBswFBVV95cUxOUlBXdVRaclBUUTBqUzloMFVReVZKWlp1em9sOTRuQkZVdGQ5U3NZbEtQajZJalB2R1dvZFpMOHlHRm9udVdLbGctbFgxcUNhTzZ6ZjFISkpJckdnSG0zVEdhU1BXaEVGOHJRNl9rUEljS1ZGdC10NHRSUE04b3RJMURsX2kxd0hFX3UtUi1HeVFsa1hBWVV5cUUwLTllWi1sLWZfRnZjTURCZHY5UmZKNnhZYw?oc=5"
+          },
+          {
+            "name": "LatinUS",
+            "title": "Nigeria se declara libre de ébola tras 42 días sin registrar nuevos contagios",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONTZIbXdrX0g1N2ZNcWhDWjVmOEctc0xkTzRScldnRTNFMm9TWnh3aktURHdUaFdSTnViT0YyT1lSbmJiVmctVkRxNWVmN1FRYUVLNnBuYW9ydmpkYmhLdlZVc0txcmNRVWtpX1dhSTBFM0ZRcUJJM1p2OXFpMWhQY3MxSWlpeGt3bXpiT0hHTGdfYVdndTJkRWlaUFotX3lMMWY1NTE2V2t4aFdzbVJPeEptQVpBcVdzQjdSel94dzk1UQ?oc=5"
+          },
+          {
+            "name": "El Universal",
+            "title": "Gobierno de Nigeria declara al país libre de ébola",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHVTN1JLbmJNYW5DVk5lb1JGS3ljVjAxVGJlQ2s2M2FOeVRscWxTRGctU0tneXlhNjkwVm5SZ2JNMnk2a2trRE83M1BTdnFjUlIwZ0RMaFktWTJDY3VfZzBKTms5VTNnc2VYV0M5cThoUk14SnlMQktyMjN0T2tkWThrQTg2eFdTU3otVG1kRy1ieVJ0MERLTmFTVzRqeXN2RlhadEdiSGdZNkROeWFKSTNVNVNwMzRJY3fSAc4BQVVfeXFMT1J4dzdIZWpBdzdDR2RHZjNlQUNiVWJad3htaWZrcWhSZ0FkZ0tOWkR2Sk52MGFCUldrS2NIZEFCczJHOUFxZVhHTHMwbkdwSWJTMlNsdGJwNEM2YUdTZ2xwZlRENzBSRnFrLUNxUldEQWJneVpXbDdvdF9PUDd2d0F1d3diMUo4R0xUNHQxR01aNFMtR2RSS3RzMHVWc1RYb3o0MTA1bFJ0dmo0Q2FTYm11dzlwR29Gak1TY3VvLWpDNXV3cldJdHRDdTkxZ1E?oc=5"
+          }
+        ],
+        "wordCount": 549
+      },
+      "videoScript": {
+        "hook": "Nigeria erradicó el ébola pero la crisis de fondo continúa intacta.",
+        "beats": [
+          "Las autoridades confirmaron 42 días libres de virus tras aislar el primer caso importado con éxito.",
+          "El problema central es que esta variante no tiene vacuna y en el Congo causa más de 6.000 muertes.",
+          "Ojo porque el éxito nigeriano demuestra que contener una epidemia depende de la fuerza del Estado y no de fármacos."
+        ],
+        "close": "Lee el análisis geopolítico completo ingresando al enlace de nuestro perfil."
+      },
+      "rawImageUrl": "https://www.courant.com/wp-content/uploads/2026/12/NIGERIA-201BOLA_48_26.jpg?w=6000&h=4000",
+      "status": "pending",
+      "createdAt": "2026-12-07T23:05:41.600Z",
+      "cardImageUrl": "/news-cards/news-udnrpu5mo-1796684741600.jpg",
+      "reelCoverUrl": "/news-cards/news-udnrpu5mo-1796684743752-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-udnrpu5mo-1796684746283-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/nigeria-contiene-ebola-sin-vacuna-pero-1p1b/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-08T02:00:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-07T23:05:47.674Z"
   }
 ]

@@ -481,9 +481,39 @@
     "https://www.dw.com/es/al-menos-80-personas-han-muerto-en-ataques-contra-aldeas-en-nigeria/a-80154012?maca=spa-rss-sp-all-1122-rdf",
     "https://www.france24.com/es/%C3%A1frica/20261207-somalia-varios-muertos-tras-combates-entre-el-ej%C3%A9rcito-y-partidarios-del-l%C3%ADder-local-laftagareen",
     "https://www.france24.com/es/am%C3%A9rica-latina/20261207-colombia-tres-personas-mueren-por-disparos-en-una-zona-rural-del-valle-del-cauca",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5"
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2ZlVThFVnJDQm0tdkM0SHJRVUpiXzRTYlEwdk8xME9hZ2lxTmRHX0Vla0JBdUc2SW16SlZSNTM0bTByVElRclhCM1A3X2kyWTZ6SXd1RktyT1psMDZ5eUxScmxUTDNaM0JfbVRxZlBRNWgtdGstTkltdFh4WFFieHZWMU1NaUZjTWhfY1VNcWZNRnlpNjRScS1xMmdWR1NVLS1TTDRjWllZYXRpcUVhbW1KSGoxNTg?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "NIGERIA LOGRA CONTENER EL ÉBOLA PERO ÁFRICA ENFRENTA AMENAZA SIN VACUNA",
+      "normalizedTokens": [
+        "nigeria",
+        "logra",
+        "contener",
+        "ebola",
+        "africa",
+        "enfrenta",
+        "amenaza",
+        "vacuna"
+      ],
+      "date": "2026-12-07T23:05:47.690Z"
+    },
+    {
+      "title": "El gobierno de Nigeria declara al país libre de ébola tras 42 días sin nuevos casos",
+      "normalizedTokens": [
+        "gobierno",
+        "nigeria",
+        "declara",
+        "pais",
+        "libre",
+        "ebola",
+        "dias",
+        "nuevos",
+        "casos"
+      ],
+      "date": "2026-12-07T23:05:47.688Z"
+    },
     {
       "title": "EE.UU. REASIGNA AL EQUIPO DE VENEZUELA PARA OPERACIONES EN CUBA",
       "normalizedTokens": [
@@ -7523,34 +7553,6 @@
         "away"
       ],
       "date": "2026-11-18T15:04:13.963Z"
-    },
-    {
-      "title": "CHINA Y ESTADOS UNIDOS CHOCAN EN MÉXICO POR FENTANILO",
-      "normalizedTokens": [
-        "china",
-        "estados",
-        "unidos",
-        "chocan",
-        "mexico",
-        "fentanilo"
-      ],
-      "date": "2026-11-18T14:11:04.482Z"
-    },
-    {
-      "title": "China y Estados Unidos se acusan mutuamente en México por la responsabilidad en el tráfico y la crisis del fentanilo",
-      "normalizedTokens": [
-        "china",
-        "estados",
-        "unidos",
-        "acusan",
-        "mutuamente",
-        "mexico",
-        "responsabilidad",
-        "trafico",
-        "crisis",
-        "fentanilo"
-      ],
-      "date": "2026-11-18T14:11:04.479Z"
     }
   ]
 }

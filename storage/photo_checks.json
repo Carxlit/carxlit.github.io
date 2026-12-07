@@ -1,9 +1,4 @@
 {
-  "0030a5aae6589d50:qbti1ke07": {
-    "relevant": true,
-    "reason": "Chuck Schumer y un cartel que critica la política hacia Irán contextualizan la oposición demócrata en el Congreso.",
-    "at": "2026-11-05T13:38:08.169Z"
-  },
   "0855174f15c20ecb:imt1s272r": {
     "relevant": true,
     "reason": "la imagen muestra al activista Joshua Wong, protagonista de la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra el cartel con el logotipo de Woolworths, la empresa afectada por el ciberataque.",
     "at": "2026-12-07T06:16:40.705Z"
+  },
+  "3b69b94a6b525ad9:udnrpu5mo": {
+    "relevant": true,
+    "reason": "Muestra a personal médico preparándose con equipos de protección, lo cual es relevante para la gestión de epidemias como la del Ébola en África.",
+    "at": "2026-12-07T23:05:40.197Z"
   }
 }

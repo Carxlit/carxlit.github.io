@@ -1,5 +1,101 @@
 [
   {
+    "slug": "nigeria-contiene-ebola-sin-vacuna-pero-1p1b",
+    "path": "noticias/nigeria-contiene-ebola-sin-vacuna-pero-1p1b/",
+    "title": "Nigeria contiene el ébola sin vacuna pero la brecha estatal perpetúa la epidemia en África",
+    "headline": "NIGERIA LOGRA CONTENER EL ÉBOLA PERO ÁFRICA ENFRENTA AMENAZA SIN VACUNA",
+    "dek": "La erradicación del brote en Nigeria tras 42 días demuestra el valor de la respuesta epidemiológica rápida. Sin embargo, la falta de fármacos aprobados contra el virus Bundibugyo deja a la región a merced de la inestabilidad armada en la RDC.",
+    "category": "PODER & SOCIEDAD",
+    "sourceName": "Hartford Courant",
+    "image": "img/nigeria-contiene-ebola-sin-vacuna-pero-1p1b.jpg",
+    "photo": "img/nigeria-contiene-ebola-sin-vacuna-pero-1p1b-foto.jpg",
+    "publishedAt": "2026-12-07T23:05:47.531Z",
+    "article": {
+      "slug": "nigeria-contiene-ebola-sin-vacuna-pero-1p1b",
+      "title": "Nigeria contiene el ébola sin vacuna pero la brecha estatal perpetúa la epidemia en África",
+      "dek": "La erradicación del brote en Nigeria tras 42 días demuestra el valor de la respuesta epidemiológica rápida. Sin embargo, la falta de fármacos aprobados contra el virus Bundibugyo deja a la región a merced de la inestabilidad armada en la RDC.",
+      "keyFacts": [
+        "El ministro de Salud de Nigeria, Muhammad Pate, anunció el fin del brote en Abuya tras 42 días sin nuevos casos.",
+        "El primer caso importado se detectó el 20 de octubre en la esposa de un diplomático suizo que viajó a África oriental.",
+        "El brote de la cepa Bundibugyo en la República Democrática del Congo suma más de 12.600 casos y 6.000 muertes.",
+        "Actualmente no existen vacunas ni tratamientos aprobados contra la variante Bundibugyo."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El gobierno de Nigeria declaró oficialmente a la nación libre de ébola este lunes, al cumplirse 42 días sin registrar nuevas infecciones. El anuncio fue realizado en Abuya por el ministro de Salud, Muhammad Pate, quien destacó la efectividad de los protocolos de contención epidemiológica implementados en el territorio nacional.",
+            "El brote en Nigeria comenzó el 20 de octubre tras la llegada de un caso importado: la esposa, nacida en Uganda, de un diplomático suizo que había visitado África oriental. El director general de la Organización Mundial de la Salud, Tedros Ghebreyesus, felicitó la rápida intervención del Ministerio de Salud y del CDC de Nigeria para detener la cadena de transmisión."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La contención nigeriana contrasta severamente con la evolución de la epidemia en el resto del continente. Las autoridades de la República Democrática del Congo notificaron la reactivación del brote a mediados de mayo, acumulando desde entonces más de 12.600 casos y superando las 6.000 muertes en ocho de sus 26 provincias, convirtiéndose en la extensión geográfica de ébola más amplia registrada.",
+            "El elemento de mayor riesgo biológico es que la epidemia actual está impulsada por la cepa Bundibugyo. A diferencia de brotes anteriores causados por otras variantes, el virus Bundibugyo no posee vacunas ni tratamientos terapéuticos aprobados por los organismos reguladores internacionales, aunque hay un ensayo clínico en marcha cuyos primeros resultados se prevén en pocas semanas."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El análisis superficial atribuye el éxito o fracaso sanitario únicamente a la tecnología médica. Sin embargo, el caso de Nigeria evidencia que ante virus carentes de solución farmacológica, el factor determinante es la capacidad de fiscalización y gobernabilidad del Estado.",
+            "Mientras Abuya logró aislar al paciente y rastrear los contactos de manera estricta, en el este de la República Democrática del Congo la inseguridad estructural invalida los esfuerzos sanitarios. La presencia de grupos armados, el asesinato de dos trabajadores que transportaban insumos médicos el pasado sábado y el desplazamiento masivo de población destruyen cualquier barrera epidemiológica, transformando los vacíos de soberanía estatal en incubadoras de patógenos globales."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Nigeria refuerza su perfil como potencia institucional y referente de bioseguridad en África subsahariana, demostrando que sus agencias de salud pública pueden blindar la economía nacional ante conmociones externas. La OMS también convalida sus esquemas de seguimiento y alerta temprana.",
+            "En contrapartida, las comunidades del este de la República Democrática del Congo sufren el mayor impacto humano y económico. La combinación de sistemas de salud débiles, desconfianza comunitaria y violencia armada condena a la población civil a enfrentar sin escudo biológico ni protección estatal una de las cepas de ébola más complejas."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "El foco prioritario de los próximos meses estará en los datos preliminares del ensayo clínico sobre la vacuna candidata contra la variante Bundibugyo. Si los resultados son desfavorables, la contención del virus continuará dependiendo exclusivamente del aislamiento físico de los focos de infección.",
+            "Asimismo, el comportamiento de la epidemia en Kenia y Uganda determinará si el cerco de bioseguridad de Nigeria puede sostenerse a largo plazo o si la porosidad fronteriza volverá a poner a prueba las capacidades de la región."
+          ]
+        }
+      ],
+      "tags": [
+        "Ebola",
+        "Nigeria",
+        "SaludPublica",
+        "Geopolitica",
+        "Africa"
+      ],
+      "sources": [
+        {
+          "name": "Hartford Courant",
+          "title": "El gobierno de Nigeria declara al país libre de ébola tras 42 días sin nuevos casos",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2ZlVThFVnJDQm0tdkM0SHJRVUpiXzRTYlEwdk8xME9hZ2lxTmRHX0Vla0JBdUc2SW16SlZSNTM0bTByVElRclhCM1A3X2kyWTZ6SXd1RktyT1psMDZ5eUxScmxUTDNaM0JfbVRxZlBRNWgtdGstTkltdFh4WFFieHZWMU1NaUZjTWhfY1VNcWZNRnlpNjRScS1xMmdWR1NVLS1TTDRjWllZYXRpcUVhbW1KSGoxNTg?oc=5"
+        },
+        {
+          "name": "San Antonio Express-News",
+          "title": "El gobierno de Nigeria declara al país libre de ébola tras 42 días sin nuevos contagios",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVDE1czBYWGlmT001SG5DQ3pweHg5OUtUUm45c3pUZC1ndTBTbEN2aUNvVTIzSm5DcUVMZmZDSWRfbXZmUzVPMmFCLVNXLUdyaEVPaF9MWDlTZ3ptSnpuSFNTZWE4N2VJdUxRcWZrd09YRUZYRWtZUGdFSHVsN0IwMGJJS1hpX0Z0WlVKZC1UMU9BQkR2Q3RtUXlsWDVhLWNwYm94WFo2cl9Hcmc?oc=5"
+        },
+        {
+          "name": "América TeVé",
+          "title": "El gobierno de Nigeria declara al país libre de ébola tras 42 días sin nuevos contagios",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlBXdVRaclBUUTBqUzloMFVReVZKWlp1em9sOTRuQkZVdGQ5U3NZbEtQajZJalB2R1dvZFpMOHlHRm9udVdLbGctbFgxcUNhTzZ6ZjFISkpJckdnSG0zVEdhU1BXaEVGOHJRNl9rUEljS1ZGdC10NHRSUE04b3RJMURsX2kxd0hFX3UtUi1HeVFsa1hBWVV5cUUwLTllWi1sLWZfRnZjTURCZHY5UmZKNnhZY9IBswFBVV95cUxOUlBXdVRaclBUUTBqUzloMFVReVZKWlp1em9sOTRuQkZVdGQ5U3NZbEtQajZJalB2R1dvZFpMOHlHRm9udVdLbGctbFgxcUNhTzZ6ZjFISkpJckdnSG0zVEdhU1BXaEVGOHJRNl9rUEljS1ZGdC10NHRSUE04b3RJMURsX2kxd0hFX3UtUi1HeVFsa1hBWVV5cUUwLTllWi1sLWZfRnZjTURCZHY5UmZKNnhZYw?oc=5"
+        },
+        {
+          "name": "LatinUS",
+          "title": "Nigeria se declara libre de ébola tras 42 días sin registrar nuevos contagios",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONTZIbXdrX0g1N2ZNcWhDWjVmOEctc0xkTzRScldnRTNFMm9TWnh3aktURHdUaFdSTnViT0YyT1lSbmJiVmctVkRxNWVmN1FRYUVLNnBuYW9ydmpkYmhLdlZVc0txcmNRVWtpX1dhSTBFM0ZRcUJJM1p2OXFpMWhQY3MxSWlpeGt3bXpiT0hHTGdfYVdndTJkRWlaUFotX3lMMWY1NTE2V2t4aFdzbVJPeEptQVpBcVdzQjdSel94dzk1UQ?oc=5"
+        },
+        {
+          "name": "El Universal",
+          "title": "Gobierno de Nigeria declara al país libre de ébola",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHVTN1JLbmJNYW5DVk5lb1JGS3ljVjAxVGJlQ2s2M2FOeVRscWxTRGctU0tneXlhNjkwVm5SZ2JNMnk2a2trRE83M1BTdnFjUlIwZ0RMaFktWTJDY3VfZzBKTms5VTNnc2VYV0M5cThoUk14SnlMQktyMjN0T2tkWThrQTg2eFdTU3otVG1kRy1ieVJ0MERLTmFTVzRqeXN2RlhadEdiSGdZNkROeWFKSTNVNVNwMzRJY3fSAc4BQVVfeXFMT1J4dzdIZWpBdzdDR2RHZjNlQUNiVWJad3htaWZrcWhSZ0FkZ0tOWkR2Sk52MGFCUldrS2NIZEFCczJHOUFxZVhHTHMwbkdwSWJTMlNsdGJwNEM2YUdTZ2xwZlRENzBSRnFrLUNxUldEQWJneVpXbDdvdF9PUDd2d0F1d3diMUo4R0xUNHQxR01aNFMtR2RSS3RzMHVWc1RYb3o0MTA1bFJ0dmo0Q2FTYm11dzlwR29Gak1TY3VvLWpDNXV3cldJdHRDdTkxZ1E?oc=5"
+        }
+      ],
+      "wordCount": 549
+    },
+    "blindSpot": "La rápida contención en Lagos contrasta con la parálisis estructural en el este del Congo, donde la violencia armada y el asesinato de personal sanitario impiden frenar un virus que carece de vacuna o tratamiento aprobado. La verdadera vulnerabilidad de la seguridad sanitaria regional no radica únicamente en la letalidad de la cepa, sino en la erosión del control territorial del Estado."
+  },
+  {
     "slug": "brecha-woolworths-expone-riesgos-ocultos-retail-8e64",
     "path": "noticias/brecha-woolworths-expone-riesgos-ocultos-retail-8e64/",
     "title": "La brecha en Woolworths expone los riesgos ocultos del retail masivo",
