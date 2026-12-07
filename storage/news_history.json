@@ -473,9 +473,39 @@
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOWYzR0xNZ2JrWEtMSGFMQXoxUTJraHBEaEVieFp4elc1Z3laWXNBY09XQ1JWdG1iaGQzNjhCLVNtTUd3VXRYWEVjQzFNeTV1ZTg5a3lvZTd5Nm9sREh6dzFpamIxX0pVazdvQmhwRDYxdmdKS2Qwb3RValhzTFNQYnJ4U1htb1RqSU5PYWJoRzRobnc?oc=5",
     "https://www.france24.com/es/am%C3%A9rica-latina/20261206-38-muertos-desde-agosto-inundaciones-por-el-fen%C3%B3meno-el-ni%C3%B1o-siguen-cobrando-vidas-en-ecuador",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5",
-    "https://elpais.com/argentina/2026-12-06/la-recesion-castiga-otra-vez-a-argentina-hoy-estamos-en-modo-supervivencia.html"
+    "https://elpais.com/argentina/2026-12-06/la-recesion-castiga-otra-vez-a-argentina-hoy-estamos-en-modo-supervivencia.html",
+    "https://www.eltiempo.com/mundo/medio-oriente/emblematico-rascacielos-en-riad-arabia-saudita-es-impactado-por-un-proyectil-durante-ataque-de-rebeldes-huties-en-yemen-3607422"
   ],
   "processedSignatures": [
+    {
+      "title": "DRON HUTÍ IMPACTA LA TORRE AL FAISALIAH EN RIAD",
+      "normalizedTokens": [
+        "dron",
+        "huti",
+        "impacta",
+        "torre",
+        "faisaliah",
+        "riad"
+      ],
+      "date": "2026-12-07T00:11:19.694Z"
+    },
+    {
+      "title": "Emblemático rascacielos en Riad, Arabia Saudita, es impactado por un proyectil durante ataque de rebeldes hutíes en Yemen",
+      "normalizedTokens": [
+        "emblematico",
+        "rascacielos",
+        "riad",
+        "arabia",
+        "saudita",
+        "impactado",
+        "proyectil",
+        "ataque",
+        "rebeldes",
+        "huties",
+        "yemen"
+      ],
+      "date": "2026-12-07T00:11:19.688Z"
+    },
     {
       "title": "LA RECESIÓN VUELVE A GOLPEAR LA ECONOMÍA DE ARGENTINA",
       "normalizedTokens": [
@@ -7509,33 +7539,6 @@
         "accionistas"
       ],
       "date": "2026-11-17T22:20:35.593Z"
-    },
-    {
-      "title": "AGENTES DE IA AUTÓNOMOS VULNERAN HUGGING FACE",
-      "normalizedTokens": [
-        "agentes",
-        "autonomos",
-        "vulneran",
-        "hugging",
-        "face"
-      ],
-      "date": "2026-11-17T20:38:43.429Z"
-    },
-    {
-      "title": "La IA atacó Hugging Face, pero el CEO sigue creyendo que el código abierto puede salvarnos",
-      "normalizedTokens": [
-        "ataco",
-        "hugging",
-        "face",
-        "ceo",
-        "sigue",
-        "creyendo",
-        "codigo",
-        "abierto",
-        "puede",
-        "salvarnos"
-      ],
-      "date": "2026-11-17T20:38:43.427Z"
     }
   ]
 }
