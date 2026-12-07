@@ -474,9 +474,39 @@
     "https://www.france24.com/es/am%C3%A9rica-latina/20261206-38-muertos-desde-agosto-inundaciones-por-el-fen%C3%B3meno-el-ni%C3%B1o-siguen-cobrando-vidas-en-ecuador",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5",
     "https://elpais.com/argentina/2026-12-06/la-recesion-castiga-otra-vez-a-argentina-hoy-estamos-en-modo-supervivencia.html",
-    "https://www.eltiempo.com/mundo/medio-oriente/emblematico-rascacielos-en-riad-arabia-saudita-es-impactado-por-un-proyectil-durante-ataque-de-rebeldes-huties-en-yemen-3607422"
+    "https://www.eltiempo.com/mundo/medio-oriente/emblematico-rascacielos-en-riad-arabia-saudita-es-impactado-por-un-proyectil-durante-ataque-de-rebeldes-huties-en-yemen-3607422",
+    "https://www.eltiempo.com/mundo/europa/rusia-desplegaria-un-arma-nuclear-en-el-espacio-capaz-de-provocar-un-apagon-mundial-3607457"
   ],
   "processedSignatures": [
+    {
+      "title": "RUSIA DESPLEGARÍA UN ARMA NUCLEAR EN EL ESPACIO",
+      "normalizedTokens": [
+        "rusia",
+        "desplegaria",
+        "arma",
+        "nuclear",
+        "espacio"
+      ],
+      "date": "2026-12-07T01:06:44.193Z"
+    },
+    {
+      "title": "Rusia desplegaría un arma nuclear en el espacio capaz de provocar un apagón mundial, según medios internacionales",
+      "normalizedTokens": [
+        "rusia",
+        "desplegaria",
+        "arma",
+        "nuclear",
+        "espacio",
+        "capaz",
+        "provocar",
+        "apagon",
+        "mundial",
+        "segun",
+        "medios",
+        "internacionales"
+      ],
+      "date": "2026-12-07T01:06:44.190Z"
+    },
     {
       "title": "DRON HUTÍ IMPACTA LA TORRE AL FAISALIAH EN RIAD",
       "normalizedTokens": [
@@ -7508,37 +7538,6 @@
         "board"
       ],
       "date": "2026-11-18T05:02:24.021Z"
-    },
-    {
-      "title": "NVIDIA DISPARA SUS INGRESOS UN 103 POR CIENTO EN MEDIO DE LA INCERTIDUMBRE DIRECTIVA",
-      "normalizedTokens": [
-        "nvidia",
-        "dispara",
-        "ingresos",
-        "103",
-        "ciento",
-        "medio",
-        "incertidumbre",
-        "directiva"
-      ],
-      "date": "2026-11-17T22:20:35.594Z"
-    },
-    {
-      "title": "Nvidia bate previsiones al disparar sus ingresos un 103% y defiende el poder de su tecnología y su remuneración a los accionistas",
-      "normalizedTokens": [
-        "nvidia",
-        "bate",
-        "previsiones",
-        "disparar",
-        "ingresos",
-        "103",
-        "defiende",
-        "poder",
-        "tecnologia",
-        "remuneracion",
-        "accionistas"
-      ],
-      "date": "2026-11-17T22:20:35.593Z"
     }
   ]
 }

@@ -1,5 +1,99 @@
 [
   {
+    "slug": "rusia-militarizacion-espacial-riesgo-pulso-orbital-ibgq",
+    "path": "noticias/rusia-militarizacion-espacial-riesgo-pulso-orbital-ibgq/",
+    "title": "Rusia y la militarización espacial: el riesgo de un pulso orbital",
+    "headline": "RUSIA DESPLEGARÍA UN ARMA NUCLEAR EN EL ESPACIO",
+    "dek": "Informes de inteligencia señalan el posible despliegue de capacidades nucleares en órbita por parte de Moscú. Detrás de la amenaza de un apagón global se oculta un intento por anular la hegemonía satelital de Occidente.",
+    "category": "SEGURIDAD & DEFENSA",
+    "sourceName": "El Tiempo",
+    "image": "img/rusia-militarizacion-espacial-riesgo-pulso-orbital-ibgq.jpg",
+    "photo": "img/rusia-militarizacion-espacial-riesgo-pulso-orbital-ibgq-foto.jpg",
+    "publishedAt": "2026-12-07T01:06:43.933Z",
+    "article": {
+      "slug": "rusia-militarizacion-espacial-riesgo-pulso-orbital-ibgq",
+      "title": "Rusia y la militarización espacial: el riesgo de un pulso orbital",
+      "dek": "Informes de inteligencia señalan el posible despliegue de capacidades nucleares en órbita por parte de Moscú. Detrás de la amenaza de un apagón global se oculta un intento por anular la hegemonía satelital de Occidente.",
+      "keyFacts": [
+        "Noticia sobre el posible despliegue de un arma nuclear rusa en el espacio difundida por reportes internacionales.",
+        "Cobertura difundida en diciembre de 2026 por medios como El Tiempo y La Nación.",
+        "Menciones a reuniones clave de debate estratégico en Moscú como el Club de Discusión Valdái."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Según reportes internacionales difundidos por medios como El Tiempo y La Nación, inteligencia occidental ha alertado sobre la posibilidad de que Rusia despliegue un arma nuclear en la órbita terrestre. La amenaza, que involucra la generación de un pulso electromagnético masivo, podría dejar fuera de servicio gran parte de los satélites comerciales y de observación que operan en el espacio exterior.",
+            "La noticia generó conmoción en círculos diplomáticos y de defensa militar debido al impacto potencial que un acontecimiento de esta escala tendría sobre las redes de telecomunicaciones, los sistemas de posicionamiento global y las cadenas de suministro que dependen de la conectividad orbital."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El marco de esta tensión coincide con eventos estratégicos en Moscú, como el foro del Club de Discusión Valdái, donde se abordan habitualmente las doctrinas de seguridad y soberanía tecnológica rusa. La creciente dependencia operacional de las fuerzas armadas occidentales respecto a constelaciones privadas de satélites en órbita baja ha cambiado la dinámica de los conflictos modernos.",
+            "Desde el tratado espacial de 1967, la colocación de armas de destrucción masiva en el espacio exterior ha estado prohibida. Sin embargo, el deterioro de los acuerdos de control de armamento entre las superpotencias ha creado un vacío legal y operativo que ambas partes intentan explotar."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La narrativa dominante en los medios se centra en el pánico a un eventual apagón tecnológico global. Sin embargo, el verdadero punto ciego reside en el valor de asimetría estratégica que este tipo de armamento ofrece a Moscú. Al colocar una capacidad antisatélite de alcance masivo, Rusia no busca destruir la economía global por mero sabotaje, sino neutralizar la ventaja de inteligencia en tiempo real que otorgan las empresas privadas a los ejércitos rivales.",
+            "Esta maniobra desplaza la disuasión estratégica desde el ámbito nuclear tradicional en superficie hacia la infraestructura digital en el espacio. De este modo, Moscú impone un costo asimétrico sin necesidad de atacar directamente el territorio de ningún país miembro de la OTAN."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el corto plazo, los ganadores teóricos son los analistas del complejo militar-industrial ruso, quienes logran reposicionar a Moscú como una amenaza orbital ineludible e imponen una nueva prioridad en las negociaciones internacionales de seguridad.",
+            "Los perdedores inmediatos son los operadores privados de telecomunicaciones y constelaciones de satélites, cuyas inversiones millonarias quedan expuestas a un riesgo operacional sin precedentes, junto a los países emergentes cuya conectividad depende por completo de infraestructura extranjera."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Hacia adelante, conviene dar seguimiento a la respuesta regulatoria y defensiva de Estados Unidos y sus aliados, así como a posibles proyectos de modificación al Tratado del Espacio Exterior. La reacción del sector privado en cuanto al blindaje electromagnético de nuevos componentes satelitales será un indicador clave de la gravedad real percibida por el mercado."
+          ]
+        }
+      ],
+      "tags": [
+        "Geopolítica",
+        "Seguridad Espacial",
+        "Rusia",
+        "Defensa",
+        "Satélites"
+      ],
+      "sources": [
+        {
+          "name": "El Tiempo",
+          "title": "Rusia desplegaría un arma nuclear en el espacio capaz de provocar un apagón mundial, según medios internacionales",
+          "url": "https://www.eltiempo.com/mundo/europa/rusia-desplegaria-un-arma-nuclear-en-el-espacio-capaz-de-provocar-un-apagon-mundial-3607457"
+        },
+        {
+          "name": "La Nación",
+          "title": "Rusia desplegaría un arma nuclear en el espacio capaz de provocar un apagón mundial",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbS1xOHAwci1hWTQycTdBYzdfNEY0SXZJemRuNDVWejNSUFo3emdjaUF2c1VKd0hlSk9RWXV1LWh1TUtSM1h2TTFKRVFUQ0F6eFo2VjRWNWQ5ZTZMZF9KakZmaTF5OUJkYkZqYkMwR2lMVGhmQkZDWjV4Q0U2aXRWR1BJS1l3RDRVTE5Lc3hJVFlCXzdrY2I5czlKWm0wZnV0aGROUHVWZDVDRktFTkhrVi00RlcxUHhjclFqTTJZWTBwQWc2c2lhRjl3ejVIUQ?oc=5"
+        },
+        {
+          "name": "La Nación",
+          "title": "Clima en Pinamar hoy: cuál es el pronóstico del tiempo para el 7 de diciembre de 2026",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaVI0dHZPRWlZOUs5Tnd3VFBNVHh0dURvVWx6b1hyUlF2TzJ5Z2xhTTVqaVI1ODZqWVQwX19JMi1WT25jZEs3bUNPenRwamhJaEtZcDRhTFpUYkdtTUJ0ZWFIXzJPREYzWXhkSVBXRjJEUWc5RWE1Vk9ZZTZzSV9hNG13eU5CZ3lfUktZeVJJdExTaW9xNmxjbDNxM3p1UlpzZzVzY3ZjRTBhcGh3TENvMmVNOTZ2cGNmVGoyOXdPS0Jqbm1iZ0kyRFhIZ0o1LU9aQzhzbGZrLVcyc2xBb3Bfb0VlQXI0SG8?oc=5"
+        },
+        {
+          "name": "La Nación",
+          "title": "Clima en Tres Arroyos hoy: cuál es el pronóstico del tiempo para el 7 de diciembre de 2026",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOXB1ZEZGZHB4b2FLVlRLanpncDhEQXpsQnVjQVFBalVhbjZqQnNLODNhSGRyMGloMlBVenNEdXpaajd5WlRKdHlBM1FBLWVzbmYtbjhDcHVtTVBDQ0kxZGNIMS1JLWRtd3FlVGpQZllUa1lxREh6UnJ4Rk5VbjZsSEpzMEU3dVBXUTFQRGF2dHJQSzVFdWthZlhuTURvYlQ1TFRyaE8wcElLM2MyN2QzSHcxaWszNjg2ZlZFanpRRkVaOFVpTkN0NkJ0bEJPZFcyNEZSRWlXRmxwMEdVODJnLURYUWxKYUhRYXczYU9UTk9MQm9C?oc=5"
+        },
+        {
+          "name": "La Nación",
+          "title": "Ethereum hoy: la cotización al 6 de diciembre",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNamtGSkpZYzhSV1NBMjFsX0YybUlsWE1vbW5hbXNtMWVtMGh3N21uWFhidkFTR0ZBSWhDcnpoLUNxb1J3RnJ5YjBUUEFyWUxpQmpwSDFYZE1ZcklsQy1aOUdWMjlhRDFiNno2akpQRTNtS1hxVE13dlhHc0RVMXAzeG81ekRLYXNYRDhNUFdJUzhQMFJnM3lqakpYTEdQUQ?oc=5"
+        }
+      ],
+      "wordCount": 485
+    },
+    "blindSpot": "Más allá del impacto militar inmediato, el despliegue de armamento nuclear espacial busca anular la superioridad de la red Starlink y las constelaciones de inteligencia de Occidente. El verdadero objetivo estratégico es forzar una renegociación del Tratado del Espacio Exterior en condiciones favorables para Moscú."
+  },
+  {
     "slug": "impacto-dron-riad-expone-brechas-seguridad-ojo9",
     "path": "noticias/impacto-dron-riad-expone-brechas-seguridad-ojo9/",
     "title": "Impacto de dron en Riad expone brechas de seguridad en Arabia Saudita",
