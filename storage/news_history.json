@@ -480,9 +480,38 @@
     "https://www.semana.com/mundo/articulo/aseguran-que-autores-de-operacion-contra-nicolas-maduro-estan-ahora-en-cuba-esto-revelo-john-ratcliffe-director-de-la-cia/202645/",
     "https://www.dw.com/es/al-menos-80-personas-han-muerto-en-ataques-contra-aldeas-en-nigeria/a-80154012?maca=spa-rss-sp-all-1122-rdf",
     "https://www.france24.com/es/%C3%A1frica/20261207-somalia-varios-muertos-tras-combates-entre-el-ej%C3%A9rcito-y-partidarios-del-l%C3%ADder-local-laftagareen",
-    "https://www.france24.com/es/am%C3%A9rica-latina/20261207-colombia-tres-personas-mueren-por-disparos-en-una-zona-rural-del-valle-del-cauca"
+    "https://www.france24.com/es/am%C3%A9rica-latina/20261207-colombia-tres-personas-mueren-por-disparos-en-una-zona-rural-del-valle-del-cauca",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "EL CIBERATAQUE A WOOLWORTHS EXPONE DATOS DE 14 MILLONES",
+      "normalizedTokens": [
+        "ciberataque",
+        "woolworths",
+        "expone",
+        "datos",
+        "millones"
+      ],
+      "date": "2026-12-07T06:16:46.043Z"
+    },
+    {
+      "title": "Australia's Woolworths says customer data sample published online after cyber attack",
+      "normalizedTokens": [
+        "australia",
+        "woolworths",
+        "says",
+        "customer",
+        "data",
+        "sample",
+        "published",
+        "online",
+        "after",
+        "cyber",
+        "attack"
+      ],
+      "date": "2026-12-07T06:16:46.041Z"
+    },
     {
       "title": "MASACRE EN PALMIRA DESAFÍA LA SEGURIDAD RURAL COLOMBIANA",
       "normalizedTokens": [
@@ -7518,36 +7547,6 @@
         "putin"
       ],
       "date": "2026-11-18T11:32:47.852Z"
-    },
-    {
-      "title": "GOBIERNO PACTA CON SINDICATOS FERROVIARIOS PERO MAQUINISTAS MANTIENEN HUELGA",
-      "normalizedTokens": [
-        "gobierno",
-        "pacta",
-        "sindicatos",
-        "ferroviarios",
-        "maquinistas",
-        "mantienen",
-        "huelga"
-      ],
-      "date": "2026-11-18T11:18:06.012Z"
-    },
-    {
-      "title": "Los sindicatos UGT, CC OO y el ferroviario SCF firman la paz con Transportes en favor de reforzar la seguridad en las vías",
-      "normalizedTokens": [
-        "sindicatos",
-        "ugt",
-        "ferroviario",
-        "scf",
-        "firman",
-        "paz",
-        "transportes",
-        "favor",
-        "reforzar",
-        "seguridad",
-        "vias"
-      ],
-      "date": "2026-11-18T11:18:06.010Z"
     }
   ]
 }

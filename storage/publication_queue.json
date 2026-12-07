@@ -25789,5 +25789,133 @@
       }
     },
     "publishedAt": "2026-12-07T05:35:47.212Z"
+  },
+  {
+    "id": "queue-1796624206030-z5ght",
+    "news": {
+      "id": "hw5idqbkp",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5",
+      "originalTitle": "Australia's Woolworths says customer data sample published online after cyber attack",
+      "sourceName": "Reuters",
+      "category": "ECONOMÍA GLOBAL",
+      "urgencyScore": 85,
+      "headline": "EL CIBERATAQUE A WOOLWORTHS EXPONE DATOS DE 14 MILLONES",
+      "subHeadline": "La cadena australiana Woolworths restringió su programa Everyday Rewards tras una filtración masiva de datos que ya circulan en la red.",
+      "blindSpotAngle": "Más allá del robo de datos, el verdadero riesgo radica en la vulnerabilidad sistémica de los programas de fidelización masiva, utilizados por el sector minorista como minas de oro de información personal sin la infraestructura de ciberseguridad bancaria.",
+      "facebookPost": "La filtración de datos que afecta a Woolworths en Australia no es un incidente aislado de piratería informática. Es la radiografía de cómo las grandes cadenas de supermercados recopilan información masiva a través de programas de lealtad como Everyday Rewards sin garantizar barreras de seguridad equivalentes a las del sector financiero. Cuando 14 millones de registros quedan expuestos y a la venta, el costo real recae sobre la vulnerabilidad del consumidor y la laxitud regulatoria del sector retail.\n\n¿Hasta qué punto las empresas minoristas deben asumir responsabilidades legales de nivel bancario al gestionar datos personales a escala masiva?\n\nFuente: Reuters\n\n#EconomiaGlobal #Ciberseguridad #PuntoCiego",
+      "telegramPost": "<b>EL CIBERATAQUE A WOOLWORTHS EXPONE DATOS DE 14 MILLONES</b>\n\n• <b>Qué ocurrió:</b> Woolworths confirmó que una muestra de datos de sus clientes fue publicada en línea tras sufrir un ciberataque, lo que obligó a restringir el acceso a su plataforma Everyday Rewards.\n• <b>Por qué importa:</b> El incidente expone la fragilidad de los sistemas de almacenamiento de información en el sector minorista, donde operan bases de datos masivas sin los estándares de protección del sector financiero.\n• <b>Qué sigue:</b> Se espera un endurecimiento de la regulación para los programas de fidelización comercial y un incremento en las exigencias de ciberseguridad corporativa en Australia.",
+      "linkedInPost": "El ciberataque sufrido por Woolworths y la posterior venta de registros sustraídos evidencian una falla estructural en la gestión de riesgo del sector retail. La exposición de datos de 14 millones de miembros de Everyday Rewards demuestra que los programas de fidelización se han convertido en activos críticos expuestos a brechas de seguridad masivas. Las juntas directivas deben replantearse si la monetización de datos de clientes compensa la exposición reputacional y regulatoria derivada de infraestructuras de ciberseguridad insuficientes.\n\nFuente: Reuters\n\n#Ciberseguridad #RiesgoCorporativo #PuntoCiego",
+      "blueskyPost": "Woolworths restringe su programa de lealtad tras un ciberataque que expone 14 millones de registros. El retail maneja datos como bancos pero sin su seguridad. #PuntoCiego #EconomiaGlobal",
+      "copies": {
+        "facebook": "La filtración de datos que afecta a Woolworths en Australia no es un incidente aislado de piratería informática. Es la radiografía de cómo las grandes cadenas de supermercados recopilan información masiva a través de programas de lealtad como Everyday Rewards sin garantizar barreras de seguridad equivalentes a las del sector financiero. Cuando 14 millones de registros quedan expuestos y a la venta, el costo real recae sobre la vulnerabilidad del consumidor y la laxitud regulatoria del sector retail.\n\n¿Hasta qué punto las empresas minoristas deben asumir responsabilidades legales de nivel bancario al gestionar datos personales a escala masiva?\n\n#EconomiaGlobal #Ciberseguridad #PuntoCiego",
+        "telegram": "<b>EL CIBERATAQUE A WOOLWORTHS EXPONE DATOS DE 14 MILLONES</b>\n\n• <b>Qué ocurrió:</b> Woolworths confirmó que una muestra de datos de sus clientes fue publicada en línea tras sufrir un ciberataque, lo que obligó a restringir el acceso a su plataforma Everyday Rewards.\n• <b>Por qué importa:</b> El incidente expone la fragilidad de los sistemas de almacenamiento de información en el sector minorista, donde operan bases de datos masivas sin los estándares de protección del sector financiero.\n• <b>Qué sigue:</b> Se espera un endurecimiento de la regulación para los programas de fidelización comercial y un incremento en las exigencias de ciberseguridad corporativa en Australia.",
+        "bluesky": "Woolworths restringe su programa de lealtad tras un ciberataque que expone 14 millones de registros. El retail maneja datos como bancos pero sin su seguridad. #PuntoCiego #EconomiaGlobal",
+        "linkedIn": "El ciberataque sufrido por Woolworths y la posterior venta de registros sustraídos evidencian una falla estructural en la gestión de riesgo del sector retail. La exposición de datos de 14 millones de miembros de Everyday Rewards demuestra que los programas de fidelización se han convertido en activos críticos expuestos a brechas de seguridad masivas. Las juntas directivas deben replantearse si la monetización de datos de clientes compensa la exposición reputacional y regulatoria derivada de infraestructuras de ciberseguridad insuficientes. #Ciberseguridad #RiesgoCorporativo #PuntoCiego"
+      },
+      "article": {
+        "slug": "brecha-woolworths-expone-riesgos-ocultos-retail-8e64",
+        "title": "La brecha en Woolworths expone los riesgos ocultos del retail masivo",
+        "dek": "El ciberataque contra la cadena australiana Woolworths deja al descubierto a 14 millones de usuarios y evidencia la fragilidad de los programas de fidelización.",
+        "keyFacts": [
+          "14 millones de miembros de EverydayRewards resultaron afectados.",
+          "La compañía confirmó la publicación de una muestra de datos en línea.",
+          "El incidente obligó a Woolworths a restringir el acceso a su plataforma de recompensas."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "La cadena de supermercados Woolworths confirmó un ciberataque que derivó en la publicación en línea de una muestra de datos de sus clientes. Como respuesta inmediata a la brecha de seguridad, la compañía implementó restricciones operativas en su popular plataforma de beneficios Everyday Rewards para contener la fuga de información.",
+              "Según los reportes iniciales corroborados por fuentes como Reuters y plataformas especializadas en ciberseguridad, los registros sustraídos comenzaron a ser ofrecidos a la venta en entornos digitales, encendiendo las alarmas sobre el alcance total de la filtración."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "El programa Everyday Rewards agrupa a millones de consumidores en Australia, convirtiéndose en una herramienta fundamental para el análisis de hábitos de consumo y estrategias comerciales de la empresa. Sin embargo, la acumulación centralizada de perfiles detallados de millones de ciudadanos convierte a estas plataformas en objetivos altamente lucrativos para organizaciones de ciberdelincuencia.",
+              "En los últimos años, el sector minorista australiano ha enfrentado múltiples advertencias sobre la necesidad de elevar sus estándares de protección de datos ante el incremento sostenido de ataques dirigidos contra corporaciones con alta exposición al consumidor final."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "Mientras la cobertura mediática tradicional se limita a reportar el incidente como una falla técnica aislada, el verdadero trasfondo radica en la asimetría de seguridad con la que operan los gigantes del retail. Estas empresas recopilan volúmenes masivos de información personal que rivalizan con los datos manejados por entidades bancarias, pero operan bajo marcos de ciberseguridad y fiscalización considerablemente más laxos.",
+              "El almacenamiento masivo de perfiles de consumidores sin la debida segmentación y encriptación de grado financiero transforma la lealtad del cliente en un pasivo de seguridad sistémico."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "En este escenario, los ciberdelincuentes capitalizan la comercialización de información privilegiada y obtienen beneficios económicos directos a costa de la privacidad de los usuarios. Por otro lado, los consumidores asumen el riesgo de usurpación de identidad y fraude.",
+              "Para Woolworths y el sector minorista en general, las pérdidas se traducen en un golpe reputacional inminente, mayores costos de auditoría tecnológica y la perspectiva de sanciones regulatorias más estrictas por parte de las autoridades de protección de datos."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "Es imperativo monitorear la respuesta regulatoria del gobierno australiano ante la magnitud de la brecha y la posible implementación de multas ejemplares. Asimismo, se debe observar si otras grandes cadenas de suministro y comercio minorista deciden auditar urgentemente sus bases de datos para evitar efectos en cascada en la confianza del mercado digital."
+            ]
+          }
+        ],
+        "tags": [
+          "Ciberseguridad",
+          "Retail",
+          "Australia",
+          "EconomiaGlobal",
+          "Privacidad"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "title": "Australia's Woolworths says customer data sample published online after cyber attack",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5"
+          },
+          {
+            "name": "Howl.Link",
+            "title": "Registros robados de Woolworths, a la venta",
+            "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3TFY3cFZfU1hVcUZFdVU0dVRlajlBR1Nhb2o0QWlIUmxLdnB4bE1MM0lyeVQ1ZkFxWlJJ?oc=5"
+          },
+          {
+            "name": "news.lavx.hu",
+            "title": "Woolworths restringe Everyday Rewards tras un ciberataque que expone los datos de 14 millones de miembros",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMnVvLTVxN19kaG4xdUFHRHBJeWlPN1FjVXNGVnlMeUVvaHpwbThicTlSV1pzUVpuTElsTUFVbDlVQVMtRFBlVWh6OW5EUDFOYUFXSTU4WTBRcnJPLUdmVVoxN0xXQ0FYNlpNVjZnWW41RHdVNUt2cHN5TVBNWmM2WVhwSTZGdFRHQjN2ZHo2X3lodExvVkV1ZXhDSnlPV2RYckVKTmpoMVJhcU9VRDNBM0M4U2lkNnBLUXIzOEVvRTk1RUdzemFrbTFDSmdCUXJRWjlv?oc=5"
+          }
+        ],
+        "wordCount": 420
+      },
+      "videoScript": {
+        "hook": "Un ciberataque deja expuestos los datos de millones de clientes en Australia.",
+        "beats": [
+          "La cadena Woolworths confirmó que una muestra de su plataforma fue publicada en internet.",
+          "El ataque afectó los registros de 14 millones de miembros del programa Everyday Rewards.",
+          "El verdadero peligro es que el retail maneja datos personales sin la seguridad de un banco."
+        ],
+        "close": "Lee el análisis completo en el enlace de nuestro perfil."
+      },
+      "rawImageUrl": "https://cdn.ttweb.net/News/images/415628.jpg?preset=w800_q70",
+      "status": "pending",
+      "createdAt": "2026-12-07T06:16:42.096Z",
+      "cardImageUrl": "/news-cards/news-hw5idqbkp-1796624202097.jpg",
+      "reelCoverUrl": "/news-cards/news-hw5idqbkp-1796624203087-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-hw5idqbkp-1796624204016-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/brecha-woolworths-expone-riesgos-ocultos-retail-8e64/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-07T06:16:46.030Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-07T06:16:46.030Z",
+    "isBreaking": true
   }
 ]

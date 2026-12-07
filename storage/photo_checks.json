@@ -1,9 +1,4 @@
 {
-  "be588c03e37d43e2:usj56d5bu": {
-    "relevant": true,
-    "reason": "La imagen muestra el telescopio espacial Swift, que es el objeto protagonista de la noticia sobre su reingreso a la atmósfera.",
-    "at": "2026-11-05T13:37:36.365Z"
-  },
   "0030a5aae6589d50:qbti1ke07": {
     "relevant": true,
     "reason": "Chuck Schumer y un cartel que critica la política hacia Irán contextualizan la oposición demócrata en el Congreso.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a la policía y a una unidad de criminalística del CTI en el lugar de los hechos, lo cual es adecuado para ilustrar una masacre e investigación criminal en Colombia.",
     "at": "2026-12-07T05:32:11.576Z"
+  },
+  "28eabc552447f483:hw5idqbkp": {
+    "relevant": true,
+    "reason": "Muestra el cartel con el logotipo de Woolworths, la empresa afectada por el ciberataque.",
+    "at": "2026-12-07T06:16:40.705Z"
   }
 }
