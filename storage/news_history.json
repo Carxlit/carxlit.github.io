@@ -485,6 +485,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "RUSIA DESPLEGARÍA UN ARMA NUCLEAR EN EL ESPACIO",
+      "normalizedTokens": [
+        "rusia",
+        "desplegaria",
+        "arma",
+        "nuclear",
+        "espacio"
+      ],
+      "date": "2026-12-07T11:10:27.816Z"
+    },
+    {
+      "title": "Rusia desplegaría un arma nuclear en el espacio capaz de provocar un apagón mundial, según medios internacionales",
+      "normalizedTokens": [
+        "rusia",
+        "desplegaria",
+        "arma",
+        "nuclear",
+        "espacio",
+        "capaz",
+        "provocar",
+        "apagon",
+        "mundial",
+        "segun",
+        "medios",
+        "internacionales"
+      ],
+      "date": "2026-12-07T11:10:27.814Z"
+    },
+    {
       "title": "EL CIBERATAQUE A WOOLWORTHS EXPONE DATOS DE 14 MILLONES",
       "normalizedTokens": [
         "ciberataque",
@@ -7516,37 +7545,6 @@
         "speaker"
       ],
       "date": "2026-11-18T12:26:08.253Z"
-    },
-    {
-      "title": "TRUMP XI Y PUTIN PACTAN REUNIÓN TRILATERAL EN SHENZHEN",
-      "normalizedTokens": [
-        "trump",
-        "putin",
-        "pactan",
-        "reunion",
-        "trilateral",
-        "shenzhen"
-      ],
-      "date": "2026-11-18T11:32:47.857Z"
-    },
-    {
-      "title": "Donald Trump llegó a China y Xi Jinping lo recibió al pie del avión, en la previa de la histórica trilateral con Donald Putin",
-      "normalizedTokens": [
-        "donald",
-        "trump",
-        "llego",
-        "china",
-        "jinping",
-        "recibio",
-        "pie",
-        "avion",
-        "previa",
-        "historica",
-        "trilateral",
-        "donald",
-        "putin"
-      ],
-      "date": "2026-11-18T11:32:47.852Z"
     }
   ]
 }
