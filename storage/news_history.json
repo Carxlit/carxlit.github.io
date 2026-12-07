@@ -485,6 +485,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "EE.UU. REASIGNA AL EQUIPO DE VENEZUELA PARA OPERACIONES EN CUBA",
+      "normalizedTokens": [
+        "reasigna",
+        "equipo",
+        "venezuela",
+        "operaciones",
+        "cuba"
+      ],
+      "date": "2026-12-07T13:35:26.581Z"
+    },
+    {
+      "title": "Aseguran que autores de operación contra Nicolás Maduro están ahora en Cuba: esto reveló John Ratcliffe, director de la CIA",
+      "normalizedTokens": [
+        "aseguran",
+        "autores",
+        "operacion",
+        "nicolas",
+        "maduro",
+        "estan",
+        "ahora",
+        "cuba",
+        "esto",
+        "revelo",
+        "john",
+        "ratcliffe",
+        "director",
+        "cia"
+      ],
+      "date": "2026-12-07T13:35:26.578Z"
+    },
+    {
       "title": "EEUU ELEVA A 248 LOS MUERTOS EN ATAQUES MARÍTIMOS SIN PRUEBAS",
       "normalizedTokens": [
         "eeuu",
@@ -7520,36 +7551,6 @@
         "fentanilo"
       ],
       "date": "2026-11-18T14:11:04.479Z"
-    },
-    {
-      "title": "CHRISTOPHER WALLER EXIGE UNA RESPUESTA MÁS AGRESIVA DE LA FED",
-      "normalizedTokens": [
-        "christopher",
-        "waller",
-        "exige",
-        "respuesta",
-        "mas",
-        "agresiva",
-        "fed"
-      ],
-      "date": "2026-11-18T13:19:10.660Z"
-    },
-    {
-      "title": "Waller de la Fed dice banco central debe adoptar postura más agresiva en su respuesta a inflación",
-      "normalizedTokens": [
-        "waller",
-        "fed",
-        "banco",
-        "central",
-        "debe",
-        "adoptar",
-        "postura",
-        "mas",
-        "agresiva",
-        "respuesta",
-        "inflacion"
-      ],
-      "date": "2026-11-18T13:19:10.658Z"
     }
   ]
 }
