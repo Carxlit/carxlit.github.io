@@ -485,6 +485,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "EEUU ELEVA A 248 LOS MUERTOS EN ATAQUES MARÍTIMOS SIN PRUEBAS",
+      "normalizedTokens": [
+        "eeuu",
+        "eleva",
+        "248",
+        "muertos",
+        "ataques",
+        "maritimos",
+        "pruebas"
+      ],
+      "date": "2026-12-07T12:36:29.163Z"
+    },
+    {
+      "title": "Las Fuerzas armadas de Estados Unidos mataron a dos personas en un ataque a una presunta embarcación narco en el Caribe",
+      "normalizedTokens": [
+        "fuerzas",
+        "armadas",
+        "estados",
+        "unidos",
+        "mataron",
+        "dos",
+        "personas",
+        "ataque",
+        "presunta",
+        "embarcacion",
+        "narco",
+        "caribe"
+      ],
+      "date": "2026-12-07T12:36:29.161Z"
+    },
+    {
       "title": "RUSIA DESPLEGARÍA UN ARMA NUCLEAR EN EL ESPACIO",
       "normalizedTokens": [
         "rusia",
@@ -7519,32 +7550,6 @@
         "inflacion"
       ],
       "date": "2026-11-18T13:19:10.658Z"
-    },
-    {
-      "title": "MATAN KAHANA ASUME LA PRESIDENCIA DE LA KNESSET ISRAELÍ",
-      "normalizedTokens": [
-        "matan",
-        "kahana",
-        "asume",
-        "presidencia",
-        "knesset",
-        "israeli"
-      ],
-      "date": "2026-11-18T12:26:08.256Z"
-    },
-    {
-      "title": "Israeli parliament elects Eisenkot ally as new Knesset speaker",
-      "normalizedTokens": [
-        "israeli",
-        "parliament",
-        "elects",
-        "eisenkot",
-        "ally",
-        "new",
-        "knesset",
-        "speaker"
-      ],
-      "date": "2026-11-18T12:26:08.253Z"
     }
   ]
 }
