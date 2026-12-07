@@ -1,14 +1,4 @@
 {
-  "0855174f15c20ecb:imt1s272r": {
-    "relevant": true,
-    "reason": "la imagen muestra al activista Joshua Wong, protagonista de la noticia.",
-    "at": "2026-11-05T13:38:17.911Z"
-  },
-  "430be4e446edda6c:34288rra3": {
-    "relevant": true,
-    "reason": "La imagen muestra a Dmitry Peskov, el portavoz del Kremlin mencionado en el resumen como la fuente oficial de la noticia.",
-    "at": "2026-11-05T14:32:23.381Z"
-  },
   "0fbada934e8a022d:vhrtgje3q": {
     "relevant": false,
     "reason": "La imagen es un gráfico sobre la calidad en manufactura, no sobre la infraestructura de inteligencia artificial.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "Muestra a personal médico preparándose con equipos de protección, lo cual es relevante para la gestión de epidemias como la del Ébola en África.",
     "at": "2026-12-07T23:05:40.197Z"
+  },
+  "92421fe02055a645:cxavtk8h3": {
+    "relevant": false,
+    "reason": "La imagen muestra un retrato de un actor que no representa el tema central del titular sobre memoria histórica y convivencia.",
+    "at": "2026-12-07T23:59:23.171Z"
+  },
+  "784bf75e9d29392a:cxavtk8h3": {
+    "relevant": true,
+    "reason": "Muestra al actor Karra Elejalde, quien es el protagonista que reflexiona sobre el tema tratado en el artículo.",
+    "at": "2026-12-07T23:59:40.791Z"
   }
 }

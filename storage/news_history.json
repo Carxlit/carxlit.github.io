@@ -482,9 +482,43 @@
     "https://www.france24.com/es/%C3%A1frica/20261207-somalia-varios-muertos-tras-combates-entre-el-ej%C3%A9rcito-y-partidarios-del-l%C3%ADder-local-laftagareen",
     "https://www.france24.com/es/am%C3%A9rica-latina/20261207-colombia-tres-personas-mueren-por-disparos-en-una-zona-rural-del-valle-del-cauca",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2ZlVThFVnJDQm0tdkM0SHJRVUpiXzRTYlEwdk8xME9hZ2lxTmRHX0Vla0JBdUc2SW16SlZSNTM0bTByVElRclhCM1A3X2kyWTZ6SXd1RktyT1psMDZ5eUxScmxUTDNaM0JfbVRxZlBRNWgtdGstTkltdFh4WFFieHZWMU1NaUZjTWhfY1VNcWZNRnlpNjRScS1xMmdWR1NVLS1TTDRjWllZYXRpcUVhbW1KSGoxNTg?oc=5"
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2ZlVThFVnJDQm0tdkM0SHJRVUpiXzRTYlEwdk8xME9hZ2lxTmRHX0Vla0JBdUc2SW16SlZSNTM0bTByVElRclhCM1A3X2kyWTZ6SXd1RktyT1psMDZ5eUxScmxUTDNaM0JfbVRxZlBRNWgtdGstTkltdFh4WFFieHZWMU1NaUZjTWhfY1VNcWZNRnlpNjRScS1xMmdWR1NVLS1TTDRjWllZYXRpcUVhbW1KSGoxNTg?oc=5",
+    "https://www.genbeta.com/peliculas-y-series/karra-elejalde-mi-padre-era-nacionalista-mi-madre-era-republicana-e-internacionalista-se-quisieron-supieron-convivir-yo-entendi-nino-ambas-cosas"
   ],
   "processedSignatures": [
+    {
+      "title": "MEMORIA HISTÓRICA Y CONVIVENCIA EN LA ESPAÑA POLARIZADA",
+      "normalizedTokens": [
+        "memoria",
+        "historica",
+        "convivencia",
+        "espana",
+        "polarizada"
+      ],
+      "date": "2026-12-07T23:59:44.574Z"
+    },
+    {
+      "title": "Karra Elejalde: \"Mi padre era nacionalista y mi madre era republicana e internacionalista. Se quisieron, supieron convivir y yo entendí desde niño ambas cosas\"",
+      "normalizedTokens": [
+        "karra",
+        "elejalde",
+        "padre",
+        "era",
+        "nacionalista",
+        "madre",
+        "era",
+        "republicana",
+        "internacionalista",
+        "quisieron",
+        "supieron",
+        "convivir",
+        "entendi",
+        "nino",
+        "ambas",
+        "cosas"
+      ],
+      "date": "2026-12-07T23:59:44.572Z"
+    },
     {
       "title": "NIGERIA LOGRA CONTENER EL ÉBOLA PERO ÁFRICA ENFRENTA AMENAZA SIN VACUNA",
       "normalizedTokens": [
@@ -7529,30 +7563,6 @@
         "esperaba"
       ],
       "date": "2026-11-18T16:51:13.068Z"
-    },
-    {
-      "title": "VOYAGER 1 ALCANZA LA DISTANCIA DE UN DÍA LUZ",
-      "normalizedTokens": [
-        "voyager",
-        "alcanza",
-        "distancia",
-        "dia",
-        "luz"
-      ],
-      "date": "2026-11-18T15:04:13.965Z"
-    },
-    {
-      "title": "NASA’s Voyager 1 probe is now 1 light-day away",
-      "normalizedTokens": [
-        "nasa",
-        "voyager",
-        "probe",
-        "now",
-        "light",
-        "day",
-        "away"
-      ],
-      "date": "2026-11-18T15:04:13.963Z"
     }
   ]
 }
