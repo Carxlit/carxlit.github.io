@@ -475,9 +475,41 @@
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5",
     "https://elpais.com/argentina/2026-12-06/la-recesion-castiga-otra-vez-a-argentina-hoy-estamos-en-modo-supervivencia.html",
     "https://www.eltiempo.com/mundo/medio-oriente/emblematico-rascacielos-en-riad-arabia-saudita-es-impactado-por-un-proyectil-durante-ataque-de-rebeldes-huties-en-yemen-3607422",
-    "https://www.eltiempo.com/mundo/europa/rusia-desplegaria-un-arma-nuclear-en-el-espacio-capaz-de-provocar-un-apagon-mundial-3607457"
+    "https://www.eltiempo.com/mundo/europa/rusia-desplegaria-un-arma-nuclear-en-el-espacio-capaz-de-provocar-un-apagon-mundial-3607457",
+    "https://www.clarin.com/mundo/fuerzas-armadas-estados-unidos-mataron-personas-ataque-presunta-embarcacion-narco-caribe_0_wnrQwygMiv.html"
   ],
   "processedSignatures": [
+    {
+      "title": "EEUU ELEVA A 248 LOS MUERTOS EN ATAQUES MARÍTIMOS SIN PRUEBAS",
+      "normalizedTokens": [
+        "eeuu",
+        "eleva",
+        "248",
+        "muertos",
+        "ataques",
+        "maritimos",
+        "pruebas"
+      ],
+      "date": "2026-12-07T02:17:04.314Z"
+    },
+    {
+      "title": "Las Fuerzas armadas de Estados Unidos mataron a dos personas en un ataque a una presunta embarcación narco en el Caribe",
+      "normalizedTokens": [
+        "fuerzas",
+        "armadas",
+        "estados",
+        "unidos",
+        "mataron",
+        "dos",
+        "personas",
+        "ataque",
+        "presunta",
+        "embarcacion",
+        "narco",
+        "caribe"
+      ],
+      "date": "2026-12-07T02:17:04.307Z"
+    },
     {
       "title": "RUSIA DESPLEGARÍA UN ARMA NUCLEAR EN EL ESPACIO",
       "normalizedTokens": [
@@ -7512,32 +7544,6 @@
         "outages"
       ],
       "date": "2026-11-18T08:03:25.058Z"
-    },
-    {
-      "title": "AVIÓN MILITAR RUSO SE DESPLOMA EN SIBERIA Y MUEREN 19 PERSONAS",
-      "normalizedTokens": [
-        "avion",
-        "militar",
-        "ruso",
-        "desploma",
-        "siberia",
-        "mueren",
-        "personas"
-      ],
-      "date": "2026-11-18T05:02:24.023Z"
-    },
-    {
-      "title": "Russian military plane crashes, killing all 19 on board",
-      "normalizedTokens": [
-        "russian",
-        "military",
-        "plane",
-        "crashes",
-        "killing",
-        "all",
-        "board"
-      ],
-      "date": "2026-11-18T05:02:24.021Z"
     }
   ]
 }
