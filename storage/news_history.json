@@ -494,6 +494,36 @@
   ],
   "processedSignatures": [
     {
+      "title": "TRUMP CONDICIONA LA PRESENCIA MILITAR GLOBAL AL PRESUPUESTO FEDERAL",
+      "normalizedTokens": [
+        "trump",
+        "condiciona",
+        "presencia",
+        "militar",
+        "global",
+        "presupuesto",
+        "federal"
+      ],
+      "date": "2026-12-08T12:38:29.096Z"
+    },
+    {
+      "title": "Trump amenaza con retirar tropas de Europa, Ucrania y la OTAN si los demócratas fuerzan el cierre del Gobierno",
+      "normalizedTokens": [
+        "trump",
+        "amenaza",
+        "retirar",
+        "tropas",
+        "europa",
+        "ucrania",
+        "otan",
+        "democratas",
+        "fuerzan",
+        "cierre",
+        "gobierno"
+      ],
+      "date": "2026-12-08T12:38:29.094Z"
+    },
+    {
       "title": "LA INTELIGENCIA ARTIFICIAL ENTRA EN LA INDUSTRIA ARMAMENTÍSTICA GLOBAL",
       "normalizedTokens": [
         "inteligencia",
@@ -7520,38 +7550,6 @@
         "nuclear"
       ],
       "date": "2026-11-19T11:38:54.762Z"
-    },
-    {
-      "title": "BIOPLÁSTICO DE DESECHOS PESQUEROS REDEFINE EL EMPAQUE INDUSTRIAL",
-      "normalizedTokens": [
-        "bioplastico",
-        "desechos",
-        "pesqueros",
-        "redefine",
-        "empaque",
-        "industrial"
-      ],
-      "date": "2026-11-19T11:07:28.980Z"
-    },
-    {
-      "title": "Una estudiante mezcló pescado podrido con algas más de 100 veces. Ha acabado inventando unas bolsas de plástico que se autodestruyen",
-      "normalizedTokens": [
-        "estudiante",
-        "mezclo",
-        "pescado",
-        "podrido",
-        "algas",
-        "mas",
-        "100",
-        "veces",
-        "acabado",
-        "inventando",
-        "unas",
-        "bolsas",
-        "plastico",
-        "autodestruyen"
-      ],
-      "date": "2026-11-19T11:07:28.978Z"
     }
   ]
 }
