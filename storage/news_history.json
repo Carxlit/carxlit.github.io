@@ -485,9 +485,37 @@
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2ZlVThFVnJDQm0tdkM0SHJRVUpiXzRTYlEwdk8xME9hZ2lxTmRHX0Vla0JBdUc2SW16SlZSNTM0bTByVElRclhCM1A3X2kyWTZ6SXd1RktyT1psMDZ5eUxScmxUTDNaM0JfbVRxZlBRNWgtdGstTkltdFh4WFFieHZWMU1NaUZjTWhfY1VNcWZNRnlpNjRScS1xMmdWR1NVLS1TTDRjWllZYXRpcUVhbW1KSGoxNTg?oc=5",
     "https://www.genbeta.com/peliculas-y-series/karra-elejalde-mi-padre-era-nacionalista-mi-madre-era-republicana-e-internacionalista-se-quisieron-supieron-convivir-yo-entendi-nino-ambas-cosas",
     "https://es.wired.com/articulos/la-ia-entra-al-ranking-de-las-100-mayores-empresas-armamentisticas-del-mundo",
-    "https://www.expansion.com/economia/2026/12/07/trump-asegura-retirara-tropas-europa-otan-ucrania-asia-hay-cierre-gobierno.html"
+    "https://www.expansion.com/economia/2026/12/07/trump-asegura-retirara-tropas-europa-otan-ucrania-asia-hay-cierre-gobierno.html",
+    "https://elpais.com/economia/2026-12-07/hernandez-de-cos-afronta-su-primer-examen-para-convertirse-en-presidente-del-bce.html"
   ],
   "processedSignatures": [
+    {
+      "title": "HERNÁNDEZ DE COS AFRONTA AUDIENCIA CLAVE PARA PRESIDIR EL BCE",
+      "normalizedTokens": [
+        "hernandez",
+        "cos",
+        "afronta",
+        "audiencia",
+        "clave",
+        "presidir",
+        "bce"
+      ],
+      "date": "2026-12-08T02:57:57.798Z"
+    },
+    {
+      "title": "Hernández de Cos afronta su primer examen para convertirse en presidente del BCE",
+      "normalizedTokens": [
+        "hernandez",
+        "cos",
+        "afronta",
+        "primer",
+        "examen",
+        "convertirse",
+        "presidente",
+        "bce"
+      ],
+      "date": "2026-12-08T02:57:57.796Z"
+    },
     {
       "title": "TRUMP CONDICIONA LA PRESENCIA MILITAR GLOBAL AL PRESUPUESTO FEDERAL",
       "normalizedTokens": [
@@ -7542,30 +7570,6 @@
         "pais"
       ],
       "date": "2026-11-18T20:19:51.817Z"
-    },
-    {
-      "title": "EEUU EXTIENDE SU CONTROL MILITAR Y ENERGÉTICO EN VENEZUELA",
-      "normalizedTokens": [
-        "eeuu",
-        "extiende",
-        "control",
-        "militar",
-        "energetico",
-        "venezuela"
-      ],
-      "date": "2026-11-18T18:51:23.720Z"
-    },
-    {
-      "title": "EE.UU. extiende la tutela de Venezuela al Ejército con un acuerdo militar",
-      "normalizedTokens": [
-        "extiende",
-        "tutela",
-        "venezuela",
-        "ejercito",
-        "acuerdo",
-        "militar"
-      ],
-      "date": "2026-11-18T18:51:23.718Z"
     }
   ]
 }
