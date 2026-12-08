@@ -494,6 +494,31 @@
   ],
   "processedSignatures": [
     {
+      "title": "LA INTELIGENCIA ARTIFICIAL ENTRA EN LA INDUSTRIA ARMAMENTÍSTICA GLOBAL",
+      "normalizedTokens": [
+        "inteligencia",
+        "artificial",
+        "entra",
+        "industria",
+        "armamentistica",
+        "global"
+      ],
+      "date": "2026-12-08T11:10:26.949Z"
+    },
+    {
+      "title": "La IA entra al ranking de las 100 mayores empresas armamentísticas del mundo",
+      "normalizedTokens": [
+        "entra",
+        "ranking",
+        "100",
+        "mayores",
+        "empresas",
+        "armamentisticas",
+        "mundo"
+      ],
+      "date": "2026-12-08T11:10:26.946Z"
+    },
+    {
       "title": "TRES SOLDADOS AFGANOS MUERTOS EN ATAQUE AÉREO PAKISTANÍ",
       "normalizedTokens": [
         "tres",
@@ -7527,33 +7552,6 @@
         "autodestruyen"
       ],
       "date": "2026-11-19T11:07:28.978Z"
-    },
-    {
-      "title": "ATAQUE RUSO CONTRA ODESA DEJA CUATRO MUERTOS",
-      "normalizedTokens": [
-        "ataque",
-        "ruso",
-        "odesa",
-        "deja",
-        "cuatro",
-        "muertos"
-      ],
-      "date": "2026-11-19T08:04:09.622Z"
-    },
-    {
-      "title": "Ukraine: Four killed and at least 13 injured in Russian strike on Odesa",
-      "normalizedTokens": [
-        "ukraine",
-        "four",
-        "killed",
-        "and",
-        "least",
-        "injured",
-        "russian",
-        "strike",
-        "odesa"
-      ],
-      "date": "2026-11-19T08:04:09.621Z"
     }
   ]
 }
