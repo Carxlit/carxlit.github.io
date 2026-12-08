@@ -488,9 +488,41 @@
     "https://www.expansion.com/economia/2026/12/07/trump-asegura-retirara-tropas-europa-otan-ucrania-asia-hay-cierre-gobierno.html",
     "https://elpais.com/economia/2026-12-07/hernandez-de-cos-afronta-su-primer-examen-para-convertirse-en-presidente-del-bce.html",
     "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss"
+    "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
+    "https://www.europapress.es/internacional/noticia-fronteriza-provincia-afgana-nimroz-denuncia-tres-agentes-muertos-bombardeo-aviones-paquistanies-20261208062702.html"
   ],
   "processedSignatures": [
+    {
+      "title": "BOMBARDEO PAQUISTANÍ EN NIMROZ DEJA TRES AGENTES AFGANOS MUERTOS",
+      "normalizedTokens": [
+        "bombardeo",
+        "paquistani",
+        "nimroz",
+        "deja",
+        "tres",
+        "agentes",
+        "afganos",
+        "muertos"
+      ],
+      "date": "2026-12-08T09:03:29.046Z"
+    },
+    {
+      "title": "La fronteriza provincia afgana de Nimroz denuncia tres agentes muertos tras un bombardeo de \"aviones paquistaníes\"",
+      "normalizedTokens": [
+        "fronteriza",
+        "provincia",
+        "afgana",
+        "nimroz",
+        "denuncia",
+        "tres",
+        "agentes",
+        "muertos",
+        "bombardeo",
+        "aviones",
+        "paquistanies"
+      ],
+      "date": "2026-12-08T09:03:29.044Z"
+    },
     {
       "title": "TRUMP EXIGE REPRESALIAS TRAS BRUTAL CRIMEN EN NUEVA YORK",
       "normalizedTokens": [
@@ -7523,36 +7555,6 @@
         "attack"
       ],
       "date": "2026-11-19T05:17:08.925Z"
-    },
-    {
-      "title": "BUKELE ORDENA ATAQUE AÉREO CONTRA LÍDER DE BANDA HAITIANA",
-      "normalizedTokens": [
-        "bukele",
-        "ordena",
-        "ataque",
-        "aereo",
-        "lider",
-        "banda",
-        "haitiana"
-      ],
-      "date": "2026-11-19T05:02:07.452Z"
-    },
-    {
-      "title": "\"Espero que haya muerto\": Bukele confirma un ataque aéreo contra la mansión del jefe de una banda haitiana",
-      "normalizedTokens": [
-        "espero",
-        "haya",
-        "muerto",
-        "bukele",
-        "confirma",
-        "ataque",
-        "aereo",
-        "mansion",
-        "jefe",
-        "banda",
-        "haitiana"
-      ],
-      "date": "2026-11-19T05:02:07.437Z"
     }
   ]
 }

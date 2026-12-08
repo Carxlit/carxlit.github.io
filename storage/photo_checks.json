@@ -1,9 +1,4 @@
 {
-  "29f6e48b10d46245:rb2yl8m57": {
-    "relevant": true,
-    "reason": "Muestra gráficos bursátiles y pantallas de negociación que ilustran perfectamente el desplome del mercado financiero.",
-    "at": "2026-11-05T22:11:12.336Z"
-  },
   "8462fe811d18a4f9:c7m5olxcs": {
     "relevant": true,
     "reason": "La imagen muestra los efectos de los ataques en Gaza con una escena de destrucción.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a Donald Trump, el protagonista principal mencionado en el titular.",
     "at": "2026-12-08T07:46:55.553Z"
+  },
+  "eca845f50183ef37:7d8xgaw2t": {
+    "relevant": false,
+    "reason": "La imagen muestra destrucción en otra provincia afgana (posiblemente Kunar o Nangarhar por los reportes de ataques aéreos en zonas rurales) y no corresponde geográficamente al cont",
+    "at": "2026-12-08T09:03:22.947Z"
   }
 }
