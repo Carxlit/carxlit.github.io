@@ -490,9 +490,37 @@
     "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
     "https://www.europapress.es/internacional/noticia-fronteriza-provincia-afgana-nimroz-denuncia-tres-agentes-muertos-bombardeo-aviones-paquistanies-20261208062702.html",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss"
+    "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ25jY0FvaFhlQTEzNWs3NG11YmtsaTNQTTFwLVRYaVpsZEdlOVV2VTVSUWpmNUVjYTV2WC1Kc1hMUk9peFJFY25qRzBua1ZpbmFVVGNobGlnV2Y4SVZRM0FVQ2FhRVRGMThBQ2NLcVBHYnlRWmhvbU9OQWtMbGVfb2J3R0lYTEd5VkpvakR3TVlmSkFfY3ZRMDhwVE1tLUJlRlJ6dThFeUtZQzA5dHlmdkJrY3ZtUmpqU0Z2NUhpejVsSHVNbEJzbFFEeTdvU1BpNkpB?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "WASHINGTON REPARTE EL COSTO DE UCRANIA CON EUROPA EN BRUSELAS",
+      "normalizedTokens": [
+        "washington",
+        "reparte",
+        "costo",
+        "ucrania",
+        "europa",
+        "bruselas"
+      ],
+      "date": "2026-12-08T23:04:10.095Z"
+    },
+    {
+      "title": "EE. UU. anuncia conversaciones militares con Europa, Ucrania y la OTAN para abordar la guerra con Rusia",
+      "normalizedTokens": [
+        "anuncia",
+        "conversaciones",
+        "militares",
+        "europa",
+        "ucrania",
+        "otan",
+        "abordar",
+        "guerra",
+        "rusia"
+      ],
+      "date": "2026-12-08T23:04:10.093Z"
+    },
     {
       "title": "HERNÁNDEZ DE COS AFRONTA AUDIENCIA CLAVE PARA PRESIDIR EL BCE",
       "normalizedTokens": [
@@ -7515,37 +7543,6 @@
         "incas"
       ],
       "date": "2026-11-19T12:05:11.619Z"
-    },
-    {
-      "title": "HEGSETH AFILA ALIANZAS MILITARES EN COLOMBIA Y VENEZUELA",
-      "normalizedTokens": [
-        "hegseth",
-        "afila",
-        "alianzas",
-        "militares",
-        "colombia",
-        "venezuela"
-      ],
-      "date": "2026-11-19T11:47:51.922Z"
-    },
-    {
-      "title": "Pete Hegseth, secretario de Guerra de Estados Unidos, se refirió a su visita a Colombia: calificó el encuentro como 'reunión productiva'",
-      "normalizedTokens": [
-        "pete",
-        "hegseth",
-        "secretario",
-        "guerra",
-        "estados",
-        "unidos",
-        "refirio",
-        "visita",
-        "colombia",
-        "califico",
-        "encuentro",
-        "reunion",
-        "productiva"
-      ],
-      "date": "2026-11-19T11:47:51.919Z"
     }
   ]
 }

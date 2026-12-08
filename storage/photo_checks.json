@@ -1,9 +1,4 @@
 {
-  "1c999ef664f2b37c:4mlgfrqpa": {
-    "relevant": false,
-    "reason": "Es un gráfico genérico de BREAKING NEWS que no muestra el accidente ni el lugar del suceso.",
-    "at": "2026-11-06T09:46:27.851Z"
-  },
   "61fbbb026a49b5bd:4mlgfrqpa": {
     "relevant": false,
     "reason": "La imagen muestra un autobús escolar amarillo típico de Norteamérica y un cartel en inglés (anuncio de un bufete de abogados estadounidense), mientras que la noticia trata sobre un",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra la explosión o impacto visual del ataque aéreo mencionado en el titular.",
     "at": "2026-12-08T10:19:17.316Z"
+  },
+  "db11cac246aa5153:00gvejatn": {
+    "relevant": true,
+    "reason": "muestra a líderes políticos clave vinculados a Estados Unidos, Ucrania y el conflicto como Donald Trump, Vladimir Putin y Volodímir Zelenski.",
+    "at": "2026-12-08T23:04:05.881Z"
   }
 }
