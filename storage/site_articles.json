@@ -1,5 +1,78 @@
 [
   {
+    "slug": "exigencia-represalias-trump-tras-crimen-nueva-ig86",
+    "path": "noticias/exigencia-represalias-trump-tras-crimen-nueva-ig86/",
+    "title": "La exigencia de represalias de Trump tras el crimen en Nueva York y el debate sobre la justicia juvenil",
+    "headline": "TRUMP EXIGE REPRESALIAS TRAS BRUTAL CRIMEN EN NUEVA YORK",
+    "dek": "El presidente estadounidense calificó de animal a un adolescente de 13 años acusado de matar a un chef chino y exigió castigos más severos, reavivando la tensión sobre el sistema de custodia juvenil.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "Al Jazeera",
+    "image": "img/exigencia-represalias-trump-tras-crimen-nueva-ig86.jpg",
+    "photo": "img/exigencia-represalias-trump-tras-crimen-nueva-ig86-foto.jpg",
+    "publishedAt": "2026-12-08T07:46:59.083Z",
+    "article": {
+      "slug": "exigencia-represalias-trump-tras-crimen-nueva-ig86",
+      "title": "La exigencia de represalias de Trump tras el crimen en Nueva York y el debate sobre la justicia juvenil",
+      "dek": "El presidente estadounidense calificó de animal a un adolescente de 13 años acusado de matar a un chef chino y exigió castigos más severos, reavivando la tensión sobre el sistema de custodia juvenil.",
+      "keyFacts": [
+        "Donald Trump calificó de animal al sospechoso de 13 años implicado en el asesinato a golpes de un chef chino.",
+        "El ataque ocurrió en la ciudad de Nueva York.",
+        "El acusado tenía 12 años en el momento de los hechos.",
+        "El sospechoso se enfrenta a un máximo de 18 meses en custodia juvenil en caso de ser declarado culpable."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El presidente de Estados Unidos, Donald Trump, exigió públicamente represalias y calificó de animal a un adolescente de 13 años por su presunta participación en el homicidio de un chef de origen chino en Nueva York. Según los reportes iniciales, el acusado tenía 12 años cuando ocurrió el ataque que resultó en la muerte del cocinero tras una paliza.",
+            "Bajo el marco legal vigente, el joven se enfrenta a una pena máxima de 18 meses de reclusión en un centro de custodia juvenil en caso de que los tribunales emitan un fallo condenatorio. Dicha perspectiva punitiva fue rechazada de plano por la Casa Blanca, que reclama sanciones drásticamente mayores."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La intervención del mandatario se produce en un momento de creciente sensibilidad en torno a la seguridad pública en los centros urbanos del país y la protección de las minorías extranjeras. Los delitos violentos cometidos por menores de edad representan un desafío complejo para las autoridades judiciales de Nueva York, divididas entre la necesidad de rehabilitación y la presión social por respuestas punitivas inmediatas.",
+            "El caso ha captado la atención mediática internacional debido a la nacionalidad de la víctima y la contundencia de las declaraciones desde la más alta magistratura del país."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la cobertura de los medios tradicionales se limita a replicar la dureza de las declaraciones presidenciales y el estupor por la corta edad del agresor, el verdadero análisis sobre el fracaso de los programas de intervención temprana queda relegado. La exigencia de un castigo ejemplar desvía la atención de las deficiencias estructurales en el sistema de salud mental y el acompañamiento a la infancia en situación de vulnerabilidad en las grandes ciudades."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el tablero político, la administración central gana rédito al presentarse como defensora de la ley y el orden frente a la criminalidad urbana. Por otro lado, el sistema judicial local y los defensores de los derechos de la infancia asumen el costo de operar bajo la presión de un escrutinio político que cuestiona la autonomía de los tribunales de menores."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es imperativo monitorear si la presión de la Casa Blanca se traduce en propuestas legislativas concretas para modificar los límites de la responsabilidad penal juvenil a nivel federal, así como la respuesta institucional de los gobiernos estatales ante la injerencia ejecutiva."
+          ]
+        }
+      ],
+      "tags": [
+        "Justicia Juvenil",
+        "Estados Unidos",
+        "Nueva York",
+        "Seguridad",
+        "Donald Trump"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "Trump demands ‘retribution’ over fatal subway attack",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss"
+        }
+      ],
+      "wordCount": 409
+    },
+    "blindSpot": "La retórica punitiva de la Casa Blanca instrumentaliza un crimen local para justificar la revisión de penas federales y endurecer el control migratorio y de seguridad urbana, desviando la atención de las fallas sistémicas en salud mental y protección infantil en las grandes metrópolis."
+  },
+  {
     "slug": "muerte-frehiwot-gesese-crisis-seguridad-azota-f7sy",
     "path": "noticias/muerte-frehiwot-gesese-crisis-seguridad-azota-f7sy/",
     "title": "La muerte de Frehiwot Gesese y la crisis de seguridad que azota a las atletas en África",

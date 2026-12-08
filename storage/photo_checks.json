@@ -1,9 +1,4 @@
 {
-  "e4bef69499ce8e93:lr8thp0k8": {
-    "relevant": true,
-    "reason": "La imagen muestra el logotipo y la sede de la OTAN, organización central en las negociaciones de seguridad para Ucrania.",
-    "at": "2026-11-05T20:42:44.245Z"
-  },
   "29f6e48b10d46245:rb2yl8m57": {
     "relevant": true,
     "reason": "Muestra gráficos bursátiles y pantallas de negociación que ilustran perfectamente el desplome del mercado financiero.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a la atleta etíope Frehiwot Gesese en competición, ilustrando directamente la noticia sobre su asesinato.",
     "at": "2026-12-08T07:16:51.545Z"
+  },
+  "67df50a8f65e3573:q2mns1l3l": {
+    "relevant": true,
+    "reason": "La imagen muestra a Donald Trump, el protagonista principal mencionado en el titular.",
+    "at": "2026-12-08T07:46:55.553Z"
   }
 }
