@@ -1,9 +1,4 @@
 {
-  "0fbada934e8a022d:vhrtgje3q": {
-    "relevant": false,
-    "reason": "La imagen es un gráfico sobre la calidad en manufactura, no sobre la infraestructura de inteligencia artificial.",
-    "at": "2026-11-05T16:34:22.379Z"
-  },
   "88b74f69e426e490:vhrtgje3q": {
     "relevant": false,
     "reason": "Es una infografía médica sobre la fragilidad en personas mayores, totalmente ajena a la infraestructura de inteligencia artificial.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra al actor Karra Elejalde, quien es el protagonista que reflexiona sobre el tema tratado en el artículo.",
     "at": "2026-12-07T23:59:40.791Z"
+  },
+  "927864492e7b7a86:x1r8usbip": {
+    "relevant": true,
+    "reason": "Muestra una pancarta de protesta que menciona directamente a Palantir, una de las principales empresas de inteligencia artificial militar citadas en la noticia.",
+    "at": "2026-12-08T00:53:39.315Z"
   }
 }

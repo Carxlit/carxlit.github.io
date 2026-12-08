@@ -1,5 +1,102 @@
 [
   {
+    "slug": "irrupcion-inteligencia-artificial-mapa-armamento-global-oflz",
+    "path": "noticias/irrupcion-inteligencia-artificial-mapa-armamento-global-oflz/",
+    "title": "La irrupción de la inteligencia artificial en el mapa del armamento global",
+    "headline": "LA INTELIGENCIA ARTIFICIAL ENTRA EN LA INDUSTRIA ARMAMENTÍSTICA GLOBAL",
+    "dek": "El informe anual del SIPRI incluye por primera vez a empresas de software de Silicon Valley entre las mayores contratistas de defensa del planeta. El gasto bélico alcanza la cifra récord de 766,000 millones de dólares en un contexto de vacío normativo internacional.",
+    "category": "TECNOLOGÍA & IA",
+    "sourceName": "Wired en Español",
+    "image": "img/irrupcion-inteligencia-artificial-mapa-armamento-global-oflz.jpg",
+    "photo": "img/irrupcion-inteligencia-artificial-mapa-armamento-global-oflz-foto.jpg",
+    "publishedAt": "2026-12-08T00:53:43.584Z",
+    "article": {
+      "slug": "irrupcion-inteligencia-artificial-mapa-armamento-global-oflz",
+      "title": "La irrupción de la inteligencia artificial en el mapa del armamento global",
+      "dek": "El informe anual del SIPRI incluye por primera vez a empresas de software de Silicon Valley entre las mayores contratistas de defensa del planeta. El gasto bélico alcanza la cifra récord de 766,000 millones de dólares en un contexto de vacío normativo internacional.",
+      "keyFacts": [
+        "Las 100 mayores empresas de defensa facturaron un récord de 766,000 millones de dólares en 2025, un incremento real del 7,7%.",
+        "Anduril Industries ingresó al ranking del SIPRI en el puesto 80 con un crecimiento del 115% en sus ingresos por armamento.",
+        "Palantir Technologies se posicionó en el lugar 93 tras registrar un alza del 67% en sus ventas del sector militar.",
+        "SpaceX se ubicó en el puesto 83 del listado de los principales proveedores de defensa globales.",
+        "Los ingresos de Turquía por la venta de armas alcanzaron la cifra récord de 14.500 millones de dólares."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Por primera vez en la historia, dos compañías especializadas en inteligencia artificial ingresaron al listado de los 100 mayores productores de armas y proveedores de servicios militares del mundo, elaborado por el Instituto Internacional de Investigación para la Paz de Estocolmo (SIPRI). De acuerdo con la evaluación oficial, las estadounidenses Anduril Industries y Palantir Technologies se posicionaron en los lugares 80 y 93 de la clasificación, acompañadas en la lista por la empresa aeroespacial SpaceX en la casilla 83.",
+            "El informe revela que las 100 mayores empresas del sector bélico registraron una facturación récord de 766,000 millones de dólares durante el año 2025, lo que representa un aumento real del 7,7% en comparación con el año anterior. En este contexto de alta demanda, Anduril encabezó el crecimiento mundial de la industria armamentística con un salto del 115% en sus ingresos militares, mientras que Palantir experimentó un avance del 67% en la misma división de negocios."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Según explicaron los investigadores del SIPRI, la incorporación de estas compañías de software refleja una transformación profunda en los patrones de producción militar. Diego Lopes da Silva, investigador sénior del Programa de Gasto Militar y Producción de Armas de la institución de Estocolmo, señaló que la presencia de Anduril y Palantir es la manifestación más visible de la integración sistemática de la inteligencia artificial en las cadenas de producción de los fabricantes tradicionales.",
+            "Esta dinámica no ocurre de forma aislada. Mientras países como Turquía alcanzan cifras récord de 14.500 millones de dólares en ingresos por exportación de armamento situando a cinco de sus firmas en las clasificaciones internacionales de defensa, corporaciones privadas como Palantir —dirigida por Alex Karp— expanden sus operaciones y acuerdos con gubernaturas en regiones como Latinoamérica. Al mismo tiempo, los fabricantes tradicionales de armas recurren a la adquisición masiva de empresas tecnológicas civiles para adaptar sistemas algorítmicos a sus plataformas de combate."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El aspecto crítico que pasa desapercibido en el debate público es que el avance de la inteligencia artificial militar está ocurriendo sin la existencia de ningún consenso ni marco legal internacional que limite o regule el desarrollo y empleo de armamento guiado por algoritmos. La tecnología civil desarrollada por el sector privado de Silicon Valley se está transfiriendo de forma directa a la infraestructura de defensa sin mecanismos multilaterales de auditoría.",
+            "A diferencia de las armas convencionales o de los tratados de no proliferación, los sistemas informáticos de combate operan bajo códigos propietarios protegidos por el secreto corporativo. Esta opacidad estructural impide comprobar la precisión de las herramientas de inteligencia o la gestión de datos, entregando la toma de decisiones estratégicas en teatros de conflicto a algoritmos cuyo funcionamiento interno escapa al control de los propios gobiernos compradores."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "El principal beneficiario de esta reconfiguración es el ecosistema de capital de riesgo y las grandes corporaciones tecnológicas de Estados Unidos, que logran abrir una vía de ingresos multimillonarios garantizada por los presupuestos de defensa estatales. Con este modelo, las empresas civiles trascienden el mercado comercial para convertirse en contratistas indispensables para la seguridad nacional.",
+            "En contraparte, pierden la transparencia pública y la soberanía de los Estados dependientes de tecnología extranjera. Las naciones que adquieren estas licencias de software defensivo quedan subordinadas a la infraestructura digital y a los servidores de un puñado de corporaciones norteamericanas, al tiempo que el derecho internacional humanitario pierde capacidad de aplicación efectiva frente a decisiones de combate automatizadas."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "En los próximos meses será clave monitorear las políticas públicas que aprueben las principales potencias para amparar el uso de capacidades habilitadas por inteligencia artificial en sus fuerzas armadas. Asimismo, habrá que seguir de cerca si las discusiones en diplomacia multilateral logran articular restricciones vinculantes antes de que la adopción de algoritmos autónomos en combates reales se vuelva irreversible."
+          ]
+        }
+      ],
+      "tags": [
+        "Inteligencia Artificial",
+        "Defensa",
+        "SIPRI",
+        "Anduril",
+        "Palantir",
+        "Geopolítica"
+      ],
+      "sources": [
+        {
+          "name": "Wired en Español",
+          "title": "La IA entra al ranking de las 100 mayores empresas armamentísticas del mundo",
+          "url": "https://es.wired.com/articulos/la-ia-entra-al-ranking-de-las-100-mayores-empresas-armamentisticas-del-mundo"
+        },
+        {
+          "name": "WIRED",
+          "title": "La IA entra al ranking de las 100 mayores empresas armamentísticas del mundo",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU2ZfcTFVTVQyZnRTNE5nUk02cC1QNVdiSTdiM3QxZnNEa0xlWXlFTEV0cTdkdmp2YzVxclpOT1R6WHd0RW5xS2FQMkppNGRVNnNvN3MzNVZPSHg2djRpbW1leWRDQXdrTFVBNlpZRnJ5OWR0TW1TaHZ6WUVFeVpRLVFGZ3lBWHZDaGxTZzF3aFd0SHlyaDBSZFFqemk0U3R3RUVLQ3JDOWV0anc?oc=5"
+        },
+        {
+          "name": "Al-Monitor",
+          "title": "Los ingresos de Turquía por la venta de armas alcanzan la cifra récord de 14.500 millones de dólares, con un crecimiento superior al de Israel y los Emiratos Árabes Unidos.",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEJJZlBBclFXNjJXeTNFcTZ3Z25aaE5maUpsZVNUVTRESmJzOWtiRm8ydjhvSEYzb1RuR1Z4S2Zlel9yTmNjdFV2ZmVPY3JzQlZZV2dsT2JrWHNFeDdicjdjMVVRR0x5RVUtQTh2YXJKWmVxQjVNdkJQMExVZ2RzZGMxdTZQMmVGaHlvajlsS2E2R21fbWJyYzRhYVhXeGNFXzdxOTVNbUtNQ2FjZmxzOTlEZVpySkJ2VjFhQmI4QURlNzhNYVE?oc=5"
+        },
+        {
+          "name": "https://fomoera.com/",
+          "title": "Las 100 mayores empresas de defensa ingresaron un récord de 766,000 millones de dólares",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sZ01ZOWtmRE5rbGE1MGMwa0J1N2lod1hNSlhhaXk0Q252b0pqQ3VXeHB3LWkxdWNRUWhibXFmQkEzZ3VGR1Rtd29MdFJra2JvcnpBaTVZTDNMQXQyMEpGMWY5cFZWd0QtR3Y3Q21tQmNubTg?oc=5"
+        },
+        {
+          "name": "Envanter Medya",
+          "title": "Cinco Empresas Turcas Entran en el Defense News Top 100",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42Vm91Rk1pTHZuR0Y2SmtoY3E5NzFITjBERDlISkZpUjNDSjZjMkJJMnVjWVRmRkhXcEpRSk54cXlORk1JWnFnazBfUUxrNkdZRWNoT29rZHNqaU1YVExfMTJmeFVsU2FCbi1xRjlkZzR0MzhiSVE4bzQtdWQ?oc=5"
+        }
+      ],
+      "wordCount": 664
+    },
+    "blindSpot": "La incorporación de Silicon Valley al ranking del SIPRI demuestra que el centro de gravedad del poder militar se desplazó del hardware pesado a los algoritmos de análisis de datos y combate autónomo. Mientras la diplomacia internacional debate en un vacío normativo sin reglas claras para regular el armamento guiado por IA, la infraestructura bélica global está quedando supeditada a software propietario y corporativo de alta opacidad."
+  },
+  {
     "slug": "memoria-no-polarizada-karra-elejalde-reflejo-lxgs",
     "path": "noticias/memoria-no-polarizada-karra-elejalde-reflejo-lxgs/",
     "title": "La memoria no polarizada de Karra Elejalde en el reflejo de la posguerra",

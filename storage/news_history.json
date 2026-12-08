@@ -483,9 +483,35 @@
     "https://www.france24.com/es/am%C3%A9rica-latina/20261207-colombia-tres-personas-mueren-por-disparos-en-una-zona-rural-del-valle-del-cauca",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2ZlVThFVnJDQm0tdkM0SHJRVUpiXzRTYlEwdk8xME9hZ2lxTmRHX0Vla0JBdUc2SW16SlZSNTM0bTByVElRclhCM1A3X2kyWTZ6SXd1RktyT1psMDZ5eUxScmxUTDNaM0JfbVRxZlBRNWgtdGstTkltdFh4WFFieHZWMU1NaUZjTWhfY1VNcWZNRnlpNjRScS1xMmdWR1NVLS1TTDRjWllZYXRpcUVhbW1KSGoxNTg?oc=5",
-    "https://www.genbeta.com/peliculas-y-series/karra-elejalde-mi-padre-era-nacionalista-mi-madre-era-republicana-e-internacionalista-se-quisieron-supieron-convivir-yo-entendi-nino-ambas-cosas"
+    "https://www.genbeta.com/peliculas-y-series/karra-elejalde-mi-padre-era-nacionalista-mi-madre-era-republicana-e-internacionalista-se-quisieron-supieron-convivir-yo-entendi-nino-ambas-cosas",
+    "https://es.wired.com/articulos/la-ia-entra-al-ranking-de-las-100-mayores-empresas-armamentisticas-del-mundo"
   ],
   "processedSignatures": [
+    {
+      "title": "LA INTELIGENCIA ARTIFICIAL ENTRA EN LA INDUSTRIA ARMAMENTÍSTICA GLOBAL",
+      "normalizedTokens": [
+        "inteligencia",
+        "artificial",
+        "entra",
+        "industria",
+        "armamentistica",
+        "global"
+      ],
+      "date": "2026-12-08T00:53:43.823Z"
+    },
+    {
+      "title": "La IA entra al ranking de las 100 mayores empresas armamentísticas del mundo",
+      "normalizedTokens": [
+        "entra",
+        "ranking",
+        "100",
+        "mayores",
+        "empresas",
+        "armamentisticas",
+        "mundo"
+      ],
+      "date": "2026-12-08T00:53:43.815Z"
+    },
     {
       "title": "MEMORIA HISTÓRICA Y CONVIVENCIA EN LA ESPAÑA POLARIZADA",
       "normalizedTokens": [
@@ -7538,31 +7564,6 @@
         "tass"
       ],
       "date": "2026-11-18T17:47:48.437Z"
-    },
-    {
-      "title": "CUMBRE EN SHENZHEN Y EL NUEVO TABLERO DEL INDO-PACÍFICO",
-      "normalizedTokens": [
-        "cumbre",
-        "shenzhen",
-        "nuevo",
-        "tablero",
-        "indo",
-        "pacifico"
-      ],
-      "date": "2026-11-18T16:51:13.070Z"
-    },
-    {
-      "title": "Yasuhiro Kawakami: «A China no le están saliendo las cosas como esperaba»",
-      "normalizedTokens": [
-        "yasuhiro",
-        "kawakami",
-        "china",
-        "estan",
-        "saliendo",
-        "cosas",
-        "esperaba"
-      ],
-      "date": "2026-11-18T16:51:13.068Z"
     }
   ]
 }
