@@ -494,6 +494,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "HERNÁNDEZ DE COS AFRONTA AUDIENCIA CLAVE PARA PRESIDIR EL BCE",
+      "normalizedTokens": [
+        "hernandez",
+        "cos",
+        "afronta",
+        "audiencia",
+        "clave",
+        "presidir",
+        "bce"
+      ],
+      "date": "2026-12-08T13:35:28.628Z"
+    },
+    {
+      "title": "Hernández de Cos afronta su primer examen para convertirse en presidente del BCE",
+      "normalizedTokens": [
+        "hernandez",
+        "cos",
+        "afronta",
+        "primer",
+        "examen",
+        "convertirse",
+        "presidente",
+        "bce"
+      ],
+      "date": "2026-12-08T13:35:28.626Z"
+    },
+    {
       "title": "TRUMP CONDICIONA LA PRESENCIA MILITAR GLOBAL AL PRESUPUESTO FEDERAL",
       "normalizedTokens": [
         "trump",
@@ -7519,37 +7546,6 @@
         "productiva"
       ],
       "date": "2026-11-19T11:47:51.919Z"
-    },
-    {
-      "title": "CUMBRE TRILATERAL EN SHENZHEN REDISEÑA LA ARQUITECTURA NUCLEAR Y ENERGÉTICA",
-      "normalizedTokens": [
-        "cumbre",
-        "trilateral",
-        "shenzhen",
-        "redisena",
-        "arquitectura",
-        "nuclear",
-        "energetica"
-      ],
-      "date": "2026-11-19T11:38:54.763Z"
-    },
-    {
-      "title": "EN VIVO | Trump, Xi y Putin acordaron aumentar la producción de petróleo y advirtieron que “nadie ganaría una guerra nuclear”",
-      "normalizedTokens": [
-        "vivo",
-        "trump",
-        "putin",
-        "acordaron",
-        "aumentar",
-        "produccion",
-        "petroleo",
-        "advirtieron",
-        "nadie",
-        "ganaria",
-        "guerra",
-        "nuclear"
-      ],
-      "date": "2026-11-19T11:38:54.762Z"
     }
   ]
 }
