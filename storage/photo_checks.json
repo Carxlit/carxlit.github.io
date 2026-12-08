@@ -1,9 +1,4 @@
 {
-  "8462fe811d18a4f9:c7m5olxcs": {
-    "relevant": true,
-    "reason": "La imagen muestra los efectos de los ataques en Gaza con una escena de destrucción.",
-    "at": "2026-11-06T05:16:30.757Z"
-  },
   "1c999ef664f2b37c:4mlgfrqpa": {
     "relevant": false,
     "reason": "Es un gráfico genérico de BREAKING NEWS que no muestra el accidente ni el lugar del suceso.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "La imagen muestra destrucción en otra provincia afgana (posiblemente Kunar o Nangarhar por los reportes de ataques aéreos en zonas rurales) y no corresponde geográficamente al cont",
     "at": "2026-12-08T09:03:22.947Z"
+  },
+  "dc8bb816d6b8586f:0l1xcmp74": {
+    "relevant": true,
+    "reason": "Muestra la explosión o impacto visual del ataque aéreo mencionado en el titular.",
+    "at": "2026-12-08T10:19:17.316Z"
   }
 }

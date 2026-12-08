@@ -489,9 +489,37 @@
     "https://elpais.com/economia/2026-12-07/hernandez-de-cos-afronta-su-primer-examen-para-convertirse-en-presidente-del-bce.html",
     "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
-    "https://www.europapress.es/internacional/noticia-fronteriza-provincia-afgana-nimroz-denuncia-tres-agentes-muertos-bombardeo-aviones-paquistanies-20261208062702.html"
+    "https://www.europapress.es/internacional/noticia-fronteriza-provincia-afgana-nimroz-denuncia-tres-agentes-muertos-bombardeo-aviones-paquistanies-20261208062702.html",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "TRES SOLDADOS AFGANOS MUERTOS EN ATAQUE AÉREO PAKISTANÍ",
+      "normalizedTokens": [
+        "tres",
+        "soldados",
+        "afganos",
+        "muertos",
+        "ataque",
+        "aereo",
+        "pakistani"
+      ],
+      "date": "2026-12-08T10:19:20.135Z"
+    },
+    {
+      "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
+      "normalizedTokens": [
+        "afghanistan",
+        "says",
+        "least",
+        "three",
+        "soldiers",
+        "killed",
+        "pakistani",
+        "strike"
+      ],
+      "date": "2026-12-08T10:19:20.132Z"
+    },
     {
       "title": "BOMBARDEO PAQUISTANÍ EN NIMROZ DEJA TRES AGENTES AFGANOS MUERTOS",
       "normalizedTokens": [
@@ -7526,35 +7554,6 @@
         "odesa"
       ],
       "date": "2026-11-19T08:04:09.621Z"
-    },
-    {
-      "title": "UCRANIA ATACA EL PUENTE DE KERCH Y SURGE DESINFORMACIÓN CON IA",
-      "normalizedTokens": [
-        "ucrania",
-        "ataca",
-        "puente",
-        "kerch",
-        "surge",
-        "desinformacion"
-      ],
-      "date": "2026-11-19T05:17:08.928Z"
-    },
-    {
-      "title": "Crimea bridge strike: Fact-checking fake videos of damage after Ukraine's attack",
-      "normalizedTokens": [
-        "crimea",
-        "bridge",
-        "strike",
-        "fact",
-        "checking",
-        "fake",
-        "videos",
-        "damage",
-        "after",
-        "ukraine",
-        "attack"
-      ],
-      "date": "2026-11-19T05:17:08.925Z"
     }
   ]
 }
