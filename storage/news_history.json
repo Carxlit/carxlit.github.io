@@ -484,9 +484,40 @@
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2ZlVThFVnJDQm0tdkM0SHJRVUpiXzRTYlEwdk8xME9hZ2lxTmRHX0Vla0JBdUc2SW16SlZSNTM0bTByVElRclhCM1A3X2kyWTZ6SXd1RktyT1psMDZ5eUxScmxUTDNaM0JfbVRxZlBRNWgtdGstTkltdFh4WFFieHZWMU1NaUZjTWhfY1VNcWZNRnlpNjRScS1xMmdWR1NVLS1TTDRjWllZYXRpcUVhbW1KSGoxNTg?oc=5",
     "https://www.genbeta.com/peliculas-y-series/karra-elejalde-mi-padre-era-nacionalista-mi-madre-era-republicana-e-internacionalista-se-quisieron-supieron-convivir-yo-entendi-nino-ambas-cosas",
-    "https://es.wired.com/articulos/la-ia-entra-al-ranking-de-las-100-mayores-empresas-armamentisticas-del-mundo"
+    "https://es.wired.com/articulos/la-ia-entra-al-ranking-de-las-100-mayores-empresas-armamentisticas-del-mundo",
+    "https://www.expansion.com/economia/2026/12/07/trump-asegura-retirara-tropas-europa-otan-ucrania-asia-hay-cierre-gobierno.html"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP CONDICIONA LA PRESENCIA MILITAR GLOBAL AL PRESUPUESTO FEDERAL",
+      "normalizedTokens": [
+        "trump",
+        "condiciona",
+        "presencia",
+        "militar",
+        "global",
+        "presupuesto",
+        "federal"
+      ],
+      "date": "2026-12-08T02:02:50.324Z"
+    },
+    {
+      "title": "Trump amenaza con retirar tropas de Europa, Ucrania y la OTAN si los demócratas fuerzan el cierre del Gobierno",
+      "normalizedTokens": [
+        "trump",
+        "amenaza",
+        "retirar",
+        "tropas",
+        "europa",
+        "ucrania",
+        "otan",
+        "democratas",
+        "fuerzan",
+        "cierre",
+        "gobierno"
+      ],
+      "date": "2026-12-08T02:02:50.322Z"
+    },
     {
       "title": "LA INTELIGENCIA ARTIFICIAL ENTRA EN LA INDUSTRIA ARMAMENTÍSTICA GLOBAL",
       "normalizedTokens": [
@@ -7535,35 +7566,6 @@
         "militar"
       ],
       "date": "2026-11-18T18:51:23.718Z"
-    },
-    {
-      "title": "EL KREMLIN DESCARTA NEGOCIACIONES BILATERALES PLENAS CON DONALD TRUMP",
-      "normalizedTokens": [
-        "kremlin",
-        "descarta",
-        "negociaciones",
-        "bilaterales",
-        "plenas",
-        "donald",
-        "trump"
-      ],
-      "date": "2026-11-18T17:47:48.439Z"
-    },
-    {
-      "title": "El Kremlin dice que unas conversaciones plenas Putin-Trump en la APEC no son probables, según TASS",
-      "normalizedTokens": [
-        "kremlin",
-        "unas",
-        "conversaciones",
-        "plenas",
-        "putin",
-        "trump",
-        "apec",
-        "probables",
-        "segun",
-        "tass"
-      ],
-      "date": "2026-11-18T17:47:48.437Z"
     }
   ]
 }
