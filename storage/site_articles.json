@@ -1,5 +1,97 @@
 [
   {
+    "slug": "muerte-frehiwot-gesese-crisis-seguridad-azota-f7sy",
+    "path": "noticias/muerte-frehiwot-gesese-crisis-seguridad-azota-f7sy/",
+    "title": "La muerte de Frehiwot Gesese y la crisis de seguridad que azota a las atletas en África",
+    "headline": "ASESINATO DE ATLETA ETÍOPE EXPONE VIOLENCIA SISTÉMICA",
+    "dek": "El asesinato de la joven fondista etíope a manos de su pareja deja al descubierto la vulnerabilidad de las deportistas de élite frente a una violencia desatendida.",
+    "category": "PODER & SOCIEDAD",
+    "sourceName": "BBC News",
+    "image": "img/muerte-frehiwot-gesese-crisis-seguridad-azota-f7sy.jpg",
+    "photo": "img/muerte-frehiwot-gesese-crisis-seguridad-azota-f7sy-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "BgICp8YcJlk",
+      "title": "የአትሌት የፍሬህይወት ገሰሰ ድንገተኛ ሞት! ምን ተፈጠረ? |  Ethiopian athlete What  Frehiwot Gesese death news today",
+      "channel": "Addis Mereja | አዲስ መረጃ"
+    },
+    "publishedAt": "2026-12-08T07:16:55.436Z",
+    "article": {
+      "slug": "muerte-frehiwot-gesese-crisis-seguridad-azota-f7sy",
+      "title": "La muerte de Frehiwot Gesese y la crisis de seguridad que azota a las atletas en África",
+      "dek": "El asesinato de la joven fondista etíope a manos de su pareja deja al descubierto la vulnerabilidad de las deportistas de élite frente a una violencia desatendida.",
+      "keyFacts": [
+        "Frehiwot Gesese falleció a los 20 años de edad.",
+        "Ganó la medalla de bronce en los 3.000 metros obstáculos en el Mundial Sub-20 de Perú en 2024.",
+        "La policía de Adís Abeba identificó a su esposo como el principal sospechoso, quien fue hallado muerto con una nota.",
+        "La ONU advirtió previamente sobre un aumento de ataques violentos dirigidos contra mujeres atletas africanas."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "La Federación Etíope de Atletismo confirmó la muerte de la fondista Frehiwot Gesese a la edad de 20 años. Según la información proporcionada por la policía de Adís Abeba a través del portavoz Thomas Ishete, la deportista fue víctima de un ataque violento y el principal sospechoso era su esposo, cuya identidad no fue divulgada públicamente. Posteriormente, el hombre fue encontrado sin vida junto a una nota en la que admitía su responsabilidad en los hechos.",
+            "El suceso conmocionó al ámbito deportivo internacional. World Athletics emitió un comunicado expresando su profunda tristeza por la pérdida de la corredora, mientras que la federación nacional destacó su trayectoria, recordando que Gesese había representado a su país con distinción."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Gesese se había consolidado como una de las promesas del atletismo etíope en 2024, año en el que alcanzó notoriedad internacional al ganar la medalla de bronce en los 3.000 metros obstáculos en el Campeonato Mundial Sub-20 disputado en Perú. Su progresión continuó con su participación en los Juegos Africanos, donde finalizó en la quinta posición, y su presencia en la reunión de la Diamond League celebrada en Xiamen, China, a principios de este año.",
+            "Sin embargo, este trágico final se produce en un escenario de creciente preocupación institucional respecto a la seguridad de las deportistas en el continente africano."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La cobertura mediática internacional ha tendido a enmarcar el fallecimiento de Gesese dentro de los parámetros de una tragedia doméstica aislada. No obstante, este caso se inserta en un fenómeno más amplio y alarmante: las mujeres atletas en África han sido blanco de una serie de ataques violentos durante los últimos años.",
+            "La agencia de la ONU para las mujeres ha emitido advertencias previas sobre esta tendencia alcista, señalando un riesgo latente que afecta de manera desproporcionada a figuras públicas y deportistas que alcanzan independencia económica y reconocimiento internacional en sociedades con estructuras patriarcales rígidas."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este escenario no existen ganadores. El deporte etíope pierde a uno de sus talentos más firmes con proyección internacional, y su club de origen, el Ethiopian Commercial Bank Athletics Club, sufre la pérdida irreparable de una figura clave para su futuro competitivo.",
+            "Por otro lado, la sociedad asume el costo de normalizar o invisibilizar la violencia machista que permea incluso en los círculos de mayor élite y éxito profesional, evidenciando la incapacidad de las estructuras de protección civil para blindar a las mujeres frente a agresiones letales."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Resultará imperativo observar si las federaciones deportivas nacionales e internacionales deciden articular protocolos de asistencia y seguridad extradeportiva para sus atletas.",
+            "Asimismo, la respuesta institucional del gobierno etíope ante las alertas de la ONU marcará la pauta sobre si existirá un cambio en el abordaje de la violencia de género que afecta a figuras públicas en el país."
+          ]
+        }
+      ],
+      "tags": [
+        "Etiopía",
+        "Atletismo",
+        "Violencia",
+        "Derechos",
+        "Seguridad"
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Minuto60",
+          "title": "Así fue el macabro asesinato de la atleta etíope Frehiwot Gesese: su pareja luego se quitó la vida",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaGNqRUQzaXctYkUzMXBtWVJMdzRTa0FyQ0I3b0dqemFadnFfY2hEV1hXUGNXaXVxQkRxaWVLb0VoWC1vcUNZdnVDWlhBU0VJV2VMT2M2cGw1UTlidE5uMVl4QnNvejRMbFZaY2RkZVN2YXY5aUlGOTNsZWtkMElOUHM2N2tLcklEMzNqeW9lUG1FQmlvOFE?oc=5"
+        },
+        {
+          "name": "Página 7",
+          "title": "Asesinan a atleta de 20 años Firehiwot Gesese: su esposo fue encontrado muerto con una nota",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaHNEa3JpajR0M1JSTk1fbzh1QW43MGNOQkVIOE42NFZWZjBYeGNNRURzUXVzb1ByMEZRa0R5S1Q2Rnltb2Jjbl9laUo1VmY1Rm5HTmtyX0dmSWQzdG5ia2VGcWdyY3o3TjhMLVN5Q1JILUFyajFXbGx1VnJPRl9rWWVOTVREOFhpZ1cwNU4yWlN1b0kwZDFTUzJBRUJMaHFCSDJxTkxtLXd1TTFaNDI0ZmV4bUxjTGhFUmJKWlYyQzNYMEHSAcgBQVVfeXFMTmN0a3h0Vms5b08yMWRjTnhuYUUzZmR3ZF8xYlFrU0dUNDVqTmo4TVJLMjM4VzJ1UzNIUy0xMHFUVm1IWUZFTWV0b3FPRFFTV0lJMFBKMzJfWjJMdGZLNDlqTEZfNDE2SllhMlhsSVZ1cGhwS0ZaSkJmM1UzWGE0ZGJ2TnBGQXBzVS1rNU5wc0tiOF9FM1VxQ0YxblJlc1JESERnbG5haTZTTFhfY0J1Y2RyRXpIMks4VlFBVFBRbVhJWWRuVkoxVTA?oc=5"
+        }
+      ],
+      "wordCount": 484
+    },
+    "blindSpot": "Mientras la cobertura internacional se limita a lamentar la pérdida deportiva y el femicidio bajo el prisma de un drama personal, se omite el patrón sistemático denunciado por la ONU sobre la vulnerabilidad extrema que enfrentan las atletas de élite en el continente frente a la inacción estatal y la impunidad."
+  },
+  {
     "slug": "pablo-hernandez-cos-defiende-rigor-monetario-ij7f",
     "path": "noticias/pablo-hernandez-cos-defiende-rigor-monetario-ij7f/",
     "title": "Pablo Hernández de Cos defiende el rigor monetario ante la Eurocámara en plena tensión fiscal",

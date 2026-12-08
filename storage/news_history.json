@@ -486,9 +486,34 @@
     "https://www.genbeta.com/peliculas-y-series/karra-elejalde-mi-padre-era-nacionalista-mi-madre-era-republicana-e-internacionalista-se-quisieron-supieron-convivir-yo-entendi-nino-ambas-cosas",
     "https://es.wired.com/articulos/la-ia-entra-al-ranking-de-las-100-mayores-empresas-armamentisticas-del-mundo",
     "https://www.expansion.com/economia/2026/12/07/trump-asegura-retirara-tropas-europa-otan-ucrania-asia-hay-cierre-gobierno.html",
-    "https://elpais.com/economia/2026-12-07/hernandez-de-cos-afronta-su-primer-examen-para-convertirse-en-presidente-del-bce.html"
+    "https://elpais.com/economia/2026-12-07/hernandez-de-cos-afronta-su-primer-examen-para-convertirse-en-presidente-del-bce.html",
+    "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "ASESINATO DE ATLETA ETÍOPE EXPONE VIOLENCIA SISTÉMICA",
+      "normalizedTokens": [
+        "asesinato",
+        "atleta",
+        "etiope",
+        "expone",
+        "violencia",
+        "sistemica"
+      ],
+      "date": "2026-12-08T07:16:55.680Z"
+    },
+    {
+      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+      "normalizedTokens": [
+        "ethiopian",
+        "athlete",
+        "frehiwot",
+        "gesese",
+        "found",
+        "dead"
+      ],
+      "date": "2026-12-08T07:16:55.677Z"
+    },
     {
       "title": "HERNÁNDEZ DE COS AFRONTA AUDIENCIA CLAVE PARA PRESIDIR EL BCE",
       "normalizedTokens": [
@@ -7532,44 +7557,6 @@
         "line"
       ],
       "date": "2026-11-18T21:55:58.323Z"
-    },
-    {
-      "title": "EL CHEF JOSE ANDRES DEFIENDE EL RETORNO DE LA MILI",
-      "normalizedTokens": [
-        "chef",
-        "jose",
-        "andres",
-        "defiende",
-        "retorno",
-        "mili"
-      ],
-      "date": "2026-11-18T20:19:51.819Z"
-    },
-    {
-      "title": "José Andrés, chef, 57 años: “Yo volvería a crear el servicio militar y, en paralelo, otro social, para que la gente joven tuviera la oportunidad, con un salario, de hacer este tipo de servicio a su país”",
-      "normalizedTokens": [
-        "jose",
-        "andres",
-        "chef",
-        "anos",
-        "volveria",
-        "crear",
-        "servicio",
-        "militar",
-        "paralelo",
-        "otro",
-        "social",
-        "gente",
-        "joven",
-        "tuviera",
-        "oportunidad",
-        "salario",
-        "hacer",
-        "tipo",
-        "servicio",
-        "pais"
-      ],
-      "date": "2026-11-18T20:19:51.817Z"
     }
   ]
 }

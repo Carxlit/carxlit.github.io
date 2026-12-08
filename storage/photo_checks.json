@@ -1,9 +1,4 @@
 {
-  "234be74c5d223c94:dcbt6i22s": {
-    "relevant": true,
-    "reason": "Muestra una masiva protesta callejera de huelga, acorde con el tema de la noticia.",
-    "at": "2026-11-05T18:56:51.439Z"
-  },
   "e4bef69499ce8e93:lr8thp0k8": {
     "relevant": true,
     "reason": "La imagen muestra el logotipo y la sede de la OTAN, organización central en las negociaciones de seguridad para Ucrania.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a Pablo Hernández de Cos hablando en un atril de la Eurocámara con los logotipos del Banco Central Europeo de fondo.",
     "at": "2026-12-08T02:57:53.357Z"
+  },
+  "931a03d395397a14:9ior7velw": {
+    "relevant": true,
+    "reason": "La imagen muestra a la atleta etíope Frehiwot Gesese en competición, ilustrando directamente la noticia sobre su asesinato.",
+    "at": "2026-12-08T07:16:51.545Z"
   }
 }
