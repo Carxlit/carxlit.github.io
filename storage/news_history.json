@@ -503,6 +503,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "MISIL HOUTHI GOLPEA LA TORRE KINGDOM EN RIAL",
+      "normalizedTokens": [
+        "misil",
+        "houthi",
+        "golpea",
+        "torre",
+        "kingdom",
+        "rial"
+      ],
+      "date": "2026-12-09T13:39:25.205Z"
+    },
+    {
+      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+      "normalizedTokens": [
+        "houthi",
+        "missile",
+        "attack",
+        "riyadh",
+        "kingdom",
+        "tower",
+        "saudi",
+        "arabia",
+        "injures"
+      ],
+      "date": "2026-12-09T13:39:25.203Z"
+    },
+    {
       "title": "FRANCIA APRUEBA EL PRESUPUESTO POR DECRETO Y ARRIESGA SU GOBIERNO",
       "normalizedTokens": [
         "francia",
@@ -7536,32 +7563,6 @@
         "ucraniana"
       ],
       "date": "2026-11-20T07:01:48.970Z"
-    },
-    {
-      "title": "LA MUERTE DE FIONA EXPO NE FALLAS ZOOLÓGICAS",
-      "normalizedTokens": [
-        "muerte",
-        "fiona",
-        "expo",
-        "fallas",
-        "zoologicas"
-      ],
-      "date": "2026-11-20T05:01:27.940Z"
-    },
-    {
-      "title": "Cincinnati's famous hippo Fiona dies after eating visitor's hat",
-      "normalizedTokens": [
-        "cincinnati",
-        "famous",
-        "hippo",
-        "fiona",
-        "dies",
-        "after",
-        "eating",
-        "visitor",
-        "hat"
-      ],
-      "date": "2026-11-20T05:01:27.935Z"
     }
   ]
 }
