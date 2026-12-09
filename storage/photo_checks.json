@@ -1,9 +1,4 @@
 {
-  "ef9a1806c3196363:az16cp1w3": {
-    "relevant": true,
-    "reason": "Muestra a Yolanda Díaz, la protagonista de la noticia, en un contexto oficial relevante para su candidatura.",
-    "at": "2026-11-06T14:42:02.257Z"
-  },
   "91aaf624e0bcd28a:wl0zcrivg": {
     "relevant": false,
     "reason": "La imagen muestra una escena callejera genérica y no ilustra un ciberataque masivo ni la exposición de datos estatales.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a una mujer con perros huyendo tras un ataque ruso en Kiev, ilustrando el impacto en la seguridad.",
     "at": "2026-12-09T05:01:41.329Z"
+  },
+  "2d2302b21fbd00d4:pwzb88wmc": {
+    "relevant": true,
+    "reason": "la imagen muestra de manera verosímil la devastación posterior a una masacre o ataque violento en una comunidad rural de Nigeria, estado mencionado en el contexto.",
+    "at": "2026-12-09T05:16:16.860Z"
   }
 }

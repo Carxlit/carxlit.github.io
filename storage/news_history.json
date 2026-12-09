@@ -496,9 +496,36 @@
     "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
     "https://www.expansion.com/economia/2026/12/09/gobierno-frances-expone-mocion-censura-aprobar-voto-parte-presupuesto.html",
     "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-    "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv"
+    "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
+    "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help"
   ],
   "processedSignatures": [
+    {
+      "title": "VÍCTIMAS DE MASACRE EN NIGERIA ACUSAN INACCIÓN MILITAR",
+      "normalizedTokens": [
+        "victimas",
+        "masacre",
+        "nigeria",
+        "acusan",
+        "inaccion",
+        "militar"
+      ],
+      "date": "2026-12-09T05:16:20.758Z"
+    },
+    {
+      "title": "Plateau attack victims say security forces didn't help",
+      "normalizedTokens": [
+        "plateau",
+        "attack",
+        "victims",
+        "say",
+        "security",
+        "forces",
+        "didn",
+        "help"
+      ],
+      "date": "2026-12-09T05:16:20.755Z"
+    },
     {
       "title": "NUEVAS TÁCTICAS RUSAS ALTERAN LA VIDA Y LA SEGURIDAD EN KIEV",
       "normalizedTokens": [
@@ -7524,29 +7551,6 @@
         "putin"
       ],
       "date": "2026-11-19T18:06:19.572Z"
-    },
-    {
-      "title": "ANTHROPIC DEBUTA EN NASDAQ CON VALUACIÓN DE 2 BILLONES",
-      "normalizedTokens": [
-        "anthropic",
-        "debuta",
-        "nasdaq",
-        "valuacion",
-        "billones"
-      ],
-      "date": "2026-11-19T17:06:15.429Z"
-    },
-    {
-      "title": "Anthropic valued at over $2 trillion in Nasdaq debut",
-      "normalizedTokens": [
-        "anthropic",
-        "valued",
-        "over",
-        "trillion",
-        "nasdaq",
-        "debut"
-      ],
-      "date": "2026-11-19T17:06:15.427Z"
     }
   ]
 }
