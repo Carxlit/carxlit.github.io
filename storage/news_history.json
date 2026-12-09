@@ -503,6 +503,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "FRANCIA APRUEBA EL PRESUPUESTO POR DECRETO Y ARRIESGA SU GOBIERNO",
+      "normalizedTokens": [
+        "francia",
+        "aprueba",
+        "presupuesto",
+        "decreto",
+        "arriesga",
+        "gobierno"
+      ],
+      "date": "2026-12-09T12:38:28.010Z"
+    },
+    {
+      "title": "El Gobierno francés se expone a una moción de censura al aprobar sin voto parte del presupuesto",
+      "normalizedTokens": [
+        "gobierno",
+        "frances",
+        "expone",
+        "mocion",
+        "censura",
+        "aprobar",
+        "voto",
+        "parte",
+        "presupuesto"
+      ],
+      "date": "2026-12-09T12:38:28.008Z"
+    },
+    {
       "title": "MICROSOFT EXIGE PROHIBIR POR LEY CAPACIDADES AVANZADAS DE INTELIGENCIA ARTIFICIAL",
       "normalizedTokens": [
         "microsoft",
@@ -7535,33 +7562,6 @@
         "hat"
       ],
       "date": "2026-11-20T05:01:27.935Z"
-    },
-    {
-      "title": "ELECCIONES EN ESPAÑA DEL 29N: VIVIENDA, INFRAESTRUCTURA Y MIGRACIÓN",
-      "normalizedTokens": [
-        "elecciones",
-        "espana",
-        "29n",
-        "vivienda",
-        "infraestructura",
-        "migracion"
-      ],
-      "date": "2026-11-19T22:20:04.068Z"
-    },
-    {
-      "title": "Vivienda, trenes y migración: ¿qué proponen los partidos de cara a las elecciones del 29N en España?",
-      "normalizedTokens": [
-        "vivienda",
-        "trenes",
-        "migracion",
-        "proponen",
-        "partidos",
-        "cara",
-        "elecciones",
-        "29n",
-        "espana"
-      ],
-      "date": "2026-11-19T22:20:04.065Z"
     }
   ]
 }
