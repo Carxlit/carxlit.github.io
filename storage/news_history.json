@@ -499,9 +499,39 @@
     "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
     "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help",
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
-    "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+    "https://www.eltiempo.com/mundo/eeuu-y-canada/mesa-tecnica-entre-colombia-y-estados-unidos-que-se-sabe-del-plan-para-fortalecer-las-capacidades-militares-3608240"
   ],
   "processedSignatures": [
+    {
+      "title": "COLOMBIA Y ESTADOS UNIDOS NEGOCIAN PLAN DE CAPACIDADES MILITARES",
+      "normalizedTokens": [
+        "colombia",
+        "estados",
+        "unidos",
+        "negocian",
+        "plan",
+        "capacidades",
+        "militares"
+      ],
+      "date": "2026-12-09T23:04:56.950Z"
+    },
+    {
+      "title": "Mesa técnica entre Colombia y Estados Unidos: qué se sabe del plan para fortalecer las capacidades militares",
+      "normalizedTokens": [
+        "mesa",
+        "tecnica",
+        "colombia",
+        "estados",
+        "unidos",
+        "sabe",
+        "plan",
+        "fortalecer",
+        "capacidades",
+        "militares"
+      ],
+      "date": "2026-12-09T23:04:56.947Z"
+    },
     {
       "title": "MISIL HOUTHI GOLPEA LA TORRE KINGDOM EN RIAL",
       "normalizedTokens": [
@@ -7533,36 +7563,6 @@
         "puentes"
       ],
       "date": "2026-11-20T07:16:07.911Z"
-    },
-    {
-      "title": "RUSIA DESTRUYE INFRAESTRUCTURA LOGÍSTICA EN KIEV TRAS ATAQUES EN CRIMEA",
-      "normalizedTokens": [
-        "rusia",
-        "destruye",
-        "infraestructura",
-        "logistica",
-        "kiev",
-        "ataques",
-        "crimea"
-      ],
-      "date": "2026-11-20T07:01:48.972Z"
-    },
-    {
-      "title": "Ataque de misiles rusos dañan tres puentes y dejan tres muertos en la capital ucraniana",
-      "normalizedTokens": [
-        "ataque",
-        "misiles",
-        "rusos",
-        "danan",
-        "tres",
-        "puentes",
-        "dejan",
-        "tres",
-        "muertos",
-        "capital",
-        "ucraniana"
-      ],
-      "date": "2026-11-20T07:01:48.970Z"
     }
   ]
 }
