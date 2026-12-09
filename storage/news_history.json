@@ -491,9 +491,36 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
     "https://www.europapress.es/internacional/noticia-fronteriza-provincia-afgana-nimroz-denuncia-tres-agentes-muertos-bombardeo-aviones-paquistanies-20261208062702.html",
     "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ25jY0FvaFhlQTEzNWs3NG11YmtsaTNQTTFwLVRYaVpsZEdlOVV2VTVSUWpmNUVjYTV2WC1Kc1hMUk9peFJFY25qRzBua1ZpbmFVVGNobGlnV2Y4SVZRM0FVQ2FhRVRGMThBQ2NLcVBHYnlRWmhvbU9OQWtMbGVfb2J3R0lYTEd5VkpvakR3TVlmSkFfY3ZRMDhwVE1tLUJlRlJ6dThFeUtZQzA5dHlmdkJrY3ZtUmpqU0Z2NUhpejVsSHVNbEJzbFFEeTdvU1BpNkpB?oc=5"
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ25jY0FvaFhlQTEzNWs3NG11YmtsaTNQTTFwLVRYaVpsZEdlOVV2VTVSUWpmNUVjYTV2WC1Kc1hMUk9peFJFY25qRzBua1ZpbmFVVGNobGlnV2Y4SVZRM0FVQ2FhRVRGMThBQ2NLcVBHYnlRWmhvbU9OQWtMbGVfb2J3R0lYTEd5VkpvakR3TVlmSkFfY3ZRMDhwVE1tLUJlRlJ6dThFeUtZQzA5dHlmdkJrY3ZtUmpqU0Z2NUhpejVsSHVNbEJzbFFEeTdvU1BpNkpB?oc=5",
+    "https://www.expansion.com/economia/2026/12/09/ultraderecha-afd-logra-primer-gobierno-regional-alemania.html"
   ],
   "processedSignatures": [
+    {
+      "title": "AFD ROMPE EL CORDÓN SANITARIO Y ASUME SAJONIA-ANHALT",
+      "normalizedTokens": [
+        "afd",
+        "rompe",
+        "cordon",
+        "sanitario",
+        "asume",
+        "sajonia",
+        "anhalt"
+      ],
+      "date": "2026-12-09T00:17:04.262Z"
+    },
+    {
+      "title": "La ultraderecha de AfD logra su primer Gobierno regional en Alemania",
+      "normalizedTokens": [
+        "ultraderecha",
+        "afd",
+        "logra",
+        "primer",
+        "gobierno",
+        "regional",
+        "alemania"
+      ],
+      "date": "2026-12-09T00:17:04.260Z"
+    },
     {
       "title": "WASHINGTON REPARTE EL COSTO DE UCRANIA CON EUROPA EN BRUSELAS",
       "normalizedTokens": [
@@ -7513,36 +7540,6 @@
         "central"
       ],
       "date": "2026-11-19T12:39:02.157Z"
-    },
-    {
-      "title": "INCENDIO FORESTAL AMENAZA EL CORREDOR TURÍSTICO EN CUSCO",
-      "normalizedTokens": [
-        "incendio",
-        "forestal",
-        "amenaza",
-        "corredor",
-        "turistico",
-        "cusco"
-      ],
-      "date": "2026-11-19T12:05:11.621Z"
-    },
-    {
-      "title": "Cusco: Incendio forestal de gran magnitud continúa activo en la ruta de ingreso al Valle Sagrado de los Incas",
-      "normalizedTokens": [
-        "cusco",
-        "incendio",
-        "forestal",
-        "gran",
-        "magnitud",
-        "continua",
-        "activo",
-        "ruta",
-        "ingreso",
-        "valle",
-        "sagrado",
-        "incas"
-      ],
-      "date": "2026-11-19T12:05:11.619Z"
     }
   ]
 }

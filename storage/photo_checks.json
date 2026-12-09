@@ -1,9 +1,4 @@
 {
-  "61fbbb026a49b5bd:4mlgfrqpa": {
-    "relevant": false,
-    "reason": "La imagen muestra un autobús escolar amarillo típico de Norteamérica y un cartel en inglés (anuncio de un bufete de abogados estadounidense), mientras que la noticia trata sobre un",
-    "at": "2026-11-06T09:46:31.392Z"
-  },
   "61ca1d205968a52a:id6jqlsvu": {
     "relevant": true,
     "reason": "Muestra el despliegue de los servicios de emergencia y la gendarmería francesa en el lugar del accidente.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "muestra a líderes políticos clave vinculados a Estados Unidos, Ucrania y el conflicto como Donald Trump, Vladimir Putin y Volodímir Zelenski.",
     "at": "2026-12-08T23:04:05.881Z"
+  },
+  "eb4bda3b8b156a55:gapy154ve": {
+    "relevant": true,
+    "reason": "Muestra a Ulrich Siegmund, el político de AfD que asume como primer ministro de Sajonia-Anhalt según la noticia.",
+    "at": "2026-12-09T00:16:59.241Z"
   }
 }
