@@ -495,9 +495,41 @@
     "https://www.expansion.com/economia/2026/12/09/ultraderecha-afd-logra-primer-gobierno-regional-alemania.html",
     "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
     "https://www.expansion.com/economia/2026/12/09/gobierno-frances-expone-mocion-censura-aprobar-voto-parte-presupuesto.html",
-    "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+    "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv"
   ],
   "processedSignatures": [
+    {
+      "title": "NUEVAS TÁCTICAS RUSAS ALTERAN LA VIDA Y LA SEGURIDAD EN KIEV",
+      "normalizedTokens": [
+        "nuevas",
+        "tacticas",
+        "rusas",
+        "alteran",
+        "vida",
+        "seguridad",
+        "kiev"
+      ],
+      "date": "2026-12-09T05:01:45.045Z"
+    },
+    {
+      "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
+      "normalizedTokens": [
+        "new",
+        "russian",
+        "tactics",
+        "have",
+        "killed",
+        "ukrainians",
+        "damaged",
+        "buildings",
+        "and",
+        "changed",
+        "life",
+        "kyiv"
+      ],
+      "date": "2026-12-09T05:01:45.042Z"
+    },
     {
       "title": "MISIL HOUTHI GOLPEA LA TORRE KINGDOM EN RIAL",
       "normalizedTokens": [
@@ -7515,33 +7547,6 @@
         "debut"
       ],
       "date": "2026-11-19T17:06:15.427Z"
-    },
-    {
-      "title": "ESTABILIZADO EL INCENDIO FORESTAL EN CALA MORELL MENORCA",
-      "normalizedTokens": [
-        "estabilizado",
-        "incendio",
-        "forestal",
-        "cala",
-        "morell",
-        "menorca"
-      ],
-      "date": "2026-11-19T16:08:19.509Z"
-    },
-    {
-      "title": "Ibanat y bomberos dan por estabilizado el incendio forestal de Cala Morell - Menorca",
-      "normalizedTokens": [
-        "ibanat",
-        "bomberos",
-        "dan",
-        "estabilizado",
-        "incendio",
-        "forestal",
-        "cala",
-        "morell",
-        "menorca"
-      ],
-      "date": "2026-11-19T16:08:19.508Z"
     }
   ]
 }
