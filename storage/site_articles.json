@@ -1,5 +1,93 @@
 [
   {
+    "slug": "ataque-misil-torre-kingdom-riad-expone-zic7",
+    "path": "noticias/ataque-misil-torre-kingdom-riad-expone-zic7/",
+    "title": "Ataque con misil en la Torre Kingdom de Riad expone vulnerabilidades en la capital saudí",
+    "headline": "MISIL HOUTHI GOLPEA LA TORRE KINGDOM EN RIAL",
+    "dek": "Un proyectil impactó contra uno de los rascacielos más emblemáticos de Arabia Saudita, dejando 13 heridos y poniendo en evidencia las fisuras en la defensa antimisiles del reino.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "Al Jazeera",
+    "image": "img/ataque-misil-torre-kingdom-riad-expone-zic7.jpg",
+    "photo": "img/ataque-misil-torre-kingdom-riad-expone-zic7-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "Xn-KMOYf79o",
+      "title": "Kingdom Tower Hit, 13 Injured in Riyadh",
+      "channel": "Daily News Explained",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-09T03:54:42.208Z",
+    "article": {
+      "slug": "ataque-misil-torre-kingdom-riad-expone-zic7",
+      "title": "Ataque con misil en la Torre Kingdom de Riad expone vulnerabilidades en la capital saudí",
+      "dek": "Un proyectil impactó contra uno de los rascacielos más emblemáticos de Arabia Saudita, dejando 13 heridos y poniendo en evidencia las fisuras en la defensa antimisiles del reino.",
+      "keyFacts": [
+        "Trece personas resultaron heridas, incluidos siete ciudadanos saudíes y seis residentes extranjeros, según la Defensa Civil.",
+        "El portavoz de la coalición, Turki al-Maliki, afirmó que se interceptaron dos misiles balísticos dirigidos a Riad.",
+        "El príncipe Alwaleed bin Talal confirmó el ataque en redes sociales y ordenó reparaciones inmediatas en la Torre Kingdom.",
+        "El ataque se produjo tras una advertencia pública emitida por el portavoz militar houthi, Yahya Saree."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Un ataque con misiles lanzado desde Yemen alcanzó la Torre Kingdom en el centro de Riad, la capital de Arabia Saudita, dejando un saldo de 13 personas heridas y daños materiales cuantiosos. Según informó la Defensa Civil saudí, entre los lesionados se encuentran siete ciudadanos locales y seis residentes extranjeros.",
+            "El portavoz de la coalición liderada por Arabia Saudita, el brigadier general Turki al-Maliki, declaró que las defensas aéreas del reino lograron interceptar y destruir dos misiles balísticos lanzados hacia la capital. Sin embargo, evitó nombrar el edificio impactado en su declaración inicial, limitándose a señalar que una torre había sufrido daños materiales evaluados por las autoridades."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El ataque contra la Torre Kingdom, el sexto edificio más alto del país, ocurrió un día después de que el portavoz militar houthi, Yahya Saree, emitiera una advertencia ordenando la evacuación del inmueble y calificándolo de objetivo legítimo. Este episodio se suma a una serie de ataques recientes contra infraestructura de alto perfil en Riad, incluyendo incidentes previos en la Torre Faisaliah, las oficinas de Taawanyah, la Torre del Fondo de Inversión Pública y las instalaciones de Aramco.",
+            "Las hostilidades entre los hutíes y el gobierno yemení reconocido internacionalmente, respaldado por la coalición saudí, se han intensificado notablemente desde que los combates se reanudaron durante el verano, trasladando el frente de batalla al corazón económico del reino."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La narrativa oficial de la coalición se ha concentrado en destacar la efectividad de sus sistemas de intercepción antimisiles para tranquilizar a la población y a los mercados internacionales. No obstante, el hecho de que un proyectil haya alcanzado con éxito un símbolo arquitectónico y financiero de la magnitud de la Torre Kingdom, tras un aviso previo de evacuación, revela una vulnerabilidad operativa significativa en la protección de rascacielos urbanos.",
+            "La frecuencia con la que los proyectiles y los restos de intercepciones caen sobre distritos comerciales densamente poblados, como el distrito de Olaya, sugiere que la estrategia defensiva actual enfrenta serios límites para neutralizar amenazas asimétricas en zonas urbanas densas."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Los rebeldes hutíes logran un rédito propagandístico y táctico al demostrar su capacidad de proyectar fuerza a cientos de kilómetros de distancia y burlar las defensas de la capital saudí, alterando la percepción de seguridad que Riad proyecta hacia el exterior.",
+            "Por otro lado, la corona saudí y los inversionistas vinculados a los activos inmobiliarios afectados asumen el costo reputacional y material. Figuras prominentes como el príncipe Alwaleed bin Talal se ven obligadas a gestionar públicamente los daños de infraestructura para evitar un impacto mayor en la confianza económica del país."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es imperativo monitorear la respuesta militar de la coalición en territorio yemení tras este nuevo ataque directo a la capital, así como cualquier ajuste en los protocolos de defensa aérea desplegados en Riad.",
+            "Asimismo, será determinante observar el comportamiento de las inversiones extranjeras y el mercado inmobiliario comercial en los distritos financieros saudíes ante la persistencia de estas amenazas."
+          ]
+        }
+      ],
+      "tags": [
+        "Arabia Saudita",
+        "Yemen",
+        "Riad",
+        "Misiles",
+        "Defensa"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+          "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
+        },
+        {
+          "name": "tmgm.com",
+          "title": "Saudi-led coalition says it intercepted 2 Houthi missiles fired at Riyadh",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTTVsQVptWFIwTUd5MW9oUzFBUnQ2TU82NEczTmJXcHdsVUJONG9laldHU1JPQXlET0xzU010RnZBa01qZ0xRZ2dIU2wxOGFacmVSS3oxM2tXcGMxSDJhZ3ZHdEVxNW81MkFndkNoSVJ0b1kxSmJMR0VVcjhwaktmakdiNWx0YzZLaEtBYWdoeFRraktxZlNJSHVOUmh4M1RmNVY4ZEV5djNNek5JbDlWVFNLWEhtZVFsQktXVVpuMGh3OVBTRkNoaTRJMy03WENDQTR5bXl3?oc=5"
+        }
+      ],
+      "wordCount": 512
+    },
+    "blindSpot": "Mientras la narrativa oficial se centra en la capacidad de defensa antimisiles del reino, la frecuencia de estos impactos en símbolos financieros de Riad revela una vulnerabilidad estructural en el sistema de protección de rascacielos estratégicos, justo cuando se reanuda el conflicto con el gobierno yemení reconocido internacionalmente."
+  },
+  {
     "slug": "francia-aprueba-presupuesto-decreto-entrega-llaves-zk0z",
     "path": "noticias/francia-aprueba-presupuesto-decreto-entrega-llaves-zk0z/",
     "title": "Francia aprueba su presupuesto por decreto y entrega las llaves de su gobernabilidad",

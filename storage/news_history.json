@@ -494,9 +494,37 @@
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ25jY0FvaFhlQTEzNWs3NG11YmtsaTNQTTFwLVRYaVpsZEdlOVV2VTVSUWpmNUVjYTV2WC1Kc1hMUk9peFJFY25qRzBua1ZpbmFVVGNobGlnV2Y4SVZRM0FVQ2FhRVRGMThBQ2NLcVBHYnlRWmhvbU9OQWtMbGVfb2J3R0lYTEd5VkpvakR3TVlmSkFfY3ZRMDhwVE1tLUJlRlJ6dThFeUtZQzA5dHlmdkJrY3ZtUmpqU0Z2NUhpejVsSHVNbEJzbFFEeTdvU1BpNkpB?oc=5",
     "https://www.expansion.com/economia/2026/12/09/ultraderecha-afd-logra-primer-gobierno-regional-alemania.html",
     "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
-    "https://www.expansion.com/economia/2026/12/09/gobierno-frances-expone-mocion-censura-aprobar-voto-parte-presupuesto.html"
+    "https://www.expansion.com/economia/2026/12/09/gobierno-frances-expone-mocion-censura-aprobar-voto-parte-presupuesto.html",
+    "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "MISIL HOUTHI GOLPEA LA TORRE KINGDOM EN RIAL",
+      "normalizedTokens": [
+        "misil",
+        "houthi",
+        "golpea",
+        "torre",
+        "kingdom",
+        "rial"
+      ],
+      "date": "2026-12-09T03:54:42.460Z"
+    },
+    {
+      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+      "normalizedTokens": [
+        "houthi",
+        "missile",
+        "attack",
+        "riyadh",
+        "kingdom",
+        "tower",
+        "saudi",
+        "arabia",
+        "injures"
+      ],
+      "date": "2026-12-09T03:54:42.457Z"
+    },
     {
       "title": "FRANCIA APRUEBA EL PRESUPUESTO POR DECRETO Y ARRIESGA SU GOBIERNO",
       "normalizedTokens": [
@@ -7514,34 +7542,6 @@
         "menorca"
       ],
       "date": "2026-11-19T16:08:19.508Z"
-    },
-    {
-      "title": "LA UNIÓN EUROPEA CONFIRMA CIBERATAQUE POTENCIADO POR INTELIGENCIA ARTIFICIAL",
-      "normalizedTokens": [
-        "union",
-        "europea",
-        "confirma",
-        "ciberataque",
-        "potenciado",
-        "inteligencia",
-        "artificial"
-      ],
-      "date": "2026-11-19T15:36:18.163Z"
-    },
-    {
-      "title": "Revelan que la Unión Europea fue víctima de ciberataque potenciado con inteligencia artificial",
-      "normalizedTokens": [
-        "revelan",
-        "union",
-        "europea",
-        "fue",
-        "victima",
-        "ciberataque",
-        "potenciado",
-        "inteligencia",
-        "artificial"
-      ],
-      "date": "2026-11-19T15:36:18.161Z"
     }
   ]
 }

@@ -1,19 +1,4 @@
 {
-  "bf5e973f8ccea403:yolnxv7dm": {
-    "relevant": false,
-    "reason": "Muestra un logotipo genérico de OpenAI flotando sobre un fondo digital, el cual no representa específicamente el lanzamiento ni las características críticas de GPT-6 Cyber.",
-    "at": "2026-11-06T11:17:24.156Z"
-  },
-  "9d7444eb3d25a04f:yolnxv7dm": {
-    "relevant": false,
-    "reason": "Es la carátula o miniatura de un evento o charla (¿Cómo comunicar en medio de una crisis?) ajena a la noticia sobre IA.",
-    "at": "2026-11-06T11:17:27.746Z"
-  },
-  "a24a3e92b1ac054f:ntc3babun": {
-    "relevant": true,
-    "reason": "Muestra billetes de dólares estadounidenses, que representan el dinero y las obligaciones de la deuda externa.",
-    "at": "2026-11-06T11:32:33.319Z"
-  },
   "f855136734a6c49f:aah8e6mf5": {
     "relevant": true,
     "reason": "Muestra a Nithya Raman, la protagonista principal del titular, en un atril de su campaña a la alcaldía de Los Ángeles.",
@@ -2498,5 +2483,20 @@
     "relevant": true,
     "reason": "La imagen muestra al político francés Sébastien Lecornu en el estrado de la Asamblea Nacional de Francia.",
     "at": "2026-12-09T02:20:07.393Z"
+  },
+  "a3882bc2d43e8ff3:wff0t6e6k": {
+    "relevant": false,
+    "reason": "La imagen muestra la Torre Kingdom completamente intacta y sin evidencia de daños o de un ataque con misiles.",
+    "at": "2026-12-09T03:54:19.142Z"
+  },
+  "f1c9a611e592a99e:wff0t6e6k": {
+    "relevant": false,
+    "reason": "la imagen es una ilustración artística genérica de destrucción urbana y no muestra la Torre Kingdom ni la ciudad de Riad.",
+    "at": "2026-12-09T03:54:29.169Z"
+  },
+  "ccb721cda51303dc:wff0t6e6k": {
+    "relevant": true,
+    "reason": "Muestra la Torre Kingdom en Riad sufriendo daños e incendio tras el supuesto ataque reportado.",
+    "at": "2026-12-09T03:54:37.038Z"
   }
 }
