@@ -503,6 +503,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "MICROSOFT EXIGE PROHIBIR POR LEY CAPACIDADES AVANZADAS DE INTELIGENCIA ARTIFICIAL",
+      "normalizedTokens": [
+        "microsoft",
+        "exige",
+        "prohibir",
+        "ley",
+        "capacidades",
+        "avanzadas",
+        "inteligencia",
+        "artificial"
+      ],
+      "date": "2026-12-09T11:06:32.973Z"
+    },
+    {
+      "title": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
+      "normalizedTokens": [
+        "microsoft",
+        "pide",
+        "prohibir",
+        "ley",
+        "usos",
+        "mas",
+        "peligrosos",
+        "alerta",
+        "riesgo",
+        "esperar",
+        "crisis"
+      ],
+      "date": "2026-12-09T11:06:32.970Z"
+    },
+    {
       "title": "BOMBARDEO RUSO CONTRA REFUGIO CIVIL EN KOMYSHUVAKHA DEJA 72 MUERTOS",
       "normalizedTokens": [
         "bombardeo",
@@ -7531,32 +7562,6 @@
         "espana"
       ],
       "date": "2026-11-19T22:20:04.065Z"
-    },
-    {
-      "title": "ANTHROPIC DEBUTA EN NASDAQ VALORADA EN 1,5 BILLONES DE DÓLARES",
-      "normalizedTokens": [
-        "anthropic",
-        "debuta",
-        "nasdaq",
-        "valorada",
-        "billones",
-        "dolares"
-      ],
-      "date": "2026-11-19T20:32:17.000Z"
-    },
-    {
-      "title": "Así fue la salida a bolsa histórica de Anthropic en Wall Street",
-      "normalizedTokens": [
-        "asi",
-        "fue",
-        "salida",
-        "bolsa",
-        "historica",
-        "anthropic",
-        "wall",
-        "street"
-      ],
-      "date": "2026-11-19T20:32:16.998Z"
     }
   ]
 }
