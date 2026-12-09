@@ -1,5 +1,101 @@
 [
   {
+    "slug": "cerco-regulatorio-inteligencia-artificial-dilema-seguridad-y500",
+    "path": "noticias/cerco-regulatorio-inteligencia-artificial-dilema-seguridad-y500/",
+    "title": "El cerco regulatorio a la inteligencia artificial y el dilema de la seguridad criptográfica",
+    "headline": "MICROSOFT EXIGE PROHIBIR POR LEY CAPACIDADES AVANZADAS DE INTELIGENCIA ARTIFICIAL",
+    "dek": "Microsoft ha instado al Congreso de Estados Unidos a prohibir legalmente las aplicaciones de IA más peligrosas antes de 2027. Detrás de la apelación a la seguridad nacional se esconde la reestructuración del negocio de la nube y la protección de infraestructuras críticas.",
+    "category": "TECNOLOGÍA & IA",
+    "sourceName": "Xataka",
+    "image": "img/cerco-regulatorio-inteligencia-artificial-dilema-seguridad-y500.jpg",
+    "photo": "img/cerco-regulatorio-inteligencia-artificial-dilema-seguridad-y500-foto.jpg",
+    "publishedAt": "2026-12-09T01:22:25.868Z",
+    "article": {
+      "slug": "cerco-regulatorio-inteligencia-artificial-dilema-seguridad-y500",
+      "title": "El cerco regulatorio a la inteligencia artificial y el dilema de la seguridad criptográfica",
+      "dek": "Microsoft ha instado al Congreso de Estados Unidos a prohibir legalmente las aplicaciones de IA más peligrosas antes de 2027. Detrás de la apelación a la seguridad nacional se esconde la reestructuración del negocio de la nube y la protección de infraestructuras críticas.",
+      "keyFacts": [
+        "Brad Smith presentó una propuesta de 5 puntos para aprobar legislación sobre IA en el primer semestre de 2027.",
+        "OpenAI y Anthropic identificaron debilidades en fundamentos matemáticos de sistemas criptográficos tradicionales.",
+        "La NSA recomendó acelerar la transición hacia la criptografía poscuántica definida por el NIST.",
+        "La propuesta exige evaluaciones gubernamentales obligatorias antes del lanzamiento de modelos de IA de alta capacidad."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Microsoft ha dado un paso de profunda relevancia política y tecnológica. Su presidente y vicepresidente del consejo de administración, Brad Smith, presentó formalmente ante el Congreso de Estados Unidos un plan de cinco puntos diseñado para aprobar una legislación de seguridad de la inteligencia artificial durante el primer semestre de 2027.",
+            "La propuesta no se limita a pedir marcos de supervisión suave o autorregulación corporativa. La compañía tecnológica sostiene abiertamente que existen capacidades específicas cuyo riesgo potencial para la sociedad justifica su prohibición legal directa, impidiendo que actores privados desplieguen comercialmente dichas herramientas."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La iniciativa surge en medio de una inquietud creciente en la comunidad científica y de seguridad. Recientemente, firmas como OpenAI y Anthropic detectaron de manera independiente debilidades en la estructura matemática de ciertos sistemas de cifrado estándar durante pruebas internas de modelos en desarrollo.",
+            "Ante estos hallazgos, la Agencia de Seguridad Nacional de Estados Unidos ha urgido a los sectores público y privado a acelerar la transición hacia la criptografía poscuántica. Aunque las autoridades insisten en que estos descubrimientos no amenazan de forma inmediata los estándares del Instituto Nacional de Estándares y Tecnología, ponen de manifiesto la capacidad transformadora y desestabilizadora del cómputo avanzado."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El aspecto central que el debate público suele pasar por alto es el impacto de estas restricciones en la arquitectura del mercado tecnológico. Al igual que ocurre en la industria de la energía atómica, limitar legalmente quién puede ejecutar modelos avanzados que requieran volúmenes ilimitados de supercomputación favorece de manera directa a los propietarios de los grandes centros de datos.",
+            "Para Microsoft, cuya división de computación en la nube representa uno de sus núcleos de negocio más lucrativos, impulsar restricciones regulatorias severas erige un barrera legal insalvable para competidores de menor escala. La investigación de frontera quedaría supeditada a licencias estatales y a la infraestructura de un selecto grupo de proveedores masivos."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el corto plazo, los grandes consorcios tecnológicos y los organismos de inteligencia estatal son los principales beneficiarios de este marco regulatorio. Al asumir el control sobre los criterios de autorización previa y la evaluación de riesgos inaceptables, las agencias gubernamentales ganan veto directo sobre la innovación de modelos abiertos.",
+            "Por el contrario, los desarrolladores independientes de código abierto y las pequeñas empresas del ecosistema de software asumen los costos más elevados. La prohibición de procesos de automejora recursiva y el control sobre la investigación matemática aplicada limitan significativamente el desarrollo descentralizado al tiempo que concentran el poder en la ciberdefensa corporativa."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Resulta determinante dar seguimiento al debate legislativo en Washington durante los próximos trimestres, especialmente en relación con la definición técnica que el Congreso adopte para la automejora recursiva y los umbrales de potencia de cómputo.",
+            "Asimismo, será clave observar la velocidad de adopción de la criptografía poscuántica por parte del sector bancario e infraestructuras críticas globales, un proceso que determinará si la regulación de la IA responde a una necesidad de protección sistémica o a la creación de un protectorado tecnológico estatal."
+          ]
+        }
+      ],
+      "tags": [
+        "inteligencia artificial",
+        "microsoft",
+        "ciberseguridad",
+        "criptografia",
+        "regulacion tech"
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "title": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
+          "url": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis"
+        },
+        {
+          "name": "El Ecosistema Startup",
+          "title": "Microsoft pide prohibir por ley la IA que rompe cifrado",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbEpsTlk5OVRHT0dpNkRzcTdxbE5uR1pFTDBUai01RWxEVkd3cm1wUDdXRnVpQlR3Qzl3bjJvbURQWFREVGVSaVZuVlRiMGlFRmhXT1NqMDNmd19zQ3VHdGhUSk4tUVhKUzFQYkl3TWMxRVY1a05jdUpEVjY5MjRCTXN5QXpKUkVvdWI4YXFPQQ?oc=5"
+        },
+        {
+          "name": "CNN en Español",
+          "title": "Microsoft pide con urgencia restringir la IA por ley antes de una \"crisis\"",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82WUxsT0lnWGRkZ2VUbTZpQmUxTE96Sm8wQi1GcmQ3eFRMTl9SQWZDWXBzcDRSQzFRMDdSUHBObnZHZi1hM3E5YVNLUTU0QTN6VU1QT2tQM1hyMGtlYTdEN2lFTnBQdl80VHpRaWNkN0xiUTV2VlUwcGJHV1M3Nm8?oc=5"
+        },
+        {
+          "name": "El Ecosistema Startup",
+          "title": "Microsoft pide prohibir el neuralese de los agentes de IA",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRm11M0pwcW84YkNET1ZzRlhaSmxldXpyUmhHYko3M0Z0aWJWUFQxZnZ6cEQtOUlPSFoxWXk0UzZwVTItS0o5WHhGZjlsU3B1bDI3dGp3TWtQUS1jbU4xTWNQOXdnLWUzZjN1a2tUb0JFaHBfekZyMldpeE1JZkNhcEI3R1lYLUx1Sm5GREhnNWZGMlVo?oc=5"
+        },
+        {
+          "name": "» Cholila Online",
+          "title": "Microsoft pide leyes para regular la IA y prohibir capacidades peligrosas",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTWVlMkhZV0NNLU1jaTl0REp4TjZ5NTk5d09tWVJMalg0QUxSNVExREZsdEQxWHM4N0dxNzZOWFNhdnJ1X2RzenBrc2tCZFB2ODFPbzVxQVktYlEtTmZkUW9ZT2htWnd2dlJnRmJTVDNMa2tNTm5FWkQ0QnBtTklRRFFwMHNtUnUzcGJ2eA?oc=5"
+        }
+      ],
+      "wordCount": 536
+    },
+    "blindSpot": "Detrás del discurso de responsabilidad corporativa y la alerta sobre ciberseguridad, las grandes tecnológicas buscan consolidar un foso regulatorio. Al exigir barreras legales y control estatal sobre capacidades críticas de cómputo, gigantes con infraestructura de nube propia como Microsoft protegen su dominio de mercado e imponen costos inasumibles para desarrolladores independientes."
+  },
+  {
     "slug": "ulrich-siegmund-quiebra-cordon-sanitario-aleman-nfwd",
     "path": "noticias/ulrich-siegmund-quiebra-cordon-sanitario-aleman-nfwd/",
     "title": "Ulrich Siegmund quiebra el cordón sanitario alemán al asumir el Gobierno de Sajonia-Anhalt",

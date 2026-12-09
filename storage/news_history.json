@@ -492,9 +492,41 @@
     "https://www.europapress.es/internacional/noticia-fronteriza-provincia-afgana-nimroz-denuncia-tres-agentes-muertos-bombardeo-aviones-paquistanies-20261208062702.html",
     "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ25jY0FvaFhlQTEzNWs3NG11YmtsaTNQTTFwLVRYaVpsZEdlOVV2VTVSUWpmNUVjYTV2WC1Kc1hMUk9peFJFY25qRzBua1ZpbmFVVGNobGlnV2Y4SVZRM0FVQ2FhRVRGMThBQ2NLcVBHYnlRWmhvbU9OQWtMbGVfb2J3R0lYTEd5VkpvakR3TVlmSkFfY3ZRMDhwVE1tLUJlRlJ6dThFeUtZQzA5dHlmdkJrY3ZtUmpqU0Z2NUhpejVsSHVNbEJzbFFEeTdvU1BpNkpB?oc=5",
-    "https://www.expansion.com/economia/2026/12/09/ultraderecha-afd-logra-primer-gobierno-regional-alemania.html"
+    "https://www.expansion.com/economia/2026/12/09/ultraderecha-afd-logra-primer-gobierno-regional-alemania.html",
+    "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis"
   ],
   "processedSignatures": [
+    {
+      "title": "MICROSOFT EXIGE PROHIBIR POR LEY CAPACIDADES AVANZADAS DE INTELIGENCIA ARTIFICIAL",
+      "normalizedTokens": [
+        "microsoft",
+        "exige",
+        "prohibir",
+        "ley",
+        "capacidades",
+        "avanzadas",
+        "inteligencia",
+        "artificial"
+      ],
+      "date": "2026-12-09T01:22:26.130Z"
+    },
+    {
+      "title": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
+      "normalizedTokens": [
+        "microsoft",
+        "pide",
+        "prohibir",
+        "ley",
+        "usos",
+        "mas",
+        "peligrosos",
+        "alerta",
+        "riesgo",
+        "esperar",
+        "crisis"
+      ],
+      "date": "2026-12-09T01:22:26.128Z"
+    },
     {
       "title": "AFD ROMPE EL CORDÓN SANITARIO Y ASUME SAJONIA-ANHALT",
       "normalizedTokens": [
@@ -7509,37 +7541,6 @@
         "rohinya"
       ],
       "date": "2026-11-19T13:20:16.650Z"
-    },
-    {
-      "title": "COLAPSO DE UENO BANK EN PARAGUAY DEJA PÉRDIDAS DE MIL MILLONES",
-      "normalizedTokens": [
-        "colapso",
-        "ueno",
-        "bank",
-        "paraguay",
-        "deja",
-        "perdidas",
-        "mil",
-        "millones"
-      ],
-      "date": "2026-11-19T12:39:02.159Z"
-    },
-    {
-      "title": "Las pérdidas de Ueno Bank de Paraguay rondan los 1.000 millones de dólares, según el Banco Central",
-      "normalizedTokens": [
-        "perdidas",
-        "ueno",
-        "bank",
-        "paraguay",
-        "rondan",
-        "000",
-        "millones",
-        "dolares",
-        "segun",
-        "banco",
-        "central"
-      ],
-      "date": "2026-11-19T12:39:02.157Z"
     }
   ]
 }
