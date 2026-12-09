@@ -1,5 +1,87 @@
 [
   {
+    "slug": "masacre-olvidada-komyshuvakha-cuando-refugio-subterraneo-m223",
+    "path": "noticias/masacre-olvidada-komyshuvakha-cuando-refugio-subterraneo-m223/",
+    "title": "La masacre olvidada en Komyshuvakha: cuando el refugio subterráneo se convierte en trampa mortal",
+    "headline": "BOMBARDEO RUSO CONTRA REFUGIO CIVIL EN KOMYSHUVAKHA DEJA 72 MUERTOS",
+    "dek": "Un ataque aéreo ruso contra una escuela habilitada como centro humanitario en Komyshuvakha dejó al menos 72 muertos. El análisis de los hechos expone una táctica sistemática contra la población civil en la retaguardia.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "BBC News",
+    "image": "img/masacre-olvidada-komyshuvakha-cuando-refugio-subterraneo-m223.jpg",
+    "photo": "img/masacre-olvidada-komyshuvakha-cuando-refugio-subterraneo-m223-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "auUkhzl-oxE",
+      "title": "Russian attacks in Ukraine: Komyshuvakha victims and new strike tactics",
+      "channel": "Market Hour"
+    },
+    "publishedAt": "2026-12-09T07:46:27.081Z",
+    "article": {
+      "slug": "masacre-olvidada-komyshuvakha-cuando-refugio-subterraneo-m223",
+      "title": "La masacre olvidada en Komyshuvakha: cuando el refugio subterráneo se convierte en trampa mortal",
+      "dek": "Un ataque aéreo ruso contra una escuela habilitada como centro humanitario en Komyshuvakha dejó al menos 72 muertos. El análisis de los hechos expone una táctica sistemática contra la población civil en la retaguardia.",
+      "keyFacts": [
+        "Al menos 72 personas murieron y cuatro continúan desaparecidas tras el ataque del 2 de noviembre en Komyshuvakha.",
+        "El bombardeo alcanzó una escuela subterránea situada a siete metros de profundidad que servía como refugio y centro de distribución de alimentos.",
+        "Entre las víctimas se encuentran enfermeras, una bibliotecaria, un profesor, dos rescatistas y cuatro trabajadores sociales.",
+        "El ataque es considerado el peor de su tipo desde el bombardeo al teatro de Mariupol en 2022."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El 2 de noviembre, las fuerzas rusas lanzaron múltiples bombas directamente sobre una escuela subterránea en la localidad de Komyshuvakha, un sitio que los residentes utilizaban habitualmente como refugio antiaéreo. Según los datos recopilados por BBC News, el ataque mató al menos a 72 personas y dejó cuatro desaparecidos, convirtiéndose en el incidente más mortífero contra civiles desde la destrucción del teatro de Mariupol en 2022.",
+            "Entre las víctimas fatales figuran enfermeras, trabajadores sociales, un maestro, dos rescatistas y una bibliotecaria, además de unos treinta pobladores que se habrían congregado para recibir la entrega semanal de pan y ayuda humanitaria."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Un mes después de los impactos, los testimonios de familiares y supervivientes permiten reconstruir la magnitud de la tragedia. Nataliia Karapetian, esposa del jefe de la aldea Yurii, había acudido temprano al refugio para ayudar a su amiga Tetiana Zdorenko a repartir las raciones de pan, una labor que realizaban cada lunes.",
+            "La rutina comunitaria se quebró cuando una primera detonación golpeó un edificio cercano, atrapando a dos mujeres, seguida inmediatamente por un segundo impacto directo sobre el refugio, una modalidad de ataque conocida como doble impacto que incrementa deliberadamente las bajas entre los servicios de emergencia."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la cobertura convencional se limita a contabilizar los cuerpos y registrar el dolor de los deudos, los canales de Telegram rusos iniciales intentaron justificar la masacre asegurando que su aviación había destruido una unidad de drones militar, para luego guardar silencio ante las evidencias irrefutables de la carnicería civil.",
+            "El verdadero trasfondo que la diplomacia internacional evita confrontar es la normalización de la destrucción intencional de la red de supervivencia civil en la retaguardia ucraniana, donde la ayuda humanitaria se utiliza como señuelo y los refugios subterráneos dejan de ser seguros."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el tablero estratégico, las fuerzas rusas consolidan una política de tierra arrasada y terror demográfico que busca forzar el desplazamiento de la población restante en zonas disputadas y de retaguardia, debilitando la cohesión social de Ucrania.",
+            "Por su parte, los civiles ucranianos y las administraciones locales asumen todo el coste humano, quedando desprotegidos ante una campaña militar que no distingue entre objetivos tácticos y centros de asistencia humanitaria básica."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es imperativo monitorear la respuesta de organismos internacionales ante el uso documentado de tácticas de doble impacto contra personal de rescate, así como la capacidad de resistencia logística de las comunidades locales en zonas rurales de Ucrania frente al invierno y el asedio constante."
+          ]
+        }
+      ],
+      "tags": [
+        "Ucrania",
+        "Rusia",
+        "Bombardeo",
+        "Crímenes de guerra",
+        "Ayuda humanitaria",
+        "Geopolítica"
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "wordCount": 437
+    },
+    "blindSpot": "Mientras la atención mediática se concentra en el número de víctimas y el dolor familiar, la operativa militar revela un patrón de ataques de precisión sobre infraestructura de supervivencia básica y operaciones de rescate, evidenciando una estrategia sistemática de desgaste social más allá del frente militar."
+  },
+  {
     "slug": "kabul-intensifica-conflicto-fronterizo-golpear-base-8wr4",
     "path": "noticias/kabul-intensifica-conflicto-fronterizo-golpear-base-8wr4/",
     "title": "Kabul intensifica el conflicto fronterizo al golpear una base de inteligencia pakistaní con 24 bajas",

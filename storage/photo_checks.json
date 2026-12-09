@@ -1,14 +1,4 @@
 {
-  "ff6eb46724baf650:c8hdgtm7m": {
-    "relevant": true,
-    "reason": "Muestra una sirena de policía que ilustra de manera genérica una detención policial mencionada en el titular.",
-    "at": "2026-11-06T18:02:26.930Z"
-  },
-  "2c443f88387be39c:436ofb23y": {
-    "relevant": true,
-    "reason": "la imagen muestra un panel de un aeropuerto con varios vuelos cancelados, representando las afectaciones a la aviación europea.",
-    "at": "2026-11-06T18:44:39.217Z"
-  },
   "97685a485ffdeb0e:gugvlr08v": {
     "relevant": true,
     "reason": "Muestra al pontífice León XIV saludando desde las escaleras de un avión al inicio de su gira.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "La imagen muestra a un combatiente afgano uniformado, lo cual ilustra el conflicto fronterizo entre Afganistán y Pakistán mencionado en el titular.",
     "at": "2026-12-09T06:51:58.964Z"
+  },
+  "f3a0d3617d480416:1xug8go94": {
+    "relevant": false,
+    "reason": "La imagen muestra retratos de personas que no corresponden a los protagonistas centrales de la noticia sobre el bombardeo en Komyshuvakha.",
+    "at": "2026-12-09T07:46:15.874Z"
+  },
+  "78c18580746e1e7e:1xug8go94": {
+    "relevant": true,
+    "reason": "La imagen muestra un sitio completamente destruido e impactado por un bombardeo, acorde con el ataque a un refugio civil mencionado en el titular.",
+    "at": "2026-12-09T07:46:24.711Z"
   }
 }
