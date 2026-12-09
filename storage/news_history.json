@@ -497,9 +497,39 @@
     "https://www.expansion.com/economia/2026/12/09/gobierno-frances-expone-mocion-censura-aprobar-voto-parte-presupuesto.html",
     "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
     "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
-    "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help"
+    "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ACTUALIZACIÓN: KABUL GOLPEA BASE DE INTELIGENCIA PAKISTANÍ EN RESPUESTA A BOMBARDEOS",
+      "normalizedTokens": [
+        "actualizacion",
+        "kabul",
+        "golpea",
+        "base",
+        "inteligencia",
+        "pakistani",
+        "respuesta",
+        "bombardeos"
+      ],
+      "date": "2026-12-09T06:52:01.198Z"
+    },
+    {
+      "title": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24",
+      "normalizedTokens": [
+        "afghanistan",
+        "says",
+        "retaliatory",
+        "strikes",
+        "pakistan",
+        "intelligence",
+        "site",
+        "killed",
+        "wounded"
+      ],
+      "date": "2026-12-09T06:52:01.196Z"
+    },
     {
       "title": "VÍCTIMAS DE MASACRE EN NIGERIA ACUSAN INACCIÓN MILITAR",
       "normalizedTokens": [
@@ -7527,30 +7557,6 @@
         "bancorp"
       ],
       "date": "2026-11-19T18:59:53.225Z"
-    },
-    {
-      "title": "BERLÍN ORGANIZA CONTRACUMBRE ANTE EL EJE SHENZHEN",
-      "normalizedTokens": [
-        "berlin",
-        "organiza",
-        "contracumbre",
-        "eje",
-        "shenzhen"
-      ],
-      "date": "2026-11-19T18:06:19.576Z"
-    },
-    {
-      "title": "Europa celebra una contracumbre para defender a Ucrania de Trump, Putin y Xi",
-      "normalizedTokens": [
-        "europa",
-        "celebra",
-        "contracumbre",
-        "defender",
-        "ucrania",
-        "trump",
-        "putin"
-      ],
-      "date": "2026-11-19T18:06:19.572Z"
     }
   ]
 }

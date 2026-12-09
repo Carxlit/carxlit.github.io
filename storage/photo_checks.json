@@ -1,19 +1,4 @@
 {
-  "91aaf624e0bcd28a:wl0zcrivg": {
-    "relevant": false,
-    "reason": "La imagen muestra una escena callejera genérica y no ilustra un ciberataque masivo ni la exposición de datos estatales.",
-    "at": "2026-11-06T15:48:17.064Z"
-  },
-  "a1daead39dd10683:wl0zcrivg": {
-    "relevant": true,
-    "reason": "Muestra una calle principal de Chișinău (Moldavia), contextualizando el lugar donde ocurre la noticia sobre el Estado moldavo.",
-    "at": "2026-11-06T15:48:19.650Z"
-  },
-  "9713b770492fee44:5x68gq7vl": {
-    "relevant": true,
-    "reason": "La imagen muestra a Pete Hegseth, el secretario de Defensa mencionado en el titular y el resumen.",
-    "at": "2026-11-06T16:42:32.832Z"
-  },
   "ff6eb46724baf650:c8hdgtm7m": {
     "relevant": true,
     "reason": "Muestra una sirena de policía que ilustra de manera genérica una detención policial mencionada en el titular.",
@@ -2498,5 +2483,20 @@
     "relevant": true,
     "reason": "la imagen muestra de manera verosímil la devastación posterior a una masacre o ataque violento en una comunidad rural de Nigeria, estado mencionado en el contexto.",
     "at": "2026-12-09T05:16:16.860Z"
+  },
+  "59627c71b39a1b0b:tdg3790qi": {
+    "relevant": false,
+    "reason": "La imagen muestra una bandera de las Naciones Unidas, la cual no representa el conflicto ni a los actores militares de Afganistán y Pakistán mencionados en el titular.",
+    "at": "2026-12-09T06:51:53.125Z"
+  },
+  "50982376ec7b95b8:tdg3790qi": {
+    "relevant": false,
+    "reason": "La imagen muestra una toma térmica aérea genérica que no identifica de manera clara ni verificable una base militar o de inteligencia específica en Pakistán ni valida el ataque des",
+    "at": "2026-12-09T06:51:56.454Z"
+  },
+  "a07a7b806351111e:tdg3790qi": {
+    "relevant": true,
+    "reason": "La imagen muestra a un combatiente afgano uniformado, lo cual ilustra el conflicto fronterizo entre Afganistán y Pakistán mencionado en el titular.",
+    "at": "2026-12-09T06:51:58.964Z"
   }
 }
