@@ -493,9 +493,37 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ25jY0FvaFhlQTEzNWs3NG11YmtsaTNQTTFwLVRYaVpsZEdlOVV2VTVSUWpmNUVjYTV2WC1Kc1hMUk9peFJFY25qRzBua1ZpbmFVVGNobGlnV2Y4SVZRM0FVQ2FhRVRGMThBQ2NLcVBHYnlRWmhvbU9OQWtMbGVfb2J3R0lYTEd5VkpvakR3TVlmSkFfY3ZRMDhwVE1tLUJlRlJ6dThFeUtZQzA5dHlmdkJrY3ZtUmpqU0Z2NUhpejVsSHVNbEJzbFFEeTdvU1BpNkpB?oc=5",
     "https://www.expansion.com/economia/2026/12/09/ultraderecha-afd-logra-primer-gobierno-regional-alemania.html",
-    "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis"
+    "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
+    "https://www.expansion.com/economia/2026/12/09/gobierno-frances-expone-mocion-censura-aprobar-voto-parte-presupuesto.html"
   ],
   "processedSignatures": [
+    {
+      "title": "FRANCIA APRUEBA EL PRESUPUESTO POR DECRETO Y ARRIESGA SU GOBIERNO",
+      "normalizedTokens": [
+        "francia",
+        "aprueba",
+        "presupuesto",
+        "decreto",
+        "arriesga",
+        "gobierno"
+      ],
+      "date": "2026-12-09T02:20:11.113Z"
+    },
+    {
+      "title": "El Gobierno francés se expone a una moción de censura al aprobar sin voto parte del presupuesto",
+      "normalizedTokens": [
+        "gobierno",
+        "frances",
+        "expone",
+        "mocion",
+        "censura",
+        "aprobar",
+        "voto",
+        "parte",
+        "presupuesto"
+      ],
+      "date": "2026-12-09T02:20:11.111Z"
+    },
     {
       "title": "MICROSOFT EXIGE PROHIBIR POR LEY CAPACIDADES AVANZADAS DE INTELIGENCIA ARTIFICIAL",
       "normalizedTokens": [
@@ -7514,33 +7542,6 @@
         "artificial"
       ],
       "date": "2026-11-19T15:36:18.161Z"
-    },
-    {
-      "title": "LA CORTE INTERNACIONAL DE JUSTICIA DECLARA GENOCIDIO EN MYANMAR",
-      "normalizedTokens": [
-        "corte",
-        "internacional",
-        "justicia",
-        "declara",
-        "genocidio",
-        "myanmar"
-      ],
-      "date": "2026-11-19T13:20:16.652Z"
-    },
-    {
-      "title": "En fallo histórico, máximo tribunal ONU dice que Myanmar cometió genocidio contra los rohinya",
-      "normalizedTokens": [
-        "fallo",
-        "historico",
-        "maximo",
-        "tribunal",
-        "onu",
-        "myanmar",
-        "cometio",
-        "genocidio",
-        "rohinya"
-      ],
-      "date": "2026-11-19T13:20:16.650Z"
     }
   ]
 }

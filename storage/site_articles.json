@@ -1,5 +1,101 @@
 [
   {
+    "slug": "francia-aprueba-presupuesto-decreto-entrega-llaves-zk0z",
+    "path": "noticias/francia-aprueba-presupuesto-decreto-entrega-llaves-zk0z/",
+    "title": "Francia aprueba su presupuesto por decreto y entrega las llaves de su gobernabilidad",
+    "headline": "FRANCIA APRUEBA EL PRESUPUESTO POR DECRETO Y ARRIESGA SU GOBIERNO",
+    "dek": "El recurso al artículo 49.3 para blindar las cuentas de la Seguridad Social busca calmar a los mercados, pero deja la supervivencia del primer ministro Sébastien Lecornu a merced de la extrema derecha.",
+    "category": "ECONOMÍA GLOBAL",
+    "sourceName": "Expansión Economía",
+    "image": "img/francia-aprueba-presupuesto-decreto-entrega-llaves-zk0z.jpg",
+    "photo": "img/francia-aprueba-presupuesto-decreto-entrega-llaves-zk0z-foto.jpg",
+    "publishedAt": "2026-12-09T02:20:10.866Z",
+    "article": {
+      "slug": "francia-aprueba-presupuesto-decreto-entrega-llaves-zk0z",
+      "title": "Francia aprueba su presupuesto por decreto y entrega las llaves de su gobernabilidad",
+      "dek": "El recurso al artículo 49.3 para blindar las cuentas de la Seguridad Social busca calmar a los mercados, pero deja la supervivencia del primer ministro Sébastien Lecornu a merced de la extrema derecha.",
+      "keyFacts": [
+        "El primer ministro Sébastien Lecornu recurrió al artículo 49.3 para aprobar el presupuesto de la Seguridad Social sin voto parlamentario.",
+        "La oposición cuenta con 24 horas para presentar mociones de censura que requieren mayoría absoluta para prosperar.",
+        "El proyecto incluye una actualización de pensiones por inflación y un incremento del 2,2% del gasto sanitario.",
+        "El episodio ocurre a cinco meses de las elecciones presidenciales francesas."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El primer ministro francés, Sébastien Lecornu, recurrió formalmente al artículo 49.3 de la Constitución para aprobar los presupuestos de la Seguridad Social sin someter la medida a votación en la Asamblea Nacional. Según informaciones de Expansión Economía, la decisión busca destrabar la tramitación presupuestaria ante la falta de una mayoría sólida en la cámara baja.",
+            "La activación de este mecanismo constitucional permite al Gobierno convalidar las cuentas de forma inmediata, pero abre una ventana de 24 horas para que la oposición formule mociones de censura. De obtener la mayoría absoluta de los diputados, la moción provocaría la dimisión en pleno del Ejecutivo y el rechazo automático del proyecto de ley."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El movimiento gubernamental tiene lugar a solo cinco meses de las elecciones presidenciales, en un clima de alta volatilidad política e institucional. Para intentar atraer el respaldo del centroizquierda, el Ejecutivo había incorporado compromisos fiscales concretos, incluyendo la actualización de las pensiones según el índice de inflación y un incremento del 2,2% del gasto sanitario.",
+            "Pese a estas concesiones y a los incentivos fiscales previstos para horas extraordinarias, las fuerzas de izquierda rechazaron la maniobra. Tanto La Francia Insumisa como el Partido Socialista confirmaron la presentación inminente de iniciativas de censura para derribar al Gabinete de Lecornu."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Más allá del enfrentamiento manifiesto entre el macronismo y la izquierda, el análisis de Punto Ciego revela que el verdadero centro de gravedad de la política fiscal francesa se desplaza hacia el grupo parlamentario de Marine Le Pen. Sin necesidad de asumir responsabilidades ministeriales ni desgastarse en la gestión diaria, la extrema derecha se convierte en la fuerza decisoria de la arquitectura presupuestaria gala.",
+            "El Ejecutivo justifica el uso del decreto como una medida indispensable para preservar la credibilidad de la deuda francesa en los mercados financieros internacionales. No obstante, al condicionar su supervivencia a la benevolencia táctica del bloque nacionalista, el Estado francés muestra una debilidad estructural que socava su autoridad en el diseño de las normas fiscales de la Eurozona."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el balance de poder, la formación de Marine Le Pen obtiene una posición de máxima rentabilidad política. Al insinuar que un presupuesto imperfecto es preferible a la parálisis institucional, el espacio nacionalista proyecta una imagen de pragmatismo responsable mientras mantiene al Ejecutivo bajo permanente amenaza.",
+            "Por el contrario, el bloque oficialista pierde margen de maniobra ejecutiva al exhibir su incapacidad de tejer pactos parlamentarios duraderos. Al mismo tiempo, los mercados de capitales asumen una prima de riesgo implícita ante la certidumbre de que cualquier ajuste presupuestario dependerá de negociaciones bajo presión electoral."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "El foco inmediato se traslada al debate de las mociones de censura en la Asamblea Nacional. La conducta de votación de la extrema derecha determinará no solo el futuro inmediato de Sébastien Lecornu, sino también el clima de estabilidad de las finanzas públicas francesas en los meses previos a la contienda presidencial."
+          ]
+        }
+      ],
+      "tags": [
+        "Francia",
+        "Presupuestos",
+        "Sébastien Lecornu",
+        "Marine Le Pen",
+        "Eurozona",
+        "Economía Global"
+      ],
+      "sources": [
+        {
+          "name": "Expansión Economía",
+          "title": "El Gobierno francés se expone a una moción de censura al aprobar sin voto parte del presupuesto",
+          "url": "https://www.expansion.com/economia/2026/12/09/gobierno-frances-expone-mocion-censura-aprobar-voto-parte-presupuesto.html"
+        },
+        {
+          "name": "ORAIN",
+          "title": "El Gobierno de Francia se expone a una moción de censura tras adoptar sin votación los presupuestos",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb1dDOXhjeDRHNV9TeHRabWtqdG9Cb0NQYVR0UmxNTFpTcnhVYVMzSWM2enJWakVmeURtMDZhMjFiRXVjSnhDSmV5WUlEc0VlNjFTWHFLMzEyR2RsLXUzbGl5d2VoNXcyUFcyemQzN1dEdVpqSjA1T014RWpCZU9WT3dNSC1fc2ZBZlA0aWNRaHFwckRpUDNDY0k3OWhwR2VDb0hPVWx2TlY2cThwT2phU25CNWFjVVRQbUljLVQzLUxERDRzbmlYbkNNZG13Q3VvTEdOQ0RLN2hKajlMckRQQXczaw?oc=5"
+        },
+        {
+          "name": "Infobae",
+          "title": "A meses de las elecciones, el Gobierno francés se expone a una moción de censura tras imponer sin votos el presupuesto",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRVRlU3p1MFI3cms1eFg2UUtXZDNIbUpOTW03d0RkSG1sVEJ1Xzd5LUM1LXpRbHBUZWk4RjNqLVB5LUhRX1ZpTEhQYk5mZXpIakhnMEJ2czdIUDZxajFFMDgzcmd3S3NXaXJyV1ctVVI5c3dWUlh4VXMzbkMxX3RaR09wZjdJdTZNWkR1TUdjdE1CdmhUT2tnVzdUUlV3ZXVIbjhzaURxMlRsYTVKdEMzTWE0RUV6NGJMMW9HbDYtUm1md3RTNkQyQVhEaFNkd3FTdV9wQ2F5WTBaR0lvMjRENVo2aHA1aERfUzhEdHNMQXNlZUJyZC1aN0RHMNIBlgJBVV95cUxOVEdnTHZyUFdPMXRuM2FiYlNCblFxRWxSSjA2SUp4Y3FTLXZSYkJBT21pVGhic0VtMTFjZUFNaUd2dnFFODl0OXFINW4xN2pJQ29IQ1hDdXhhVExFUk0wMnl1TVBnbkFDM1l6V2ZxajFYVFhwLUhIaHFUUEVCeldJOUJkNUFFX1RtZEIyUTNmcnh1eF83NGx6QmMzUFNRR3daTlJjWXpwUFllRGhXaDR6ZGYxS2h4NnN1b2F2R3BIZm1IRzhhelBIX2F1OXJyVk5jRmRQNXFxN3drSGR3QTdXNl9YM3piWUdWTnNESmRSYlRYZDZPUUhKYVdvU1JXeXY1Ung2NUx6eXZ3RDdSbkFTeEJmNEltdw?oc=5"
+        },
+        {
+          "name": "Expansión",
+          "title": "El Gobierno francés se expone a una moción de censura al aprobar sin voto parte del presupuesto",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSXJjRWh0cDNMeGpOMlF6cG54Q18xUnAzUE1FOEFJdlJjTXhZT1MxX3ViT19nNmd3UVFOSGFPVmJJdk1KcUtTSTlTTWczbVo5UVptWVl5Vzk2NlpRY01uR1paYkg1OVY3LVgzN1VsNkw3OFJkRURwRE92U29UeUhIc09sZUpqRmNmbXJDR0JhQnMxRDA0bmRublYzeHN4YlpuMl9fZGNTODI1emlhSkt6MmJVamx4a251WklmMdIBvAFBVV95cUxQSGhMb21iUnJ3bzJNRUttMjJ5YkNFcHk2bk5DbzFYTkVtYjAybERQajIzMlVhS3M0Z3l4ME1OVjFBekctS0pYaXZJM1B4SGd6LURwNWZQSU01WG5oUWR5di1xd1FTWllRWmowX3MxUmR0RjFnTlVzRnl4V2pwb1dvdEFBODVKam1rZlQ2OHJjYVduWUwzQ0t6YVZPdGQtMGNYYTFxejRFc3hERWRoeHZmQVJRWDlqbF9iek9kTg?oc=5"
+        },
+        {
+          "name": "Agencia de noticias",
+          "title": "El Gobierno francés se expone a una moción de censura tras adoptar sin voto el presupuesto - EFE",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxVTAwNnIwQXdrT3MwLW1QWTMzTTVDSEtPbE5DTjJ4bEc4NGllYkd3NXBGNUFTOHNydzJTV1hWTTVRWEd4dHlKOVJYWklXNG5nQkgwUTdjVG9qS2MwbGVTVk9GZ0ZfR1pTN19vZ2tiMDQ2bmlJR2pBUQ?oc=5"
+        }
+      ],
+      "wordCount": 507
+    },
+    "blindSpot": "Mientras la atención mediática se centra en la fractura del bloque oficialista con la izquierda, el verdadero eje de poder ha migrado en silencio hacia el partido de Marine Le Pen. Al condicionar su respaldo a la estabilidad presupuestaria y a la credibilidad ante los mercados de deuda, la extrema derecha obtiene un veto tácito sobre el Ejecutivo sin asumir el desgaste de gobernar. El recurso al decretazo no demuestra firmeza institucional, sino una dependencia estructural frente a una oposición nacionalista que maneja los tiempos electorales."
+  },
+  {
     "slug": "cerco-regulatorio-inteligencia-artificial-dilema-seguridad-y500",
     "path": "noticias/cerco-regulatorio-inteligencia-artificial-dilema-seguridad-y500/",
     "title": "El cerco regulatorio a la inteligencia artificial y el dilema de la seguridad criptográfica",

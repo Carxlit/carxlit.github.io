@@ -1,9 +1,4 @@
 {
-  "9a879a868036ccff:w5lcrzlh2": {
-    "relevant": true,
-    "reason": "la imagen muestra a equipos de emergencia y militares ucranianos rescatando a una víctima entre los escombros tras un ataque.",
-    "at": "2026-11-06T11:01:26.453Z"
-  },
   "bf5e973f8ccea403:yolnxv7dm": {
     "relevant": false,
     "reason": "Muestra un logotipo genérico de OpenAI flotando sobre un fondo digital, el cual no representa específicamente el lanzamiento ni las características críticas de GPT-6 Cyber.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a Brad Smith, el presidente de Microsoft, quien es el protagonista mencionado en el resumen y titular de la noticia.",
     "at": "2026-12-09T01:22:21.922Z"
+  },
+  "9988be6e8a665952:2nrahd79b": {
+    "relevant": true,
+    "reason": "La imagen muestra al político francés Sébastien Lecornu en el estrado de la Asamblea Nacional de Francia.",
+    "at": "2026-12-09T02:20:07.393Z"
   }
 }
