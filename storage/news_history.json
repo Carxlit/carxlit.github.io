@@ -511,6 +511,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "LA ULTRADERECHA CONQUISTA UN GOBIERNO REGIONAL EN ALEMANIA",
+      "normalizedTokens": [
+        "ultraderecha",
+        "conquista",
+        "gobierno",
+        "regional",
+        "alemania"
+      ],
+      "date": "2026-12-10T13:27:27.077Z"
+    },
+    {
+      "title": "Terremoto político en Alemania: la llegada de la ultraderecha al poder en Sajonia-Anhalt desata una fuerte crisis en el partido del primer ministro",
+      "normalizedTokens": [
+        "terremoto",
+        "politico",
+        "alemania",
+        "llegada",
+        "ultraderecha",
+        "poder",
+        "sajonia",
+        "anhalt",
+        "desata",
+        "fuerte",
+        "crisis",
+        "partido",
+        "primer",
+        "ministro"
+      ],
+      "date": "2026-12-10T13:27:27.075Z"
+    },
+    {
       "title": "ATENTADO CON DRON EN NARIÑO CONTRA EL PRESIDENTE COLOMBIANO",
       "normalizedTokens": [
         "atentado",
@@ -7539,35 +7570,6 @@
         "says"
       ],
       "date": "2026-11-20T18:18:06.200Z"
-    },
-    {
-      "title": "MISILES RUSOS EN POLONIA IMPACTAN FLANCO ORIENTAL DE LA OTAN",
-      "normalizedTokens": [
-        "misiles",
-        "rusos",
-        "polonia",
-        "impactan",
-        "flanco",
-        "oriental",
-        "otan"
-      ],
-      "date": "2026-11-20T16:56:10.833Z"
-    },
-    {
-      "title": "Misiles rusos caen en territorio de la OTAN horas después de la cumbre de Trump, Xi y Putin",
-      "normalizedTokens": [
-        "misiles",
-        "rusos",
-        "caen",
-        "territorio",
-        "otan",
-        "horas",
-        "despues",
-        "cumbre",
-        "trump",
-        "putin"
-      ],
-      "date": "2026-11-20T16:56:10.829Z"
     }
   ]
 }
