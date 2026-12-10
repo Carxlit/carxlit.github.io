@@ -1,9 +1,4 @@
 {
-  "ea711084bb3d664b:2o3vdgnhi": {
-    "relevant": false,
-    "reason": "La imagen incluye carteles en español (SIN STOCK) y productos con etiquetas en cirílico, por lo que no corresponde a los supermercados de Francia afectados.",
-    "at": "2026-11-07T11:17:04.543Z"
-  },
   "6b12921f32d88742:2o3vdgnhi": {
     "relevant": false,
     "reason": "Muestra un refrigerador doméstico de cocina y no un sistema de refrigeración comercial ni la cadena de frío de supermercados.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra al presidente Abelardo De La Espriella, protagonista principal del hecho noticioso.",
     "at": "2026-12-10T05:16:37.005Z"
+  },
+  "079273013e101828:l2hbls0rd": {
+    "relevant": true,
+    "reason": "Muestra a Abelardo de la Espriella, figura principal mencionada en la noticia, durante una intervención pública.",
+    "at": "2026-12-10T07:17:08.966Z"
   }
 }

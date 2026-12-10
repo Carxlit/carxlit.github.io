@@ -504,9 +504,36 @@
     "https://www.eltiempo.com/mundo/eeuu-y-canada/marco-rubio-rechazo-que-un-eventual-gobierno-de-maria-corina-machado-revise-los-acuerdos-petroleros-entre-venezuela-y-ee-uu-sumamente-destructivo-3608263",
     "https://www.clarin.com/mundo/espera-carcel-tumba-dura-advertencia-abelardo-espriella-sufrir-atentado-dron-colombia_0_fyXT9batjE.html",
     "https://www.clarin.com/mundo/terremoto-politico-alemania-llegada-ultraderecha-poder-sajonia-anhalt-desata-fuerte-crisis-partido-primer-ministro_0_o7Ank0CpA4.html",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss"
+    "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
+    "https://www.abc.es/internacional/espriella-denuncia-intento-atentado-drones-disidencias-farc-20261210074014-nt.html"
   ],
   "processedSignatures": [
+    {
+      "title": "ATAQUE CON DRONES EN PASTO EVOLUCIONA LA GUERRA ASIMÉTRICA COLOMBIANA",
+      "normalizedTokens": [
+        "ataque",
+        "drones",
+        "pasto",
+        "evoluciona",
+        "guerra",
+        "asimetrica",
+        "colombiana"
+      ],
+      "date": "2026-12-10T07:17:11.785Z"
+    },
+    {
+      "title": "De la Espriella denuncia un intento de atentado con drones por disidencias de las FARC",
+      "normalizedTokens": [
+        "espriella",
+        "denuncia",
+        "intento",
+        "atentado",
+        "drones",
+        "disidencias",
+        "farc"
+      ],
+      "date": "2026-12-10T07:17:11.782Z"
+    },
     {
       "title": "ATAQUE CON DRON CONTRA HELICÓPTERO PRESIDENCIAL EN COLOMBIA DEJA UN MUERTO",
       "normalizedTokens": [
@@ -7533,34 +7560,6 @@
         "capitales"
       ],
       "date": "2026-11-20T12:03:01.285Z"
-    },
-    {
-      "title": "MILES DE PERSONAS PROTESTAN EN ITALIA POR SALARIOS Y GASTO PÚBLICO",
-      "normalizedTokens": [
-        "miles",
-        "personas",
-        "protestan",
-        "italia",
-        "salarios",
-        "gasto",
-        "publico"
-      ],
-      "date": "2026-11-20T11:33:00.822Z"
-    },
-    {
-      "title": "Thousands protest across Italy in strike over wages, public spending",
-      "normalizedTokens": [
-        "thousands",
-        "protest",
-        "across",
-        "italy",
-        "strike",
-        "over",
-        "wages",
-        "public",
-        "spending"
-      ],
-      "date": "2026-11-20T11:33:00.821Z"
     }
   ]
 }
