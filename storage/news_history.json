@@ -511,6 +511,39 @@
   ],
   "processedSignatures": [
     {
+      "title": "RUBIO RECHAZA QUE MACHADO REVISE CONTRATOS PETROLEROS VENEZOLANOS",
+      "normalizedTokens": [
+        "rubio",
+        "rechaza",
+        "machado",
+        "revise",
+        "contratos",
+        "petroleros",
+        "venezolanos"
+      ],
+      "date": "2026-12-10T11:25:28.105Z"
+    },
+    {
+      "title": "Marco Rubio rechazó que un eventual gobierno de María Corina Machado revise los acuerdos petroleros entre Venezuela y EE. UU.: 'Sumamente destructivo'",
+      "normalizedTokens": [
+        "marco",
+        "rubio",
+        "rechazo",
+        "eventual",
+        "gobierno",
+        "maria",
+        "corina",
+        "machado",
+        "revise",
+        "acuerdos",
+        "petroleros",
+        "venezuela",
+        "sumamente",
+        "destructivo"
+      ],
+      "date": "2026-12-10T11:25:28.102Z"
+    },
+    {
       "title": "ATAQUES RUSOS EN CHERNIHIV EROSIONAN LAS OPCIONES DIPLOMÁTICAS EN UCRANIA",
       "normalizedTokens": [
         "ataques",
@@ -7535,38 +7568,6 @@
         "instagram"
       ],
       "date": "2026-11-20T15:08:55.480Z"
-    },
-    {
-      "title": "ESPAÑOLES EN EL GULAG: LIBERACIÓN TRAS LA MUERTE DE STALIN",
-      "normalizedTokens": [
-        "espanoles",
-        "gulag",
-        "liberacion",
-        "muerte",
-        "stalin"
-      ],
-      "date": "2026-11-20T14:09:22.751Z"
-    },
-    {
-      "title": "En 1945, la Segunda Guerra Mundial llegó a su fin. Para 286 españoles, la salida no llegó hasta 11 años después en un barco de la Cruz Roja",
-      "normalizedTokens": [
-        "1945",
-        "segunda",
-        "guerra",
-        "mundial",
-        "llego",
-        "fin",
-        "286",
-        "espanoles",
-        "salida",
-        "llego",
-        "anos",
-        "despues",
-        "barco",
-        "cruz",
-        "roja"
-      ],
-      "date": "2026-11-20T14:09:22.749Z"
     }
   ]
 }
