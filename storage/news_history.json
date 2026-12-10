@@ -501,9 +501,38 @@
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
     "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
     "https://www.eltiempo.com/mundo/eeuu-y-canada/mesa-tecnica-entre-colombia-y-estados-unidos-que-se-sabe-del-plan-para-fortalecer-las-capacidades-militares-3608240",
-    "https://www.eltiempo.com/mundo/eeuu-y-canada/marco-rubio-rechazo-que-un-eventual-gobierno-de-maria-corina-machado-revise-los-acuerdos-petroleros-entre-venezuela-y-ee-uu-sumamente-destructivo-3608263"
+    "https://www.eltiempo.com/mundo/eeuu-y-canada/marco-rubio-rechazo-que-un-eventual-gobierno-de-maria-corina-machado-revise-los-acuerdos-petroleros-entre-venezuela-y-ee-uu-sumamente-destructivo-3608263",
+    "https://www.clarin.com/mundo/espera-carcel-tumba-dura-advertencia-abelardo-espriella-sufrir-atentado-dron-colombia_0_fyXT9batjE.html"
   ],
   "processedSignatures": [
+    {
+      "title": "ATENTADO CON DRON EN NARIÑO CONTRA EL PRESIDENTE COLOMBIANO",
+      "normalizedTokens": [
+        "atentado",
+        "dron",
+        "narino",
+        "presidente",
+        "colombiano"
+      ],
+      "date": "2026-12-10T01:28:52.729Z"
+    },
+    {
+      "title": "\"Les espera una cárcel o una tumba\": la dura advertencia de Abelardo de la Espriella tras sufrir un atentado con dron en Colombia",
+      "normalizedTokens": [
+        "espera",
+        "carcel",
+        "tumba",
+        "dura",
+        "advertencia",
+        "abelardo",
+        "espriella",
+        "sufrir",
+        "atentado",
+        "dron",
+        "colombia"
+      ],
+      "date": "2026-12-10T01:28:52.726Z"
+    },
     {
       "title": "RUBIO RECHAZA QUE MACHADO REVISE CONTRATOS PETROLEROS VENEZOLANOS",
       "normalizedTokens": [
@@ -7536,36 +7565,6 @@
         "sostenible"
       ],
       "date": "2026-11-20T11:02:50.639Z"
-    },
-    {
-      "title": "RUSIA ATACA INFRAESTRUCTURA DE KIEV EN RESPUESTA A CRIMEA",
-      "normalizedTokens": [
-        "rusia",
-        "ataca",
-        "infraestructura",
-        "kiev",
-        "respuesta",
-        "crimea"
-      ],
-      "date": "2026-11-20T10:17:51.880Z"
-    },
-    {
-      "title": "Live: Several killed, dozens wounded in Russian attacks that damaged two Kyiv bridges",
-      "normalizedTokens": [
-        "live",
-        "several",
-        "killed",
-        "dozens",
-        "wounded",
-        "russian",
-        "attacks",
-        "that",
-        "damaged",
-        "two",
-        "kyiv",
-        "bridges"
-      ],
-      "date": "2026-11-20T10:17:51.878Z"
     }
   ]
 }
