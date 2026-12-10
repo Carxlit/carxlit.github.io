@@ -1,9 +1,4 @@
 {
-  "6b12921f32d88742:2o3vdgnhi": {
-    "relevant": false,
-    "reason": "Muestra un refrigerador doméstico de cocina y no un sistema de refrigeración comercial ni la cadena de frío de supermercados.",
-    "at": "2026-11-07T11:17:10.662Z"
-  },
   "f274a07eccc42b68:hxrknchsa": {
     "relevant": true,
     "reason": "Muestra un incendio forestal en una zona montañosa durante la noche, representando directamente la lucha nocturna contra el fuego descrita en el titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a Abelardo de la Espriella, figura principal mencionada en la noticia, durante una intervención pública.",
     "at": "2026-12-10T07:17:08.966Z"
+  },
+  "a612c5a8e52942f5:clbkcxrms": {
+    "relevant": true,
+    "reason": "Muestra la escena de emergencia e incendio provocada por el ataque con explosivos en El Tarra, Catatumbo.",
+    "at": "2026-12-10T08:31:51.783Z"
   }
 }

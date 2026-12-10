@@ -505,9 +505,39 @@
     "https://www.clarin.com/mundo/espera-carcel-tumba-dura-advertencia-abelardo-espriella-sufrir-atentado-dron-colombia_0_fyXT9batjE.html",
     "https://www.clarin.com/mundo/terremoto-politico-alemania-llegada-ultraderecha-poder-sajonia-anhalt-desata-fuerte-crisis-partido-primer-ministro_0_o7Ank0CpA4.html",
     "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
-    "https://www.abc.es/internacional/espriella-denuncia-intento-atentado-drones-disidencias-farc-20261210074014-nt.html"
+    "https://www.abc.es/internacional/espriella-denuncia-intento-atentado-drones-disidencias-farc-20261210074014-nt.html",
+    "https://www.europapress.es/internacional/noticia-menos-tres-muertos-incluido-menor-doce-heridos-ataque-drones-noreste-colombia-20261210044217.html"
   ],
   "processedSignatures": [
+    {
+      "title": "DRONES TÁCTICOS EN EL CATATUMBO CAMBIAN EL CONFLICTO COLOMBIANO",
+      "normalizedTokens": [
+        "drones",
+        "tacticos",
+        "catatumbo",
+        "cambian",
+        "conflicto",
+        "colombiano"
+      ],
+      "date": "2026-12-10T08:31:54.146Z"
+    },
+    {
+      "title": "Al menos tres muertos, incluido un menor, y doce heridos en un ataque con drones en el noreste de Colombia",
+      "normalizedTokens": [
+        "menos",
+        "tres",
+        "muertos",
+        "incluido",
+        "menor",
+        "doce",
+        "heridos",
+        "ataque",
+        "drones",
+        "noreste",
+        "colombia"
+      ],
+      "date": "2026-12-10T08:31:54.143Z"
+    },
     {
       "title": "ATAQUE CON DRONES EN PASTO EVOLUCIONA LA GUERRA ASIMÉTRICA COLOMBIANA",
       "normalizedTokens": [
@@ -7535,31 +7565,6 @@
         "cuba"
       ],
       "date": "2026-11-20T13:13:52.636Z"
-    },
-    {
-      "title": "DATABRICKS Y LA RESTRUCTURACIÓN SILENCIOSA DEL CAPITALISMO ALGORÍTMICO",
-      "normalizedTokens": [
-        "databricks",
-        "restructuracion",
-        "silenciosa",
-        "capitalismo",
-        "algoritmico"
-      ],
-      "date": "2026-11-20T12:03:01.288Z"
-    },
-    {
-      "title": "Databricks gana el premio A-Team de inteligencia artificial en los mercados de capitales",
-      "normalizedTokens": [
-        "databricks",
-        "gana",
-        "premio",
-        "team",
-        "inteligencia",
-        "artificial",
-        "mercados",
-        "capitales"
-      ],
-      "date": "2026-11-20T12:03:01.285Z"
     }
   ]
 }

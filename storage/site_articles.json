@@ -1,5 +1,108 @@
 [
   {
+    "slug": "ataque-drones-catatumbo-expone-mutacion-conflicto-wr6e",
+    "path": "noticias/ataque-drones-catatumbo-expone-mutacion-conflicto-wr6e/",
+    "title": "Ataque con drones en el Catatumbo expone la mutación del conflicto armado colombiano",
+    "headline": "DRONES TÁCTICOS EN EL CATATUMBO CAMBIAN EL CONFLICTO COLOMBIANO",
+    "dek": "La incursión con explosivos guiados desde el aire en El Tarra causó tres muertes y dejó doce heridos. El hecho evidencia la sofisticación de los grupos irregulares frente a las respuestas defensivas del Estado.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "Europa Press",
+    "image": "img/ataque-drones-catatumbo-expone-mutacion-conflicto-wr6e.jpg",
+    "photo": "img/ataque-drones-catatumbo-expone-mutacion-conflicto-wr6e-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "h04la6EaOBs",
+      "title": "¡Segundo ataque con drones en Colombia! 3 muertos en El Tarra",
+      "channel": "Mundo al Día"
+    },
+    "publishedAt": "2026-12-10T08:31:53.910Z",
+    "article": {
+      "slug": "ataque-drones-catatumbo-expone-mutacion-conflicto-wr6e",
+      "title": "Ataque con drones en el Catatumbo expone la mutación del conflicto armado colombiano",
+      "dek": "La incursión con explosivos guiados desde el aire en El Tarra causó tres muertes y dejó doce heridos. El hecho evidencia la sofisticación de los grupos irregulares frente a las respuestas defensivas del Estado.",
+      "keyFacts": [
+        "Ataque con drones y explosivos en el barrio 1.º de Enero del municipio de El Tarra, departamento de Norte de Santander.",
+        "El balance provisional reporta tres personas fallecidas, entre ellas un menor de edad, y doce heridos.",
+        "El presidente Abelardo de la Espriella calificó el hecho de \"atentado narcoterrorista\" y dispuso la evacuación aérea de las víctimas.",
+        "La oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos en Colombia solicitó un cese inmediato de hostilidades y garantías para la misión médica."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Un ataque perpetrado con artefactos aéreos no tripulados y cargas explosivas sacudió el barrio 1.º de Enero en el municipio de El Tarra, ubicado en la estratégica región del Catatumbo, departamento de Norte de Santander. El saldo preliminar suministrado por las autoridades locales confirma tres personas muertas, entre las cuales figura un menor de edad, así como doce heridos de diversa gravedad.",
+            "Tras la agresión, el presidente de Colombia, Abelardo de la Espriella, condenó lo sucedido tildándolo de \"barbarie\" y \"atentado narcoterrorista\". El mandatario informó sobre el contacto directo con el alcalde de El Tarra y el gobernador del departamento para coordinar el transporte aéreo de emergencia, la atención médica de los afectados y la reconstrucción de las viviendas destruidas por las detonaciones."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El departamento de Norte de Santander y, de manera particular, la subregión del Catatumbo, ha sido históricamente un epicentro de disputas entre diversas estructuras armadas ilegales debido a su posición fronteriza y su relevancia para las rutas del narcotráfico. El uso de drones armados en esta zona no representa un evento aislado, sino la consolidación de un cambio táctico por parte de organizaciones criminales que buscan maximizar el daño con un bajo costo operativo.",
+            "Ante la gravedad del ataque, la oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos en Colombia emitió un pronunciamiento haciendo un llamado urgente al cese de las hostilidades. El organismo internacional recordó a los actores en conflicto la obligatoriedad de cumplir el Derecho Internacional Humanitario, enfatizando la protección debida a la población civil y el personal humanitario desplegado en la zona."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El verdadero punto ciego de este suceso sobrepasa el rechazo ejecutivo y la retórica punitiva. La incorporación de drones comerciales adaptados para transportar explosivos demuestra que los grupos irregulares han logrado sortear las capacidades de contención del Estado, estableciendo un dominio del espacio aéreo a baja altitud sobre el cual las Fuerzas Militares carecen de neutralización efectiva en áreas rurales remotas.",
+            "Mientras el debate público se enfoca en las promesas gubernamentales de persecución judicial, la realidad táctica sugiere que la simetría tecnológica se está reduciendo. La disponibilidad de componentes electrónicos accesibles permite a las economías criminales ejecutar bombardeos de precisión sin arriesgar personal en tierra, alterando sustancialmente la ecuación de riesgo militar e institucional en Colombia."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Los grupos irregulares y las redes del narcotráfico que operan en la frontera norte ganan margen de maniobra al demostrar que pueden infligir bajas a distancia y desestabilizar la presencia gubernamental con inversiones financieras mínimas.",
+            "Por el contrario, la población civil del Catatumbo asume el costo principal en términos de vidas humanas, desplazamiento y vulneración sistemática de sus derechos. Por su parte, el Gobierno central pierde capacidad de disuasión y ve cuestionada la efectividad de sus dispositivos de inteligencia y defensa perimetral en regiones vulnerables."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Será determinante monitorear las eventuales adquisiciones o despliegues de tecnología antidrón por parte de las Fuerzas Armadas colombianas para contrarrestar los ataques aéreos no convencionales en áreas de alta conflictividad.",
+            "Asimismo, conviene observar las implicaciones en la política de seguridad fronteriza, la respuesta de las autoridades locales ante las solicitudes de asistencia humanitaria y la evolución de las investigaciones para identificar formalmente la autoría intelectual y material del ataque."
+          ]
+        }
+      ],
+      "tags": [
+        "Colombia",
+        "Catatumbo",
+        "Drones",
+        "Seguridad National",
+        "Conflicto Armado",
+        "PuntoCiego"
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "title": "Al menos tres muertos, incluido un menor, y doce heridos en un ataque con drones en el noreste de Colombia",
+          "url": "https://www.europapress.es/internacional/noticia-menos-tres-muertos-incluido-menor-doce-heridos-ataque-drones-noreste-colombia-20261210044217.html"
+        },
+        {
+          "name": "Notimérica",
+          "title": "Al menos tres muertos, incluido un menor, y doce heridos en un ataque con drones en el noreste de Colombia",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVTkycFBGOEFIZTJyNmlfWmVYVV9JRXpRR3VmTUZBZEthNVRIMUtsZHhKak1ZS1c5dmF6ZGZfQWxnS2hlTFd1cG0yOG5DZWhRT0Y1aHh3UHhId3pNMzl4Y1pxZk1WUUpUMlQ4ZUNBdFJWTXdsU0Fjb1pOM1laY2I4RmxyZlM5bG9PVTZXTWVlNUIxeHlfSFhXTVExSHkyaU9kcEg5ZGI5MXRNQ19tYXdnXy0yYV9ELUt1bnh2RW5kUDVSNENuT2dna1R3Yk1VMzhhRTZFTnpBRTdlcHpzMTdlOUpZTVc?oc=5"
+        },
+        {
+          "name": "Minuto60",
+          "title": "Terror en El Tarra: ataque con drones deja tres muertos, incluido un menor de edad, y 15 heridos",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcUxySjlPd29iUU1wdk5QYWFTVVBVUElMazYwRUV1QkwxclFDTEVhdUNaeU9pX3JVRTAwdV9WdjgwTXdtWU03TjVNZjBmVU9ISGFBWXdpbEZvYm1UT3o3bUNHTlFRa3E4dDV6cWk1Um1xQi1UUnVteEpoUy1sMmN1eThWLWRVSE9Fa19IVlBCaVhhQQ?oc=5"
+        },
+        {
+          "name": "AlbertoNews",
+          "title": "Un nuevo ataque con drones deja tres muertos y quince heridos en el noreste de Colombia",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbUsyT3hRd3owc2NBcmpPeGtmNmNVbnVuY0ktVGFVbTEzTXpnQUN4WHBVWExIcHhnNVJlMmZxTWJodE9qNG9ZNjVhMGY2THJ6YTlYSlhJSVgxM191ZVNfRFhvNE52MnNzNmpCZE1NeTRJOW9IeEFaU253Tkw3a2JOYlhxUmRKMndLWjVZTlJCX1NQVUg5cnI1R01Mdmd0a0txNHVPTGl1TVJ4NUxHVlRSa0pVT3VvQ2owLXFOTi1VRDhNbnlhUjJr?oc=5"
+        },
+        {
+          "name": "Deia",
+          "title": "Tres muertos, incluido un menor, en un ataque con drones que presuntamente tenía como objetivo al presidente de Colombia",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUVzSmdhX0lLa0RtTWZVSm91MEhZSHVlYm01b241b21HTmhGeUhkNlRfY2hwS1VGU09YVUw3QXFrY25xdEEzMFhHM0pPSmFPT2JUcVJ4WlJZa3JvN3VVOC1CSzE4UWh3VFdIbmpuYjFPNk9Hb0trMGdpRy1qSlphWUk3VUJXQ08zWTgxZ3E0b9IBlAFBVV95cUxOVjFjMGdWdE9RUkFpVkQyQkpTVWsybkJYS3I2dEl5OG5jN05aeXBqdldmQTVHdkNaeG5ESjBFdXV1ekpPY1I5MVZKeHM3RE9Bb3ZDWWo3RTBTWlpMVWhRbDVpRzZsWTBVVXNMclc1RmtQMER3RHJZUDE1eUp4eVNnd2VlWEFna1pTZ29pb3ZqQ1BUa2cz?oc=5"
+        }
+      ],
+      "wordCount": 566
+    },
+    "blindSpot": "La progresiva adopción de tecnología aérea no tripulada de bajo costo por parte de grupos narcoarmados invalida la ventaja táctica tradicional de las fuerzas estatales en la frontera. La narrativa oficial se enfoca en la retórica de persecución criminal, ocultando la falta de sistemas de defensa antidrón y la vulnerabilidad operativa del Estado frente a la democratización de la guerra asimétrica en la región del Catatumbo."
+  },
+  {
     "slug": "ataque-drones-pasto-redefine-amenaza-tactica-aray",
     "path": "noticias/ataque-drones-pasto-redefine-amenaza-tactica-aray/",
     "title": "El ataque con drones en Pasto redefine la amenaza táctica en el sur colombiano",
