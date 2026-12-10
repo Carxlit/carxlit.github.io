@@ -502,9 +502,41 @@
     "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
     "https://www.eltiempo.com/mundo/eeuu-y-canada/mesa-tecnica-entre-colombia-y-estados-unidos-que-se-sabe-del-plan-para-fortalecer-las-capacidades-militares-3608240",
     "https://www.eltiempo.com/mundo/eeuu-y-canada/marco-rubio-rechazo-que-un-eventual-gobierno-de-maria-corina-machado-revise-los-acuerdos-petroleros-entre-venezuela-y-ee-uu-sumamente-destructivo-3608263",
-    "https://www.clarin.com/mundo/espera-carcel-tumba-dura-advertencia-abelardo-espriella-sufrir-atentado-dron-colombia_0_fyXT9batjE.html"
+    "https://www.clarin.com/mundo/espera-carcel-tumba-dura-advertencia-abelardo-espriella-sufrir-atentado-dron-colombia_0_fyXT9batjE.html",
+    "https://www.clarin.com/mundo/terremoto-politico-alemania-llegada-ultraderecha-poder-sajonia-anhalt-desata-fuerte-crisis-partido-primer-ministro_0_o7Ank0CpA4.html"
   ],
   "processedSignatures": [
+    {
+      "title": "LA ULTRADERECHA CONQUISTA UN GOBIERNO REGIONAL EN ALEMANIA",
+      "normalizedTokens": [
+        "ultraderecha",
+        "conquista",
+        "gobierno",
+        "regional",
+        "alemania"
+      ],
+      "date": "2026-12-10T02:35:30.801Z"
+    },
+    {
+      "title": "Terremoto político en Alemania: la llegada de la ultraderecha al poder en Sajonia-Anhalt desata una fuerte crisis en el partido del primer ministro",
+      "normalizedTokens": [
+        "terremoto",
+        "politico",
+        "alemania",
+        "llegada",
+        "ultraderecha",
+        "poder",
+        "sajonia",
+        "anhalt",
+        "desata",
+        "fuerte",
+        "crisis",
+        "partido",
+        "primer",
+        "ministro"
+      ],
+      "date": "2026-12-10T02:35:30.796Z"
+    },
     {
       "title": "ATENTADO CON DRON EN NARIÑO CONTRA EL PRESIDENTE COLOMBIANO",
       "normalizedTokens": [
@@ -7537,34 +7569,6 @@
         "encanta"
       ],
       "date": "2026-11-20T11:17:24.201Z"
-    },
-    {
-      "title": "EL COLAPSO DEL RECICLAJE TEXTIL DEJA SIN MARGEN A LAS ONG",
-      "normalizedTokens": [
-        "colapso",
-        "reciclaje",
-        "textil",
-        "deja",
-        "margen",
-        "ong"
-      ],
-      "date": "2026-11-20T11:02:50.648Z"
-    },
-    {
-      "title": "Crisis en los contenedores de ropa: Humana y Cáritas Toledo reducen su recogida porque \"ha dejado de ser sostenible\"",
-      "normalizedTokens": [
-        "crisis",
-        "contenedores",
-        "ropa",
-        "humana",
-        "caritas",
-        "toledo",
-        "reducen",
-        "recogida",
-        "dejado",
-        "sostenible"
-      ],
-      "date": "2026-11-20T11:02:50.639Z"
     }
   ]
 }
