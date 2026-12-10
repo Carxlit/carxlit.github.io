@@ -503,9 +503,38 @@
     "https://www.eltiempo.com/mundo/eeuu-y-canada/mesa-tecnica-entre-colombia-y-estados-unidos-que-se-sabe-del-plan-para-fortalecer-las-capacidades-militares-3608240",
     "https://www.eltiempo.com/mundo/eeuu-y-canada/marco-rubio-rechazo-que-un-eventual-gobierno-de-maria-corina-machado-revise-los-acuerdos-petroleros-entre-venezuela-y-ee-uu-sumamente-destructivo-3608263",
     "https://www.clarin.com/mundo/espera-carcel-tumba-dura-advertencia-abelardo-espriella-sufrir-atentado-dron-colombia_0_fyXT9batjE.html",
-    "https://www.clarin.com/mundo/terremoto-politico-alemania-llegada-ultraderecha-poder-sajonia-anhalt-desata-fuerte-crisis-partido-primer-ministro_0_o7Ank0CpA4.html"
+    "https://www.clarin.com/mundo/terremoto-politico-alemania-llegada-ultraderecha-poder-sajonia-anhalt-desata-fuerte-crisis-partido-primer-ministro_0_o7Ank0CpA4.html",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "ATAQUE CON DRON CONTRA HELICÓPTERO PRESIDENCIAL EN COLOMBIA DEJA UN MUERTO",
+      "normalizedTokens": [
+        "ataque",
+        "dron",
+        "helicoptero",
+        "presidencial",
+        "colombia",
+        "deja",
+        "muerto"
+      ],
+      "date": "2026-12-10T05:16:42.031Z"
+    },
+    {
+      "title": "Colombia’s president says drone missed him but killed a woman",
+      "normalizedTokens": [
+        "colombia",
+        "president",
+        "says",
+        "drone",
+        "missed",
+        "him",
+        "but",
+        "killed",
+        "woman"
+      ],
+      "date": "2026-12-10T05:16:42.028Z"
+    },
     {
       "title": "LA ULTRADERECHA CONQUISTA UN GOBIERNO REGIONAL EN ALEMANIA",
       "normalizedTokens": [
@@ -7532,43 +7561,6 @@
         "spending"
       ],
       "date": "2026-11-20T11:33:00.821Z"
-    },
-    {
-      "title": "ANTONIO CARMONA REIVINDICA LA DIVERSIDAD CULTURAL Y LA EVOLUCIÓN MUSICAL EN ESPAÑA",
-      "normalizedTokens": [
-        "antonio",
-        "carmona",
-        "reivindica",
-        "diversidad",
-        "cultural",
-        "evolucion",
-        "musical",
-        "espana"
-      ],
-      "date": "2026-11-20T11:17:24.204Z"
-    },
-    {
-      "title": "Antonio Carmona: “Nuestro país se está convirtiendo en un abanico de gente que viene de Marruecos, de Venezuela, de Colombia… Todo eso viene a enriquecer nuestra cultura y me encanta”",
-      "normalizedTokens": [
-        "antonio",
-        "carmona",
-        "nuestro",
-        "pais",
-        "convirtiendo",
-        "abanico",
-        "gente",
-        "viene",
-        "marruecos",
-        "venezuela",
-        "colombia",
-        "eso",
-        "viene",
-        "enriquecer",
-        "nuestra",
-        "cultura",
-        "encanta"
-      ],
-      "date": "2026-11-20T11:17:24.201Z"
     }
   ]
 }

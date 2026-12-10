@@ -1,9 +1,4 @@
 {
-  "5b156c557273533e:2o3vdgnhi": {
-    "relevant": false,
-    "reason": "La imagen muestra una escena genérica de compras en un supermercado y no ilustra un ciberataque, la cadena de frío ni la pérdida de alimentos.",
-    "at": "2026-11-07T11:16:51.164Z"
-  },
   "ea711084bb3d664b:2o3vdgnhi": {
     "relevant": false,
     "reason": "La imagen incluye carteles en español (SIN STOCK) y productos con etiquetas en cirílico, por lo que no corresponde a los supermercados de Francia afectados.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a Friedrich Merz, líder de la CDU alemana, partido mencionado directamente en el contexto de la noticia.",
     "at": "2026-12-10T02:35:25.791Z"
+  },
+  "ed9ff425649b91c1:nqwdcho0j": {
+    "relevant": true,
+    "reason": "Muestra al presidente Abelardo De La Espriella, protagonista principal del hecho noticioso.",
+    "at": "2026-12-10T05:16:37.005Z"
   }
 }
