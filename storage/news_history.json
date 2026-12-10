@@ -500,9 +500,43 @@
     "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help",
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
     "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-    "https://www.eltiempo.com/mundo/eeuu-y-canada/mesa-tecnica-entre-colombia-y-estados-unidos-que-se-sabe-del-plan-para-fortalecer-las-capacidades-militares-3608240"
+    "https://www.eltiempo.com/mundo/eeuu-y-canada/mesa-tecnica-entre-colombia-y-estados-unidos-que-se-sabe-del-plan-para-fortalecer-las-capacidades-militares-3608240",
+    "https://www.eltiempo.com/mundo/eeuu-y-canada/marco-rubio-rechazo-que-un-eventual-gobierno-de-maria-corina-machado-revise-los-acuerdos-petroleros-entre-venezuela-y-ee-uu-sumamente-destructivo-3608263"
   ],
   "processedSignatures": [
+    {
+      "title": "RUBIO RECHAZA QUE MACHADO REVISE CONTRATOS PETROLEROS VENEZOLANOS",
+      "normalizedTokens": [
+        "rubio",
+        "rechaza",
+        "machado",
+        "revise",
+        "contratos",
+        "petroleros",
+        "venezolanos"
+      ],
+      "date": "2026-12-10T00:13:28.375Z"
+    },
+    {
+      "title": "Marco Rubio rechazó que un eventual gobierno de María Corina Machado revise los acuerdos petroleros entre Venezuela y EE. UU.: 'Sumamente destructivo'",
+      "normalizedTokens": [
+        "marco",
+        "rubio",
+        "rechazo",
+        "eventual",
+        "gobierno",
+        "maria",
+        "corina",
+        "machado",
+        "revise",
+        "acuerdos",
+        "petroleros",
+        "venezuela",
+        "sumamente",
+        "destructivo"
+      ],
+      "date": "2026-12-10T00:13:28.373Z"
+    },
     {
       "title": "COLOMBIA Y ESTADOS UNIDOS NEGOCIAN PLAN DE CAPACIDADES MILITARES",
       "normalizedTokens": [
@@ -7532,37 +7566,6 @@
         "bridges"
       ],
       "date": "2026-11-20T10:17:51.878Z"
-    },
-    {
-      "title": "ACTUALIZACIÓN: MISILES RUSOS GOLPEAN KIEV Y DAÑAN TRES PUENTES",
-      "normalizedTokens": [
-        "actualizacion",
-        "misiles",
-        "rusos",
-        "golpean",
-        "kiev",
-        "danan",
-        "tres",
-        "puentes"
-      ],
-      "date": "2026-11-20T07:16:07.914Z"
-    },
-    {
-      "title": "Al menos tres muertos y 15 heridos en un \"ataque masivo\" ruso contra Kiev que daña tres puentes",
-      "normalizedTokens": [
-        "menos",
-        "tres",
-        "muertos",
-        "heridos",
-        "ataque",
-        "masivo",
-        "ruso",
-        "kiev",
-        "dana",
-        "tres",
-        "puentes"
-      ],
-      "date": "2026-11-20T07:16:07.911Z"
     }
   ]
 }

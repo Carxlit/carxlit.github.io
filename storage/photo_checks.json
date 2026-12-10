@@ -1,9 +1,4 @@
 {
-  "bf2a2f729104d1b2:7sl6t6i52": {
-    "relevant": true,
-    "reason": "La imagen muestra una línea de ensamblaje automatizada con brazos robóticos industriales, lo cual ilustra adecuadamente una noticia sobre robótica y automatización industrial.",
-    "at": "2026-11-06T21:25:39.031Z"
-  },
   "a15b70aad7616f1c:x4go1b6jb": {
     "relevant": false,
     "reason": "La persona de la foto es Stephen Yaxley-Towniten (Tommy Robinson), no Stephen Miller.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a la delegación junto a las banderas de Colombia y Estados Unidos, lo que ilustra una reunión bilateral de defensa.",
     "at": "2026-12-09T23:04:52.639Z"
+  },
+  "dbc231aedf66c90b:mj8fq0u34": {
+    "relevant": true,
+    "reason": "muestra a los dos protagonistas mencionados en el titular, Marco Rubio y María Corina Machado.",
+    "at": "2026-12-10T00:13:24.454Z"
   }
 }
