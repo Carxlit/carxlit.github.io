@@ -511,6 +511,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "ATENTADO CON DRON EN NARIÑO CONTRA EL PRESIDENTE COLOMBIANO",
+      "normalizedTokens": [
+        "atentado",
+        "dron",
+        "narino",
+        "presidente",
+        "colombiano"
+      ],
+      "date": "2026-12-10T12:26:28.371Z"
+    },
+    {
+      "title": "\"Les espera una cárcel o una tumba\": la dura advertencia de Abelardo de la Espriella tras sufrir un atentado con dron en Colombia",
+      "normalizedTokens": [
+        "espera",
+        "carcel",
+        "tumba",
+        "dura",
+        "advertencia",
+        "abelardo",
+        "espriella",
+        "sufrir",
+        "atentado",
+        "dron",
+        "colombia"
+      ],
+      "date": "2026-12-10T12:26:28.369Z"
+    },
+    {
       "title": "RUBIO RECHAZA QUE MACHADO REVISE CONTRATOS PETROLEROS VENEZOLANOS",
       "normalizedTokens": [
         "rubio",
@@ -7540,34 +7568,6 @@
         "putin"
       ],
       "date": "2026-11-20T16:56:10.829Z"
-    },
-    {
-      "title": "META AUTOMATIZA LA RUPTURA SOCIAL Y CONCENTRA DATOS DE USUARIOS",
-      "normalizedTokens": [
-        "meta",
-        "automatiza",
-        "ruptura",
-        "social",
-        "concentra",
-        "datos",
-        "usuarios"
-      ],
-      "date": "2026-11-20T15:08:55.484Z"
-    },
-    {
-      "title": "Muse de Meta permite dejar de seguir a quienes no te siguen de vuelta en Instagram",
-      "normalizedTokens": [
-        "muse",
-        "meta",
-        "permite",
-        "dejar",
-        "seguir",
-        "quienes",
-        "siguen",
-        "vuelta",
-        "instagram"
-      ],
-      "date": "2026-11-20T15:08:55.480Z"
     }
   ]
 }
