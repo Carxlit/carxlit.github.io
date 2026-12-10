@@ -1,9 +1,4 @@
 {
-  "a8cb4598a7ccf9c5:pbh3vl3vu": {
-    "relevant": true,
-    "reason": "Muestra a Abelardo de la Espriella portando la banda presidencial y los símbolos oficiales de Colombia, representando directamente al mandatario y su gobierno mencionados en el tit",
-    "at": "2026-11-07T11:46:51.033Z"
-  },
   "d953e26b1dcfe763:xhncc4hhv": {
     "relevant": true,
     "reason": "Muestra a Santiago Peña y Pedro Alliana, los dos protagonistas principales mencionados en el titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a los equipos de emergencia trabajando entre los escombros tras un ataque destructivo en Ucrania.",
     "at": "2026-12-10T08:46:44.153Z"
+  },
+  "72454fcb95456198:ek5ikllmt": {
+    "relevant": true,
+    "reason": "La imagen muestra a Jensen Huang, director ejecutivo de Nvidia y protagonista central del titular.",
+    "at": "2026-12-10T23:04:16.003Z"
   }
 }

@@ -507,9 +507,37 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
     "https://www.abc.es/internacional/espriella-denuncia-intento-atentado-drones-disidencias-farc-20261210074014-nt.html",
     "https://www.europapress.es/internacional/noticia-menos-tres-muertos-incluido-menor-doce-heridos-ataque-drones-noreste-colombia-20261210044217.html",
-    "https://www.euronews.com/video/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre"
+    "https://www.euronews.com/video/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYTktWHdiTHVrc0pPYkh6SlVXZXhiYlQ3V2tPMzRjQWJMcWV5ZWRhcklnMHpMcGhCdFZvWnVpdnJOX2NqdzNYNXdId1RwbWJwMXFwQ2gyV0FmVmx5OUs5Z0ZGYnp0eFhzVnU4Zk0xeVB6VDhCN0VPdWdrdDhIQTRGZHZ2aHM3YXB1ZnRBYVhmYw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "JENSEN HUANG ADMITE FALLAS DE SEGURIDAD EN NVIDIA",
+      "normalizedTokens": [
+        "jensen",
+        "huang",
+        "admite",
+        "fallas",
+        "seguridad",
+        "nvidia"
+      ],
+      "date": "2026-12-10T23:04:18.596Z"
+    },
+    {
+      "title": "CEO de Nvidia, Jensen Huang, se disculpa por su mal juicio en materia de seguridad",
+      "normalizedTokens": [
+        "ceo",
+        "nvidia",
+        "jensen",
+        "huang",
+        "disculpa",
+        "mal",
+        "juicio",
+        "materia",
+        "seguridad"
+      ],
+      "date": "2026-12-10T23:04:18.594Z"
+    },
     {
       "title": "LA ULTRADERECHA CONQUISTA UN GOBIERNO REGIONAL EN ALEMANIA",
       "normalizedTokens": [
@@ -7543,33 +7571,6 @@
         "2026"
       ],
       "date": "2026-11-20T19:09:44.561Z"
-    },
-    {
-      "title": "MOSCÚ PROPONE DIÁLOGO A EUROPA MIENTRAS ESCALA LA TENSIÓN",
-      "normalizedTokens": [
-        "moscu",
-        "propone",
-        "dialogo",
-        "europa",
-        "mientras",
-        "escala",
-        "tension"
-      ],
-      "date": "2026-11-20T18:18:06.209Z"
-    },
-    {
-      "title": "Ukraine updates: Russian attack 'one of largest,' Zelenskyy says",
-      "normalizedTokens": [
-        "ukraine",
-        "updates",
-        "russian",
-        "attack",
-        "one",
-        "largest",
-        "zelenskyy",
-        "says"
-      ],
-      "date": "2026-11-20T18:18:06.200Z"
     }
   ]
 }

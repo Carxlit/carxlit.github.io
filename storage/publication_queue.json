@@ -25653,5 +25653,145 @@
     "maxAttempts": 3,
     "createdAt": "2026-12-10T13:27:27.060Z",
     "igDeferred": true
+  },
+  {
+    "id": "queue-1796943858583-jknsl",
+    "news": {
+      "id": "ek5ikllmt",
+      "originalUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYTktWHdiTHVrc0pPYkh6SlVXZXhiYlQ3V2tPMzRjQWJMcWV5ZWRhcklnMHpMcGhCdFZvWnVpdnJOX2NqdzNYNXdId1RwbWJwMXFwQ2gyV0FmVmx5OUs5Z0ZGYnp0eFhzVnU4Zk0xeVB6VDhCN0VPdWdrdDhIQTRGZHZ2aHM3YXB1ZnRBYVhmYw?oc=5",
+      "originalTitle": "CEO de Nvidia, Jensen Huang, se disculpa por su mal juicio en materia de seguridad",
+      "sourceName": "Seattle Post-Intelligencer",
+      "category": "TECNOLOGÍA & IA",
+      "urgencyScore": 78,
+      "headline": "JENSEN HUANG ADMITE FALLAS DE SEGURIDAD EN NVIDIA",
+      "subHeadline": "El director ejecutivo de Nvidia se disculpó públicamente tras reconocer un error de juicio en las políticas de seguridad de la corporación. El anuncio reaviva la atención regulatoria sobre la posición dominante de la tecnológica en el mercado global.",
+      "blindSpotAngle": "Más allá de la disculpa corporativa, el gesto de Huang refleja la creciente vulnerabilidad operativa que enfrenta Nvidia mientras equilibra el desarrollo acelerado de hardware de inteligencia artificial con los estrictos requerimientos de ciberseguridad nacional. La admisión busca desactivar investigaciones de supervisión estatal antes de que afecten contratos clave con el sector público y de defensa.",
+      "facebookPost": "El director ejecutivo de Nvidia, Jensen Huang, ofreció una disculpa pública tras admitir una falta de criterio en la gestión de seguridad corporativa. La versión oficial presenta el incidente como un traspié administrativo interno resuelto con prontitud por la alta gerencia.\n\nSin embargo, en el tablero del monopolio de semiconductores de inteligencia artificial, las disculpas ejecutivas rara vez son meros actos de contrición. Detrás de esta declaración yace la presión incesante de agencias de inteligencia y reguladores que exigen garantías absolutas en la cadena de custodia de tecnología de doble uso militar y comercial.\n\n¿Constituye esta admisión un ejercicio sincero de transparencia corporativa o una maniobra preventiva para contener sanciones regulatorias de mayor alcance?\n\nFuente: Seattle Post-Intelligencer\n\n#Nvidia #Tecnología #PuntoCiego",
+      "telegramPost": "<b>JENSEN HUANG ADMITE FALLAS DE SEGURIDAD EN NVIDIA</b>\n\n• <b>Qué ocurrió:</b> El CEO de Nvidia, Jensen Huang, se disculpó públicamente por lo que calificó como una falta de juicio en materias de seguridad dentro de la compañía.\n• <b>Por qué importa:</b> En pleno auge de la infraestructura global para inteligencia artificial, cualquier vulnerabilidad o falta de rigor estratégico en Nvidia repercute directamente en la ciberseguridad industrial de Occidente.\n• <b>Qué sigue:</b> Se anticipa un endurecimiento en las auditorías internas de la tecnológica y un escrutinio más estricto por parte de los organismos reguladores estadounidenses.",
+      "linkedInPost": "La reciente disculpa del CEO de Nvidia, Jensen Huang, por deficiencias de juicio en materia de seguridad subraya los crecientes riesgos de cumplimiento que enfrentan las corporaciones semiconductoras en el epicentro de la inteligencia artificial. Cuando una firma concentra una cuota de mercado determinante en chips avanzados, los fallos de gobernanza corporativa trascienden el ámbito contable para convertirse en vulnerabilidades de riesgo país. El episodio refuerza la necesidad de integrar la ciberseguridad y la evaluación de riesgos geopolíticos en el núcleo de la toma de decisiones ejecutivas en el sector tecnológico.\n\nFuente: Seattle Post-Intelligencer\n\n#Semiconductores #Ciberseguridad #PuntoCiego",
+      "blueskyPost": "La disculpa de Jensen Huang en Nvidia por fallas de seguridad oculta la enorme presión estatal sobre la cadena de suministro de microchips de inteligencia artificial. #PuntoCiego #IA",
+      "copies": {
+        "facebook": "El director ejecutivo de Nvidia, Jensen Huang, ofreció una disculpa pública tras admitir una falta de criterio en la gestión de seguridad corporativa. La versión oficial presenta el incidente como un traspié administrativo interno resuelto con prontitud por la alta gerencia.\n\nSin embargo, en el tablero del monopolio de semiconductores de inteligencia artificial, las disculpas ejecutivas rara vez son meros actos de contrición. Detrás de esta declaración yace la presión incesante de agencias de inteligencia y reguladores que exigen garantías absolutas en la cadena de custodia de tecnología de doble uso militar y comercial.\n\n¿Constituye esta admisión un ejercicio sincero de transparencia corporativa o una maniobra preventiva para contener sanciones regulatorias de mayor alcance?\n\n#Nvidia #Tecnología #PuntoCiego",
+        "telegram": "<b>JENSEN HUANG ADMITE FALLAS DE SEGURIDAD EN NVIDIA</b>\n\n• <b>Qué ocurrió:</b> El CEO de Nvidia, Jensen Huang, se disculpó públicamente por lo que calificó como una falta de juicio en materias de seguridad dentro de la compañía.\n• <b>Por qué importa:</b> En pleno auge de la infraestructura global para inteligencia artificial, cualquier vulnerabilidad o falta de rigor estratégico en Nvidia repercute directamente en la ciberseguridad industrial de Occidente.\n• <b>Qué sigue:</b> Se anticipa un endurecimiento en las auditorías internas de la tecnológica y un escrutinio más estricto por parte de los organismos reguladores estadounidenses.",
+        "bluesky": "La disculpa de Jensen Huang en Nvidia por fallas de seguridad oculta la enorme presión estatal sobre la cadena de suministro de microchips de inteligencia artificial. #PuntoCiego #IA",
+        "linkedIn": "La reciente disculpa del CEO de Nvidia, Jensen Huang, por deficiencias de juicio en materia de seguridad subraya los crecientes riesgos de cumplimiento que enfrentan las corporaciones semiconductoras en el epicentro de la inteligencia artificial. Cuando una firma concentra una cuota de mercado determinante en chips avanzados, los fallos de gobernanza corporativa trascienden el ámbito contable para convertirse en vulnerabilidades de riesgo país. El episodio refuerza la necesidad de integrar la ciberseguridad y la evaluación de riesgos geopolíticos en el núcleo de la toma de decisiones ejecutivas en el sector tecnológico.\n\n#Semiconductores #Ciberseguridad #PuntoCiego"
+      },
+      "article": {
+        "slug": "disculpa-jensen-huang-expone-limites-seguridad-kiz0",
+        "title": "La disculpa de Jensen Huang expone los límites de la seguridad en Nvidia",
+        "dek": "El máximo ejecutivo del gigante de los semiconductores admitió una falta de criterio en materia de seguridad. El episodio revela la tensión entre la expansión vertiginosa de la inteligencia artificial y la soberanía tecnológica.",
+        "keyFacts": [
+          "Jensen Huang, director ejecutivo de Nvidia, ofreció disculpas públicas por un error de juicio en materias de seguridad corporativa.",
+          "La información fue reportada por AP News, Seattle Post-Intelligencer, El Nuevo Día y Vanguardia.",
+          "Nvidia mantiene una posición dominante en la provisión de microprocesadores para modelos de inteligencia artificial a escala global."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "Según reportaron AP News y el Seattle Post-Intelligencer, el director ejecutivo de Nvidia, Jensen Huang, se disculpó públicamente tras admitir una falta de criterio en la gestión de la seguridad dentro de la compañía. La declaración del máximo directivo de la firma tecnológica de Santa Clara se produce en un momento en que la empresa se encuentra bajo el foco constante de inversores, gobiernos y competidores por su papel central en la revolución del aprendizaje automático.",
+              "Aunque los detalles operativos específicos de la falla se han manejado con sobriedad institucional, el propio Huang asumió la responsabilidad directa por la decisión. El Nuevo Día y Vanguardia confirmaron la disculpa del ejecutivo, destacando que el liderazgo de la empresa busca cerrar filas y minimizar el impacto reputacional derivado de cualquier vulnerabilidad en sus protocolos internos."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "Nvidia se ha transformado en el motor fundamental de la infraestructura digital contemporánea. Sus unidades de procesamiento gráfico son el componente indiscutible sobre el que se construyen los centros de datos que alimentan la inteligencia artificial generativa. Esta hegemonía comercial ha colocado a la empresa no solo en la cima de la valoración bursátil, sino también en el centro de los debates sobre seguridad nacional en Estados Unidos.",
+              "En el ecosistema tecnológico actual, la seguridad de las empresas de procesadores no se limita a la protección física de sus instalaciones o a la prevención de filtraciones de código. Involucra el resguardo estricto de la propiedad intelectual frente al espionaje corporativo y estatal, así como la verificación minuciosa de las cadenas de suministro para evitar que componentes críticos caigan en manos no autorizadas."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "El análisis de Punto Ciego identifica que las disculpas ejecutivas de este calibre raras veces obedecen a meras reflexiones éticas. En el entorno hipercompetitivo de los semiconductores, una admisión implícita de vulnerabilidad o mal juicio por parte de un CEO como Jensen Huang suele actuar como una maniobra de contención diseñada para anticiparse a investigaciones regulatorias más profundas por parte del Departamento de Comercio o de agencias federales de ciberseguridad.",
+              "El verdadero nudo del asunto reside en el choque ineludible entre la velocidad del mercado y los rigores de la seguridad corporativa. Para mantener su dominio, Nvidia empuja los límites de producción y entrega de procesadores a una velocidad vertiginosa. Sin embargo, este ritmo desenfrenado genera grietas en la supervisión de procesos, donde la toma de atajos ejecutivos puede exponer información sensible o comprometer la integridad de la cadena productiva."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "En este escenario, los reguladores gubernamentales de Estados Unidos ganan un argumento sustancial para incrementar la fiscalización sobre el gigante tecnológico, exigiendo mayores garantías en el manejo de tecnología de uso dual. Asimismo, competidores globales y firmas rivales aprovechan la grieta para cuestionar la fiabilidad operativa de Nvidia ante clientes corporativos de alta sensibilidad estratégica.",
+              "En contraposición, la propia directiva de Nvidia asume el costo político y reputacional a corto plazo. Si bien el reconocimiento de Huang busca proyectar madurez y corrección de rumbo, el episodio debilita temporalmente el aura de infalibilidad de una de las corporaciones más influyentes del mundo moderno."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "En los próximos meses será determinante observar si esta admisión deviene en cambios estructurales dentro del comité de seguridad de Nvidia o en la sustitución de cuadros directivos clave. Adicionalmente, el mercado estará atento a posibles requerimientos de información por parte del Congreso de los Estados Unidos o del Departamento de Justicia.",
+              "Finalmente, habrá que monitorear el comportamiento de las acciones de la compañía y si los grandes clientes institucionales imponen cláusulas contractuales más estrictas en relación con la custodia de datos y la seguridad en el desarrollo de hardware avanzado."
+            ]
+          }
+        ],
+        "tags": [
+          "Nvidia",
+          "Jensen Huang",
+          "Semiconductores",
+          "Ciberseguridad",
+          "Inteligencia Artificial",
+          "Tecnología"
+        ],
+        "sources": [
+          {
+            "name": "Seattle Post-Intelligencer",
+            "title": "CEO de Nvidia, Jensen Huang, se disculpa por su mal juicio en materia de seguridad",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYTktWHdiTHVrc0pPYkh6SlVXZXhiYlQ3V2tPMzRjQWJMcWV5ZWRhcklnMHpMcGhCdFZvWnVpdnJOX2NqdzNYNXdId1RwbWJwMXFwQ2gyV0FmVmx5OUs5Z0ZGYnp0eFhzVnU4Zk0xeVB6VDhCN0VPdWdrdDhIQTRGZHZ2aHM3YXB1ZnRBYVhmYw?oc=5"
+          },
+          {
+            "name": "AP News",
+            "title": "CEO de Nvidia, Jensen Huang, se disculpa por su mal juicio en materia de seguridad",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ0dCaDRTWEx4aTB1UlcyblJTTHhTdWhoZFpfcW5nT3daT2tyV0hQb1ViZmcwVF9qNE5zT2FqVXVtSmxZeFZWRTNTNFl2WmJuS3hoV3loNmpHMFRkRkRYS3diTkdBbW43RVFkbUZtQ243aWtUM1Bybk1KdHlqcXFfTVIzbkxwNzBtbHRZTUdFeG9JWExhaDdoZHBnU1VfX3NpU3ZBT0VkVmlwUHJoYWlMSzFZMHdoYkpfQVp5SkxmSEZodw?oc=5"
+          },
+          {
+            "name": "El Nuevo Día",
+            "title": "El director ejecutivo de Nvidia, Jensen Huang, se disculpa por su falta de criterio en materia de seguridad",
+            "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRDR4V21RZDFyMTBtSmFRV2NHMy1VQkRyTk5VYXd1UW4zc3JEOWpDWTkzZDd5dGM3Q0hQVkFQbHdxeHVUVTRrZjZnUFJYV3lZdWxUS0d2dnhhdWdVU3JQYjlMYnZHTVNEMDQxQjdoM0dZbTV6V19VZ1Ffcjl6V2ZKNzJSUVB6X0d5Z2lIV0ZqQnEzUFlJem5yTnZueUpESWlTNGRJQU9qY3ExSktoeThJWU0tb3JmVDloM0cyUlhTNlRJVTJwWWsyRHI2dkEzRExUT1ZQc2FzX0FxX3VTRGNBbnM2RFBhdFlMVDFkSUlWODYwUGlSQXc?oc=5"
+          },
+          {
+            "name": "vanguardia.com.mx",
+            "title": "CEO de Nvidia, Jensen Huang, se disculpa por su mal juicio en materia de seguridad",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNM0dNeFJDTVpLZngtT01UV0JDSmdyZmxLU1FpTUFZcjhBZ3FRVy1LLWp4aWpQUzJYb1RCVG53WUhrQlhYZThuclVlZzlHdkxDX1pRUEtQMW5YQkRjTGVtM19HdU95NEFINTgzX3Vtcnk3M0ZzakhOUUJBMFE2VWFxaUs0VjZHX3FTZFlQOXJpcExhak10N3hPT3dRV1ptZWtHMWVxYWlobFRUYnpDektFRGNsUHpLZFhRc2lLN1d2Wlo5T3IxcFVQejNsOFdoTnMtd0t5YWxWSQ?oc=5"
+          }
+        ],
+        "wordCount": 632
+      },
+      "videoScript": {
+        "hook": "¿Por qué el líder mundial de la inteligencia artificial pidió disculpas públicas?",
+        "beats": [
+          "Jensen Huang el director ejecutivo de Nvidia admitió un error de juicio en la seguridad corporativa de la empresa.",
+          "La disculpa busca contener el impacto antes de que las agencias reguladoras incrementen sus auditorías sobre los microchips.",
+          "Lo que nadie dice es que la prisa por dominar la inteligencia artificial provocó grietas en la custodia tecnológica."
+        ],
+        "close": "Lee el análisis geopolítico completo ingresando al enlace disponible en nuestro perfil."
+      },
+      "rawImageUrl": "https://www.elnuevodia.com/resizer/v2/5VXHHS5G75D4VFEIR3G5YPS4BY.jpg?auth=3408759043abdef1517d9a33ae1c812872d974b19dfb1e77e762e27168e341ed&quality=75&width=1200&height=717&focal=265%2C109",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "9Q1FDIUrI6M",
+        "title": "Nvidia CEO Jensen Huang apologizes for poor judgment about security",
+        "channel": "WSMV 4 Nashville"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-10T23:04:16.005Z",
+      "cardImageUrl": "/news-cards/news-ek5ikllmt-1796943856005.jpg",
+      "reelCoverUrl": "/news-cards/news-ek5ikllmt-1796943856888-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-ek5ikllmt-1796943857405-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/disculpa-jensen-huang-expone-limites-seguridad-kiz0/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-11T02:07:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-10T23:04:18.583Z"
   }
 ]
