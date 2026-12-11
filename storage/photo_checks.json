@@ -1,9 +1,4 @@
 {
-  "d953e26b1dcfe763:xhncc4hhv": {
-    "relevant": true,
-    "reason": "Muestra a Santiago Peña y Pedro Alliana, los dos protagonistas principales mencionados en el titular.",
-    "at": "2026-11-07T12:49:46.638Z"
-  },
   "d8437f482206aeb2:hk4qaurym": {
     "relevant": true,
     "reason": "Muestra la destrucción y los escombros dejados por los bombardeos aéreos en Yemen.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a Jensen Huang, director ejecutivo de Nvidia y protagonista central del titular.",
     "at": "2026-12-10T23:04:16.003Z"
+  },
+  "f4faa6845d6e0410:uu0oj89a2": {
+    "relevant": true,
+    "reason": "La imagen muestra la fachada del Banco Central de la República Argentina, institución central mencionada en el titular principal.",
+    "at": "2026-12-11T00:11:23.116Z"
   }
 }
