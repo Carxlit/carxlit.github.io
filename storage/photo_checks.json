@@ -1,9 +1,4 @@
 {
-  "75b14862b70a2f47:r940pig66": {
-    "relevant": true,
-    "reason": "Muestra servicios de emergencia en la Plaza del Mercado de Cracovia, escenario de los hechos informados.",
-    "at": "2026-11-07T17:43:01.482Z"
-  },
   "eccca0b14c415c87:c6pne0gia": {
     "relevant": true,
     "reason": "La imagen muestra un dron MQ-9A Reaper, que es el objeto central mencionado en el titular.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "La imagen muestra al abogado y político Abelardo de la Espriella en un atril haciendo un gesto, pero el contexto geopolítico y militar en la realidad es erróneo y la imagen no ilus",
     "at": "2026-12-11T05:16:45.680Z"
+  },
+  "20d2d7fc085be74a:ybmbkcpna": {
+    "relevant": true,
+    "reason": "Muestra una vista de satélite de la instalación militar e investigadora nuclear rusa vinculada al hecho.",
+    "at": "2026-12-11T05:32:24.621Z"
   }
 }

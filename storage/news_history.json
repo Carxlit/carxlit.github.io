@@ -513,9 +513,42 @@
     "https://www.xataka.com.mx/robotica-e-ia/hombre-que-advierte-peligros-ia-tambien-esta-ayudando-a-construir-su-futuro-time-eligio-persona-ano",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wMFNkOV9nM0haM293OUw5Z3ljcTVoWmxTRUZIYmpQcktyYmIyYzVLYTVaYmtzd1BENFU5bDBhNUtrcnNkS2FBU3VTSkw5OVgwQWFyenoxX0kyT3ZUMUFyOGw2c1FwSWxuVUtPb29MaUZsdVByejJqaA?oc=5",
     "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf",
-    "https://www.dw.com/es/suman-20-los-muertos-en-bombardeo-a-disidentes-de-las-farc-en-colombia/a-80195801?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/suman-20-los-muertos-en-bombardeo-a-disidentes-de-las-farc-en-colombia/a-80195801?maca=spa-rss-sp-all-1122-rdf",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "EXPLOSIÓN NUCLEAR RUSA ACABÓ CON CIENTÍFICOS DE PROYECTO MILITAR",
+      "normalizedTokens": [
+        "explosion",
+        "nuclear",
+        "rusa",
+        "acabo",
+        "cientificos",
+        "proyecto",
+        "militar"
+      ],
+      "date": "2026-12-11T05:32:26.983Z"
+    },
+    {
+      "title": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project, documents show",
+      "normalizedTokens": [
+        "exclusive",
+        "russian",
+        "nuclear",
+        "plant",
+        "blast",
+        "killed",
+        "scientists",
+        "behind",
+        "experimental",
+        "military",
+        "project",
+        "documents",
+        "show"
+      ],
+      "date": "2026-12-11T05:32:26.981Z"
+    },
     {
       "title": "BOMBARDEO CONTRA DISIDENCIAS DE FARC DEJA 20 MUERTOS EN COLOMBIA",
       "normalizedTokens": [
@@ -7537,32 +7570,6 @@
         "momento"
       ],
       "date": "2026-11-21T10:16:33.530Z"
-    },
-    {
-      "title": "NETANYAHU RECICLA LA INCITACIÓN QUE PRECEDIÓ EL ASESINATO DE RABIN",
-      "normalizedTokens": [
-        "netanyahu",
-        "recicla",
-        "incitacion",
-        "precedio",
-        "asesinato",
-        "rabin"
-      ],
-      "date": "2026-11-21T07:01:48.350Z"
-    },
-    {
-      "title": "Netanyahu is playing with the fire that killed Rabin",
-      "normalizedTokens": [
-        "netanyahu",
-        "playing",
-        "with",
-        "the",
-        "fire",
-        "that",
-        "killed",
-        "rabin"
-      ],
-      "date": "2026-11-21T07:01:48.348Z"
     }
   ]
 }
