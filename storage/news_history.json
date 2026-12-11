@@ -519,6 +519,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "DARIO AMODEI ES PERSONA DEL AÑO DE TIME TRAS SALIDA A BOLSA RECORD",
+      "normalizedTokens": [
+        "dario",
+        "amodei",
+        "persona",
+        "ano",
+        "time",
+        "salida",
+        "bolsa",
+        "record"
+      ],
+      "date": "2026-12-11T12:28:28.772Z"
+    },
+    {
+      "title": "El hombre que advierte sobre los peligros de la IA también está ayudando a construir su futuro: Time lo eligió Persona del Año",
+      "normalizedTokens": [
+        "hombre",
+        "advierte",
+        "peligros",
+        "tambien",
+        "ayudando",
+        "construir",
+        "futuro",
+        "time",
+        "eligio",
+        "persona",
+        "ano"
+      ],
+      "date": "2026-12-11T12:28:28.770Z"
+    },
+    {
       "title": "MILEI PROMULGA LA REFORMA DEL BANCO CENTRAL ARGENTINO",
       "normalizedTokens": [
         "milei",
@@ -7543,33 +7574,6 @@
         "kremlin"
       ],
       "date": "2026-11-21T11:34:44.887Z"
-    },
-    {
-      "title": "EXCLUSIÓN RESIDENCIAL DE EXTRACOMUNITARIOS DESMONTA EL DISCURSO POLÍTICO DOMINANTE",
-      "normalizedTokens": [
-        "exclusion",
-        "residencial",
-        "extracomunitarios",
-        "desmonta",
-        "discurso",
-        "politico",
-        "dominante"
-      ],
-      "date": "2026-11-21T11:17:36.991Z"
-    },
-    {
-      "title": "La crisis de la vivienda golpea más fuerte a los inmigrantes: “Soñamos con lo mínimo”",
-      "normalizedTokens": [
-        "crisis",
-        "vivienda",
-        "golpea",
-        "mas",
-        "fuerte",
-        "inmigrantes",
-        "sonamos",
-        "minimo"
-      ],
-      "date": "2026-11-21T11:17:36.977Z"
     }
   ]
 }
