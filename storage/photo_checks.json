@@ -1,9 +1,4 @@
 {
-  "d6422b13c25ac57a:p35abt3kc": {
-    "relevant": true,
-    "reason": "Muestra a un especialista trabajando con un complejo equipo de tecnología láser en un laboratorio.",
-    "at": "2026-11-07T14:55:49.647Z"
-  },
   "69540131cecc17a0:z7i12qs91": {
     "relevant": true,
     "reason": "La imagen muestra la destrucción y un cráter tras un bombardeo aéreo en Yemen, lo que ilustra de manera directa el titular sobre ataques en Sanaá.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra la bandera de Perú y el emblema del Banco Central de Reserva del Perú, la institución de la que habla la noticia.",
     "at": "2026-12-11T02:39:30.498Z"
+  },
+  "1b4e52d93cf4aef8:655y94ttp": {
+    "relevant": true,
+    "reason": "La imagen muestra a Don McLean actuando en directo con una guitarra.",
+    "at": "2026-12-11T05:01:36.123Z"
   }
 }
