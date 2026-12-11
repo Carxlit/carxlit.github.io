@@ -516,9 +516,39 @@
     "https://www.dw.com/es/suman-20-los-muertos-en-bombardeo-a-disidentes-de-las-farc-en-colombia/a-80195801?maca=spa-rss-sp-all-1122-rdf",
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxONlNBSXlBMDlxOVc0SzdmYy1OdUpWb3lMVUVrNmtpUjRkZDUwTUUzai1rUEM4U01iVkJaejhIeHpUekdWMmRJRFJzb1c3T3BpekV3MG1zRVBaVmhmUFdxaVdWXzJod1FFS1NuT2RraTlobUxRLUJ6UDJ6MWpHd0RRQUlB?oc=5",
-    "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html"
+    "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
+    "https://www.infobae.com/cuba/2026/12/11/la-salida-de-medicos-de-venezuela-amenaza-ingresos-cubanos-de-hasta-7000-millones-de-dolares-anuales/"
   ],
   "processedSignatures": [
+    {
+      "title": "ÉXODO DE MÉDICOS EN VENEZUELA AMENAZA INGRESOS CLAVE DE CUBA",
+      "normalizedTokens": [
+        "exodo",
+        "medicos",
+        "venezuela",
+        "amenaza",
+        "ingresos",
+        "clave",
+        "cuba"
+      ],
+      "date": "2026-12-11T23:57:06.751Z"
+    },
+    {
+      "title": "La salida de médicos de Venezuela amenaza ingresos cubanos de hasta 7,000 millones de dólares anuales",
+      "normalizedTokens": [
+        "salida",
+        "medicos",
+        "venezuela",
+        "amenaza",
+        "ingresos",
+        "cubanos",
+        "000",
+        "millones",
+        "dolares",
+        "anuales"
+      ],
+      "date": "2026-12-11T23:57:06.742Z"
+    },
     {
       "title": "TRUMP ANUNCIA TREGUA TEMPORAL DE NAVIDAD ENTRE RUSIA Y UCRANIA",
       "normalizedTokens": [
@@ -7558,27 +7588,6 @@
         "inflacion"
       ],
       "date": "2026-11-21T14:04:57.659Z"
-    },
-    {
-      "title": "PAX SILICA DIVIDE A CENTROAMÉRICA EN GOBERNANZA DE IA",
-      "normalizedTokens": [
-        "pax",
-        "silica",
-        "divide",
-        "centroamerica",
-        "gobernanza"
-      ],
-      "date": "2026-11-21T13:03:43.464Z"
-    },
-    {
-      "title": "La inteligencia artificial y el multilateralismo posible",
-      "normalizedTokens": [
-        "inteligencia",
-        "artificial",
-        "multilateralismo",
-        "posible"
-      ],
-      "date": "2026-11-21T13:03:43.463Z"
     }
   ]
 }

@@ -1,9 +1,4 @@
 {
-  "3d7dadcb51660371:yqbdhtqug": {
-    "relevant": true,
-    "reason": "Muestra un choque múltiple de gran magnitud entre un camión, un autobús y un automóvil en una carretera, lo que ilustra directamente la tragedia vial descrita.",
-    "at": "2026-11-07T21:44:31.306Z"
-  },
   "83e340147949127d:vb2hpuc2b": {
     "relevant": true,
     "reason": "Muestra a Donald Trump y a Dana White, los dos protagonistas del titular, juntos en un evento político.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a Donald Trump, quien es el protagonista principal del anuncio mencionado en el titular.",
     "at": "2026-12-11T23:03:57.379Z"
+  },
+  "6de9ad2309173e91:7t0rvfmtg": {
+    "relevant": true,
+    "reason": "La ilustración representa de forma metafórica el control estatal y el movimiento o éxodo de los médicos.",
+    "at": "2026-12-11T23:57:02.440Z"
   }
 }
