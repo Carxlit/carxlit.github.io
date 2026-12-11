@@ -1,9 +1,4 @@
 {
-  "d8437f482206aeb2:hk4qaurym": {
-    "relevant": true,
-    "reason": "Muestra la destrucción y los escombros dejados por los bombardeos aéreos en Yemen.",
-    "at": "2026-11-07T13:32:00.250Z"
-  },
   "f424b97558f89d1d:ljt0nk8np": {
     "relevant": true,
     "reason": "La imagen muestra a Vladímir Putin y funcionarios rusos en una reunión oficial del Kremlin, lo cual ilustra adecuadamente al gobierno ruso mencionado en el titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra la fachada del Banco Central de la República Argentina, institución central mencionada en el titular principal.",
     "at": "2026-12-11T00:11:23.116Z"
+  },
+  "156306dff1965022:0p507uzi2": {
+    "relevant": true,
+    "reason": "La revista TIME modificada en el escritorio muestra a Dario Amodei, el protagonista del titular principal sobre su nombramiento como Persona del Año tras la salida a bolsa.",
+    "at": "2026-12-11T01:24:20.860Z"
   }
 }

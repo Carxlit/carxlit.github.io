@@ -509,9 +509,41 @@
     "https://www.europapress.es/internacional/noticia-menos-tres-muertos-incluido-menor-doce-heridos-ataque-drones-noreste-colombia-20261210044217.html",
     "https://www.euronews.com/video/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYTktWHdiTHVrc0pPYkh6SlVXZXhiYlQ3V2tPMzRjQWJMcWV5ZWRhcklnMHpMcGhCdFZvWnVpdnJOX2NqdzNYNXdId1RwbWJwMXFwQ2gyV0FmVmx5OUs5Z0ZGYnp0eFhzVnU4Zk0xeVB6VDhCN0VPdWdrdDhIQTRGZHZ2aHM3YXB1ZnRBYVhmYw?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOEdIajduN2FkZWVab2pfV0ZUTDlxOTdEcW1tZXhvd3RQMS1acFJGb0ttSUlHMzYwSzZLY2RQYlhmcVZGekJMdFZObHN4S3A2X2l6bmFuVHVubDZqR1F6MW5QY2p6UURYVUhGN2Voc1E0LTljSldqcVpFVjQ3eGlxd1dHakRRbjF5VEN2UHFvbDZqSFoxdDFES0RzUFdma1NyWHfSAaIBQVVfeXFMTTI5ZFEzcHFMdFVmUmxNTFBJTlEwU1pKcmtBTWp5YjVUSTYzQVFjbFpJZ093eEJCX1Z0Z1c2UU1VV0ZrQ0tfRk01RjVtRTZ0MTZkQlVSYUR5bllQdzlOWlMwMFdoOVZqNlhDN2ZfVHRkREkyNE9VWXRha2ZBQmpiaWJZQXBySTI0Z0ZHVFN2MHJMS0VkemlYS0JmX2dLMUgtakJB?oc=5"
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOEdIajduN2FkZWVab2pfV0ZUTDlxOTdEcW1tZXhvd3RQMS1acFJGb0ttSUlHMzYwSzZLY2RQYlhmcVZGekJMdFZObHN4S3A2X2l6bmFuVHVubDZqR1F6MW5QY2p6UURYVUhGN2Voc1E0LTljSldqcVpFVjQ3eGlxd1dHakRRbjF5VEN2UHFvbDZqSFoxdDFES0RzUFdma1NyWHfSAaIBQVVfeXFMTTI5ZFEzcHFMdFVmUmxNTFBJTlEwU1pKcmtBTWp5YjVUSTYzQVFjbFpJZ093eEJCX1Z0Z1c2UU1VV0ZrQ0tfRk01RjVtRTZ0MTZkQlVSYUR5bllQdzlOWlMwMFdoOVZqNlhDN2ZfVHRkREkyNE9VWXRha2ZBQmpiaWJZQXBySTI0Z0ZHVFN2MHJMS0VkemlYS0JmX2dLMUgtakJB?oc=5",
+    "https://www.xataka.com.mx/robotica-e-ia/hombre-que-advierte-peligros-ia-tambien-esta-ayudando-a-construir-su-futuro-time-eligio-persona-ano"
   ],
   "processedSignatures": [
+    {
+      "title": "DARIO AMODEI ES PERSONA DEL AÑO DE TIME TRAS SALIDA A BOLSA RECORD",
+      "normalizedTokens": [
+        "dario",
+        "amodei",
+        "persona",
+        "ano",
+        "time",
+        "salida",
+        "bolsa",
+        "record"
+      ],
+      "date": "2026-12-11T01:24:24.621Z"
+    },
+    {
+      "title": "El hombre que advierte sobre los peligros de la IA también está ayudando a construir su futuro: Time lo eligió Persona del Año",
+      "normalizedTokens": [
+        "hombre",
+        "advierte",
+        "peligros",
+        "tambien",
+        "ayudando",
+        "construir",
+        "futuro",
+        "time",
+        "eligio",
+        "persona",
+        "ano"
+      ],
+      "date": "2026-12-11T01:24:24.612Z"
+    },
     {
       "title": "MILEI PROMULGA LA REFORMA DEL BANCO CENTRAL ARGENTINO",
       "normalizedTokens": [
@@ -7545,32 +7577,6 @@
         "climatico"
       ],
       "date": "2026-11-20T22:16:56.754Z"
-    },
-    {
-      "title": "MISILES Y DRON RUSOS IMPACTAN EN TERRITORIO POLACO DE LA OTAN",
-      "normalizedTokens": [
-        "misiles",
-        "dron",
-        "rusos",
-        "impactan",
-        "territorio",
-        "polaco",
-        "otan"
-      ],
-      "date": "2026-11-20T21:02:19.169Z"
-    },
-    {
-      "title": "Un misil ruso impacta en el sureste de Polonia durante un ataque contra Ucrania",
-      "normalizedTokens": [
-        "misil",
-        "ruso",
-        "impacta",
-        "sureste",
-        "polonia",
-        "ataque",
-        "ucrania"
-      ],
-      "date": "2026-11-20T21:02:19.167Z"
     }
   ]
 }
