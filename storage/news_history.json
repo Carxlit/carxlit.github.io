@@ -512,9 +512,34 @@
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOEdIajduN2FkZWVab2pfV0ZUTDlxOTdEcW1tZXhvd3RQMS1acFJGb0ttSUlHMzYwSzZLY2RQYlhmcVZGekJMdFZObHN4S3A2X2l6bmFuVHVubDZqR1F6MW5QY2p6UURYVUhGN2Voc1E0LTljSldqcVpFVjQ3eGlxd1dHakRRbjF5VEN2UHFvbDZqSFoxdDFES0RzUFdma1NyWHfSAaIBQVVfeXFMTTI5ZFEzcHFMdFVmUmxNTFBJTlEwU1pKcmtBTWp5YjVUSTYzQVFjbFpJZ093eEJCX1Z0Z1c2UU1VV0ZrQ0tfRk01RjVtRTZ0MTZkQlVSYUR5bllQdzlOWlMwMFdoOVZqNlhDN2ZfVHRkREkyNE9VWXRha2ZBQmpiaWJZQXBySTI0Z0ZHVFN2MHJMS0VkemlYS0JmX2dLMUgtakJB?oc=5",
     "https://www.xataka.com.mx/robotica-e-ia/hombre-que-advierte-peligros-ia-tambien-esta-ayudando-a-construir-su-futuro-time-eligio-persona-ano",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wMFNkOV9nM0haM293OUw5Z3ljcTVoWmxTRUZIYmpQcktyYmIyYzVLYTVaYmtzd1BENFU5bDBhNUtrcnNkS2FBU3VTSkw5OVgwQWFyenoxX0kyT3ZUMUFyOGw2c1FwSWxuVUtPb29MaUZsdVByejJqaA?oc=5",
-    "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf",
+    "https://www.dw.com/es/suman-20-los-muertos-en-bombardeo-a-disidentes-de-las-farc-en-colombia/a-80195801?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "BOMBARDEO CONTRA DISIDENCIAS DE FARC DEJA 20 MUERTOS EN COLOMBIA",
+      "normalizedTokens": [
+        "bombardeo",
+        "disidencias",
+        "farc",
+        "deja",
+        "muertos",
+        "colombia"
+      ],
+      "date": "2026-12-11T05:16:48.956Z"
+    },
+    {
+      "title": "Suman 20 los muertos en bombardeo a disidentes de las FARC en Colombia",
+      "normalizedTokens": [
+        "suman",
+        "muertos",
+        "bombardeo",
+        "disidentes",
+        "farc",
+        "colombia"
+      ],
+      "date": "2026-12-11T05:16:48.953Z"
+    },
     {
       "title": "MURIÓ DON MCLEAN CREADOR DE AMERICAN PIE A LOS 81",
       "normalizedTokens": [
@@ -7538,31 +7563,6 @@
         "rabin"
       ],
       "date": "2026-11-21T07:01:48.348Z"
-    },
-    {
-      "title": "TRES SOLDADOS SALVADOREÑOS MUEREN POR EXPLOSIVOS EN HAITÍ",
-      "normalizedTokens": [
-        "tres",
-        "soldados",
-        "salvadorenos",
-        "mueren",
-        "explosivos",
-        "haiti"
-      ],
-      "date": "2026-11-21T05:16:28.411Z"
-    },
-    {
-      "title": "Tres soldados salvadoreños mueren en un incidente con explosivos en Haití",
-      "normalizedTokens": [
-        "tres",
-        "soldados",
-        "salvadorenos",
-        "mueren",
-        "incidente",
-        "explosivos",
-        "haiti"
-      ],
-      "date": "2026-11-21T05:16:28.408Z"
     }
   ]
 }

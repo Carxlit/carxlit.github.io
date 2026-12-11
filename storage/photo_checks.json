@@ -1,14 +1,4 @@
 {
-  "69540131cecc17a0:z7i12qs91": {
-    "relevant": true,
-    "reason": "La imagen muestra la destrucción y un cráter tras un bombardeo aéreo en Yemen, lo que ilustra de manera directa el titular sobre ataques en Sanaá.",
-    "at": "2026-11-07T15:31:35.525Z"
-  },
-  "92d076b0d3b5e60f:smaf8zbmz": {
-    "relevant": true,
-    "reason": "Muestra al presidente de Brasil, Luiz Inácio Lula da Silva, quien es el protagonista principal mencionado en el titular.",
-    "at": "2026-11-07T16:37:58.839Z"
-  },
   "75b14862b70a2f47:r940pig66": {
     "relevant": true,
     "reason": "Muestra servicios de emergencia en la Plaza del Mercado de Cracovia, escenario de los hechos informados.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "La imagen muestra a Don McLean actuando en directo con una guitarra.",
     "at": "2026-12-11T05:01:36.123Z"
+  },
+  "a79c079775cbdd3b:540jrfcyz": {
+    "relevant": false,
+    "reason": "La imagen muestra un helicóptero de rescate marítimo (DIMAR SAR) de la Armada de Colombia, mientras que la noticia trata sobre un bombardeo del ejército contra disidencias de las F",
+    "at": "2026-12-11T05:16:42.669Z"
+  },
+  "5a912f3df8ab7734:540jrfcyz": {
+    "relevant": false,
+    "reason": "La imagen muestra al abogado y político Abelardo de la Espriella en un atril haciendo un gesto, pero el contexto geopolítico y militar en la realidad es erróneo y la imagen no ilus",
+    "at": "2026-12-11T05:16:45.680Z"
   }
 }
