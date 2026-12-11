@@ -519,6 +519,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "MILEI PROMULGA LA REFORMA DEL BANCO CENTRAL ARGENTINO",
+      "normalizedTokens": [
+        "milei",
+        "promulga",
+        "reforma",
+        "banco",
+        "central",
+        "argentino"
+      ],
+      "date": "2026-12-11T11:23:31.154Z"
+    },
+    {
+      "title": "Javier Milei promulga en un acto la reforma del Banco Central de la República Argentina",
+      "normalizedTokens": [
+        "javier",
+        "milei",
+        "promulga",
+        "acto",
+        "reforma",
+        "banco",
+        "central",
+        "republica",
+        "argentina"
+      ],
+      "date": "2026-12-11T11:23:31.151Z"
+    },
+    {
       "title": "SISMO MODERADO SACUDE EL NORTE DE VENEZUELA Y CARACAS",
       "normalizedTokens": [
         "sismo",
@@ -7543,34 +7570,6 @@
         "minimo"
       ],
       "date": "2026-11-21T11:17:36.977Z"
-    },
-    {
-      "title": "LA ONU PROLONGA NEGOCIACIONES SOBRE LA REGULACIÓN DE ARMAS AUTÓNOMAS",
-      "normalizedTokens": [
-        "onu",
-        "prolonga",
-        "negociaciones",
-        "regulacion",
-        "armas",
-        "autonomas"
-      ],
-      "date": "2026-11-21T11:04:21.543Z"
-    },
-    {
-      "title": "ONU prolonga complejas negociaciones sobre regulación de \"robots asesinos\" controlados por la Inteligencia Artificial.",
-      "normalizedTokens": [
-        "onu",
-        "prolonga",
-        "complejas",
-        "negociaciones",
-        "regulacion",
-        "robots",
-        "asesinos",
-        "controlados",
-        "inteligencia",
-        "artificial"
-      ],
-      "date": "2026-11-21T11:04:21.541Z"
     }
   ]
 }
