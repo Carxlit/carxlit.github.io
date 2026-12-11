@@ -510,9 +510,36 @@
     "https://www.euronews.com/video/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYTktWHdiTHVrc0pPYkh6SlVXZXhiYlQ3V2tPMzRjQWJMcWV5ZWRhcklnMHpMcGhCdFZvWnVpdnJOX2NqdzNYNXdId1RwbWJwMXFwQ2gyV0FmVmx5OUs5Z0ZGYnp0eFhzVnU4Zk0xeVB6VDhCN0VPdWdrdDhIQTRGZHZ2aHM3YXB1ZnRBYVhmYw?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOEdIajduN2FkZWVab2pfV0ZUTDlxOTdEcW1tZXhvd3RQMS1acFJGb0ttSUlHMzYwSzZLY2RQYlhmcVZGekJMdFZObHN4S3A2X2l6bmFuVHVubDZqR1F6MW5QY2p6UURYVUhGN2Voc1E0LTljSldqcVpFVjQ3eGlxd1dHakRRbjF5VEN2UHFvbDZqSFoxdDFES0RzUFdma1NyWHfSAaIBQVVfeXFMTTI5ZFEzcHFMdFVmUmxNTFBJTlEwU1pKcmtBTWp5YjVUSTYzQVFjbFpJZ093eEJCX1Z0Z1c2UU1VV0ZrQ0tfRk01RjVtRTZ0MTZkQlVSYUR5bllQdzlOWlMwMFdoOVZqNlhDN2ZfVHRkREkyNE9VWXRha2ZBQmpiaWJZQXBySTI0Z0ZHVFN2MHJMS0VkemlYS0JmX2dLMUgtakJB?oc=5",
-    "https://www.xataka.com.mx/robotica-e-ia/hombre-que-advierte-peligros-ia-tambien-esta-ayudando-a-construir-su-futuro-time-eligio-persona-ano"
+    "https://www.xataka.com.mx/robotica-e-ia/hombre-que-advierte-peligros-ia-tambien-esta-ayudando-a-construir-su-futuro-time-eligio-persona-ano",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wMFNkOV9nM0haM293OUw5Z3ljcTVoWmxTRUZIYmpQcktyYmIyYzVLYTVaYmtzd1BENFU5bDBhNUtrcnNkS2FBU3VTSkw5OVgwQWFyenoxX0kyT3ZUMUFyOGw2c1FwSWxuVUtPb29MaUZsdVByejJqaA?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "BANCO CENTRAL PERUANO MANTIENE TASA DE INTERÉS EN 4,5%",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "peruano",
+        "mantiene",
+        "tasa",
+        "interes"
+      ],
+      "date": "2026-12-11T02:39:34.284Z"
+    },
+    {
+      "title": "Banco Central peruano mantiene tasa de interés en 4,5%, contrario a expectativas",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "peruano",
+        "mantiene",
+        "tasa",
+        "interes",
+        "contrario",
+        "expectativas"
+      ],
+      "date": "2026-12-11T02:39:34.276Z"
+    },
     {
       "title": "DARIO AMODEI ES PERSONA DEL AÑO DE TIME TRAS SALIDA A BOLSA RECORD",
       "normalizedTokens": [
@@ -7542,41 +7569,6 @@
         "sismo"
       ],
       "date": "2026-11-21T05:02:27.427Z"
-    },
-    {
-      "title": "LAS NEGOCIACIONES DE LA CUMBRE CLIMÁTICA ENTRAN EN PUNTO MUERTO",
-      "normalizedTokens": [
-        "negociaciones",
-        "cumbre",
-        "climatica",
-        "entran",
-        "punto",
-        "muerto"
-      ],
-      "date": "2026-11-20T22:16:56.756Z"
-    },
-    {
-      "title": "“La COP de la traición”: las negociaciones en la cumbre de la ONU no avanzan hacia la eliminación gradual de los combustibles fósiles ni hacia el financiamiento para hacer frente al cambio climático",
-      "normalizedTokens": [
-        "cop",
-        "traicion",
-        "negociaciones",
-        "cumbre",
-        "onu",
-        "avanzan",
-        "hacia",
-        "eliminacion",
-        "gradual",
-        "combustibles",
-        "fosiles",
-        "hacia",
-        "financiamiento",
-        "hacer",
-        "frente",
-        "cambio",
-        "climatico"
-      ],
-      "date": "2026-11-20T22:16:56.754Z"
     }
   ]
 }
