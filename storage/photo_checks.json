@@ -1,9 +1,4 @@
 {
-  "eccca0b14c415c87:c6pne0gia": {
-    "relevant": true,
-    "reason": "La imagen muestra un dron MQ-9A Reaper, que es el objeto central mencionado en el titular.",
-    "at": "2026-11-07T18:43:45.274Z"
-  },
   "7ab5857d807aa2bf:kvdhdo6vs": {
     "relevant": true,
     "reason": "La imagen muestra a políticos israelíes en un evento público con banderas de Israel, lo cual encaja con el contexto gubernamental y político de la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra una vista de satélite de la instalación militar e investigadora nuclear rusa vinculada al hecho.",
     "at": "2026-12-11T05:32:24.621Z"
+  },
+  "369de1ebe1c47ce9:5q86hqwci": {
+    "relevant": true,
+    "reason": "Muestra a un grupo de personas evacuadas en las calles tras el sismo registrado en Caracas.",
+    "at": "2026-12-11T06:01:43.464Z"
   }
 }

@@ -514,9 +514,35 @@
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wMFNkOV9nM0haM293OUw5Z3ljcTVoWmxTRUZIYmpQcktyYmIyYzVLYTVaYmtzd1BENFU5bDBhNUtrcnNkS2FBU3VTSkw5OVgwQWFyenoxX0kyT3ZUMUFyOGw2c1FwSWxuVUtPb29MaUZsdVByejJqaA?oc=5",
     "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf",
     "https://www.dw.com/es/suman-20-los-muertos-en-bombardeo-a-disidentes-de-las-farc-en-colombia/a-80195801?maca=spa-rss-sp-all-1122-rdf",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc=5"
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxONlNBSXlBMDlxOVc0SzdmYy1OdUpWb3lMVUVrNmtpUjRkZDUwTUUzai1rUEM4U01iVkJaejhIeHpUekdWMmRJRFJzb1c3T3BpekV3MG1zRVBaVmhmUFdxaVdWXzJod1FFS1NuT2RraTlobUxRLUJ6UDJ6MWpHd0RRQUlB?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "SISMO MODERADO SACUDE EL NORTE DE VENEZUELA Y CARACAS",
+      "normalizedTokens": [
+        "sismo",
+        "moderado",
+        "sacude",
+        "norte",
+        "venezuela",
+        "caracas"
+      ],
+      "date": "2026-12-11T06:01:45.686Z"
+    },
+    {
+      "title": "Sismo de magnitud 4,6 sacude Venezuela, según el Servicio Geológico de EE.UU.",
+      "normalizedTokens": [
+        "sismo",
+        "magnitud",
+        "sacude",
+        "venezuela",
+        "segun",
+        "servicio",
+        "geologico"
+      ],
+      "date": "2026-12-11T06:01:45.685Z"
+    },
     {
       "title": "EXPLOSIÓN NUCLEAR RUSA ACABÓ CON CIENTÍFICOS DE PROYECTO MILITAR",
       "normalizedTokens": [
@@ -7545,31 +7571,6 @@
         "artificial"
       ],
       "date": "2026-11-21T11:04:21.541Z"
-    },
-    {
-      "title": "SISMO DE MAGNITUD 6,7 SACUDE EL CENTRO DE PERÚ",
-      "normalizedTokens": [
-        "sismo",
-        "magnitud",
-        "sacude",
-        "centro",
-        "peru"
-      ],
-      "date": "2026-11-21T10:16:33.533Z"
-    },
-    {
-      "title": "Un terremoto de magnitud 6,7 sacude el centro de Perú, sin daños reportados por el momento",
-      "normalizedTokens": [
-        "terremoto",
-        "magnitud",
-        "sacude",
-        "centro",
-        "peru",
-        "danos",
-        "reportados",
-        "momento"
-      ],
-      "date": "2026-11-21T10:16:33.530Z"
     }
   ]
 }
