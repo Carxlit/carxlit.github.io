@@ -519,6 +519,32 @@
   ],
   "processedSignatures": [
     {
+      "title": "BANCO CENTRAL PERUANO MANTIENE TASA DE INTERÉS EN 4,5%",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "peruano",
+        "mantiene",
+        "tasa",
+        "interes"
+      ],
+      "date": "2026-12-11T13:29:42.053Z"
+    },
+    {
+      "title": "Banco Central peruano mantiene tasa de interés en 4,5%, contrario a expectativas",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "peruano",
+        "mantiene",
+        "tasa",
+        "interes",
+        "contrario",
+        "expectativas"
+      ],
+      "date": "2026-12-11T13:29:42.049Z"
+    },
+    {
       "title": "DARIO AMODEI ES PERSONA DEL AÑO DE TIME TRAS SALIDA A BOLSA RECORD",
       "normalizedTokens": [
         "dario",
@@ -7555,25 +7581,6 @@
         "unidos"
       ],
       "date": "2026-11-21T12:04:03.721Z"
-    },
-    {
-      "title": "EL KREMLIN ENDURECE LA REPRESIÓN ANTE EL RIESGO SOCIAL",
-      "normalizedTokens": [
-        "kremlin",
-        "endurece",
-        "represion",
-        "riesgo",
-        "social"
-      ],
-      "date": "2026-11-21T11:34:44.888Z"
-    },
-    {
-      "title": "El miedo del Kremlin",
-      "normalizedTokens": [
-        "miedo",
-        "kremlin"
-      ],
-      "date": "2026-11-21T11:34:44.887Z"
     }
   ]
 }
