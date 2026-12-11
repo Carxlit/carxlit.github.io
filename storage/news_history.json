@@ -515,9 +515,35 @@
     "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf",
     "https://www.dw.com/es/suman-20-los-muertos-en-bombardeo-a-disidentes-de-las-farc-en-colombia/a-80195801?maca=spa-rss-sp-all-1122-rdf",
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc=5",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxONlNBSXlBMDlxOVc0SzdmYy1OdUpWb3lMVUVrNmtpUjRkZDUwTUUzai1rUEM4U01iVkJaejhIeHpUekdWMmRJRFJzb1c3T3BpekV3MG1zRVBaVmhmUFdxaVdWXzJod1FFS1NuT2RraTlobUxRLUJ6UDJ6MWpHd0RRQUlB?oc=5"
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxONlNBSXlBMDlxOVc0SzdmYy1OdUpWb3lMVUVrNmtpUjRkZDUwTUUzai1rUEM4U01iVkJaejhIeHpUekdWMmRJRFJzb1c3T3BpekV3MG1zRVBaVmhmUFdxaVdWXzJod1FFS1NuT2RraTlobUxRLUJ6UDJ6MWpHd0RRQUlB?oc=5",
+    "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP ANUNCIA TREGUA TEMPORAL DE NAVIDAD ENTRE RUSIA Y UCRANIA",
+      "normalizedTokens": [
+        "trump",
+        "anuncia",
+        "tregua",
+        "temporal",
+        "navidad",
+        "rusia",
+        "ucrania"
+      ],
+      "date": "2026-12-11T23:04:00.103Z"
+    },
+    {
+      "title": "Trump anuncia una tregua entre Rusia y Ucrania por Navidad",
+      "normalizedTokens": [
+        "trump",
+        "anuncia",
+        "tregua",
+        "rusia",
+        "ucrania",
+        "navidad"
+      ],
+      "date": "2026-12-11T23:04:00.092Z"
+    },
     {
       "title": "BANCO CENTRAL PERUANO MANTIENE TASA DE INTERÉS EN 4,5%",
       "normalizedTokens": [
@@ -7553,34 +7579,6 @@
         "posible"
       ],
       "date": "2026-11-21T13:03:43.463Z"
-    },
-    {
-      "title": "LA CAPTURA DEL CHAPO ISIDRO SACUDE EL NOROESTE MEXICANO",
-      "normalizedTokens": [
-        "captura",
-        "chapo",
-        "isidro",
-        "sacude",
-        "noroeste",
-        "mexicano"
-      ],
-      "date": "2026-11-21T12:04:03.726Z"
-    },
-    {
-      "title": "El ‘Chapo Isidro’, señor de la guerra en Sinaloa, uno de los objetivos más buscados por Estados Unidos",
-      "normalizedTokens": [
-        "chapo",
-        "isidro",
-        "senor",
-        "guerra",
-        "sinaloa",
-        "objetivos",
-        "mas",
-        "buscados",
-        "estados",
-        "unidos"
-      ],
-      "date": "2026-11-21T12:04:03.721Z"
     }
   ]
 }

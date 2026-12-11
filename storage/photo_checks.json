@@ -1,9 +1,4 @@
 {
-  "7ab5857d807aa2bf:kvdhdo6vs": {
-    "relevant": true,
-    "reason": "La imagen muestra a políticos israelíes en un evento público con banderas de Israel, lo cual encaja con el contexto gubernamental y político de la noticia.",
-    "at": "2026-11-07T20:12:24.615Z"
-  },
   "3d7dadcb51660371:yqbdhtqug": {
     "relevant": true,
     "reason": "Muestra un choque múltiple de gran magnitud entre un camión, un autobús y un automóvil en una carretera, lo que ilustra directamente la tragedia vial descrita.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a un grupo de personas evacuadas en las calles tras el sismo registrado en Caracas.",
     "at": "2026-12-11T06:01:43.464Z"
+  },
+  "6463ec3bc405cf90:zfu71iqyx": {
+    "relevant": true,
+    "reason": "Muestra a Donald Trump, quien es el protagonista principal del anuncio mencionado en el titular.",
+    "at": "2026-12-11T23:03:57.379Z"
   }
 }
