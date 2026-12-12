@@ -1,14 +1,4 @@
 {
-  "739cfac747f383eb:u9zkxbyin": {
-    "relevant": true,
-    "reason": "La imagen muestra un lingote de oro, representando claramente el sujeto principal de la noticia sobre las fluctuaciones en el precio del metal precioso.",
-    "at": "2026-11-08T11:26:54.715Z"
-  },
-  "70d6387e4e077f74:j2v5j90gb": {
-    "relevant": false,
-    "reason": "la imagen muestra las instalaciones de Rima Industrial Company y no un edificio de Saudi Aramco ni los daños del ataque.",
-    "at": "2026-11-08T11:31:56.620Z"
-  },
   "bcac0d060600249d:j2v5j90gb": {
     "relevant": false,
     "reason": "La imagen muestra ruinas de un edificio colapsado en un entorno urbano que no corresponde a una sede de Saudi Aramco ni al distrito financiero de Riad.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "La imagen muestra un operativo policial en Wisconsin coherente con el contexto de seguridad y un atentado investigado.",
     "at": "2026-12-12T06:46:34.872Z"
+  },
+  "41c9f6b010a29c5a:8viudcehk": {
+    "relevant": false,
+    "reason": "La imagen muestra una sanción a un exempleado de Goldman Sachs, no a los empleados de los bancos regionales mencionados en el titular.",
+    "at": "2026-12-12T11:22:05.086Z"
+  },
+  "4aeff30921c527c5:8viudcehk": {
+    "relevant": true,
+    "reason": "Muestra la fachada del edificio de la Reserva Federal, que es la institución principal que emite las sanciones mencionadas en el titular.",
+    "at": "2026-12-12T11:22:22.985Z"
   }
 }

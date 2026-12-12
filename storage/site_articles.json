@@ -1,5 +1,80 @@
 [
   {
+    "slug": "reserva-federal-emite-sanciones-excolaboradores-tres-gyh7",
+    "path": "noticias/reserva-federal-emite-sanciones-excolaboradores-tres-gyh7/",
+    "title": "La Reserva Federal emite sanciones a excolaboradores de tres bancos regionales",
+    "headline": "LA RESERVA FEDERAL SANCIONA A EXEMPLEADOS DE TRES BANCOS REGIONALES",
+    "dek": "El banco central estadounidense ejecutó medidas disciplinarias contra antiguos empleados de BancFirst, Bank of Hawaii y Frost Bank. La acción evidencia el rigor sobre el control del riesgo operativo en entidades medianas.",
+    "category": "ECONOMÍA GLOBAL",
+    "sourceName": "Reserva Federal",
+    "image": "img/reserva-federal-emite-sanciones-excolaboradores-tres-gyh7.jpg",
+    "photo": "img/reserva-federal-emite-sanciones-excolaboradores-tres-gyh7-foto.jpg",
+    "publishedAt": "2026-12-12T11:22:27.022Z",
+    "article": {
+      "slug": "reserva-federal-emite-sanciones-excolaboradores-tres-gyh7",
+      "title": "La Reserva Federal emite sanciones a excolaboradores de tres bancos regionales",
+      "dek": "El banco central estadounidense ejecutó medidas disciplinarias contra antiguos empleados de BancFirst, Bank of Hawaii y Frost Bank. La acción evidencia el rigor sobre el control del riesgo operativo en entidades medianas.",
+      "keyFacts": [
+        "La Reserva Federal emitió acciones de ejecución contra antiguos empleados de BancFirst, Bank of Hawaii y Frost Bank.",
+        "Las decisiones administrativas fueron anunciadas oficialmente por la Junta de Gobernadores del Sistema de la Reserva Federal.",
+        "Las medidas afectan a personal de entidades financieras con importante presencia regional en Estados Unidos."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "La Junta de Gobernadores del Sistema de la Reserva Federal formalizó este viernes la ejecución de acciones disciplinarias de supervisión contra antiguos empleados de tres entidades financieras regionales: BancFirst, Bank of Hawaii y Frost Bank.",
+            "A través de un comunicado emitido por la autoridad regulatoria de Estados Unidos, se confirmó el procesamiento administrativo de estos expedientes de cumplimiento. El organismo central no detalló públicamente los expedientes individuales en su nota inicial, pero ratificó la validez de los mandatos de sanción."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Según la información divulgada por la Reserva Federal, el organismo cuenta con facultades legales para supervisar el comportamiento de las instituciones bancarias bajo su jurisdicción, extendiendo sus atribuciones a las actuaciones del personal que haya prestado servicios en ellas.",
+            "BancFirst, Bank of Hawaii y Frost Bank constituyen instituciones financieras de peso estratégico en sus respectivas áreas geográficas. La intervención directa sobre excolaboradores de estas firmas forma parte del marco legal de la Reserva Federal para preservar la probidad en la gestión financiera institucional."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Aunque las noticias sobre supervisión bancaria suelen enfocarse en las grandes corporaciones de Wall Street, las acciones emprendidas contra exempleados de BancFirst, Bank of Hawaii y Frost Bank reflejan un desplazamiento del foco regulatorio hacia los niveles de banca mediana y regional.",
+            "El aspecto crítico que no suele figurar en los titulares es la intención del regulador de cerrar de forma contundente las brechas de conducta y riesgo operacional en instituciones comunitarias. Al aplicar medidas punitivas a exempleados, el banco central fija un precedente de responsabilidad individual que busca elevar los estándares éticos en todo el espectro bancario."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este escenario, el regulador financiero consolida su papel de arbitraje y control, enviando un mensaje directo sobre la vigilancia de la integridad interna del sistema.",
+            "En contraposición, las entidades de banca regional enfrentan un entorno operativo más complejo, obligado a elevar el gasto en departamentos de auditoría y controles de contratación para mitigar responsabilidades derivadas de las acciones de su personal."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Será determinante monitorear las actualizaciones en el registro público de acciones de ejecución de la Reserva Federal, así como los eventuales ajustes procedimentales que adopten las directivas de BancFirst, Bank of Hawaii y Frost Bank para reforzar sus marcos de control interno."
+          ]
+        }
+      ],
+      "tags": [
+        "Reserva Federal",
+        "Banca Regional",
+        "Regulación Financiera",
+        "BancFirst",
+        "Bank of Hawaii",
+        "Frost Bank"
+      ],
+      "sources": [
+        {
+          "name": "Reserva Federal",
+          "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
+        }
+      ],
+      "wordCount": 397
+    },
+    "blindSpot": "Más allá de las faltas individuales de los exempleados sancionados, la acción revela una estrategia preventiva de la Reserva Federal para ajustar la vigilancia sobre entidades de mediano tamaño. Las autoridades buscan estrechar el margen de riesgo operativo en instituciones regionales que operan fuera del foco principal de la gran banca."
+  },
+  {
     "slug": "violencia-extrema-simbolos-nazis-atentado-contra-ct5x",
     "path": "noticias/violencia-extrema-simbolos-nazis-atentado-contra-ct5x/",
     "title": "Violencia extrema y símbolos nazis en el atentado contra una mezquita en Milwaukee",

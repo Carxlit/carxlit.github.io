@@ -524,9 +524,48 @@
     "https://www.france24.com/es/video/20261212-un-hombre-mata-a-dos-personas-y-hiere-a-otra-en-un-ataque-a-una-mezquita-de-milwaukee",
     "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/es/ataques-israelíes-dejan-al-menos-diez-muertos-en-gaza/a-80206038?maca=spa-rss-sp-all-1122-rdf",
-    "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque"
+    "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque",
+    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
   ],
   "processedSignatures": [
+    {
+      "title": "LA RESERVA FEDERAL SANCIONA A EXEMPLEADOS DE TRES BANCOS REGIONALES",
+      "normalizedTokens": [
+        "reserva",
+        "federal",
+        "sanciona",
+        "exempleados",
+        "tres",
+        "bancos",
+        "regionales"
+      ],
+      "date": "2026-12-12T11:22:27.218Z"
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "normalizedTokens": [
+        "federal",
+        "reserve",
+        "board",
+        "issues",
+        "enforcement",
+        "actions",
+        "with",
+        "former",
+        "employee",
+        "bancfirst",
+        "former",
+        "employee",
+        "bank",
+        "hawaii",
+        "and",
+        "former",
+        "employee",
+        "frost",
+        "bank"
+      ],
+      "date": "2026-12-12T11:22:27.217Z"
+    },
     {
       "title": "ATENTADO CONTRA MEZQUITA EN MILWAUKEE EXPONE RADIACIÓN IDEOLÓGICA EXTREMA",
       "normalizedTokens": [
@@ -7566,32 +7605,6 @@
         "street"
       ],
       "date": "2026-11-22T06:01:49.563Z"
-    },
-    {
-      "title": "LA OTAN REFUERZA SU COMPROMISO EN POLONIA TRAS INCURSIÓN RUSA",
-      "normalizedTokens": [
-        "otan",
-        "refuerza",
-        "compromiso",
-        "polonia",
-        "incursion",
-        "rusa"
-      ],
-      "date": "2026-11-22T05:02:04.479Z"
-    },
-    {
-      "title": "La OTAN dice que defenderá Polonia tras una invasión a su espacio aéreo por parte de Rusia",
-      "normalizedTokens": [
-        "otan",
-        "defendera",
-        "polonia",
-        "invasion",
-        "espacio",
-        "aereo",
-        "parte",
-        "rusia"
-      ],
-      "date": "2026-11-22T05:02:04.477Z"
     }
   ]
 }
