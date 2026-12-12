@@ -1,9 +1,4 @@
 {
-  "6dfb0c79057248d0:ydulpirg9": {
-    "relevant": true,
-    "reason": "La imagen muestra a un niño herido siendo evacuado por personal uniformado, representando las víctimas humanas de la escalada del conflicto en Yemen.",
-    "at": "2026-11-08T05:01:15.055Z"
-  },
   "5f3e791ccb0a02c5:wteeo8nv9": {
     "relevant": true,
     "reason": "Muestra vehículos de emergencia polacos en el centro histórico de Cracovia, lo cual ilustra razonablemente las consecuencias del tiroteo mencionado.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra un bisonte europeo, el animal protagonista de la noticia.",
     "at": "2026-12-12T01:03:47.549Z"
+  },
+  "7cdef22c2a7dc7c0:hxwwpss3n": {
+    "relevant": true,
+    "reason": "Muestra el uniforme de la Policía Nacional de Colombia y el retrato del oficial fallecido en el ataque.",
+    "at": "2026-12-12T01:56:35.968Z"
   }
 }

@@ -518,9 +518,43 @@
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxONlNBSXlBMDlxOVc0SzdmYy1OdUpWb3lMVUVrNmtpUjRkZDUwTUUzai1rUEM4U01iVkJaejhIeHpUekdWMmRJRFJzb1c3T3BpekV3MG1zRVBaVmhmUFdxaVdWXzJod1FFS1NuT2RraTlobUxRLUJ6UDJ6MWpHd0RRQUlB?oc=5",
     "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
     "https://www.infobae.com/cuba/2026/12/11/la-salida-de-medicos-de-venezuela-amenaza-ingresos-cubanos-de-hasta-7000-millones-de-dolares-anuales/",
-    "https://www.xataka.com.mx/ecologia-y-naturaleza/rescatan-a-nueve-bisontes-europeos-que-quedaron-atrapados-pantano-polonia"
+    "https://www.xataka.com.mx/ecologia-y-naturaleza/rescatan-a-nueve-bisontes-europeos-que-quedaron-atrapados-pantano-polonia",
+    "https://www.infobae.com/colombia/2026/12/12/ataque-armado-en-cucuta-dejo-un-policia-muerto-y-dos-uniformados-heridos-les-dispararon-mientras-tanqueaban-una-patrulla/"
   ],
   "processedSignatures": [
+    {
+      "title": "ATAQUE ARMADO EN CÚCUTA DEJA UN POLICÍA MUERTO Y DOS HERIDOS",
+      "normalizedTokens": [
+        "ataque",
+        "armado",
+        "cucuta",
+        "deja",
+        "policia",
+        "muerto",
+        "dos",
+        "heridos"
+      ],
+      "date": "2026-12-12T01:56:39.898Z"
+    },
+    {
+      "title": "Ataque armado en Cúcuta dejó un policía muerto y dos uniformados heridos: les dispararon mientras tanqueaban una patrulla",
+      "normalizedTokens": [
+        "ataque",
+        "armado",
+        "cucuta",
+        "dejo",
+        "policia",
+        "muerto",
+        "dos",
+        "uniformados",
+        "heridos",
+        "dispararon",
+        "mientras",
+        "tanqueaban",
+        "patrulla"
+      ],
+      "date": "2026-12-12T01:56:39.887Z"
+    },
     {
       "title": "POLONIA RESCATA NUEVE BISONTES EN UN PANTANO HELADO",
       "normalizedTokens": [
@@ -7558,34 +7592,6 @@
         "fbi"
       ],
       "date": "2026-11-21T16:41:01.142Z"
-    },
-    {
-      "title": "CAÍDA DE EL CHAPO ISIDRO Y EL VACÍO EN SINALOA",
-      "normalizedTokens": [
-        "caida",
-        "chapo",
-        "isidro",
-        "vacio",
-        "sinaloa"
-      ],
-      "date": "2026-11-21T15:33:42.027Z"
-    },
-    {
-      "title": "El Chapo Isidro: enemigo acérrimo del Chapo Guzmán que profanó la casa de su madre y se alió con Los Mayos en su contra",
-      "normalizedTokens": [
-        "chapo",
-        "isidro",
-        "enemigo",
-        "acerrimo",
-        "chapo",
-        "guzman",
-        "profano",
-        "casa",
-        "madre",
-        "alio",
-        "mayos"
-      ],
-      "date": "2026-11-21T15:33:42.025Z"
     }
   ]
 }
