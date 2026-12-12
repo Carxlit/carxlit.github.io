@@ -521,9 +521,37 @@
     "https://www.xataka.com.mx/ecologia-y-naturaleza/rescatan-a-nueve-bisontes-europeos-que-quedaron-atrapados-pantano-polonia",
     "https://www.infobae.com/colombia/2026/12/12/ataque-armado-en-cucuta-dejo-un-policia-muerto-y-dos-uniformados-heridos-les-dispararon-mientras-tanqueaban-una-patrulla/",
     "https://www.xataka.com.mx/robotica-e-ia/bill-gates-advierte-que-2027-ciberataques-a-empresas-organizaciones-podrian-ocurrir-cada-semana",
-    "https://www.france24.com/es/video/20261212-un-hombre-mata-a-dos-personas-y-hiere-a-otra-en-un-ataque-a-una-mezquita-de-milwaukee"
+    "https://www.france24.com/es/video/20261212-un-hombre-mata-a-dos-personas-y-hiere-a-otra-en-un-ataque-a-una-mezquita-de-milwaukee",
+    "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "ATENTADO NEO NAZI EN MILWAUKEE DEJA UN MUERTO",
+      "normalizedTokens": [
+        "atentado",
+        "neo",
+        "nazi",
+        "milwaukee",
+        "deja",
+        "muerto"
+      ],
+      "date": "2026-12-12T05:17:10.218Z"
+    },
+    {
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "normalizedTokens": [
+        "one",
+        "person",
+        "killed",
+        "targeted",
+        "attack",
+        "muslim",
+        "community",
+        "milwaukee",
+        "mosque"
+      ],
+      "date": "2026-12-12T05:17:10.216Z"
+    },
     {
       "title": "ATAQUE SUPREMACISTA EN MILWAUKEE REVELA FALLAS DE SEGURIDAD DOMÉSTICA",
       "normalizedTokens": [
@@ -7563,41 +7591,6 @@
         "sinaloa"
       ],
       "date": "2026-11-21T20:05:10.081Z"
-    },
-    {
-      "title": "ACTUALIZACIÓN: PRIMER BALANCE EN PERÚ REPORTA QUINCE HERIDOS Y AFECTACIONES",
-      "normalizedTokens": [
-        "actualizacion",
-        "primer",
-        "balance",
-        "peru",
-        "reporta",
-        "quince",
-        "heridos",
-        "afectaciones"
-      ],
-      "date": "2026-11-21T18:31:29.377Z"
-    },
-    {
-      "title": "Entregan primer balance de daños tras el sismo de magnitud 6,7 en Perú: reportan 15 heridos, cuatro casas inhabitables y otras 127 afectadas",
-      "normalizedTokens": [
-        "entregan",
-        "primer",
-        "balance",
-        "danos",
-        "sismo",
-        "magnitud",
-        "peru",
-        "reportan",
-        "heridos",
-        "cuatro",
-        "casas",
-        "inhabitables",
-        "otras",
-        "127",
-        "afectadas"
-      ],
-      "date": "2026-11-21T18:31:29.374Z"
     }
   ]
 }

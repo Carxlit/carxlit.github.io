@@ -1,9 +1,4 @@
 {
-  "abcaefb275c4a7b3:p6bch9iyw": {
-    "relevant": true,
-    "reason": "Muestra los daños materiales y el interior de una edificación militar tras un ataque con explosivos en Colombia, lo cual coincide directamente con el titular.",
-    "at": "2026-11-08T06:01:10.298Z"
-  },
   "9a400928fea1114f:ymoi7wlny": {
     "relevant": false,
     "reason": "La imagen muestra a trabajadores recogiendo residuos en la calle, lo cual no representa la inteligencia artificial, los ciberataques ni la infraestructura física crítica.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra cobertura de noticias y vehículos policiales relacionados con el tiroteo en Milwaukee mencionado en el contexto.",
     "at": "2026-12-12T05:01:58.554Z"
+  },
+  "fb627aa18df5ee99:e2sxvwj3k": {
+    "relevant": true,
+    "reason": "La imagen muestra a personas afectadas congregadas cerca de un vehículo policial detrás de una cinta de precaución tras un ataque en un centro islámico.",
+    "at": "2026-12-12T05:17:04.754Z"
   }
 }

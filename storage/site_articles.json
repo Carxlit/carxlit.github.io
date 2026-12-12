@@ -1,5 +1,108 @@
 [
   {
+    "slug": "ataque-extremista-milwaukee-expone-vulnerabilidad-centros-9myp",
+    "path": "noticias/ataque-extremista-milwaukee-expone-vulnerabilidad-centros-9myp/",
+    "title": "Ataque extremista en Milwaukee expone la vulnerabilidad de centros comunitarios",
+    "headline": "ATENTADO NEO NAZI EN MILWAUKEE DEJA UN MUERTO",
+    "dek": "Un tiroteo en un centro islámico de Wisconsin deja un muerto y pone bajo lupa la radicalización digital de jóvenes supremacistas.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "BBC News",
+    "image": "img/ataque-extremista-milwaukee-expone-vulnerabilidad-centros-9myp.jpg",
+    "photo": "img/ataque-extremista-milwaukee-expone-vulnerabilidad-centros-9myp-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "MngfYvwnPW0",
+      "title": "Milwaukee Mosque Shooting Kills 1, Gunman Dead",
+      "channel": "Daily News Explained",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-12T05:17:10.066Z",
+    "article": {
+      "slug": "ataque-extremista-milwaukee-expone-vulnerabilidad-centros-9myp",
+      "title": "Ataque extremista en Milwaukee expone la vulnerabilidad de centros comunitarios",
+      "dek": "Un tiroteo en un centro islámico de Wisconsin deja un muerto y pone bajo lupa la radicalización digital de jóvenes supremacistas.",
+      "keyFacts": [
+        "El ataque ocurrió el viernes por la tarde en el Islamic Dawah Center de Milwaukee.",
+        "El agresor fue identificado como Kaiden Fitterer, de 19 años y oriundo de Edgerton.",
+        "La víctima mortal fue identificada como David Alston, de 21 años, quien se desempeñaba como guardia de seguridad voluntario.",
+        "El jefe de policía de Milwaukee, Jeffrey Norman, confirmó que el atacante llevaba equipo de protección con una esvástica y transmitió el hecho en Telegram."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Un joven de diecinueve años, identificado por las autoridades como Kaiden Fitterer y originario de la localidad de Edgerton, abrió fuego el viernes por la tarde contra fieles que se encontraban reunidos en el Islamic Dawah Center de Milwaukee, en el estado de Wisconsin. El agresor portaba un chaleco antibalas con una esvástica e irrumpió en el lugar durante un servicio de oración.",
+            "Según la información proporcionada por la policía local, el tiroteo dejó un saldo de una persona muerta y otra herida. La víctima fatal fue identificada por medios estadounidenses como David Alston, de veintiún años y miembro del cuerpo de seguridad voluntario del centro. El atacante fue abatido en el lugar por un individuo armado antes de que las bajas aumentaran."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El jefe de policía de Milwaukee, Jeffrey Norman, declaró en una conferencia de prensa que se trató de un ataque deliberado contra la comunidad musulmana. De acuerdo con los elementos recabados por los investigadores, Fitterer difundió un enlace de transmisión en vivo del atentado a través de la plataforma Telegram y publicó diversos escritos de carácter extremista.",
+            "Las primeras indagatorias policiales señalan que la ideología del atacante estaba vinculada al neonazismo y a un rechazo explícito hacia los musulmanes. El alcalde de Milwaukee, Cavalier Johnson, calificó el suceso como una tragedia profunda para la ciudad, mientras las agencias de seguridad federales evalúan los vínculos y antecedentes del tirador en zonas del estado ubicadas a más de cien kilómetros de la escena del crimen."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La cobertura mediática masiva ha centrado su narrativa en la reacción heroica del civil armado que neutralizó al agresor, opacando un análisis riguroso sobre los mecanismos de radicalización digital. El uso de aplicaciones de mensajería cifrada para emitir en directo crímenes de odio evidencia una falla sistémica en la contención del extremismo doméstico.",
+            "La facilidad con la que un joven de diecinueve años adquiere múltiples armas de fuego y pertrechos tácticos sin alertar a los mecanismos preventivos estatales demuestra que las políticas de seguridad interior continúan reaccionando ante el hecho consumado en lugar de desarticular las redes virtuales de adoctrinamiento."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el tablero político interior, los sectores partidarios de un control de armas más estricto ganan argumentos tácticos para exigir reformas legislativas, mientras que las agrupaciones extremistas aprovechan el eco mediático para reclutar adeptos en la clandestinidad digital.",
+            "La comunidad musulmana de Wisconsin y los espacios comunitarios abiertos asumen el costo directo en términos de seguridad y temor latente, obligándose a replantear sus protocolos de autodefensa ante la ineficacia de la disuasión estatal."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es imperativo monitorear las medidas que las grandes tecnológicas implementen en torno al monitoreo de transmisiones de actos violentos en plataformas como Telegram, así como las investigaciones sobre posibles cómplices en la red de contactos del tirador.",
+            "Asimismo, la respuesta institucional del Departamento de Justicia de Estados Unidos frente al crecimiento de células de extrema derecha en zonas suburbanas marcará la pauta sobre el cambio o la continuidad en las estrategias antiterroristas internas."
+          ]
+        }
+      ],
+      "tags": [
+        "Milwaukee",
+        "Extremismo",
+        "Estados Unidos",
+        "Seguridad",
+        "Delitos de odio"
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Buenos Aires Times",
+          "title": "Colombian president's helicopter targeted in drone strike, one dead",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQVdyQnlrbUt4TGo5WGxXNklKWVRLYkdiWUlzNGlhME5BZ1JTd0Y4Mlo2NFkyWWpjQzFkRHRyM3NzZElkZEVsWWRQNGtoRXNEREhYbHRPNVdMdGVFOTJiQ0VPUnotYjE0SXRIUl9LWG1ETjJYcHlfTllWQnc4UUttS1RmeGpySEx6X3VRWUlXNXZ1cWEwQ1puamREWUdyX0JxY3U2eEtnRXoyRFNFVXgzTEJuQdIBuAFBVV95cUxQSkh5RFhzaDluSmtPdW9lOUtwSUYwM3c4SU9rZEloaksxOWpSbmFCanhnRW9aWlBHd21CNTFvRjdEOENRakFDeXljUXVTNGJLZUpRUWUtbjE0ZktYU25qWlJaZkFrdVY3UzY5YkRESDB5NzZ4OU4taVhXb2JrZ1dsOFpVdVlvZWNwY2g3VEhyQ21IY3ltOFpKRWE5Y1VJb3ZYWnRFcXN1MkNvVkt5WWlPaW8tX2YzWTdj?oc=5"
+        },
+        {
+          "name": "Infonews",
+          "title": "Tiroteo en un centro islámico de Estados Unidos: al menos dos muertos en Milwaukee",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkhqamVWSTVmN291SDd5UmliSU15MDg5M01DNnRldmxpZXJuUElMQjNRbnhwSWVJaEZpYjVrY3RXODJjQ1ppM3dwS2tZQ0E4Qzc4dUdTc3MtM2dtay1NNS1BTkJkTE1rc0Q2T2ljVjBaOVV0RUprRlBzLUh6Y2MwRzF4NnI4akpwekswaEpyX1JGMGRnakQ1UGY3VXgzVnAzYVdSVUFHV3Nlck3SAbABQVVfeXFMUHp2TlhiMjFvaFNmc3VMX2JoTkxsVVVveV9xWGoyQXdoZWNYMXBkMjFWUDBmbW96eElnLVlMekF4M1NIXzFST24zanZCQUYxdGV1UDAyZl9vVmo2MWFJX0JYcEhKbzVtQWM0NVpTOUFoR2ZaWktoWUg5bXJEN3lhVG5BdHBoSWQ1TGlDOUFPaG5rRmVRT2h6ckpnb0huTU1mb1lhNDN5S3FqbFBXcnR6cEs?oc=5"
+        },
+        {
+          "name": "Agencia Andina",
+          "title": "Peruvian President expresses solidarity with Colombian counterpart, condemns attack",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT3pxY3BMWE9tT214TlRPQXZVV2txRTRtRnpnYm9naGFTbzViLVFmcHVfUFZjeDNUZGFqdEl1NUItWG9LZHlBOWdjTXJ2V2NCRlY5ZjRsWGdCcktCc3N6WlBlVk9obm5MNmdwcXIwOGtUTHpmOVptcUlqN0xHV28xanRiSkJxZUQ2NGFMOExYSmVMZnprbS1xWllmS3FaYWhBejR4UnRZaWZiRUlVRy1ZemxQNVMxUjBOY1lFbVBKcTZEZVRyWE05TA?oc=5"
+        },
+        {
+          "name": "El Nacional",
+          "title": "Colombia vive una jornada violenta por ataques con drones y fallido atentado presidencial",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZEdBU2F6SW5vSkpYMDdZZC1XVjkwTzBUdklsVXhVQmpzcjdCbmdGcmJiZGZhVEVPRWJLWEtpWXNHYkxmUjVDQjZwVFdNcGFYaGpGRU10bFJKTF9DZ2VSLWlMUVA0NXRFb0h3b1IwcTl3Y1FpQmZrNDZ5eHFSNUg1dkdEc28zbWM4SkltQW9oeGlxekppeUpsTU5OUWxTREhJMEwzLWtIanB6ajNFWkZIY21hQlUySDZSSW5fc3lKUGNodm8?oc=5"
+        }
+      ],
+      "wordCount": 513
+    },
+    "blindSpot": "Mientras la cobertura se concentra en la actuación providencial del guardia armado que abatió al agresor, se omite el análisis sobre la creciente radicalización en plataformas de mensajería cifrada como Telegram y la porosidad de la seguridad en centros comunitarios."
+  },
+  {
     "slug": "violencia-extremista-milwaukee-trasfondo-ataque-centro-cnbu",
     "path": "noticias/violencia-extremista-milwaukee-trasfondo-ataque-centro-cnbu/",
     "title": "Violencia extremista en Milwaukee: el trasfondo del ataque al Centro Islámico Dawa",
