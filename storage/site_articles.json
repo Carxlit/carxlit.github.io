@@ -1,5 +1,82 @@
 [
   {
+    "slug": "violencia-extrema-simbolos-nazis-atentado-contra-ct5x",
+    "path": "noticias/violencia-extrema-simbolos-nazis-atentado-contra-ct5x/",
+    "title": "Violencia extrema y símbolos nazis en el atentado contra una mezquita en Milwaukee",
+    "headline": "ATENTADO CONTRA MEZQUITA EN MILWAUKEE EXPONE RADIACIÓN IDEOLÓGICA EXTREMA",
+    "dek": "Un ataque armado frente a un centro islámico en Milwaukee dejó un muerto y un herido, evidenciando las grietas en la seguridad frente al extremismo ideológico.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "France 24",
+    "image": "img/violencia-extrema-simbolos-nazis-atentado-contra-ct5x.jpg",
+    "photo": "img/violencia-extrema-simbolos-nazis-atentado-contra-ct5x-foto.jpg",
+    "publishedAt": "2026-12-12T06:46:41.177Z",
+    "article": {
+      "slug": "violencia-extrema-simbolos-nazis-atentado-contra-ct5x",
+      "title": "Violencia extrema y símbolos nazis en el atentado contra una mezquita en Milwaukee",
+      "dek": "Un ataque armado frente a un centro islámico en Milwaukee dejó un muerto y un herido, evidenciando las grietas en la seguridad frente al extremismo ideológico.",
+      "keyFacts": [
+        "El ataque ocurrió frente a un centro islámico en Milwaukee.",
+        "El agresor portaba un chaleco balístico con una suástica.",
+        "Una persona resultó muerta y otra herida en el tiroteo.",
+        "El atacante fue abatido en el lugar por un observador.",
+        "La policía calificó el hecho como un ataque dirigido contra la comunidad musulmana."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Un individuo fuertemente armado y equipado con protección balística adornada con una suástica perpetró un ataque mortal en las inmediaciones de un centro islámico ubicado en Milwaukee. Según los reportes iniciales confirmados por las autoridades locales, el agresor abrió fuego de manera indiscriminada contra las personas que se encontraban en el exterior del recinto.",
+            "El saldo provisional de la agresión fue de una persona fallecida y al menos otra herida de gravedad. La secuencia violenta se interrumpió cuando un observador presente en la zona repelió la agresión y abatió al atacante en el lugar de los hechos, evitando una masacre de mayores proporciones."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La presencia de símbolos nacionalsocialistas y equipo militar táctico en el agresor sitúa el incidente dentro de la problemática creciente del extremismo violento de carácter supremacista en territorio estadounidense. La policía local ha calificado formalmente el suceso como un ataque directo y deliberado contra la comunidad musulmana.",
+            "Este tipo de eventos reaviva el debate sobre la facilidad con la que individuos radicalizados pueden acceder a pertrechos militares y ejecutar acciones violentas en espacios comunitarios de gran vulnerabilidad."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras los medios masivos y los comunicados oficiales tienden a aislar el suceso presentándolo como la acción errática de un lobo solitario, el análisis de Punto Ciego revela la existencia de redes ideológicas subterráneas que normalizan y promueven este tipo de agresiones. La falta de un seguimiento preventivo eficaz por parte de las agencias de inteligencia interior permite que la retórica de odio se convierta en capacidad operativa letal.",
+            "La atención mediática suele agotarse en la condena moral, eludiendo la responsabilidad institucional en el control de la proliferación de armamento y la tolerancia tácita hacia los grupos de extrema derecha."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este tablero de tensión social, los principales perdedores son las minorías religiosas y las comunidades vulnerables que soportan el costo en vidas humanas y erosión de su seguridad cotidiana. Por otro lado, los grupos extremistas obtienen visibilidad y validación simbólica a través de la cobertura mediática del terror.",
+            "Las instituciones del Estado quedan expuestas ante su incapacidad para garantizar la protección preventiva de los espacios de culto, delegando la defensa en la reacción fortuita de terceros."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es imperativo monitorear las respuestas legislativas y policiales en Wisconsin y a nivel federal, prestando atención a si las investigaciones logran desarticular posibles redes de apoyo al atacante.",
+            "Asimismo, se debe observar el impacto de este atentado en la movilización de grupos de defensa civil y las medidas de seguridad adicionales que los centros islámicos en Norteamérica comiencen a implementar por cuenta propia."
+          ]
+        }
+      ],
+      "tags": [
+        "Milwaukee",
+        "Extremismo",
+        "Seguridad",
+        "Islamofobia",
+        "Estados Unidos"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
+          "url": "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque"
+        }
+      ],
+      "wordCount": 446
+    },
+    "blindSpot": "La cobertura convencional reduce el hecho a un acto aislado de violencia individual, omitiendo el análisis sobre las redes de radicalización transnacional y la porosidad de los controles sobre el extremismo armado en espacios públicos urbanos de Estados Unidos."
+  },
+  {
     "slug": "juramentacion-gadi-eisenkot-israel-estrena-letales-lhtl",
     "path": "noticias/juramentacion-gadi-eisenkot-israel-estrena-letales-lhtl/",
     "title": "La juramentación de Gadi Eisenkot en Israel se estrena con letales ataques aéreos en la Franja de Gaza",

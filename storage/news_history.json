@@ -523,9 +523,37 @@
     "https://www.xataka.com.mx/robotica-e-ia/bill-gates-advierte-que-2027-ciberataques-a-empresas-organizaciones-podrian-ocurrir-cada-semana",
     "https://www.france24.com/es/video/20261212-un-hombre-mata-a-dos-personas-y-hiere-a-otra-en-un-ataque-a-una-mezquita-de-milwaukee",
     "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-    "https://www.dw.com/es/ataques-israelíes-dejan-al-menos-diez-muertos-en-gaza/a-80206038?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/ataques-israelíes-dejan-al-menos-diez-muertos-en-gaza/a-80206038?maca=spa-rss-sp-all-1122-rdf",
+    "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque"
   ],
   "processedSignatures": [
+    {
+      "title": "ATENTADO CONTRA MEZQUITA EN MILWAUKEE EXPONE RADIACIÓN IDEOLÓGICA EXTREMA",
+      "normalizedTokens": [
+        "atentado",
+        "mezquita",
+        "milwaukee",
+        "expone",
+        "radiacion",
+        "ideologica",
+        "extrema"
+      ],
+      "date": "2026-12-12T06:46:41.333Z"
+    },
+    {
+      "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
+      "normalizedTokens": [
+        "gunman",
+        "with",
+        "swastika",
+        "conducts",
+        "deadly",
+        "targeted",
+        "attack",
+        "mosque"
+      ],
+      "date": "2026-12-12T06:46:41.331Z"
+    },
     {
       "title": "NUEVA OFENSIVA EN GAZA TRAS ASUNCIÓN DE GADI EISENKOT",
       "normalizedTokens": [
@@ -7564,33 +7592,6 @@
         "rusia"
       ],
       "date": "2026-11-22T05:02:04.477Z"
-    },
-    {
-      "title": "DRONES ATACAN BUQUE RUSO SPARTA II EN EL BÁLTICO",
-      "normalizedTokens": [
-        "drones",
-        "atacan",
-        "buque",
-        "ruso",
-        "sparta",
-        "baltico"
-      ],
-      "date": "2026-11-21T21:47:39.150Z"
-    },
-    {
-      "title": "Russian cargo ship hit by drones in Baltic, Finland tightens security",
-      "normalizedTokens": [
-        "russian",
-        "cargo",
-        "ship",
-        "hit",
-        "drones",
-        "baltic",
-        "finland",
-        "tightens",
-        "security"
-      ],
-      "date": "2026-11-21T21:47:39.148Z"
     }
   ]
 }

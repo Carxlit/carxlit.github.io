@@ -1,9 +1,4 @@
 {
-  "e5ad37d9b44e62c6:ymoi7wlny": {
-    "relevant": false,
-    "reason": "La imagen muestra a personas recogiendo basura en la calle, lo cual no representa la inteligencia artificial ni los ciberataques a infraestructuras críticas.",
-    "at": "2026-11-08T11:02:19.340Z"
-  },
   "739cfac747f383eb:u9zkxbyin": {
     "relevant": true,
     "reason": "La imagen muestra un lingote de oro, representando claramente el sujeto principal de la noticia sobre las fluctuaciones en el precio del metal precioso.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra campamentos de desplazados en la costa de Gaza, lugar donde se desarrolla el conflicto y la ofensiva descrita.",
     "at": "2026-12-12T05:31:46.439Z"
+  },
+  "096ce9abefced416:pxqrx59lc": {
+    "relevant": true,
+    "reason": "La imagen muestra un operativo policial en Wisconsin coherente con el contexto de seguridad y un atentado investigado.",
+    "at": "2026-12-12T06:46:34.872Z"
   }
 }
