@@ -529,6 +529,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "BILL GATES ADVIERTE CIBERATAQUES SEMANALES CON INTELIGENCIA ARTIFICIAL PARA 2027",
+      "normalizedTokens": [
+        "bill",
+        "gates",
+        "advierte",
+        "ciberataques",
+        "semanales",
+        "inteligencia",
+        "artificial",
+        "2027"
+      ],
+      "date": "2026-12-12T13:14:26.323Z"
+    },
+    {
+      "title": "Bill Gates advierte que en 2027 los ciberataques a empresas y organizaciones podrían ocurrir \"cada semana\"",
+      "normalizedTokens": [
+        "bill",
+        "gates",
+        "advierte",
+        "2027",
+        "ciberataques",
+        "empresas",
+        "organizaciones",
+        "podrian",
+        "ocurrir",
+        "cada",
+        "semana"
+      ],
+      "date": "2026-12-12T13:14:26.320Z"
+    },
+    {
       "title": "ATAQUE ARMADO EN CÚCUTA DEJA UN POLICÍA MUERTO Y DOS HERIDOS",
       "normalizedTokens": [
         "ataque",
@@ -7585,34 +7616,6 @@
         "factory"
       ],
       "date": "2026-11-22T09:32:05.538Z"
-    },
-    {
-      "title": "CAPTURA DE EL CHAPO ISIDRO EN SINALOA DEJA ONCE MUERTOS",
-      "normalizedTokens": [
-        "captura",
-        "chapo",
-        "isidro",
-        "sinaloa",
-        "deja",
-        "once",
-        "muertos"
-      ],
-      "date": "2026-11-22T06:16:52.421Z"
-    },
-    {
-      "title": "Eleven killed in burst of violence during Mexican cartel leader’s capture",
-      "normalizedTokens": [
-        "eleven",
-        "killed",
-        "burst",
-        "violence",
-        "during",
-        "mexican",
-        "cartel",
-        "leader",
-        "capture"
-      ],
-      "date": "2026-11-22T06:16:52.419Z"
     }
   ]
 }
