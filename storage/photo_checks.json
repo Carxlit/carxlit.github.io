@@ -1,9 +1,4 @@
 {
-  "bcac0d060600249d:j2v5j90gb": {
-    "relevant": false,
-    "reason": "La imagen muestra ruinas de un edificio colapsado en un entorno urbano que no corresponde a una sede de Saudi Aramco ni al distrito financiero de Riad.",
-    "at": "2026-11-08T11:32:04.298Z"
-  },
   "a11ad2985c23b565:cn9g1am3a": {
     "relevant": true,
     "reason": "Muestra una columna de humo producida por un incendio forestal en una zona montañosa, ilustrando directamente la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra la fachada del edificio de la Reserva Federal, que es la institución principal que emite las sanciones mencionadas en el titular.",
     "at": "2026-12-12T11:22:22.985Z"
+  },
+  "077c57eef84402da:vuo6lun76": {
+    "relevant": true,
+    "reason": "Muestra el Capitolio de los Estados Unidos, sede del Senado mencionado en el titular.",
+    "at": "2026-12-12T14:25:13.123Z"
   }
 }

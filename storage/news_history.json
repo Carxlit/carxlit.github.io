@@ -525,9 +525,38 @@
     "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/es/ataques-israelíes-dejan-al-menos-diez-muertos-en-gaza/a-80206038?maca=spa-rss-sp-all-1122-rdf",
     "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque",
-    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
+    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRFhCR1hpRF9GOGVaWDdpOUo4emxtSUpZR2hjTnlBYWtoVnJERnpVRzBMU2U3dXpLdklHZzkxaDlSVUFfM2tLaXNqSjdIa19xMXcyUmdBUVB1Y1V0SzYwU3RxeHdUekpQcm5tRHFGZGJZdVJqZ3Q0SWR0Q2FCN3F4MllXWnhsc1ZhYWF3ZXhVd1pxVmZ4VGc0dU1LclpHN2FjeDZkcmVYN1pWX3VkVGRmNkhhaDdhN3lrQkEyWU8tQ0p5andwcjRwX0xsMlRiVmJ2N1HSAeYBQVVfeXFMTy1iLThVS0owbTNlTENoOGlJUmFCVldIQlI5cnhSZkQ5QUV0SVpfRlJud2pkb0Y5ZWJFVXA2T2JjNllwaUV4Y1RnRVFwRUhlQ01UdXdLYnEzQWNSQnlWc3BZTVRHdDA0dXdMNUdycUFua0pMWUl1V3FDTkQ4czktRWVyelRXZWJWdkhyTmJoQVpoVnhuSEhxaC15WWNGcEhWZkM2Q3JoN2lkcWtyVzBvRW9iU1ZBWUwzS0lGRkZBY2t6OVRzX0xJLUhjQ01HUEU1b0E5bTZ2Z01heTZGT3N3NVRrdXpLUFE?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "EL SENADO DE ESTADOS UNIDOS APRUEBA FINANCIACIÓN PROVISIONAL HASTA MARZO",
+      "normalizedTokens": [
+        "senado",
+        "estados",
+        "unidos",
+        "aprueba",
+        "financiacion",
+        "provisional",
+        "marzo"
+      ],
+      "date": "2026-12-12T14:25:16.681Z"
+    },
+    {
+      "title": "El Senado aprueba una ley de financiación provisional para evitar un cierre parcial del Gobierno de EE UU",
+      "normalizedTokens": [
+        "senado",
+        "aprueba",
+        "ley",
+        "financiacion",
+        "provisional",
+        "evitar",
+        "cierre",
+        "parcial",
+        "gobierno"
+      ],
+      "date": "2026-12-12T14:25:16.679Z"
+    },
     {
       "title": "BILL GATES ADVIERTE CIBERATAQUES SEMANALES CON INTELIGENCIA ARTIFICIAL PARA 2027",
       "normalizedTokens": [
@@ -7587,35 +7616,6 @@
         "gobierno"
       ],
       "date": "2026-11-22T11:02:13.596Z"
-    },
-    {
-      "title": "INCENDIO EN FÁBRICA DE INDONESIA DEJA TRES MUERTOS Y DECENAS DE DESAPARECIDOS",
-      "normalizedTokens": [
-        "incendio",
-        "fabrica",
-        "indonesia",
-        "deja",
-        "tres",
-        "muertos",
-        "decenas",
-        "desaparecidos"
-      ],
-      "date": "2026-11-22T09:32:05.540Z"
-    },
-    {
-      "title": "Three killed and dozens missing after fire at Indonesian factory",
-      "normalizedTokens": [
-        "three",
-        "killed",
-        "and",
-        "dozens",
-        "missing",
-        "after",
-        "fire",
-        "indonesian",
-        "factory"
-      ],
-      "date": "2026-11-22T09:32:05.538Z"
     }
   ]
 }
