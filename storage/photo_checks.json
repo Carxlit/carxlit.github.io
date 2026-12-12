@@ -1,9 +1,4 @@
 {
-  "9a400928fea1114f:ymoi7wlny": {
-    "relevant": false,
-    "reason": "La imagen muestra a trabajadores recogiendo residuos en la calle, lo cual no representa la inteligencia artificial, los ciberataques ni la infraestructura física crítica.",
-    "at": "2026-11-08T11:02:14.863Z"
-  },
   "e5ad37d9b44e62c6:ymoi7wlny": {
     "relevant": false,
     "reason": "La imagen muestra a personas recogiendo basura en la calle, lo cual no representa la inteligencia artificial ni los ciberataques a infraestructuras críticas.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a personas afectadas congregadas cerca de un vehículo policial detrás de una cinta de precaución tras un ataque en un centro islámico.",
     "at": "2026-12-12T05:17:04.754Z"
+  },
+  "956beddfb22d17b7:s029z16vg": {
+    "relevant": true,
+    "reason": "Muestra campamentos de desplazados en la costa de Gaza, lugar donde se desarrolla el conflicto y la ofensiva descrita.",
+    "at": "2026-12-12T05:31:46.439Z"
   }
 }

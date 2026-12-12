@@ -522,9 +522,35 @@
     "https://www.infobae.com/colombia/2026/12/12/ataque-armado-en-cucuta-dejo-un-policia-muerto-y-dos-uniformados-heridos-les-dispararon-mientras-tanqueaban-una-patrulla/",
     "https://www.xataka.com.mx/robotica-e-ia/bill-gates-advierte-que-2027-ciberataques-a-empresas-organizaciones-podrian-ocurrir-cada-semana",
     "https://www.france24.com/es/video/20261212-un-hombre-mata-a-dos-personas-y-hiere-a-otra-en-un-ataque-a-una-mezquita-de-milwaukee",
-    "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+    "https://www.dw.com/es/ataques-israelíes-dejan-al-menos-diez-muertos-en-gaza/a-80206038?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "NUEVA OFENSIVA EN GAZA TRAS ASUNCIÓN DE GADI EISENKOT",
+      "normalizedTokens": [
+        "nueva",
+        "ofensiva",
+        "gaza",
+        "asuncion",
+        "gadi",
+        "eisenkot"
+      ],
+      "date": "2026-12-12T05:31:48.702Z"
+    },
+    {
+      "title": "Ataques israelíes dejan al menos diez muertos en Gaza",
+      "normalizedTokens": [
+        "ataques",
+        "israelies",
+        "dejan",
+        "menos",
+        "diez",
+        "muertos",
+        "gaza"
+      ],
+      "date": "2026-12-12T05:31:48.700Z"
+    },
     {
       "title": "ATENTADO NEO NAZI EN MILWAUKEE DEJA UN MUERTO",
       "normalizedTokens": [
@@ -7565,32 +7591,6 @@
         "security"
       ],
       "date": "2026-11-21T21:47:39.148Z"
-    },
-    {
-      "title": "EEUU Y MÉXICO CAPTURAN EN SINALOA AL CHAPO ISIDRO",
-      "normalizedTokens": [
-        "eeuu",
-        "mexico",
-        "capturan",
-        "sinaloa",
-        "chapo",
-        "isidro"
-      ],
-      "date": "2026-11-21T20:05:10.083Z"
-    },
-    {
-      "title": "La captura en México de un narco buscado por el FBI desata la violencia en Sinaloa",
-      "normalizedTokens": [
-        "captura",
-        "mexico",
-        "narco",
-        "buscado",
-        "fbi",
-        "desata",
-        "violencia",
-        "sinaloa"
-      ],
-      "date": "2026-11-21T20:05:10.081Z"
     }
   ]
 }
