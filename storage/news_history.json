@@ -526,9 +526,39 @@
     "https://www.dw.com/es/ataques-israelíes-dejan-al-menos-diez-muertos-en-gaza/a-80206038?maca=spa-rss-sp-all-1122-rdf",
     "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque",
     "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRFhCR1hpRF9GOGVaWDdpOUo4emxtSUpZR2hjTnlBYWtoVnJERnpVRzBMU2U3dXpLdklHZzkxaDlSVUFfM2tLaXNqSjdIa19xMXcyUmdBUVB1Y1V0SzYwU3RxeHdUekpQcm5tRHFGZGJZdVJqZ3Q0SWR0Q2FCN3F4MllXWnhsc1ZhYWF3ZXhVd1pxVmZ4VGc0dU1LclpHN2FjeDZkcmVYN1pWX3VkVGRmNkhhaDdhN3lrQkEyWU8tQ0p5andwcjRwX0xsMlRiVmJ2N1HSAeYBQVVfeXFMTy1iLThVS0owbTNlTENoOGlJUmFCVldIQlI5cnhSZkQ5QUV0SVpfRlJud2pkb0Y5ZWJFVXA2T2JjNllwaUV4Y1RnRVFwRUhlQ01UdXdLYnEzQWNSQnlWc3BZTVRHdDA0dXdMNUdycUFua0pMWUl1V3FDTkQ4czktRWVyelRXZWJWdkhyTmJoQVpoVnhuSEhxaC15WWNGcEhWZkM2Q3JoN2lkcWtyVzBvRW9iU1ZBWUwzS0lGRkZBY2t6OVRzX0xJLUhjQ01HUEU1b0E5bTZ2Z01heTZGT3N3NVRrdXpLUFE?oc=5"
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRFhCR1hpRF9GOGVaWDdpOUo4emxtSUpZR2hjTnlBYWtoVnJERnpVRzBMU2U3dXpLdklHZzkxaDlSVUFfM2tLaXNqSjdIa19xMXcyUmdBUVB1Y1V0SzYwU3RxeHdUekpQcm5tRHFGZGJZdVJqZ3Q0SWR0Q2FCN3F4MllXWnhsc1ZhYWF3ZXhVd1pxVmZ4VGc0dU1LclpHN2FjeDZkcmVYN1pWX3VkVGRmNkhhaDdhN3lrQkEyWU8tQ0p5andwcjRwX0xsMlRiVmJ2N1HSAeYBQVVfeXFMTy1iLThVS0owbTNlTENoOGlJUmFCVldIQlI5cnhSZkQ5QUV0SVpfRlJud2pkb0Y5ZWJFVXA2T2JjNllwaUV4Y1RnRVFwRUhlQ01UdXdLYnEzQWNSQnlWc3BZTVRHdDA0dXdMNUdycUFua0pMWUl1V3FDTkQ4czktRWVyelRXZWJWdkhyTmJoQVpoVnhuSEhxaC15WWNGcEhWZkM2Q3JoN2lkcWtyVzBvRW9iU1ZBWUwzS0lGRkZBY2t6OVRzX0xJLUhjQ01HUEU1b0E5bTZ2Z01heTZGT3N3NVRrdXpLUFE?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQnNUMzRuaTF0NDNrU2pkMVFDSW1xRHpIaGJvOTBMSndYS1JzN3JVTVV6YlpxVDBTQUFCak9SSG1MeDVldFRpUmNBTjdNN25jd3pmcU5IaUM5dmZheTJkM3RZSHpCMy1jWThXYUx2NVpVeGZqTlpJRTZmdmxNMzFta055Nkx5Z1NqME9CbF9TOUZBZTdWemxLTVhGa3lWbGZo0gGgAUFVX3lxTE5oQVR4VlYteVdUaDRlSDN1bTZhQ1NORTFMdDB5V0lLOUhHNEN0MUxvTlhKQ0hYdlQtRHdvVm1ZeFJtelFaaHpBUngyU25UWGs5NmtoZnlIVUJTMTZ1OTR5WWUzY2p3bzJEX3hUdG15UmJZZ20xU3FpbDM2blQ2Qll0OV9CU3hLdlRiMG5OZDR6eF9PMUxjVDF4a2ZxOFNYa1I?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "EL PESO MEXICANO RECUPERA TERRENO TRAS DESPLOME DEL PETRÓLEO",
+      "normalizedTokens": [
+        "peso",
+        "mexicano",
+        "recupera",
+        "terreno",
+        "desplome",
+        "petroleo"
+      ],
+      "date": "2026-12-12T23:03:56.981Z"
+    },
+    {
+      "title": "Precio del dólar HOY sábado 12 de diciembre de 2026 en México: ¿Cómo está el peso mexicano en el tipo de cambi",
+      "normalizedTokens": [
+        "precio",
+        "dolar",
+        "hoy",
+        "sabado",
+        "diciembre",
+        "2026",
+        "mexico",
+        "peso",
+        "mexicano",
+        "tipo",
+        "cambi"
+      ],
+      "date": "2026-12-12T23:03:56.973Z"
+    },
     {
       "title": "EL SENADO DE ESTADOS UNIDOS APRUEBA FINANCIACIÓN PROVISIONAL HASTA MARZO",
       "normalizedTokens": [
@@ -7587,35 +7617,6 @@
         "gobierno"
       ],
       "date": "2026-11-22T11:17:53.709Z"
-    },
-    {
-      "title": "ESPAÑA REGULA CENTROS DE DATOS Y ARRIESGA INVERSIONES MULTIMILLONARIAS",
-      "normalizedTokens": [
-        "espana",
-        "regula",
-        "centros",
-        "datos",
-        "arriesga",
-        "inversiones",
-        "multimillonarias"
-      ],
-      "date": "2026-11-22T11:02:13.598Z"
-    },
-    {
-      "title": "Begoña Villacís: \"Es una prohibición de facto\". La patronal de los centros de datos, en pie de guerra contra el Gobierno",
-      "normalizedTokens": [
-        "begona",
-        "villacis",
-        "prohibicion",
-        "facto",
-        "patronal",
-        "centros",
-        "datos",
-        "pie",
-        "guerra",
-        "gobierno"
-      ],
-      "date": "2026-11-22T11:02:13.596Z"
     }
   ]
 }
