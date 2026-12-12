@@ -519,9 +519,41 @@
     "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
     "https://www.infobae.com/cuba/2026/12/11/la-salida-de-medicos-de-venezuela-amenaza-ingresos-cubanos-de-hasta-7000-millones-de-dolares-anuales/",
     "https://www.xataka.com.mx/ecologia-y-naturaleza/rescatan-a-nueve-bisontes-europeos-que-quedaron-atrapados-pantano-polonia",
-    "https://www.infobae.com/colombia/2026/12/12/ataque-armado-en-cucuta-dejo-un-policia-muerto-y-dos-uniformados-heridos-les-dispararon-mientras-tanqueaban-una-patrulla/"
+    "https://www.infobae.com/colombia/2026/12/12/ataque-armado-en-cucuta-dejo-un-policia-muerto-y-dos-uniformados-heridos-les-dispararon-mientras-tanqueaban-una-patrulla/",
+    "https://www.xataka.com.mx/robotica-e-ia/bill-gates-advierte-que-2027-ciberataques-a-empresas-organizaciones-podrian-ocurrir-cada-semana"
   ],
   "processedSignatures": [
+    {
+      "title": "BILL GATES ADVIERTE CIBERATAQUES SEMANALES CON INTELIGENCIA ARTIFICIAL PARA 2027",
+      "normalizedTokens": [
+        "bill",
+        "gates",
+        "advierte",
+        "ciberataques",
+        "semanales",
+        "inteligencia",
+        "artificial",
+        "2027"
+      ],
+      "date": "2026-12-12T02:53:34.554Z"
+    },
+    {
+      "title": "Bill Gates advierte que en 2027 los ciberataques a empresas y organizaciones podrían ocurrir \"cada semana\"",
+      "normalizedTokens": [
+        "bill",
+        "gates",
+        "advierte",
+        "2027",
+        "ciberataques",
+        "empresas",
+        "organizaciones",
+        "podrian",
+        "ocurrir",
+        "cada",
+        "semana"
+      ],
+      "date": "2026-12-12T02:53:34.552Z"
+    },
     {
       "title": "ATAQUE ARMADO EN CÚCUTA DEJA UN POLICÍA MUERTO Y DOS HERIDOS",
       "normalizedTokens": [
@@ -7568,30 +7600,6 @@
         "muertos"
       ],
       "date": "2026-11-21T17:35:53.178Z"
-    },
-    {
-      "title": "INVESTIGAN NUEVO CIBERATAQUE A LA BASE DE DATOS DEL FBI",
-      "normalizedTokens": [
-        "investigan",
-        "nuevo",
-        "ciberataque",
-        "base",
-        "datos",
-        "fbi"
-      ],
-      "date": "2026-11-21T16:41:01.147Z"
-    },
-    {
-      "title": "Investigan un ciberataque a la base de datos criminales del FBI",
-      "normalizedTokens": [
-        "investigan",
-        "ciberataque",
-        "base",
-        "datos",
-        "criminales",
-        "fbi"
-      ],
-      "date": "2026-11-21T16:41:01.142Z"
     }
   ]
 }

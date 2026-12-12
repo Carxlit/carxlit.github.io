@@ -1,9 +1,4 @@
 {
-  "5f3e791ccb0a02c5:wteeo8nv9": {
-    "relevant": true,
-    "reason": "Muestra vehículos de emergencia polacos en el centro histórico de Cracovia, lo cual ilustra razonablemente las consecuencias del tiroteo mencionado.",
-    "at": "2026-11-08T05:16:28.500Z"
-  },
   "8180dde9ebc023a0:fayskkp5h": {
     "relevant": true,
     "reason": "La imagen muestra columnas de humo elevándose sobre una ciudad en Yemen a causa de los bombardeos.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra el uniforme de la Policía Nacional de Colombia y el retrato del oficial fallecido en el ataque.",
     "at": "2026-12-12T01:56:35.968Z"
+  },
+  "82ff56303f19c46b:oen6hln46": {
+    "relevant": true,
+    "reason": "Muestra a Bill Gates, el protagonista del titular.",
+    "at": "2026-12-12T02:53:28.607Z"
   }
 }
