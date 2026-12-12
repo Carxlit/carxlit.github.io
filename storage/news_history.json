@@ -517,9 +517,36 @@
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxONlNBSXlBMDlxOVc0SzdmYy1OdUpWb3lMVUVrNmtpUjRkZDUwTUUzai1rUEM4U01iVkJaejhIeHpUekdWMmRJRFJzb1c3T3BpekV3MG1zRVBaVmhmUFdxaVdWXzJod1FFS1NuT2RraTlobUxRLUJ6UDJ6MWpHd0RRQUlB?oc=5",
     "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
-    "https://www.infobae.com/cuba/2026/12/11/la-salida-de-medicos-de-venezuela-amenaza-ingresos-cubanos-de-hasta-7000-millones-de-dolares-anuales/"
+    "https://www.infobae.com/cuba/2026/12/11/la-salida-de-medicos-de-venezuela-amenaza-ingresos-cubanos-de-hasta-7000-millones-de-dolares-anuales/",
+    "https://www.xataka.com.mx/ecologia-y-naturaleza/rescatan-a-nueve-bisontes-europeos-que-quedaron-atrapados-pantano-polonia"
   ],
   "processedSignatures": [
+    {
+      "title": "POLONIA RESCATA NUEVE BISONTES EN UN PANTANO HELADO",
+      "normalizedTokens": [
+        "polonia",
+        "rescata",
+        "nueve",
+        "bisontes",
+        "pantano",
+        "helado"
+      ],
+      "date": "2026-12-12T01:03:49.936Z"
+    },
+    {
+      "title": "Rescatan a nueve bisontes europeos que quedaron atrapados en un pantano de Polonia",
+      "normalizedTokens": [
+        "rescatan",
+        "nueve",
+        "bisontes",
+        "europeos",
+        "quedaron",
+        "atrapados",
+        "pantano",
+        "polonia"
+      ],
+      "date": "2026-12-12T01:03:49.934Z"
+    },
     {
       "title": "ÉXODO DE MÉDICOS EN VENEZUELA AMENAZA INGRESOS CLAVE DE CUBA",
       "normalizedTokens": [
@@ -7559,35 +7586,6 @@
         "mayos"
       ],
       "date": "2026-11-21T15:33:42.025Z"
-    },
-    {
-      "title": "BANCO CENTRAL PREVÉ CRECIMIENTO DEL 3,3% Y ADVIERTE INFLACIÓN",
-      "normalizedTokens": [
-        "banco",
-        "central",
-        "preve",
-        "crecimiento",
-        "advierte",
-        "inflacion"
-      ],
-      "date": "2026-11-21T14:04:57.668Z"
-    },
-    {
-      "title": "Banco Central prevé que economía de Costa Rica crezca un 3.3% en 2027 y advierte sobre aumento de la inflación",
-      "normalizedTokens": [
-        "banco",
-        "central",
-        "preve",
-        "economia",
-        "costa",
-        "rica",
-        "crezca",
-        "2027",
-        "advierte",
-        "aumento",
-        "inflacion"
-      ],
-      "date": "2026-11-21T14:04:57.659Z"
     }
   ]
 }

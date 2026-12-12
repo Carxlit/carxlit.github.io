@@ -1,9 +1,4 @@
 {
-  "83e340147949127d:vb2hpuc2b": {
-    "relevant": true,
-    "reason": "Muestra a Donald Trump y a Dana White, los dos protagonistas del titular, juntos en un evento político.",
-    "at": "2026-11-07T23:25:35.145Z"
-  },
   "6dfb0c79057248d0:ydulpirg9": {
     "relevant": true,
     "reason": "La imagen muestra a un niño herido siendo evacuado por personal uniformado, representando las víctimas humanas de la escalada del conflicto en Yemen.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La ilustración representa de forma metafórica el control estatal y el movimiento o éxodo de los médicos.",
     "at": "2026-12-11T23:57:02.440Z"
+  },
+  "b02f0c7c037194ae:75zwghcpx": {
+    "relevant": true,
+    "reason": "Muestra un bisonte europeo, el animal protagonista de la noticia.",
+    "at": "2026-12-12T01:03:47.549Z"
   }
 }
