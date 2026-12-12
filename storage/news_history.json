@@ -529,6 +529,39 @@
   ],
   "processedSignatures": [
     {
+      "title": "ATAQUE ARMADO EN CÚCUTA DEJA UN POLICÍA MUERTO Y DOS HERIDOS",
+      "normalizedTokens": [
+        "ataque",
+        "armado",
+        "cucuta",
+        "deja",
+        "policia",
+        "muerto",
+        "dos",
+        "heridos"
+      ],
+      "date": "2026-12-12T12:13:26.995Z"
+    },
+    {
+      "title": "Ataque armado en Cúcuta dejó un policía muerto y dos uniformados heridos: les dispararon mientras tanqueaban una patrulla",
+      "normalizedTokens": [
+        "ataque",
+        "armado",
+        "cucuta",
+        "dejo",
+        "policia",
+        "muerto",
+        "dos",
+        "uniformados",
+        "heridos",
+        "dispararon",
+        "mientras",
+        "tanqueaban",
+        "patrulla"
+      ],
+      "date": "2026-12-12T12:13:26.993Z"
+    },
+    {
       "title": "LA RESERVA FEDERAL SANCIONA A EXEMPLEADOS DE TRES BANCOS REGIONALES",
       "normalizedTokens": [
         "reserva",
@@ -7580,31 +7613,6 @@
         "capture"
       ],
       "date": "2026-11-22T06:16:52.419Z"
-    },
-    {
-      "title": "MISILES RUSOS GOLPEAN LVIV EN OFENSIVA MASIVA",
-      "normalizedTokens": [
-        "misiles",
-        "rusos",
-        "golpean",
-        "lviv",
-        "ofensiva",
-        "masiva"
-      ],
-      "date": "2026-11-22T06:01:49.568Z"
-    },
-    {
-      "title": "Ukraine: Dashcam captures massive explosion on Lviv street",
-      "normalizedTokens": [
-        "ukraine",
-        "dashcam",
-        "captures",
-        "massive",
-        "explosion",
-        "lviv",
-        "street"
-      ],
-      "date": "2026-11-22T06:01:49.563Z"
     }
   ]
 }
