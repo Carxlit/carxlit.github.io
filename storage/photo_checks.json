@@ -1,9 +1,4 @@
 {
-  "8180dde9ebc023a0:fayskkp5h": {
-    "relevant": true,
-    "reason": "La imagen muestra columnas de humo elevándose sobre una ciudad en Yemen a causa de los bombardeos.",
-    "at": "2026-11-08T05:46:06.396Z"
-  },
   "abcaefb275c4a7b3:p6bch9iyw": {
     "relevant": true,
     "reason": "Muestra los daños materiales y el interior de una edificación militar tras un ataque con explosivos en Colombia, lo cual coincide directamente con el titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a Bill Gates, el protagonista del titular.",
     "at": "2026-12-12T02:53:28.607Z"
+  },
+  "10b319ef2ac15fbd:qp6liscdz": {
+    "relevant": true,
+    "reason": "La imagen muestra cobertura de noticias y vehículos policiales relacionados con el tiroteo en Milwaukee mencionado en el contexto.",
+    "at": "2026-12-12T05:01:58.554Z"
   }
 }

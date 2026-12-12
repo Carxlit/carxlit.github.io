@@ -520,9 +520,37 @@
     "https://www.infobae.com/cuba/2026/12/11/la-salida-de-medicos-de-venezuela-amenaza-ingresos-cubanos-de-hasta-7000-millones-de-dolares-anuales/",
     "https://www.xataka.com.mx/ecologia-y-naturaleza/rescatan-a-nueve-bisontes-europeos-que-quedaron-atrapados-pantano-polonia",
     "https://www.infobae.com/colombia/2026/12/12/ataque-armado-en-cucuta-dejo-un-policia-muerto-y-dos-uniformados-heridos-les-dispararon-mientras-tanqueaban-una-patrulla/",
-    "https://www.xataka.com.mx/robotica-e-ia/bill-gates-advierte-que-2027-ciberataques-a-empresas-organizaciones-podrian-ocurrir-cada-semana"
+    "https://www.xataka.com.mx/robotica-e-ia/bill-gates-advierte-que-2027-ciberataques-a-empresas-organizaciones-podrian-ocurrir-cada-semana",
+    "https://www.france24.com/es/video/20261212-un-hombre-mata-a-dos-personas-y-hiere-a-otra-en-un-ataque-a-una-mezquita-de-milwaukee"
   ],
   "processedSignatures": [
+    {
+      "title": "ATAQUE SUPREMACISTA EN MILWAUKEE REVELA FALLAS DE SEGURIDAD DOMÉSTICA",
+      "normalizedTokens": [
+        "ataque",
+        "supremacista",
+        "milwaukee",
+        "revela",
+        "fallas",
+        "seguridad",
+        "domestica"
+      ],
+      "date": "2026-12-12T05:02:02.526Z"
+    },
+    {
+      "title": "Al menos dos muertos, incluido el atacante, en un tiroteo en un centro islámico de EE. UU.",
+      "normalizedTokens": [
+        "menos",
+        "dos",
+        "muertos",
+        "incluido",
+        "atacante",
+        "tiroteo",
+        "centro",
+        "islamico"
+      ],
+      "date": "2026-12-12T05:02:02.523Z"
+    },
     {
       "title": "BILL GATES ADVIERTE CIBERATAQUES SEMANALES CON INTELIGENCIA ARTIFICIAL PARA 2027",
       "normalizedTokens": [
@@ -7570,36 +7598,6 @@
         "afectadas"
       ],
       "date": "2026-11-21T18:31:29.374Z"
-    },
-    {
-      "title": "DRONES RUSOS IMPACTAN INFRAESTRUCTURA ENERGÉTICA Y DEJAN DOS MUERTOS EN UCRANIA",
-      "normalizedTokens": [
-        "drones",
-        "rusos",
-        "impactan",
-        "infraestructura",
-        "energetica",
-        "dejan",
-        "dos",
-        "muertos",
-        "ucrania"
-      ],
-      "date": "2026-11-21T17:35:53.180Z"
-    },
-    {
-      "title": "Drones rusos atacan central térmica en Ucrania dejando dos muertos",
-      "normalizedTokens": [
-        "drones",
-        "rusos",
-        "atacan",
-        "central",
-        "termica",
-        "ucrania",
-        "dejando",
-        "dos",
-        "muertos"
-      ],
-      "date": "2026-11-21T17:35:53.178Z"
     }
   ]
 }
