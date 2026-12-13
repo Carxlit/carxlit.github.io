@@ -539,6 +539,31 @@
   ],
   "processedSignatures": [
     {
+      "title": "BÉLGICA COLAPSA SU GOBIERNO TRAS FRACASAR LA NEGOCIACIÓN PRESUPUESTARIA",
+      "normalizedTokens": [
+        "belgica",
+        "colapsa",
+        "gobierno",
+        "fracasar",
+        "negociacion",
+        "presupuestaria"
+      ],
+      "date": "2026-12-13T13:15:28.946Z"
+    },
+    {
+      "title": "Bélgica: El Gobierno de De Wever dimite al fracasar en la negociación presupuestaria",
+      "normalizedTokens": [
+        "belgica",
+        "gobierno",
+        "wever",
+        "dimite",
+        "fracasar",
+        "negociacion",
+        "presupuestaria"
+      ],
+      "date": "2026-12-13T13:15:28.944Z"
+    },
+    {
       "title": "ATENTADO CON EXPLOSIVOS CONTRA CAI EN IPIALES NARIÑO",
       "normalizedTokens": [
         "atentado",
@@ -7606,30 +7631,6 @@
         "kiev"
       ],
       "date": "2026-11-23T09:16:50.518Z"
-    },
-    {
-      "title": "ACTUALIZACIÓN: ELEVAN A 15 LOS MUERTOS EN KIEV",
-      "normalizedTokens": [
-        "actualizacion",
-        "elevan",
-        "muertos",
-        "kiev"
-      ],
-      "date": "2026-11-23T09:02:12.628Z"
-    },
-    {
-      "title": "Ucrania reporta al menos 15 muertos en bombardeos rusos sobre región de Kiev",
-      "normalizedTokens": [
-        "ucrania",
-        "reporta",
-        "menos",
-        "muertos",
-        "bombardeos",
-        "rusos",
-        "region",
-        "kiev"
-      ],
-      "date": "2026-11-23T09:02:12.625Z"
     }
   ]
 }
