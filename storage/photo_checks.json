@@ -1,9 +1,4 @@
 {
-  "ddebfa2539ffc5b8:g681omupw": {
-    "relevant": true,
-    "reason": "Muestra múltiples embarcaciones de tipo cayuco típicas de la ruta migratoria atlántica hacia Canarias en un puerto, lo que ilustra directamente el contexto de la crisis migratoria",
-    "at": "2026-11-09T05:01:28.913Z"
-  },
   "715453bbb2b98fda:duozypxzg": {
     "relevant": true,
     "reason": "Muestra los daños en un edificio calcinado y los equipos de emergencia trabajando en Taiyuan.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a una niña desplazada vadeando agua estancada en un campamento inundado en Gaza, ilustrando directamente las condiciones extremas del resumen.",
     "at": "2026-12-13T07:46:16.431Z"
+  },
+  "27193f4e8c4638e6:nja0xe474": {
+    "relevant": true,
+    "reason": "La imagen muestra una gran fila de drones militares idénticos expuestos en una exhibición, lo que ilustra claramente la producción masiva de drones en China.",
+    "at": "2026-12-13T23:05:22.584Z"
   }
 }

@@ -535,9 +535,44 @@
     "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
     "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
     "https://www.dw.com/en/australia-two-dead-three-critical-after-sydney-music-festival/a-80211046?maca=en-rss-en-all-1573-rdf",
-    "https://elpais.com/planeta-futuro/2026-12-13/los-bebes-y-las-personas-mayores-sucumben-al-invierno-en-gaza-me-dijeron-que-mi-hijo-habia-muerto-que-su-cuerpo-se-habia-congelado.html"
+    "https://elpais.com/planeta-futuro/2026-12-13/los-bebes-y-las-personas-mayores-sucumben-al-invierno-en-gaza-me-dijeron-que-mi-hijo-habia-muerto-que-su-cuerpo-se-habia-congelado.html",
+    "https://www.xataka.com/magnet/china-ha-aprendido-a-fabricar-coches-como-churros-ahora-quiere-hacer-exactamente-100-000-drones-kamikaze"
   ],
   "processedSignatures": [
+    {
+      "title": "CHINA TRASLADA ENSAMBLAJE AUTOMOTRIZ A LA PRODUCCIÓN MASIVA DE DRONES MILITARES",
+      "normalizedTokens": [
+        "china",
+        "traslada",
+        "ensamblaje",
+        "automotriz",
+        "produccion",
+        "masiva",
+        "drones",
+        "militares"
+      ],
+      "date": "2026-12-13T23:05:26.930Z"
+    },
+    {
+      "title": "China ha aprendido a fabricar coches como churros. Ahora quiere hacer exactamente lo mismo con 100.000 drones kamikaze",
+      "normalizedTokens": [
+        "china",
+        "aprendido",
+        "fabricar",
+        "coches",
+        "churros",
+        "ahora",
+        "quiere",
+        "hacer",
+        "exactamente",
+        "mismo",
+        "100",
+        "000",
+        "drones",
+        "kamikaze"
+      ],
+      "date": "2026-12-13T23:05:26.927Z"
+    },
     {
       "title": "BÉLGICA COLAPSA SU GOBIERNO TRAS FRACASAR LA NEGOCIACIÓN PRESUPUESTARIA",
       "normalizedTokens": [
@@ -7604,33 +7639,6 @@
         "unidos"
       ],
       "date": "2026-11-23T11:05:27.742Z"
-    },
-    {
-      "title": "ACTUALIZACIÓN: ATAQUES RUSOS CONTRA KIEV IMPACTAN EDIFICIOS Y SERVICIOS BÁSICOS",
-      "normalizedTokens": [
-        "actualizacion",
-        "ataques",
-        "rusos",
-        "kiev",
-        "impactan",
-        "edificios",
-        "servicios",
-        "basicos"
-      ],
-      "date": "2026-11-23T09:16:50.524Z"
-    },
-    {
-      "title": "Ucrania: al menos 15 muertos tras ataques rusos en la región de Kiev",
-      "normalizedTokens": [
-        "ucrania",
-        "menos",
-        "muertos",
-        "ataques",
-        "rusos",
-        "region",
-        "kiev"
-      ],
-      "date": "2026-11-23T09:16:50.518Z"
     }
   ]
 }
