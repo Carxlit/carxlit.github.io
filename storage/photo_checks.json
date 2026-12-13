@@ -1,9 +1,4 @@
 {
-  "dba451e06c1e527a:vrtyu9v3p": {
-    "relevant": true,
-    "reason": "La imagen muestra a Santiago Peña, el protagonista expresamente mencionado en el titular.",
-    "at": "2026-11-08T14:28:57.269Z"
-  },
   "5a1b810efd96ba3b:dafkujmot": {
     "relevant": true,
     "reason": "Muestra el Capitolio de los Estados Unidos, la sede del Senado y símbolo central de la política estadounidense.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a un bombero combatiendo un incendio voraz, lo que representa adecuadamente los trabajos de emergencia tras una gran explosión.",
     "at": "2026-12-13T01:04:22.669Z"
+  },
+  "de6ea690305283d6:lk8ue9rff": {
+    "relevant": true,
+    "reason": "Muestra a agentes de la policía acordonando la escena del atentado en una calle durante la noche.",
+    "at": "2026-12-13T02:03:28.268Z"
   }
 }
