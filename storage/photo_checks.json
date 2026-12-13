@@ -1,14 +1,4 @@
 {
-  "22ff76230b2cc5c5:e9emkcogd": {
-    "relevant": true,
-    "reason": "Muestra a jugadores de los Denver Nuggets y los Indiana Pacers en un partido de la NBA.",
-    "at": "2026-11-08T18:41:51.659Z"
-  },
-  "a46ee38e6c0380bb:h65czxg61": {
-    "relevant": true,
-    "reason": "Muestra vagones de tren descarrilados y destruidos rodeados por multitud tras un accidente ferroviario en Egipto.",
-    "at": "2026-11-08T20:13:05.611Z"
-  },
   "168731444baf2e1d:lj4h46tx5": {
     "relevant": true,
     "reason": "la imagen muestra a Donald Trump, el protagonista central del titular.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "Muestra una planta industrial incendiada tras una explosión.",
     "at": "2026-12-13T06:02:22.459Z"
+  },
+  "60289571aa3a60b1:booiba9z1": {
+    "relevant": false,
+    "reason": "la imagen muestra una vista aérea de estadios deportivos en Sídney y no representa el festival de música ni el lugar del suceso.",
+    "at": "2026-12-13T06:17:09.604Z"
+  },
+  "728b949e366cd167:booiba9z1": {
+    "relevant": true,
+    "reason": "La imagen muestra un memorial floral en Sídney, relacionado con las muertes ocurridas en el festival de música.",
+    "at": "2026-12-13T06:17:17.869Z"
   }
 }

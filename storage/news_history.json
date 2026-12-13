@@ -533,9 +533,36 @@
     "https://www.infobae.com/colombia/2026/12/13/nuevo-atentado-terrorista-en-narino-hubo-una-explosion-en-un-cai-de-ipiales-y-habria-dejado-una-persona-herida/",
     "https://www.rfi.fr/es/europa/20261212-b%C3%A9lgica-el-gobierno-de-de-wever-dimite-al-fracasar-en-la-negociaci%C3%B3n-presupuestaria",
     "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
-    "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning"
+    "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
+    "https://www.dw.com/en/australia-two-dead-three-critical-after-sydney-music-festival/a-80211046?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "DOS MUERTOS TRAS FESTIVAL DE MÚSICA EN SÍDNEY",
+      "normalizedTokens": [
+        "dos",
+        "muertos",
+        "festival",
+        "musica",
+        "sidney"
+      ],
+      "date": "2026-12-13T06:17:22.934Z"
+    },
+    {
+      "title": "Australia: Two dead, three critical after Sydney music festival",
+      "normalizedTokens": [
+        "australia",
+        "two",
+        "dead",
+        "three",
+        "critical",
+        "after",
+        "sydney",
+        "music",
+        "festival"
+      ],
+      "date": "2026-12-13T06:17:22.932Z"
+    },
     {
       "title": "DEVASTADORA EXPLOSIÓN EN FÁBRICA DE MUNICIONES DE SERBIA",
       "normalizedTokens": [
@@ -7597,36 +7624,6 @@
         "vista"
       ],
       "date": "2026-11-23T02:50:09.912Z"
-    },
-    {
-      "title": "GOBIERNO ORIENTAL DE LIBIA SOSPECHA ATAQUE CON DRONES A BUQUE RUSO",
-      "normalizedTokens": [
-        "gobierno",
-        "oriental",
-        "libia",
-        "sospecha",
-        "ataque",
-        "drones",
-        "buque",
-        "ruso"
-      ],
-      "date": "2026-11-23T01:57:56.727Z"
-    },
-    {
-      "title": "Libya's eastern government suspects drone attack caused explosion on Russian ship",
-      "normalizedTokens": [
-        "libya",
-        "eastern",
-        "government",
-        "suspects",
-        "drone",
-        "attack",
-        "caused",
-        "explosion",
-        "russian",
-        "ship"
-      ],
-      "date": "2026-11-23T01:57:56.724Z"
     }
   ]
 }
