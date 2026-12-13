@@ -539,6 +539,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "ATENTADO CON EXPLOSIVOS CONTRA CAI EN IPIALES NARIÑO",
+      "normalizedTokens": [
+        "atentado",
+        "explosivos",
+        "cai",
+        "ipiales",
+        "narino"
+      ],
+      "date": "2026-12-13T12:12:30.279Z"
+    },
+    {
+      "title": "Nuevo atentado terrorista en Nariño: hubo una explosión en un CAI de Ipiales que habría dejado una persona herida",
+      "normalizedTokens": [
+        "nuevo",
+        "atentado",
+        "terrorista",
+        "narino",
+        "hubo",
+        "explosion",
+        "cai",
+        "ipiales",
+        "habria",
+        "dejado",
+        "persona",
+        "herida"
+      ],
+      "date": "2026-12-13T12:12:30.275Z"
+    },
+    {
       "title": "ONCE MUERTOS Y 1.770 HERIDOS POR EXPLOSIÓN EN FÁBRICA SERBIA",
       "normalizedTokens": [
         "once",
@@ -7601,32 +7630,6 @@
         "kiev"
       ],
       "date": "2026-11-23T09:02:12.625Z"
-    },
-    {
-      "title": "ATAQUE DE DRONES RUSOS MATA DIEZ EN KIEV",
-      "normalizedTokens": [
-        "ataque",
-        "drones",
-        "rusos",
-        "mata",
-        "diez",
-        "kiev"
-      ],
-      "date": "2026-11-23T06:16:16.263Z"
-    },
-    {
-      "title": "Child rescued in Ukraine after Russian drone attack kills 10",
-      "normalizedTokens": [
-        "child",
-        "rescued",
-        "ukraine",
-        "after",
-        "russian",
-        "drone",
-        "attack",
-        "kills"
-      ],
-      "date": "2026-11-23T06:16:16.262Z"
     }
   ]
 }
