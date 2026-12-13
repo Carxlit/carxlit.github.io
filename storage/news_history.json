@@ -528,9 +528,39 @@
     "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRFhCR1hpRF9GOGVaWDdpOUo4emxtSUpZR2hjTnlBYWtoVnJERnpVRzBMU2U3dXpLdklHZzkxaDlSVUFfM2tLaXNqSjdIa19xMXcyUmdBUVB1Y1V0SzYwU3RxeHdUekpQcm5tRHFGZGJZdVJqZ3Q0SWR0Q2FCN3F4MllXWnhsc1ZhYWF3ZXhVd1pxVmZ4VGc0dU1LclpHN2FjeDZkcmVYN1pWX3VkVGRmNkhhaDdhN3lrQkEyWU8tQ0p5andwcjRwX0xsMlRiVmJ2N1HSAeYBQVVfeXFMTy1iLThVS0owbTNlTENoOGlJUmFCVldIQlI5cnhSZkQ5QUV0SVpfRlJud2pkb0Y5ZWJFVXA2T2JjNllwaUV4Y1RnRVFwRUhlQ01UdXdLYnEzQWNSQnlWc3BZTVRHdDA0dXdMNUdycUFua0pMWUl1V3FDTkQ4czktRWVyelRXZWJWdkhyTmJoQVpoVnhuSEhxaC15WWNGcEhWZkM2Q3JoN2lkcWtyVzBvRW9iU1ZBWUwzS0lGRkZBY2t6OVRzX0xJLUhjQ01HUEU1b0E5bTZ2Z01heTZGT3N3NVRrdXpLUFE?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQnNUMzRuaTF0NDNrU2pkMVFDSW1xRHpIaGJvOTBMSndYS1JzN3JVTVV6YlpxVDBTQUFCak9SSG1MeDVldFRpUmNBTjdNN25jd3pmcU5IaUM5dmZheTJkM3RZSHpCMy1jWThXYUx2NVpVeGZqTlpJRTZmdmxNMzFta055Nkx5Z1NqME9CbF9TOUZBZTdWemxLTVhGa3lWbGZo0gGgAUFVX3lxTE5oQVR4VlYteVdUaDRlSDN1bTZhQ1NORTFMdDB5V0lLOUhHNEN0MUxvTlhKQ0hYdlQtRHdvVm1ZeFJtelFaaHpBUngyU25UWGs5NmtoZnlIVUJTMTZ1OTR5WWUzY2p3bzJEX3hUdG15UmJZZ20xU3FpbDM2blQ2Qll0OV9CU3hLdlRiMG5OZDR6eF9PMUxjVDF4a2ZxOFNYa1I?oc=5",
-    "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart"
+    "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+    "https://www.abc.es/internacional/varios-muertos-700-heridos-explosion-complejo-industrial-20261212093512-nt.html"
   ],
   "processedSignatures": [
+    {
+      "title": "ONCE MUERTOS Y 1.770 HERIDOS POR EXPLOSIÓN EN FÁBRICA SERBIA",
+      "normalizedTokens": [
+        "once",
+        "muertos",
+        "770",
+        "heridos",
+        "explosion",
+        "fabrica",
+        "serbia"
+      ],
+      "date": "2026-12-13T01:04:27.899Z"
+    },
+    {
+      "title": "Al menos once muertos y 1.770 heridos por la explosión de un complejo industrial de defensa en Serbia",
+      "normalizedTokens": [
+        "menos",
+        "once",
+        "muertos",
+        "770",
+        "heridos",
+        "explosion",
+        "complejo",
+        "industrial",
+        "defensa",
+        "serbia"
+      ],
+      "date": "2026-12-13T01:04:27.897Z"
+    },
     {
       "title": "EL ABISMO VALORATIVO QUE FRENÓ LA FUSIÓN ENTRE TESLA Y SPACEX",
       "normalizedTokens": [
@@ -7585,35 +7615,6 @@
         "fukushima"
       ],
       "date": "2026-11-22T11:32:45.343Z"
-    },
-    {
-      "title": "NUEVO SISMO DE MAGNITUD 5,0 SACUDE EL CENTRO DE PERÚ",
-      "normalizedTokens": [
-        "nuevo",
-        "sismo",
-        "magnitud",
-        "sacude",
-        "centro",
-        "peru"
-      ],
-      "date": "2026-11-22T11:20:44.096Z"
-    },
-    {
-      "title": "Reportan nuevo temblor de magnitud 5,0 en Perú este domingo 22 de noviembre: profundidad, epicentro y detalles del sismo",
-      "normalizedTokens": [
-        "reportan",
-        "nuevo",
-        "temblor",
-        "magnitud",
-        "peru",
-        "domingo",
-        "noviembre",
-        "profundidad",
-        "epicentro",
-        "detalles",
-        "sismo"
-      ],
-      "date": "2026-11-22T11:20:44.093Z"
     }
   ]
 }
