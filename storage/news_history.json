@@ -539,6 +539,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "ONCE MUERTOS Y 1.770 HERIDOS POR EXPLOSIÓN EN FÁBRICA SERBIA",
+      "normalizedTokens": [
+        "once",
+        "muertos",
+        "770",
+        "heridos",
+        "explosion",
+        "fabrica",
+        "serbia"
+      ],
+      "date": "2026-12-13T11:19:27.267Z"
+    },
+    {
+      "title": "Al menos once muertos y 1.770 heridos por la explosión de un complejo industrial de defensa en Serbia",
+      "normalizedTokens": [
+        "menos",
+        "once",
+        "muertos",
+        "770",
+        "heridos",
+        "explosion",
+        "complejo",
+        "industrial",
+        "defensa",
+        "serbia"
+      ],
+      "date": "2026-12-13T11:19:27.265Z"
+    },
+    {
       "title": "EL BLOQUEO Y EL FRIO MATAN EN GAZA",
       "normalizedTokens": [
         "bloqueo",
@@ -7598,32 +7627,6 @@
         "kills"
       ],
       "date": "2026-11-23T06:16:16.262Z"
-    },
-    {
-      "title": "RUSIA INTENSIFICA BOMBARDEOS EN KIEV TRAS ATAQUES EN CRIMEA",
-      "normalizedTokens": [
-        "rusia",
-        "intensifica",
-        "bombardeos",
-        "kiev",
-        "ataques",
-        "crimea"
-      ],
-      "date": "2026-11-23T05:46:31.170Z"
-    },
-    {
-      "title": "Ucrania reporta al menos 14 muertos en bombardeos rusos sobre región de Kiev",
-      "normalizedTokens": [
-        "ucrania",
-        "reporta",
-        "menos",
-        "muertos",
-        "bombardeos",
-        "rusos",
-        "region",
-        "kiev"
-      ],
-      "date": "2026-11-23T05:46:31.168Z"
     }
   ]
 }
