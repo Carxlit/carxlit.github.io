@@ -1,5 +1,98 @@
 [
   {
+    "slug": "explosion-planta-municiones-serbia-destapa-vulnerabilidades-0rn0",
+    "path": "noticias/explosion-planta-municiones-serbia-destapa-vulnerabilidades-0rn0/",
+    "title": "La explosión en una planta de municiones en Serbia destapa vulnerabilidades estratégicas",
+    "headline": "DEVASTADORA EXPLOSIÓN EN FÁBRICA DE MUNICIONES DE SERBIA",
+    "dek": "Un estallido masivo en la localidad de Baric dejó 11 muertos y más de 1.700 heridos, poniendo bajo lupa la industria militar serbia y su papel en el mercado de exportación de explosivos.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "NPR",
+    "image": "img/explosion-planta-municiones-serbia-destapa-vulnerabilidades-0rn0.jpg",
+    "photo": "img/explosion-planta-municiones-serbia-destapa-vulnerabilidades-0rn0-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "QSlSgvPN1DA",
+      "title": "Deadly blast rips through Serbian explosives factory | ABC NEWS",
+      "channel": "ABC News (Australia)"
+    },
+    "publishedAt": "2026-12-13T06:02:24.523Z",
+    "article": {
+      "slug": "explosion-planta-municiones-serbia-destapa-vulnerabilidades-0rn0",
+      "title": "La explosión en una planta de municiones en Serbia destapa vulnerabilidades estratégicas",
+      "dek": "Un estallido masivo en la localidad de Baric dejó 11 muertos y más de 1.700 heridos, poniendo bajo lupa la industria militar serbia y su papel en el mercado de exportación de explosivos.",
+      "keyFacts": [
+        "La explosión ocurrió en la madrugada en una fábrica de municiones en Baric, a 18 millas de Belgrado.",
+        "El balance oficial reportado por la primera ministra incluye 11 fallecidos y más de 1.700 heridos.",
+        "La planta afectada, Prva Iskra, estaba especializada en la producción de diversos tipos de explosivos.",
+        "Analistas señalan que parte de la producción serbia de armamento ha tenido como destino final a Ucrania a través de terceros países."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Una serie de potentes detonaciones sacudió las primeras horas del sábado en la localidad de Baric, situada a unas 18 millas del centro de Belgrado. Según los informes recopilados por medios internacionales como NPR, la planta de municiones Prva Iskra quedó parcialmente devastada tras una explosión masiva que generó columnas de humo visibles a gran distancia y causó daños generalizados en las viviendas de los alrededores.",
+            "Las cifras oficiales confirmadas por el gobierno sitúan el impacto humano en 11 víctimas mortales y más de 1.700 heridos, saturando la capacidad de los hospitales locales y requiriendo la movilización de recursos médicos de la capital y el ofrecimiento de asistencia internacional por parte de la Unión Europea y países vecinos."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La industria de defensa serbia es un sector de gran envergadura que agrupa a cerca de 200 empresas y da empleo a decenas de miles de personas. La planta de Prva Iskra jugaba un rol fundamental dentro de este entramado industrial, operando como un centro neurálgico para la fabricación de múltiples clases de explosivos destinados principalmente a la exportación.",
+            "A pesar de que las instalaciones se consideraban modernas y actualizadas, los expertos en seguridad apuntan a que el epicentro del mayor estallido se localizó en un edificio dedicado al secado de explosivos, un proceso de alta sensibilidad técnica donde las autoridades no han hallado indicios previos de fallas mecánicas."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La falta de una causa técnica evidente ha desplazado la atención hacia escenarios de índole geopolítica. Aunque los funcionarios locales remarcan el buen estado de las instalaciones, analistas y corresponsales especializados en los Balcanes señalan que la producción de municiones de Serbia ha estado fluyendo indirectamente hacia Ucrania a través de terceros países.",
+            "Este flujo comercial ocurre a pesar de la estrecha alianza histórica entre Serbia y Rusia, un equilibrio delicado que alimenta de manera inevitable las especulaciones sobre un posible sabotaje industrial, una hipótesis que los analistas tratan con cautela pero que refleja las tensiones soterradas en la región."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el plano inmediato, la población civil y la infraestructura de salud de Belgrado asumen el costo humanitario de una emergencia sin precedentes recientes, con hospitales exigidos al límite de su capacidad.",
+            "Estratégicamente, la economía de defensa serbia sufre un golpe severo en su capacidad productiva y de exportación, mientras que los actores geopolíticos que vigilan de cerca las rutas de aprovisionamiento de armamento hacia Europa oriental observan cómo un nodo crítico de suministro queda fuera de combate."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Las investigaciones técnicas oficiales para determinar el origen exacto del fallo en el área de secado de explosivos serán determinantes para confirmar o descartar la hipótesis de interferencia externa.",
+            "Asimismo, será clave observar la evolución de la asistencia médica internacional y si el gobierno serbio introduce restricciones o mayores medidas de seguridad en su red de plantas de defensa ante posibles riesgos adicionales."
+          ]
+        }
+      ],
+      "tags": [
+        "Serbia",
+        "Geopolítica",
+        "Defensa",
+        "Ucrania",
+        "Explosión",
+        "Europa"
+      ],
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "Massive explosion rips through Serbian sky early Saturday morning",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning"
+        },
+        {
+          "name": "MUNDIARIO",
+          "title": "El estallido de una planta de explosivos desata el caos a las puertas de Belgrado",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWUxDelJ6SFVrSDJUdTdPeFItZkVFeV9XSUVLaEw2UThHVWVGSWp5dTZDWF93bVN6UGZQblRVek1HZ21MSkw3S0djQ2VqZkIzWDFkdkRNV0NkSGRuLUoyaVlJMGliUHdtTlR0NGpUSkhmUWhsUHNSRi1SRWdLc3FoR2tmdDhGb2NFcUx4a001eG5tb21paGNGZkluUDNsNjRHQ1ZHRDdGTlJJVGYxRzdFbVl5QWJvWnlE0gG-AUFVX3lxTE9zUldjQ0xlb2d6bVhDR3VCYVFkUjI1TVZzLWhWdGdUYjJTUkpVdUFYZ1gxN2ltYk1wdDl2YklrUmxQY2NwMXN2Uy0xQ2UtQTJpRFFQWlZWSzlPNFhsTzBXeHRROUtLaVlkcXZUZTE5X3pmdVJGNjVJMjBrMTlWMDh4bXpScjBLeDNqUExBdnFON2tUSGJRemxTakxsYWs1LWo4ejZoN242MkV6QUVmN0M0eFFLYzk0UFR5NmdzbUE?oc=5"
+        },
+        {
+          "name": "Informat.ro",
+          "title": "FOTO Imágenes de los efectos de la devastadora explosión en Serbia, sentida hasta en Rumanía",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX1AwcEMxamwtcWRvSnlrUjB3Wnl2U05fbE1wWXlac1BnMnV4T25iUndUUUQ0OHZOaVpFSGJlREc3d1Z3R21fQUMwNXM5N21yS3BRRHNHTjljMzg1TlN6MVhYeU15a1NnaGlkU0wtdFlaeklscG1aeEtvZnVVR3BEWmFxWXdCWVdjMVdLQk4yWk1hbmp4YkpCSjRpOE15MTZ4cnNwZW5lOXdGak5FNHR1dGtGRkRoSjNfazVfVm9SaTZzWHZXX0ZONXpYTXozNUVL?oc=5"
+        }
+      ],
+      "wordCount": 501
+    },
+    "blindSpot": "Mientras las autoridades locales descartan fallas técnicas iniciales en instalaciones supuestamente modernas, el trasfondo de la exportación indirecta de armamento serbio hacia Ucrania abre la sombra de la interferencia extranjera y el sabotaje en una zona de alta tensión rusa."
+  },
+  {
     "slug": "nueva-ofensiva-huthi-contra-arabia-saudi-kw4w",
     "path": "noticias/nueva-ofensiva-huthi-contra-arabia-saudi-kw4w/",
     "title": "La nueva ofensiva huthi contra Arabia Saudí pone a prueba la estabilidad energética del reino",

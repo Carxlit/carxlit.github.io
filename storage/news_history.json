@@ -532,9 +532,36 @@
     "https://www.abc.es/internacional/varios-muertos-700-heridos-explosion-complejo-industrial-20261212093512-nt.html",
     "https://www.infobae.com/colombia/2026/12/13/nuevo-atentado-terrorista-en-narino-hubo-una-explosion-en-un-cai-de-ipiales-y-habria-dejado-una-persona-herida/",
     "https://www.rfi.fr/es/europa/20261212-b%C3%A9lgica-el-gobierno-de-de-wever-dimite-al-fracasar-en-la-negociaci%C3%B3n-presupuestaria",
-    "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen"
+    "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
+    "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning"
   ],
   "processedSignatures": [
+    {
+      "title": "DEVASTADORA EXPLOSIÓN EN FÁBRICA DE MUNICIONES DE SERBIA",
+      "normalizedTokens": [
+        "devastadora",
+        "explosion",
+        "fabrica",
+        "municiones",
+        "serbia"
+      ],
+      "date": "2026-12-13T06:02:24.722Z"
+    },
+    {
+      "title": "Massive explosion rips through Serbian sky early Saturday morning",
+      "normalizedTokens": [
+        "massive",
+        "explosion",
+        "rips",
+        "through",
+        "serbian",
+        "sky",
+        "early",
+        "saturday",
+        "morning"
+      ],
+      "date": "2026-12-13T06:02:24.720Z"
+    },
     {
       "title": "LOS HUTHIS GOLPEAN INFRAESTRUCTURA CLAVE EN ARABIA SAUDÍ",
       "normalizedTokens": [
@@ -7600,32 +7627,6 @@
         "ship"
       ],
       "date": "2026-11-23T01:57:56.724Z"
-    },
-    {
-      "title": "INFRAESTRUCTURA DE IA DISPARA DEMANDA DE OFICIOS EN ESTADOS UNIDOS",
-      "normalizedTokens": [
-        "infraestructura",
-        "dispara",
-        "demanda",
-        "oficios",
-        "estados",
-        "unidos"
-      ],
-      "date": "2026-11-23T01:02:49.921Z"
-    },
-    {
-      "title": "La fiebre de la inteligencia artificial revaloriza los oficios técnicos en Estados Unidos",
-      "normalizedTokens": [
-        "fiebre",
-        "inteligencia",
-        "artificial",
-        "revaloriza",
-        "oficios",
-        "tecnicos",
-        "estados",
-        "unidos"
-      ],
-      "date": "2026-11-23T01:02:49.914Z"
     }
   ]
 }

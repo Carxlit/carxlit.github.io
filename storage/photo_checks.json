@@ -1,14 +1,4 @@
 {
-  "a689e6d44aba1842:ibdll15ai": {
-    "relevant": false,
-    "reason": "Muestra un coche de Alpine (Franco Colapinto) en lugar de Lando Norris o McLaren, que es el sujeto central del titular.",
-    "at": "2026-11-08T17:44:14.482Z"
-  },
-  "1d1d4dc3ee6139bd:ibdll15ai": {
-    "relevant": false,
-    "reason": "La imagen muestra un coche de Alpine y un Mercedes en una carrera nocturna, lo cual no corresponde con el Gran Premio de Brasil ni con los protagonistas mencionados (Norris, McLare",
-    "at": "2026-11-08T17:44:20.267Z"
-  },
   "22ff76230b2cc5c5:e9emkcogd": {
     "relevant": true,
     "reason": "Muestra a jugadores de los Denver Nuggets y los Indiana Pacers en un partido de la NBA.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "Muestra el paisaje urbano de Riad, una de las ciudades mencionadas en el ataque.",
     "at": "2026-12-13T05:49:25.713Z"
+  },
+  "2f01c4f2d9b33134:pv2bq0yl8": {
+    "relevant": false,
+    "reason": "Es un logotipo genérico de NPR que no tiene relación con la explosión en la fábrica de municiones en Serbia.",
+    "at": "2026-12-13T06:01:50.040Z"
+  },
+  "fb8cdf476a9c5bf1:pv2bq0yl8": {
+    "relevant": true,
+    "reason": "Muestra una planta industrial incendiada tras una explosión.",
+    "at": "2026-12-13T06:02:22.459Z"
   }
 }
