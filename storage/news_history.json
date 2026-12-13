@@ -531,9 +531,38 @@
     "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
     "https://www.abc.es/internacional/varios-muertos-700-heridos-explosion-complejo-industrial-20261212093512-nt.html",
     "https://www.infobae.com/colombia/2026/12/13/nuevo-atentado-terrorista-en-narino-hubo-una-explosion-en-un-cai-de-ipiales-y-habria-dejado-una-persona-herida/",
-    "https://www.rfi.fr/es/europa/20261212-b%C3%A9lgica-el-gobierno-de-de-wever-dimite-al-fracasar-en-la-negociaci%C3%B3n-presupuestaria"
+    "https://www.rfi.fr/es/europa/20261212-b%C3%A9lgica-el-gobierno-de-de-wever-dimite-al-fracasar-en-la-negociaci%C3%B3n-presupuestaria",
+    "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen"
   ],
   "processedSignatures": [
+    {
+      "title": "LOS HUTHIS GOLPEAN INFRAESTRUCTURA CLAVE EN ARABIA SAUDÍ",
+      "normalizedTokens": [
+        "huthis",
+        "golpean",
+        "infraestructura",
+        "clave",
+        "arabia",
+        "saudi"
+      ],
+      "date": "2026-12-13T05:49:28.981Z"
+    },
+    {
+      "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+      "normalizedTokens": [
+        "houthis",
+        "claim",
+        "new",
+        "strikes",
+        "saudi",
+        "arabia",
+        "following",
+        "deadly",
+        "attack",
+        "yemen"
+      ],
+      "date": "2026-12-13T05:49:28.978Z"
+    },
     {
       "title": "BÉLGICA COLAPSA SU GOBIERNO TRAS FRACASAR LA NEGOCIACIÓN PRESUPUESTARIA",
       "normalizedTokens": [
@@ -7597,31 +7626,6 @@
         "unidos"
       ],
       "date": "2026-11-23T01:02:49.914Z"
-    },
-    {
-      "title": "MILEI DEFIENDE LA SALIDA DEL ORO DEL BANCO CENTRAL",
-      "normalizedTokens": [
-        "milei",
-        "defiende",
-        "salida",
-        "oro",
-        "banco",
-        "central"
-      ],
-      "date": "2026-11-23T00:06:46.738Z"
-    },
-    {
-      "title": "Milei volvió a defender la gestión del oro del Banco Central",
-      "normalizedTokens": [
-        "milei",
-        "volvio",
-        "defender",
-        "gestion",
-        "oro",
-        "banco",
-        "central"
-      ],
-      "date": "2026-11-23T00:06:46.729Z"
     }
   ]
 }
