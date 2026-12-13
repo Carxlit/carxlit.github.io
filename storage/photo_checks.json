@@ -1,9 +1,4 @@
 {
-  "168731444baf2e1d:lj4h46tx5": {
-    "relevant": true,
-    "reason": "la imagen muestra a Donald Trump, el protagonista central del titular.",
-    "at": "2026-11-08T21:40:46.181Z"
-  },
   "ddebfa2539ffc5b8:g681omupw": {
     "relevant": true,
     "reason": "Muestra múltiples embarcaciones de tipo cayuco típicas de la ruta migratoria atlántica hacia Canarias en un puerto, lo que ilustra directamente el contexto de la crisis migratoria",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra un memorial floral en Sídney, relacionado con las muertes ocurridas en el festival de música.",
     "at": "2026-12-13T06:17:17.869Z"
+  },
+  "db45330ec9d445fb:w5yqdoq3n": {
+    "relevant": true,
+    "reason": "Muestra a una niña desplazada vadeando agua estancada en un campamento inundado en Gaza, ilustrando directamente las condiciones extremas del resumen.",
+    "at": "2026-12-13T07:46:16.431Z"
   }
 }

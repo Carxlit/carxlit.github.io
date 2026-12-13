@@ -534,9 +534,39 @@
     "https://www.rfi.fr/es/europa/20261212-b%C3%A9lgica-el-gobierno-de-de-wever-dimite-al-fracasar-en-la-negociaci%C3%B3n-presupuestaria",
     "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
     "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
-    "https://www.dw.com/en/australia-two-dead-three-critical-after-sydney-music-festival/a-80211046?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/australia-two-dead-three-critical-after-sydney-music-festival/a-80211046?maca=en-rss-en-all-1573-rdf",
+    "https://elpais.com/planeta-futuro/2026-12-13/los-bebes-y-las-personas-mayores-sucumben-al-invierno-en-gaza-me-dijeron-que-mi-hijo-habia-muerto-que-su-cuerpo-se-habia-congelado.html"
   ],
   "processedSignatures": [
+    {
+      "title": "EL BLOQUEO Y EL FRIO MATAN EN GAZA",
+      "normalizedTokens": [
+        "bloqueo",
+        "frio",
+        "matan",
+        "gaza"
+      ],
+      "date": "2026-12-13T07:46:20.180Z"
+    },
+    {
+      "title": "Los bebés y las personas mayores sucumben al invierno en Gaza: “Me dijeron que mi hijo había muerto, que su cuerpo se había congelado”",
+      "normalizedTokens": [
+        "bebes",
+        "personas",
+        "mayores",
+        "sucumben",
+        "invierno",
+        "gaza",
+        "dijeron",
+        "hijo",
+        "habia",
+        "muerto",
+        "cuerpo",
+        "habia",
+        "congelado"
+      ],
+      "date": "2026-12-13T07:46:20.178Z"
+    },
     {
       "title": "DOS MUERTOS TRAS FESTIVAL DE MÚSICA EN SÍDNEY",
       "normalizedTokens": [
@@ -7594,36 +7624,6 @@
         "kiev"
       ],
       "date": "2026-11-23T05:46:31.168Z"
-    },
-    {
-      "title": "EL BANCO NACIONAL SUIZO ALISTA SUBIDA DE TIPOS TRAS INFLACIÓN DEL 1,5%",
-      "normalizedTokens": [
-        "banco",
-        "nacional",
-        "suizo",
-        "alista",
-        "subida",
-        "tipos",
-        "inflacion"
-      ],
-      "date": "2026-11-23T02:50:09.916Z"
-    },
-    {
-      "title": "Martin del SNB pone la mira en los efectos de segunda ronda tras el repunte de la inflación al 1,5%, con una subida a la vista",
-      "normalizedTokens": [
-        "martin",
-        "snb",
-        "pone",
-        "mira",
-        "efectos",
-        "segunda",
-        "ronda",
-        "repunte",
-        "inflacion",
-        "subida",
-        "vista"
-      ],
-      "date": "2026-11-23T02:50:09.912Z"
     }
   ]
 }
