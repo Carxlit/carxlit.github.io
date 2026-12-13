@@ -1,9 +1,4 @@
 {
-  "db9015e7e45b9dca:l0nozac7s": {
-    "relevant": true,
-    "reason": "Muestra a Julio Rojas, la persona protagonismo central del titular.",
-    "at": "2026-11-08T12:32:06.188Z"
-  },
   "44c752fba7e38b83:fnoozye78": {
     "relevant": true,
     "reason": "Muestra símbolos matemáticos y de economía relacionados con los retos presupuestarios y económicos del titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Los billetes de dólar estadounidense ilustran claramente el concepto de la divisa mencionada en el titular y el resumen del tipo de cambio.",
     "at": "2026-12-12T23:03:52.607Z"
+  },
+  "5dabc3801258b9f9:mq7sel936": {
+    "relevant": true,
+    "reason": "La imagen muestra a Elon Musk junto con elementos visuales que representan a Tesla y SpaceX, los protagonistas del titular.",
+    "at": "2026-12-13T00:02:36.649Z"
   }
 }
