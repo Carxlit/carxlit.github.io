@@ -530,9 +530,35 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQnNUMzRuaTF0NDNrU2pkMVFDSW1xRHpIaGJvOTBMSndYS1JzN3JVTVV6YlpxVDBTQUFCak9SSG1MeDVldFRpUmNBTjdNN25jd3pmcU5IaUM5dmZheTJkM3RZSHpCMy1jWThXYUx2NVpVeGZqTlpJRTZmdmxNMzFta055Nkx5Z1NqME9CbF9TOUZBZTdWemxLTVhGa3lWbGZo0gGgAUFVX3lxTE5oQVR4VlYteVdUaDRlSDN1bTZhQ1NORTFMdDB5V0lLOUhHNEN0MUxvTlhKQ0hYdlQtRHdvVm1ZeFJtelFaaHpBUngyU25UWGs5NmtoZnlIVUJTMTZ1OTR5WWUzY2p3bzJEX3hUdG15UmJZZ20xU3FpbDM2blQ2Qll0OV9CU3hLdlRiMG5OZDR6eF9PMUxjVDF4a2ZxOFNYa1I?oc=5",
     "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
     "https://www.abc.es/internacional/varios-muertos-700-heridos-explosion-complejo-industrial-20261212093512-nt.html",
-    "https://www.infobae.com/colombia/2026/12/13/nuevo-atentado-terrorista-en-narino-hubo-una-explosion-en-un-cai-de-ipiales-y-habria-dejado-una-persona-herida/"
+    "https://www.infobae.com/colombia/2026/12/13/nuevo-atentado-terrorista-en-narino-hubo-una-explosion-en-un-cai-de-ipiales-y-habria-dejado-una-persona-herida/",
+    "https://www.rfi.fr/es/europa/20261212-b%C3%A9lgica-el-gobierno-de-de-wever-dimite-al-fracasar-en-la-negociaci%C3%B3n-presupuestaria"
   ],
   "processedSignatures": [
+    {
+      "title": "BÉLGICA COLAPSA SU GOBIERNO TRAS FRACASAR LA NEGOCIACIÓN PRESUPUESTARIA",
+      "normalizedTokens": [
+        "belgica",
+        "colapsa",
+        "gobierno",
+        "fracasar",
+        "negociacion",
+        "presupuestaria"
+      ],
+      "date": "2026-12-13T03:02:43.747Z"
+    },
+    {
+      "title": "Bélgica: El Gobierno de De Wever dimite al fracasar en la negociación presupuestaria",
+      "normalizedTokens": [
+        "belgica",
+        "gobierno",
+        "wever",
+        "dimite",
+        "fracasar",
+        "negociacion",
+        "presupuestaria"
+      ],
+      "date": "2026-12-13T03:02:43.745Z"
+    },
     {
       "title": "ATENTADO CON EXPLOSIVOS CONTRA CAI EN IPIALES NARIÑO",
       "normalizedTokens": [
@@ -7596,34 +7622,6 @@
         "central"
       ],
       "date": "2026-11-23T00:06:46.729Z"
-    },
-    {
-      "title": "EL GOBIERNO INFORMAL EN LA AMAZONIA Y EL MERCADO DEL CAUCHO",
-      "normalizedTokens": [
-        "gobierno",
-        "informal",
-        "amazonia",
-        "mercado",
-        "caucho"
-      ],
-      "date": "2026-11-22T23:04:19.851Z"
-    },
-    {
-      "title": "Hace 100 años, un explorador gallego se convirtió en el autoproclamado rey de los jíbaros: Alfonso I de la Amazonia",
-      "normalizedTokens": [
-        "hace",
-        "100",
-        "anos",
-        "explorador",
-        "gallego",
-        "convirtio",
-        "autoproclamado",
-        "rey",
-        "jibaros",
-        "alfonso",
-        "amazonia"
-      ],
-      "date": "2026-11-22T23:04:19.848Z"
     }
   ]
 }

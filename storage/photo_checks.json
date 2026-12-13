@@ -1,9 +1,4 @@
 {
-  "5a1b810efd96ba3b:dafkujmot": {
-    "relevant": true,
-    "reason": "Muestra el Capitolio de los Estados Unidos, la sede del Senado y símbolo central de la política estadounidense.",
-    "at": "2026-11-08T16:02:51.113Z"
-  },
   "a58b2e1edf31f98d:ibdll15ai": {
     "relevant": false,
     "reason": "La imagen muestra un monoplaza de Alpine en lugar de Lando Norris o su equipo McLaren, que es el sujeto principal del titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a agentes de la policía acordonando la escena del atentado en una calle durante la noche.",
     "at": "2026-12-13T02:03:28.268Z"
+  },
+  "b35c9ba20f856ac3:ay5dh3t3h": {
+    "relevant": true,
+    "reason": "La imagen muestra al primer ministro Bart De Wever en un gesto de preocupación, adecuado para ilustrar la crisis de su gobierno.",
+    "at": "2026-12-13T03:02:39.947Z"
   }
 }
