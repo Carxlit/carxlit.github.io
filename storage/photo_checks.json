@@ -1,9 +1,4 @@
 {
-  "34ce1235f9b912bf:qrwp9owpx": {
-    "relevant": true,
-    "reason": "La imagen muestra a Jensen Huang, el director ejecutivo (CEO) de Nvidia mencionado en el titular.",
-    "at": "2026-11-09T14:18:47.540Z"
-  },
   "ee616cc3bcc6c159:qphy5ck0o": {
     "relevant": true,
     "reason": "La imagen muestra las labores de rescate y los daños tras el choque de trenes reportado en la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra una vigilia nocturna masiva con luces de teléfonos, acorde con una conmemoración emotiva por víctimas.",
     "at": "2026-12-14T05:46:31.168Z"
+  },
+  "8d9b457774878a0b:2f76f2j14": {
+    "relevant": true,
+    "reason": "La imagen muestra a una persona mayor en un banco de la calle, lo cual ilustra visualmente el concepto de los pensionistas a los que afecta la revalorización de las pensiones.",
+    "at": "2026-12-14T11:02:38.848Z"
   }
 }

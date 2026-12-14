@@ -543,9 +543,34 @@
     "https://www.europapress.es/internacional/noticia-terremoto-magnitud-58-deja-menos-16-muertos-norte-china-20261214025733.html",
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xMGxHX003TnN1TGhfR3Q0Y1pCYVRLZFhUY2NiYUhuWGxxQmkzLUEyVTRDR3J6SHBLTjB2OXgyQnYyMFhXQlc1b0pSRlRnaGNqcURGWmo3ajNBSUFUdDZjR0k5Y3F4MW5tSlVlZng1WFJBZmZvNVZ1UGs3VTQwdw?oc=5",
     "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
-    "https://www.dw.com/es/australia-honra-a-víctimas-de-masacre-de-bondi-en-primer-aniversario/a-80214642?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/australia-honra-a-víctimas-de-masacre-de-bondi-en-primer-aniversario/a-80214642?maca=spa-rss-sp-all-1122-rdf",
+    "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html"
   ],
   "processedSignatures": [
+    {
+      "title": "EL GOBIERNO EN FUNCIONES APRUEBA LA REVALORIZACIÓN DE PENSIONES",
+      "normalizedTokens": [
+        "gobierno",
+        "funciones",
+        "aprueba",
+        "revalorizacion",
+        "pensiones"
+      ],
+      "date": "2026-12-14T11:02:42.488Z"
+    },
+    {
+      "title": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027",
+      "normalizedTokens": [
+        "gobierno",
+        "funciones",
+        "aprobara",
+        "martes",
+        "subida",
+        "pensiones",
+        "2027"
+      ],
+      "date": "2026-12-14T11:02:42.478Z"
+    },
     {
       "title": "AUSTRALIA CONMEMORA MASACRE DE BONDI ENTRE LA INDIGNACIÓN",
       "normalizedTokens": [
@@ -7600,32 +7625,6 @@
         "desesperado"
       ],
       "date": "2026-11-24T05:02:07.384Z"
-    },
-    {
-      "title": "CHILE REGISTRA SISMO EN LOS VILOS Y REFUERZA PROTOCOLOS",
-      "normalizedTokens": [
-        "chile",
-        "registra",
-        "sismo",
-        "vilos",
-        "refuerza",
-        "protocolos"
-      ],
-      "date": "2026-11-24T03:08:17.981Z"
-    },
-    {
-      "title": "Temblor hoy en Chile: se registra sismo de magnitud 4.1 en Los Vilos este 23 de noviembre",
-      "normalizedTokens": [
-        "temblor",
-        "hoy",
-        "chile",
-        "registra",
-        "sismo",
-        "magnitud",
-        "vilos",
-        "noviembre"
-      ],
-      "date": "2026-11-24T03:08:17.979Z"
     }
   ]
 }
