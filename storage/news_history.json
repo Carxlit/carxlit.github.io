@@ -548,6 +548,32 @@
   ],
   "processedSignatures": [
     {
+      "title": "RED DE CONTRAPODERES PROGRESISTAS CONDICIONARÁ LA AGENDA DEL NUEVO GOBIERNO",
+      "normalizedTokens": [
+        "red",
+        "contrapoderes",
+        "progresistas",
+        "condicionara",
+        "agenda",
+        "nuevo",
+        "gobierno"
+      ],
+      "date": "2026-12-14T12:27:27.495Z"
+    },
+    {
+      "title": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
+      "normalizedTokens": [
+        "red",
+        "contrapoderes",
+        "manos",
+        "progresistas",
+        "embridara",
+        "nuevo",
+        "gobierno"
+      ],
+      "date": "2026-12-14T12:27:27.493Z"
+    },
+    {
       "title": "ISRAEL REVIERTE EL BOICOT DIPLOMÁTICO Y RETORNA EMBAJADORES EN EUROPA",
       "normalizedTokens": [
         "israel",
@@ -7593,33 +7619,6 @@
         "sauditas"
       ],
       "date": "2026-11-24T05:47:39.150Z"
-    },
-    {
-      "title": "ATENTADO CON CARRO BOMBA IMPACTA LA GOBERNACIÓN DEL META EN COLOMBIA",
-      "normalizedTokens": [
-        "atentado",
-        "carro",
-        "bomba",
-        "impacta",
-        "gobernacion",
-        "meta",
-        "colombia"
-      ],
-      "date": "2026-11-24T05:32:11.953Z"
-    },
-    {
-      "title": "Nuevo atentado en Colombia: artefacto explota cerca de la Gobernación del Meta",
-      "normalizedTokens": [
-        "nuevo",
-        "atentado",
-        "colombia",
-        "artefacto",
-        "explota",
-        "cerca",
-        "gobernacion",
-        "meta"
-      ],
-      "date": "2026-11-24T05:32:11.950Z"
     }
   ]
 }
