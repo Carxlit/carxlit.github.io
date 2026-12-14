@@ -25844,7 +25844,7 @@
       "threads": true,
       "youtube": true
     },
-    "scheduledFor": "2026-12-14T05:26:30.790Z",
+    "scheduledFor": "2026-12-14T06:15:42.857Z",
     "status": "queued",
     "attempts": 2,
     "maxAttempts": 3,
@@ -26030,13 +26030,13 @@
       "threads": true,
       "youtube": true
     },
-    "scheduledFor": "2026-12-14T05:24:27.696Z",
+    "scheduledFor": "2026-12-14T05:41:35.189Z",
     "status": "queued",
-    "attempts": 1,
+    "attempts": 2,
     "maxAttempts": 3,
     "createdAt": "2026-12-14T05:17:24.377Z",
     "isBreaking": true,
-    "lastAttemptAt": "2026-12-14T05:18:37.662Z",
+    "lastAttemptAt": "2026-12-14T05:24:42.867Z",
     "results": {
       "facebook": {
         "success": false,
@@ -26075,6 +26075,6 @@
         "error": "Noticia sin video libre: no se sube a YouTube"
       }
     },
-    "error": "Reintento 1/3: threads: Threads: The operation was aborted due to timeout"
+    "error": "Reintento 2/3: threads: Threads: The operation was aborted due to timeout"
   }
 ]
