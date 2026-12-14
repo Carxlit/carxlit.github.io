@@ -548,6 +548,30 @@
   ],
   "processedSignatures": [
     {
+      "title": "ISRAEL REVIERTE EL BOICOT DIPLOMÁTICO Y RETORNA EMBAJADORES EN EUROPA",
+      "normalizedTokens": [
+        "israel",
+        "revierte",
+        "boicot",
+        "diplomatico",
+        "retorna",
+        "embajadores",
+        "europa"
+      ],
+      "date": "2026-12-14T11:23:27.721Z"
+    },
+    {
+      "title": "Israel anuncia el regreso de su embajadora a España",
+      "normalizedTokens": [
+        "israel",
+        "anuncia",
+        "regreso",
+        "embajadora",
+        "espana"
+      ],
+      "date": "2026-12-14T11:23:27.715Z"
+    },
+    {
       "title": "EL GOBIERNO EN FUNCIONES APRUEBA LA REVALORIZACIÓN DE PENSIONES",
       "normalizedTokens": [
         "gobierno",
@@ -7596,35 +7620,6 @@
         "meta"
       ],
       "date": "2026-11-24T05:32:11.950Z"
-    },
-    {
-      "title": "ATENTADO CON CARRO BOMBA EN META REVELA FRACTURA EN SEGURIDAD COLOMBIANA",
-      "normalizedTokens": [
-        "atentado",
-        "carro",
-        "bomba",
-        "meta",
-        "revela",
-        "fractura",
-        "seguridad",
-        "colombiana"
-      ],
-      "date": "2026-11-24T05:02:07.386Z"
-    },
-    {
-      "title": "Otro atentado en Colombia deja al menos 12 heridos; De la Espriella dice que \"el narcoterrorismo está desesperado\"",
-      "normalizedTokens": [
-        "otro",
-        "atentado",
-        "colombia",
-        "deja",
-        "menos",
-        "heridos",
-        "espriella",
-        "narcoterrorismo",
-        "desesperado"
-      ],
-      "date": "2026-11-24T05:02:07.384Z"
     }
   ]
 }
