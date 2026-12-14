@@ -1,9 +1,4 @@
 {
-  "472f92f60c92e102:ktp5djqal": {
-    "relevant": true,
-    "reason": "La imagen muestra a Jensen Huang rodeado de personas, lo cual coincide contextualmente con el entorno cercano mencionado en la noticia sobre la operación de espionaje.",
-    "at": "2026-11-09T12:28:35.646Z"
-  },
   "7a230364983d6f88:n980fu4h8": {
     "relevant": true,
     "reason": "La imagen muestra cátodos de cobre apilados, representando adecuadamente al metal rojo mencionado en el titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a Andy Burnham, el protagonista de la noticia, vestido de traje frente a la bandera británica.",
     "at": "2026-12-14T05:17:21.404Z"
+  },
+  "9df1a67fb5f7b9ba:0ehi6n2bj": {
+    "relevant": true,
+    "reason": "La imagen muestra la vista aérea de las instalaciones de una fábrica completamente destruidas tras una explosión, representando directamente el lugar del suceso.",
+    "at": "2026-12-14T05:31:49.718Z"
   }
 }

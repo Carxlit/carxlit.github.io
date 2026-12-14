@@ -26076,5 +26076,154 @@
       }
     },
     "error": "Reintento 2/3: threads: Threads: The operation was aborted due to timeout"
+  },
+  {
+    "id": "queue-1797226312786-2bhhv",
+    "news": {
+      "id": "0ehi6n2bj",
+      "originalUrl": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
+      "originalTitle": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 14 muertos y más de 1.700 heridos",
+      "sourceName": "BBC Mundo",
+      "category": "GEOPOLÍTICA",
+      "urgencyScore": 88,
+      "headline": "ACTUALIZACIÓN: AUMENTAN A 14 LOS MUERTOS EN FÁBRICA SERBIA",
+      "subHeadline": "El hallazgo del cadáver de un ciudadano indonesio eleva la cifra de fallecidos en la planta Prva Iskra mientras el gobierno evalúa la hipótesis de sabotaje.",
+      "blindSpotAngle": "Más allá del impacto humanitario, la planta de Baric es uno de los pocos centros europeos con tecnología propia para sintetizar TNT de alto poder. La admisión de las autoridades sobre un posible sabotaje expone la fragilidad de la cadena militar balcánica en un enclave de importancia táctica.",
+      "facebookPost": "La cifra de muertos tras las explosiones en la fábrica Prva Iskra en Baric aumentó a 14 personas tras el hallazgo del cuerpo de un ciudadano indonesio, según confirmó el ministro del Interior en funciones, Ivica Dacic. Mientras Serbia cumple tres días de luto nacional, las autoridades analizan si la detonación inicial en el área de secado de TNT respondió a un fallo técnico o a una intervención deliberada. El ministro de Defensa en funciones, Bratislav Gasic, no descartó la hipótesis de un sabotaje en una instalación que abastece material clave tanto militar como industrial. Este evento expone la vulnerabilidad de infraestructuras críticas de armamento situadas fuera de la órbita directa de la OTAN. ¿Responde este siniestro a un fallo de seguridad operativa o a una maniobra deliberada en la frágil arquitectura de balcánica?\n\nFuente: BBC Mundo\n\n#PuntoCiego #Geopolítica #Defensa",
+      "telegramPost": "<b>ACTUALIZACIÓN: AUMENTAN A 14 LOS MUERTOS EN FÁBRICA SERBIA</b> • <b>Qué ocurrió:</b> Los equipos de emergencia hallaron el cadáver de un ciudadano indonesio, elevando a 14 los muertos y a más de 1.770 los heridos tras las explosiones en la planta Prva Iskra en Baric. • <b>Por qué importa:</b> El Ministerio de Defensa no descarta un sabotaje en una instalación con tecnología propia para producir TNT de alta potencia. • <b>Qué sigue:</b> El peritaje técnico en el Bloque A y la investigación oficial tras los tres días de luto nacional definirán las repercusiones políticas para Belgrado.",
+      "linkedInPost": "La actualización del saldo mortal a 14 fallecidos en la planta de explosivos Prva Iskra en Serbia eleva el perfil de riesgo estratégico en el sector de defensa europeo. La confirmación del hallazgo de una nueva víctima por parte del ministro del Interior en funciones, Ivica Dacic, coincide con la declaración del ministro de Defensa en funciones, Bratislav Gasic, quien no descarta la hipótesis de un sabotaje. La planta de Baric es una infraestructura clave por su capacidad de producir TNT de alta potencia. Una interrupción prolongada en sus operaciones genera cuellos de botella en la cadena de suministro de productos químicos de uso militar e industrial en los Balcanes. La evaluación del control institucional y la seguridad de las instalaciones críticas en Serbia será un factor determinante para la estabilidad de la industria de armamento en la región.\n\nFuente: BBC Mundo\n\n#PuntoCiego #Geopolítica #Defensa",
+      "blueskyPost": "Suben a 14 los muertos por las explosiones en la fábrica Prva Iskra en Serbia. El Ministerio de Defensa no descarta la hipótesis de un sabotaje. #PuntoCiego #Geopolítica",
+      "copies": {
+        "facebook": "La cifra de muertos tras las explosiones en la fábrica Prva Iskra en Baric aumentó a 14 personas tras el hallazgo del cuerpo de un ciudadano indonesio, según confirmó el ministro del Interior en funciones, Ivica Dacic. Mientras Serbia cumple tres días de luto nacional, las autoridades analizan si la detonación inicial en el área de secado de TNT respondió a un fallo técnico o a una intervención deliberada. El ministro de Defensa en funciones, Bratislav Gasic, no descartó la hipótesis de un sabotaje en una instalación que abastece material clave tanto militar como industrial. Este evento expone la vulnerabilidad de infraestructuras críticas de armamento situadas fuera de la órbita directa de la OTAN. ¿Responde este siniestro a un fallo de seguridad operativa o a una maniobra deliberada en la frágil arquitectura de balcánica? #PuntoCiego #Geopolítica #Defensa",
+        "telegram": "<b>ACTUALIZACIÓN: AUMENTAN A 14 LOS MUERTOS EN FÁBRICA SERBIA</b> • <b>Qué ocurrió:</b> Los equipos de emergencia hallaron el cadáver de un ciudadano indonesio, elevando a 14 los muertos y a más de 1.770 los heridos tras las explosiones en la planta Prva Iskra en Baric. • <b>Por qué importa:</b> El Ministerio de Defensa no descarta un sabotaje en una instalación con tecnología propia para producir TNT de alta potencia. • <b>Qué sigue:</b> El peritaje técnico en el Bloque A y la investigación oficial tras los tres días de luto nacional definirán las repercusiones políticas para Belgrado.",
+        "bluesky": "Suben a 14 los muertos por las explosiones en la fábrica Prva Iskra en Serbia. El Ministerio de Defensa no descarta la hipótesis de un sabotaje. #PuntoCiego #Geopolítica",
+        "linkedIn": "La actualización del saldo mortal a 14 fallecidos en la planta de explosivos Prva Iskra en Serbia eleva el perfil de riesgo estratégico en el sector de defensa europeo. La confirmación del hallazgo de una nueva víctima por parte del ministro del Interior en funciones, Ivica Dacic, coincide con la declaración del ministro de Defensa en funciones, Bratislav Gasic, quien no descarta la hipótesis de un sabotaje. La planta de Baric es una infraestructura clave por su capacidad de producir TNT de alta potencia. Una interrupción prolongada en sus operaciones genera cuellos de botella en la cadena de suministro de productos químicos de uso militar e industrial en los Balcanes. La evaluación del control institucional y la seguridad de las instalaciones críticas en Serbia será un factor determinante para la estabilidad de la industria de armamento en la región. #PuntoCiego #Geopolítica #Defensa"
+      },
+      "article": {
+        "slug": "suben-14-muertos-explosiones-fabrica-serbia-d2xy",
+        "title": "Suben a 14 los muertos por las explosiones en la fábrica serbia",
+        "dek": "El hallazgo del cadáver de un ciudadano indonesio eleva el saldo mortal en la planta Prva Iskra. El Ministerio de Defensa en funciones mantiene abierta la hipótesis de un sabotaje.",
+        "keyFacts": [
+          "La cifra de muertos ascendió a 14 tras hallarse el cuerpo de un ciudadano indonesio.",
+          "El número de heridos supera las 1.770 personas en la localidad de Baric.",
+          "El Instituto Sismológico Nacional registró más de diez detonaciones en 15 minutos y un temblor de magnitud 2,8.",
+          "El gobierno de Serbia decretó tres días de luto nacional del 13 al 15 de diciembre.",
+          "El ministro de Defensa en funciones, Bratislav Gasic, no descartó la posibilidad de un sabotaje."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "Según reportó BBC Mundo, las autoridades de Serbia confirmaron que el número de personas fallecidas a causa de las explosiones en la fábrica de explosivos Prva Iskra se elevó a 14. El ministro del Interior en funciones, Ivica Dacic, informó este domingo sobre la localización del cadáver de un ciudadano indonesio entre las instalaciones siniestradas en Baric, una población de 6.600 habitantes ubicada a 30 kilómetros al suroeste de Belgrado.",
+              "Las detonaciones masivas, iniciadas a las 03:14 hora local del sábado, dejaron además un saldo superior a 1.770 heridos. El Instituto Sismológico Nacional detectó un temblor de magnitud 2,8 provocado por la violencia de los estallidos, registrando más de diez detonaciones consecutivas en un lapso de 15 minutos."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "La empresa Prva Iskra es reconocida en el sector industrial por disponer de tecnología propia para la fabricación de explosivos de alta potencia, entre ellos TNT destinado a aplicaciones militares e industriales. El director de la planta, Stanoje Biocanin, indicó que el fuego inicial comenzó en el Bloque A durante un proceso automatizado de secado que debía operar bajo estrictas condiciones de seguridad.",
+              "Ante la gravedad del desastre, el Ejecutivo serbio estableció tres días de luto nacional del 13 al 15 de diciembre. Testigos en Baric describieron cómo la onda expansiva desplazó objetos pesados y dañó estructuras aledañas, en medio de una crisis política marcada por la gestión interina del gabinete."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "Aunque las primeras versiones apuntaban a un fallo en la maquinaria del edificio de secado, el ministro de Defensa en funciones, Bratislav Gasic, declaró abiertamente que no se descarta la opción de un sabotaje. En la geopolítica del armamento, la producción de TNT y explosivos de base representa uno de los cuellos de botella más acentuados para la industria defensiva.",
+              "El aspecto omitido en la narrativa oficial es la vulnerabilidad estratégica que sufren los complejos de armamento en países con posturas diplomáticas no alineadas. Un cese prolongado en Baric interrumpe el abastecimiento regional de insumos bélicos e introduce incertidumbre sobre la seguridad física de los enclaves industriales de los Balcanes."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "El gobierno de Belgrado asume un costo directo en su reputación de seguridad nacional e infraestructura crítica, sumando tensión a su administración interina. Asimismo, la plantilla de trabajadores y los residentes de Baric sufren el mayor impacto humano tras registrarse 14 víctimas mortales y más de 1.770 heridos.",
+              "En contraste, los productores competidores de explosivos en el mercado internacional observan cómo la parálisis serbia tensiona aún más la oferta global de insumos químicos para la defensa, reconfigurando la demanda estratégica en Europa del Este."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "Corresponderá dar seguimiento a los avances del peritaje técnico sobre el sistema automatizado del Bloque A para determinar si existió una falla de diseño o una falla en los protocolos de contención.",
+              "También será determinante monitorear las decisiones del Ministerio de Defensa serbio respecto al refuerzo de la vigilancia sobre el resto de las fábricas militares del país ante eventuales amenazas de interferencia externa."
+            ]
+          }
+        ],
+        "tags": [
+          "Serbia",
+          "Prva Iskra",
+          "Explosión",
+          "Baric",
+          "Defensa",
+          "Geopolítica"
+        ],
+        "sources": [
+          {
+            "name": "BBC Mundo",
+            "title": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 14 muertos y más de 1.700 heridos",
+            "url": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "BBC",
+            "title": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 14 muertos y más de 1.700 heridos",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10ekVTSlMwM1dLQldYSkQ5Y3V6YXNncVpDMmhCQnpLU3BzNlJfdC1NNUwwSF9WaFhpYlZVWHdvLUJnbDJFS0N0TGRVc3pWaUhxdU9rTGtqMzgteFlh0gFiQVVfeXFMUGF2eVh2eTJxT29COVI1UG9JVzNqdlNMQmppcXNIUTJBd3k1ZWdQZTJGX2t1eURaS1VZUEZNRkF0SzFEckhyUXQyM2pvNWQ3MnIycko5anl0OEpMbUczcm1LVEE?oc=5"
+          },
+          {
+            "name": "EL PAÍS",
+            "title": "Casi 1.800 heridos y al menos 13 muertos por varias explosiones en una fábrica de munición en Serbia",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU1FDZld5OEYxRGVzdVVBWWhDbmtQQThtNjZEeTNCaUY2dkNUVVlQMFlVckhqT1JGU2laSlVhMHNWZ3NxNVZNTDlkWWdFSFNHU2FBS0Rsal9yOTljOThzMGt0OWc1X0ZvVmgyaDcyVHB3dVZDdldTTTR5dG1qMjJBQnlvOVc5b1A2OFlLbHZpNnBPVEdvNzAzMUpVMEg2N1VFV1ZkYUFqcjZKR3RHM0RLa3dhbEZEWTR4YUVEeVJ3YXR4U3FKUXRaTmFaNUtEa2I2Rk5HR9IB6AFBVV95cUxQV2RxQkNtcHN4bld1aWZjeEhhaFZ0clZtcDA1S0tVR1otam1kZ3I4aWRuaEtvX1g0V251aWdvNVZ3VWlZTVV2QUdMSU56T2ZrUFlyNURDUWN6Z0JtbXJRRnVEbHFHRmlJSmtXYVNFaXJhUlRyeTBJVE9BaE12aEVfMHVCb1Z4Rzl2V0hMNDBOdkNKanBvai1RMnFzc0ozeHdwR19CRTFsQktWT0FHR3pEQUhSdGRfaEVNWmNla3U3VkktUzg5bWluVXQ5VnFmTTQ2VzNNMm1EMHN6SVZrbWhhN1gzZm5YWUFr?oc=5"
+          },
+          {
+            "name": "Onda Cero",
+            "title": "Todo lo que se sabe de la explosión de una fábrica de armas en Serbia que ha causado al menos 13 muertos y más de 1.700 heridos",
+            "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQd01jbEJ6cDV5aWpZdDdRMnZDTGtJRlFrMEZ2TmV4bzRiNGZkUmM3b0ozb1h1VnFRbVZqUXJiY0J1cjA5bWRDVWJ1d2M5QTBsaWxnQ3FweXkyRy1VN1ptSjJaQ3Y0dnMyQW9TWFR2Z1puOTlGRFhGeG1XaXBmblhJclZWemhZb1NJLWJWSF85ZG01WVR3WHdkbVpfV1I0cTR4UlFsbENTdl80dUotb093TU1TNmdCbzJCcHQwZmNtMVcwb3pZLWVNZmpMRWFfOU8xaDhsanNrc2phcFhWV0pvVHdibjYxcjYtM3liekVjbWgyd1pKY28yMTZZSdIB-wFBVV95cUxNblVfcUJtd1NMZlFHdmJYOUc0eS1CU1F4aWNpelliSDVxVXp2alUyWHc5dHY0UnBMWkphOE9ZcE44c19sOFFPTVVEQVFDOFN2UUR0czh0N05qNE9nVU1odzZsUjY2dXVhSWRsRWVVNGZCYl84MWRCbURTZ2F2VTVwcEY5X0JNV3RMaWtfOWZxS05ER2RzeEVtSG5HNVJ1TkVwVUIzdlpEYks1WTZ0SUI4UHMwcTFGbWJyckJEaGJwek1mdGtKMEJoc29WTkdjVjBXZUxzMGdQYXBRNG5FTWpNNTl2RFJncWh2dW5DMXdsSnozNFZHNkdBM1NIRQ?oc=5"
+          },
+          {
+            "name": "Punto MX",
+            "title": "Qué se sabe de las explosiones en una fábrica en Serbia",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZndYNVFsLUw1VmhxV19wSTVfZnYyTUtsTlE0TG5CSHVMUGszZllaTjhUNklCZUMwT3pKYjJndzBLTjdZaFpIOXlRcHNFMWw3VVBRN2dSUGE5WGJldXVkcEk0eTYxUmd5ZlBTSHlfeGt2aUxHRFkzQ2lNZ3ZLODlfVW42S05IWEZXM1RKWtIBlAFBVV95cUxNbDlGRVFnV3JWbnNKTEZGLWY0REkxX2VKcjFmUkhuWlU5ZEFwQk8xQkRMTi15SkVObjlrQ3R1bU9zV3dYbFFSbjNhZF9uQmtORm82WmU3cnRUc1NEQTlHZ3BOMDE2NTk1ZjNlalZYbHNYOUpwcWxSNWlTVU1ab1ByY0N5MFdlYjlHbkxRNmtkZWpJdFMx?oc=5"
+          }
+        ],
+        "wordCount": 517
+      },
+      "videoScript": {
+        "hook": "¿Fue un accidente o un sabotaje la explosión en Serbia?",
+        "beats": [
+          "La cifra de muertos en la fábrica Prva Iskra subió a 14 y hay más de 1.770 heridos.",
+          "Ojo porque el ministro de defensa serbio no descartó que la gran detonación fuera un sabotaje deliberado.",
+          "Lo que nadie dice es que la parálisis de esta planta de TNT fractura la cadena bélica europea."
+        ],
+        "close": "Lee el análisis completo en el enlace de nuestro perfil."
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/news/1200/branded_mundo/1eaf/live/f1fc2800-f6f9-11f1-8356-f92457f632dc.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "PUKL4x4qMs0",
+        "title": "At least 14 killed, over 1,700 injured after huge blasts at factory in Serbia, officials say #shorts",
+        "channel": "WHIO"
+      },
+      "updateOf": "explosion-complejo-defensa-serbio-expone-vulnerabilidad-d4bg",
+      "status": "pending",
+      "createdAt": "2026-12-14T05:31:49.719Z",
+      "cardImageUrl": "/news-cards/news-0ehi6n2bj-1797226309720.jpg",
+      "reelCoverUrl": "/news-cards/news-0ehi6n2bj-1797226310998-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-0ehi6n2bj-1797226311520-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/suben-14-muertos-explosiones-fabrica-serbia-d2xy/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-14T05:31:52.786Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-14T05:31:52.786Z",
+    "isBreaking": true
   }
 ]

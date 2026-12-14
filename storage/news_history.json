@@ -541,9 +541,37 @@
     "https://www.expansion.com/economia/politica/2026/12/13/israel-anuncia-regreso-embajadora-espana.html",
     "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
     "https://www.europapress.es/internacional/noticia-terremoto-magnitud-58-deja-menos-16-muertos-norte-china-20261214025733.html",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xMGxHX003TnN1TGhfR3Q0Y1pCYVRLZFhUY2NiYUhuWGxxQmkzLUEyVTRDR3J6SHBLTjB2OXgyQnYyMFhXQlc1b0pSRlRnaGNqcURGWmo3ajNBSUFUdDZjR0k5Y3F4MW5tSlVlZng1WFJBZmZvNVZ1UGs3VTQwdw?oc=5"
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xMGxHX003TnN1TGhfR3Q0Y1pCYVRLZFhUY2NiYUhuWGxxQmkzLUEyVTRDR3J6SHBLTjB2OXgyQnYyMFhXQlc1b0pSRlRnaGNqcURGWmo3ajNBSUFUdDZjR0k5Y3F4MW5tSlVlZng1WFJBZmZvNVZ1UGs3VTQwdw?oc=5",
+    "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "ACTUALIZACIÓN: AUMENTAN A 14 LOS MUERTOS EN FÁBRICA SERBIA",
+      "normalizedTokens": [
+        "actualizacion",
+        "aumentan",
+        "muertos",
+        "fabrica",
+        "serbia"
+      ],
+      "date": "2026-12-14T05:31:52.809Z"
+    },
+    {
+      "title": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 14 muertos y más de 1.700 heridos",
+      "normalizedTokens": [
+        "sabe",
+        "explosiones",
+        "fabrica",
+        "municiones",
+        "serbia",
+        "dejaron",
+        "muertos",
+        "mas",
+        "700",
+        "heridos"
+      ],
+      "date": "2026-12-14T05:31:52.807Z"
+    },
     {
       "title": "BURNHAM USARÁ EL G20 EN MIAMI PARA CONFRONTAR A PUTIN",
       "normalizedTokens": [
@@ -7605,33 +7633,6 @@
         "limits"
       ],
       "date": "2026-11-24T02:11:37.946Z"
-    },
-    {
-      "title": "INCENDIO EN FORMENTOR DEVORA MÁS DE DOSCIENTAS HECTÁREAS",
-      "normalizedTokens": [
-        "incendio",
-        "formentor",
-        "devora",
-        "mas",
-        "doscientas",
-        "hectareas"
-      ],
-      "date": "2026-11-24T01:10:32.196Z"
-    },
-    {
-      "title": "Más de 200 hectáreas calcinadas en un incendio forestal activo en Formentor, en Mallorca",
-      "normalizedTokens": [
-        "mas",
-        "200",
-        "hectareas",
-        "calcinadas",
-        "incendio",
-        "forestal",
-        "activo",
-        "formentor",
-        "mallorca"
-      ],
-      "date": "2026-11-24T01:10:32.194Z"
     }
   ]
 }
