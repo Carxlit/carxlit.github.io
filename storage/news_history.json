@@ -548,6 +548,30 @@
   ],
   "processedSignatures": [
     {
+      "title": "EL GOBIERNO EN FUNCIONES APRUEBA LA REVALORIZACIÓN DE PENSIONES",
+      "normalizedTokens": [
+        "gobierno",
+        "funciones",
+        "aprueba",
+        "revalorizacion",
+        "pensiones"
+      ],
+      "date": "2026-12-14T13:32:33.162Z"
+    },
+    {
+      "title": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027",
+      "normalizedTokens": [
+        "gobierno",
+        "funciones",
+        "aprobara",
+        "martes",
+        "subida",
+        "pensiones",
+        "2027"
+      ],
+      "date": "2026-12-14T13:32:33.153Z"
+    },
+    {
       "title": "RED DE CONTRAPODERES PROGRESISTAS CONDICIONARÁ LA AGENDA DEL NUEVO GOBIERNO",
       "normalizedTokens": [
         "red",
@@ -7592,33 +7616,6 @@
         "rusos"
       ],
       "date": "2026-11-24T07:16:48.102Z"
-    },
-    {
-      "title": "BOMBARDEOS SAUDÍES FRENAN EL AVANCE HUTÍ HACIA LA CIUDAD DE ADÉN",
-      "normalizedTokens": [
-        "bombardeos",
-        "saudies",
-        "frenan",
-        "avance",
-        "huti",
-        "hacia",
-        "ciudad",
-        "aden"
-      ],
-      "date": "2026-11-24T05:47:39.152Z"
-    },
-    {
-      "title": "Yemen: los hutíes reportan 25 muertos o desaparecidos tras ataques sauditas",
-      "normalizedTokens": [
-        "yemen",
-        "huties",
-        "reportan",
-        "muertos",
-        "desaparecidos",
-        "ataques",
-        "sauditas"
-      ],
-      "date": "2026-11-24T05:47:39.150Z"
     }
   ]
 }
