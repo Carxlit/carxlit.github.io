@@ -540,9 +540,34 @@
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzQ2p6Wkd5RGxTME11YVNLMDZiOV9jazNZYzVTdGFiODRVRGdvdmh4Si1GU0tmUzExR1FIc3ZMUFVJUGlCRnE5ZVk3Y1hQd1k2bFEtQlpvaG9OTzZS0gFiQVVfeXFMTXFzd2N1WWZBZHZQcWhmelBxX3dJSnJLcmhkZ3BMdUExZzZsa3g4OTg4ZWFmbTBPX09SaHRXbTM1Mkl5ZnJXV3JmNnFla3RnZmFmQ0pXQUU3UXVKcGVDejZNZFE?oc=5",
     "https://www.expansion.com/economia/politica/2026/12/13/israel-anuncia-regreso-embajadora-espana.html",
     "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
-    "https://www.europapress.es/internacional/noticia-terremoto-magnitud-58-deja-menos-16-muertos-norte-china-20261214025733.html"
+    "https://www.europapress.es/internacional/noticia-terremoto-magnitud-58-deja-menos-16-muertos-norte-china-20261214025733.html",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xMGxHX003TnN1TGhfR3Q0Y1pCYVRLZFhUY2NiYUhuWGxxQmkzLUEyVTRDR3J6SHBLTjB2OXgyQnYyMFhXQlc1b0pSRlRnaGNqcURGWmo3ajNBSUFUdDZjR0k5Y3F4MW5tSlVlZng1WFJBZmZvNVZ1UGs3VTQwdw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "BURNHAM USARÁ EL G20 EN MIAMI PARA CONFRONTAR A PUTIN",
+      "normalizedTokens": [
+        "burnham",
+        "usara",
+        "g20",
+        "miami",
+        "confrontar",
+        "putin"
+      ],
+      "date": "2026-12-14T05:17:24.395Z"
+    },
+    {
+      "title": "Burnham confrontará a Putin en el G20 por la invasión a Ucrania",
+      "normalizedTokens": [
+        "burnham",
+        "confrontara",
+        "putin",
+        "g20",
+        "invasion",
+        "ucrania"
+      ],
+      "date": "2026-12-14T05:17:24.393Z"
+    },
     {
       "title": "TERREMOTO EN GANSU Y NINGXIA DEJA 39 FALLECIDOS",
       "normalizedTokens": [
@@ -7607,35 +7632,6 @@
         "mallorca"
       ],
       "date": "2026-11-24T01:10:32.194Z"
-    },
-    {
-      "title": "ANTHROPIC DEBUTA EN NASDAQ RECAUDANDO 119500 MILLONES DE DÓLARES",
-      "normalizedTokens": [
-        "anthropic",
-        "debuta",
-        "nasdaq",
-        "recaudando",
-        "119500",
-        "millones",
-        "dolares"
-      ],
-      "date": "2026-11-24T00:17:35.864Z"
-    },
-    {
-      "title": "¿Dudas sobre la inteligencia artificial? Anthropic sale a bolsa en plena tormenta bursátil de las tecnológicas",
-      "normalizedTokens": [
-        "dudas",
-        "inteligencia",
-        "artificial",
-        "anthropic",
-        "sale",
-        "bolsa",
-        "plena",
-        "tormenta",
-        "bursatil",
-        "tecnologicas"
-      ],
-      "date": "2026-11-24T00:17:35.862Z"
     }
   ]
 }
