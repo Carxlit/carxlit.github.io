@@ -26030,11 +26030,51 @@
       "threads": true,
       "youtube": true
     },
-    "scheduledFor": "2026-12-14T05:17:24.377Z",
+    "scheduledFor": "2026-12-14T05:24:27.696Z",
     "status": "queued",
-    "attempts": 0,
+    "attempts": 1,
     "maxAttempts": 3,
     "createdAt": "2026-12-14T05:17:24.377Z",
-    "isBreaking": true
+    "isBreaking": true,
+    "lastAttemptAt": "2026-12-14T05:18:37.662Z",
+    "results": {
+      "facebook": {
+        "success": false,
+        "error": "An unexpected error has occurred. Please retry your request later."
+      },
+      "telegram": {
+        "success": true,
+        "messageId": "561",
+        "simulated": false
+      },
+      "bluesky": {
+        "success": true,
+        "simulated": false,
+        "uri": "at://did:plc:yuuycuqoj4oddtxoqs7qprnq/app.bsky.feed.post/3n4m6qta3yv2u"
+      },
+      "instagram": {
+        "success": false,
+        "error": "Reel de Instagram: An unknown error has occurred. (se reintenta como Reel)"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: solo post con imagen"
+      },
+      "mastodon": {
+        "success": true,
+        "url": "https://mastodon.social/@PuntoCiego/117782980677360365"
+      },
+      "threads": {
+        "success": false,
+        "error": "Threads: The operation was aborted due to timeout"
+      },
+      "youtube": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: no se sube a YouTube"
+      }
+    },
+    "error": "Reintento 1/3: threads: Threads: The operation was aborted due to timeout"
   }
 ]
