@@ -25740,5 +25740,135 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-13T23:05:26.916Z"
+  },
+  {
+    "id": "queue-1797207449629-i2lr2",
+    "news": {
+      "id": "3mskvn0v3",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzQ2p6Wkd5RGxTME11YVNLMDZiOV9jazNZYzVTdGFiODRVRGdvdmh4Si1GU0tmUzExR1FIc3ZMUFVJUGlCRnE5ZVk3Y1hQd1k2bFEtQlpvaG9OTzZS0gFiQVVfeXFMTXFzd2N1WWZBZHZQcWhmelBxX3dJSnJLcmhkZ3BMdUExZzZsa3g4OTg4ZWFmbTBPX09SaHRXbTM1Mkl5ZnJXV3JmNnFla3RnZmFmQ0pXQUU3UXVKcGVDejZNZFE?oc=5",
+      "originalTitle": "John McCarthy, el científico estadounidense que hace más de 70 años acuñó el término \"inteligencia artificial\" y predijo la actual revolución de la IA",
+      "sourceName": "BBC",
+      "category": "TECNOLOGÍA & IA",
+      "urgencyScore": 75,
+      "headline": "JOHN MCCARTHY Y LA GÉNESIS FINANCIERA DE LA INTELIGENCIA ARTIFICIAL",
+      "subHeadline": "El matemático estadounidense inventó el término a mediados de los años 50 para conseguir financiación académica en Dartmouth College, marcando la trayectoria del sector.",
+      "blindSpotAngle": "Detrás de la creación del término existe una estrategia pragmática de captación de recursos económicos. John McCarthy admitió haber abandonado la denominación sobria de estudios de autómatas para vender una visión ambiciosa al poder académico. Esta decisión estableció un patrón histórico de expectativas desmedidas y recortes presupuestarios drásticos, como el desencadenado por el informe Lighthill en 1973.",
+      "facebookPost": "En la década de 1950, John McCarthy impulsó la etiqueta inteligencia artificial para asegurar financiación en Dartmouth College. Sin embargo, con el paso de los años, el sector enfrentó duros cuestionamientos sobre sus resultados reales e inversiones de millones de dólares.\n\nEl punto ciego de esta historia radica en cómo las narrativas promocionales académicas ocultaron las limitaciones técnicas de la computación. Cuando el matemático Sir James Lighthill expuso en 1973 el estancamiento del sector, quedó al descubierto que la nomenclatura buscaba generar atracción de capital más que reflejar capacidades operativas inmediatas.\n\n¿Hasta qué punto el ciclo actual de inversión en tecnología comete los mismos excesos narrativos de las décadas pasadas?\n\nFuente: BBC\n\n#Tecnología #InteligenciaArtificial #PuntoCiego",
+      "telegramPost": "<b>JOHN MCCARTHY Y LA GÉNESIS FINANCIERA DE LA INTELIGENCIA ARTIFICIAL</b>\n\n• <b>Qué ocurrió:</b> Documentos históricos detallan cómo John McCarthy acuñó el término inteligencia artificial a mediados de los años 50 para obtener financiación en Dartmouth College tras descartar la denominación estudios de autómatas.\n• <b>Por qué importa:</b> Revela que la nomenclatura del campo respondió a necesidades presupuestarias, desencadenando ciclos de sobreexpectación y posteriores crisis de crédito como el informe Lighthill de 1973.\n• <b>Qué sigue:</b> La revisión histórica sirve de espejo crítico ante los volúmenes actuales de capital de riesgo inyectados en la industria de la tecnología.",
+      "linkedInPost": "La génesis de la denominación inteligencia artificial por parte de John McCarthy a mediados de la década de 1950 expone un patrón recurrente en la gestión de capital y la investigación estratégica. Al descartar el término estudios de autómatas por no generar la atención presupuestaria requerida en Dartmouth College, McCarthy sentó las bases institucionales del sector.\n\nLas consecuencias de este enfoque se evidenciaron en 1973, cuando el informe del matemático Sir James Lighthill provocó la reestructuración de fondos públicos al cuestionar la viabilidad comercial y operativa de las promesas académicas. Comprender este precedente es vital para evaluar la sostenibilidad actual de la inversión en infraestructura tecnológica.\n\nFuente: BBC\n\n#EconomíaDigital #InnovaciónEstratégica #PuntoCiego",
+      "blueskyPost": "John McCarthy acuñó inteligencia artificial en los 50 para conseguir financiamiento tras fallar con estudios de autómatas. En 1973 el informe Lighthill expuso la brecha entre marketing y realidad. #PuntoCiego #Tecnología",
+      "copies": {
+        "facebook": "En la década de 1950, John McCarthy impulsó la etiqueta inteligencia artificial para asegurar financiación en Dartmouth College. Sin embargo, con el paso de los años, el sector enfrentó duros cuestionamientos sobre sus resultados reales e inversiones de millones de dólares.\n\nEl punto ciego de esta historia radica en cómo las narrativas promocionales académicas ocultaron las limitaciones técnicas de la computación. Cuando el matemático Sir James Lighthill expuso en 1973 el estancamiento del sector, quedó al descubierto que la nomenclatura buscaba generar atracción de capital más que reflejar capacidades operativas inmediatas.\n\n¿Hasta qué punto el ciclo actual de inversión en tecnología comete los mismos excesos narrativos de las décadas pasadas?\n\n#Tecnología #InteligenciaArtificial #PuntoCiego",
+        "telegram": "<b>JOHN MCCARTHY Y LA GÉNESIS FINANCIERA DE LA INTELIGENCIA ARTIFICIAL</b>\n\n• <b>Qué ocurrió:</b> Documentos históricos detallan cómo John McCarthy acuñó el término inteligencia artificial a mediados de los años 50 para obtener financiación en Dartmouth College tras descartar la denominación estudios de autómatas.\n• <b>Por qué importa:</b> Revela que la nomenclatura del campo respondió a necesidades presupuestarias, desencadenando ciclos de sobreexpectación y posteriores crisis de crédito como el informe Lighthill de 1973.\n• <b>Qué sigue:</b> La revisión histórica sirve de espejo crítico ante los volúmenes actuales de capital de riesgo inyectados en la industria de la tecnología.",
+        "bluesky": "John McCarthy acuñó inteligencia artificial en los 50 para conseguir financiamiento tras fallar con estudios de autómatas. En 1973 el informe Lighthill expuso la brecha entre marketing y realidad. #PuntoCiego #Tecnología",
+        "linkedIn": "La génesis de la denominación inteligencia artificial por parte de John McCarthy a mediados de la década de 1950 expone un patrón recurrente en la gestión de capital y la investigación estratégica. Al descartar el término estudios de autómatas por no generar la atención presupuestaria requerida en Dartmouth College, McCarthy sentó las bases institucionales del sector.\n\nLas consecuencias de este enfoque se evidenciaron en 1973, cuando el informe del matemático Sir James Lighthill provocó la reestructuración de fondos públicos al cuestionar la viabilidad comercial y operativa de las promesas académicas. Comprender este precedente es vital para evaluar la sostenibilidad actual de la inversión en infraestructura tecnológica.\n\n#EconomíaDigital #InnovaciónEstratégica #PuntoCiego"
+      },
+      "article": {
+        "slug": "genesis-inteligencia-artificial-origen-presupuestario-acunado-v2f5",
+        "title": "La génesis de la inteligencia artificial: el origen presupuestario acuñado por John McCarthy",
+        "dek": "John McCarthy acuñó el término inteligencia artificial a mediados de los años 50 para captar financiamiento. El análisis de Punto Ciego revela cómo los imperativos económicos moldearon la narrativa tecnológica actual.",
+        "keyFacts": [
+          "John McCarthy nació en Boston en 1927 y obtuvo un doctorado en matemáticas en la Universidad de Princeton.",
+          "En 1952 McCarthy y Claude Shannon utilizaron la denominación Estudios de autómatas para recopilar investigaciones.",
+          "El término inteligencia artificial fue acuñado a mediados de la década de 1950 para asegurar financiamiento en Dartmouth College.",
+          "En 1973 el matemático Sir James Lighthill presentó un informe crítico que provocó severos recortes a la investigación en el Reino Unido."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "A mediados de la década de 1950, el matemático y profesor adjunto en Dartmouth College, John McCarthy, formuló la expresión inteligencia artificial. La propuesta buscaba organizar un proyecto de investigación de verano en Hanover, New Hampshire, reuniendo a especialistas estadounidenses para estudiar la capacidad de las máquinas para replicar aspectos del aprendizaje humano. Según datos reportados por BBC Mundo, la iniciativa se convirtió en uno de los momentos fundacionales de la informática moderna.",
+              "Años antes, en 1952, McCarthy había colaborado con Claude Shannon, padre de la Teoría de la Información, en la compilación de trabajos académicos bajo el título Estudios de autómatas. No obstante, McCarthy constató que aquel marco conceptual no atraía las aportaciones deseadas para el objetivo a largo plazo de emular la inteligencia humana, lo que motivó la adopción de una terminología con mayor capacidad de convocatoria."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "McCarthy nació en Boston en 1927 en una familia que posteriormente se trasladó a Los Ángeles. Tras aprender cálculo por su cuenta a nivel universitario y culminar sus estudios secundarios dos años antes de lo previsto, ingresó al Instituto Tecnológico de California (Caltech), donde se licenció en matemáticas, obteniendo su doctorado en la Universidad de Princeton. Desarrolló su labor docente e investigadora en Princeton, Stanford y Dartmouth College.",
+              "A principios de la década de 1970, el sector afrontó cuestionamientos institucionales tras el desembolso de millones de dólares con escasos resultados aplicables a la complejidad del mundo real. En 1973, el matemático Sir James Lighthill presentó un informe en el Reino Unido. Durante un debate televisado con expertos, Lighthill cuestionó de forma explícita la pertinencia de emplear el rótulo de inteligencia artificial frente al concepto tradicional de informática."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "El análisis de Punto Ciego evidencia que la invención de la etiqueta inteligencia artificial obedeció a un cálculo de consecución de fondos más que a un consenso estrictamente técnico. El propio McCarthy admitió que el cambio de nomenclatura desde estudios de autómatas buscaba asegurar patrocinio financiero para los proyectos académicos en Dartmouth College.",
+              "Esta maniobra inauguró una dinámica en la industria tecnológica: el uso de conceptos de alto impacto narrativo para captar capital público y privado. La consecuencia directa de este modelo radica en la generación de ciclos de sobreexpectación seguidos por recortes drásticos cuando la realidad técnica choca con las promesas formuladas en la fase de captación de recursos."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "En la asignación de recursos, las instituciones que controlan la nomenclatura concentran la capacidad de dirigir los flujos de inversión estratégica hacia sus laboratorios. Los investigadores alineados con terminologías ambiciosas obtuvieron acceso prioritario a becas, contratos estatales e instalaciones universitarias en Estados Unidos.",
+              "En contraste, las líneas de investigación dedicadas al análisis riguroso de autómatas y sistemas informáticos convencionales sufrieron marginación presupuestaria. Asimismo, las arcas públicas asumieron los costes del estancamiento posterior cuando los avances no se materializaron en los plazos proyectados por la promoción inicial."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "Resulta necesario supervisar la correlación entre los discursos comerciales de las empresas tecnológicas y las métricas reales de capacidad técnica. El precedente establecido en 1973 por el informe Lighthill demuestra que las correcciones de mercado ocurren cuando se audita el rendimiento efectivo frente al capital absorbido.",
+              "El seguimiento estratégico debe centrarse en los marcos de regulación y concesión de subsidios, evaluando si los presupuestos actuales responden a avances verificables o a la inercia de etiquetas creadas a mediados del siglo pasado."
+            ]
+          }
+        ],
+        "tags": [
+          "Tecnología",
+          "InteligenciaArtificial",
+          "JohnMcCarthy",
+          "HistoriaComputación",
+          "InversiónTecnológica",
+          "PuntoCiego"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "title": "John McCarthy, el científico estadounidense que hace más de 70 años acuñó el término \"inteligencia artificial\" y predijo la actual revolución de la IA",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzQ2p6Wkd5RGxTME11YVNLMDZiOV9jazNZYzVTdGFiODRVRGdvdmh4Si1GU0tmUzExR1FIc3ZMUFVJUGlCRnE5ZVk3Y1hQd1k2bFEtQlpvaG9OTzZS0gFiQVVfeXFMTXFzd2N1WWZBZHZQcWhmelBxX3dJSnJLcmhkZ3BMdUExZzZsa3g4OTg4ZWFmbTBPX09SaHRXbTM1Mkl5ZnJXV3JmNnFla3RnZmFmQ0pXQUU3UXVKcGVDejZNZFE?oc=5"
+          },
+          {
+            "name": "Facebook",
+            "title": "Para crear lo que imaginaba, intentó descifrar el misterio de la inteligencia… Lee la historia haciendo clic en comentarios 👇",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeE1XNDdDRmZNS3RXR2tydlpaSEVBRHVycFZxdUo0UXNoVThFX0ZYWjJoUTBRM2VOVER0bGpWSmhnRFpfOU1sNzgzc0lmNUxuZTBJc2xGc19jTVV1SjJScFdoc1dyc3k4UGR0SllPd3IwOW40THhqOWxXSFpjbGVGSVB1T2oxTjA5V1pqRWZiTlhhV3dsTnUtUkVVTVFwN1BEa05DSWo2anpxYWhCQ3EzQnRiU29vRXpEejFfdDlka0paV0lKa2lrX29Lbnl5Y2pLcUYxbzhrZGc0bnU4SExmc3h3?oc=5"
+          },
+          {
+            "name": "Acento",
+            "title": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 14 muertos y más de 1.700 heridos",
+            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORzZWTjNTSXdaZWsxdHV3WXJVUTh0bDhuX18wVmdiQ1MzQ2I4UDFFMlBJUmpnQU04QzRPb0xPV2I1NVlyek1JOVpMZFBWOGNoR1p6Tm9SSEVESUZGYjdPcEdCWHBrSHVPd2tJd3NPXzRMdVZ3enpEVGVSQjNsY0lqV3hjdWtXeVEzWG9EcDQxc3VvRzh5NkpKSlEtVHBEVDdDQW9VelBRN3JUNVpvR2pPWVlwMm1IbWRZU2s1ZF9OSkUwNm5TdGRVVUNaMHo4MzY3aW1xcE5LVUJZWmJIV0k5VVpmeEVpd01oWVpxcURUblozQlNlTTcwbNIB-AFBVV95cUxORzZWTjNTSXdaZWsxdHV3WXJVUTh0bDhuX18wVmdiQ1MzQ2I4UDFFMlBJUmpnQU04QzRPb0xPV2I1NVlyek1JOVpMZFBWOGNoR1p6Tm9SSEVESUZGYjdPcEdCWHBrSHVPd2tJd3NPXzRMdVZ3enpEVGVSQjNsY0lqV3hjdWtXeVEzWG9EcDQxc3VvRzh5NkpKSlEtVHBEVDdDQW9VelBRN3JUNVpvR2pPWVlwMm1IbWRZU2s1ZF9OSkUwNm5TdGRVVUNaMHo4MzY3aW1xcE5LVUJZWmJIV0k5VVpmeEVpd01oWVpxcURUblozQlNlTTcwbA?oc=5"
+          }
+        ],
+        "wordCount": 584
+      },
+      "videoScript": {
+        "hook": "El término inteligencia artificial nació por una necesidad urgente de conseguir dinero",
+        "beats": [
+          "En 1952 John McCarthy usaba el nombre estudios de autómatas pero no atraía presupuesto universitario",
+          "Por eso inventó la frase inteligencia artificial a mediados de los 50 para asegurar financiación en Dartmouth",
+          "Y ojo porque en 1973 el informe Lighthill expuso que la etiqueta infló expectativas económicas insostenibles"
+        ],
+        "close": "Lee el análisis completo sobre este patrón de inversión en el enlace del perfil"
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/news/1200/branded_mundo/dd08/live/ee82cbc0-dcfa-11f1-9ef0-4b5930e2f80e.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-14T00:17:27.306Z",
+      "cardImageUrl": "/news-cards/news-3mskvn0v3-1797207447307.jpg",
+      "reelCoverUrl": "/news-cards/news-3mskvn0v3-1797207447877-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-3mskvn0v3-1797207448386-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/genesis-inteligencia-artificial-origen-presupuestario-acunado-v2f5/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-14T03:57:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-14T00:17:29.629Z"
   }
 ]

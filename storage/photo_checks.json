@@ -1,9 +1,4 @@
 {
-  "715453bbb2b98fda:duozypxzg": {
-    "relevant": true,
-    "reason": "Muestra los daños en un edificio calcinado y los equipos de emergencia trabajando en Taiyuan.",
-    "at": "2026-11-09T06:16:40.122Z"
-  },
   "e2a5aaccd5858d45:90o1be812": {
     "relevant": true,
     "reason": "Muestra cinta de la policía polaca (POLICJA) y un vehículo policial en el entorno de la Plaza del Mercado Principal de Cracovia, lugar del ataque.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra una gran fila de drones militares idénticos expuestos en una exhibición, lo que ilustra claramente la producción masiva de drones en China.",
     "at": "2026-12-13T23:05:22.584Z"
+  },
+  "6285f486d2bf13a8:3mskvn0v3": {
+    "relevant": true,
+    "reason": "Muestra el retrato de John McCarthy, el personaje principal mencionado en el titular.",
+    "at": "2026-12-14T00:17:25.861Z"
   }
 }
