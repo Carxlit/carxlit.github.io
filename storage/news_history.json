@@ -539,9 +539,34 @@
     "https://www.xataka.com/magnet/china-ha-aprendido-a-fabricar-coches-como-churros-ahora-quiere-hacer-exactamente-100-000-drones-kamikaze",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzQ2p6Wkd5RGxTME11YVNLMDZiOV9jazNZYzVTdGFiODRVRGdvdmh4Si1GU0tmUzExR1FIc3ZMUFVJUGlCRnE5ZVk3Y1hQd1k2bFEtQlpvaG9OTzZS0gFiQVVfeXFMTXFzd2N1WWZBZHZQcWhmelBxX3dJSnJLcmhkZ3BMdUExZzZsa3g4OTg4ZWFmbTBPX09SaHRXbTM1Mkl5ZnJXV3JmNnFla3RnZmFmQ0pXQUU3UXVKcGVDejZNZFE?oc=5",
     "https://www.expansion.com/economia/politica/2026/12/13/israel-anuncia-regreso-embajadora-espana.html",
-    "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html"
+    "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
+    "https://www.europapress.es/internacional/noticia-terremoto-magnitud-58-deja-menos-16-muertos-norte-china-20261214025733.html"
   ],
   "processedSignatures": [
+    {
+      "title": "TERREMOTO EN GANSU Y NINGXIA DEJA 39 FALLECIDOS",
+      "normalizedTokens": [
+        "terremoto",
+        "gansu",
+        "ningxia",
+        "deja",
+        "fallecidos"
+      ],
+      "date": "2026-12-14T05:01:34.933Z"
+    },
+    {
+      "title": "Un terremoto de magnitud 5,8 deja al menos 39 muertos en el norte de China",
+      "normalizedTokens": [
+        "terremoto",
+        "magnitud",
+        "deja",
+        "menos",
+        "muertos",
+        "norte",
+        "china"
+      ],
+      "date": "2026-12-14T05:01:34.930Z"
+    },
     {
       "title": "RED DE CONTRAPODERES PROGRESISTAS CONDICIONARÁ LA AGENDA DEL NUEVO GOBIERNO",
       "normalizedTokens": [
@@ -7611,33 +7636,6 @@
         "tecnologicas"
       ],
       "date": "2026-11-24T00:17:35.862Z"
-    },
-    {
-      "title": "CASA BLANCA INTERVIENE Y RESTITUYE A JENSEN HUANG EN NVIDIA",
-      "normalizedTokens": [
-        "casa",
-        "blanca",
-        "interviene",
-        "restituye",
-        "jensen",
-        "huang",
-        "nvidia"
-      ],
-      "date": "2026-11-23T23:06:30.303Z"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang is back. What happens next?",
-      "normalizedTokens": [
-        "nvidia",
-        "ceo",
-        "jensen",
-        "huang",
-        "back",
-        "what",
-        "happens",
-        "next"
-      ],
-      "date": "2026-11-23T23:06:30.302Z"
     }
   ]
 }
