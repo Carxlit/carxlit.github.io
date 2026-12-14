@@ -538,9 +538,36 @@
     "https://elpais.com/planeta-futuro/2026-12-13/los-bebes-y-las-personas-mayores-sucumben-al-invierno-en-gaza-me-dijeron-que-mi-hijo-habia-muerto-que-su-cuerpo-se-habia-congelado.html",
     "https://www.xataka.com/magnet/china-ha-aprendido-a-fabricar-coches-como-churros-ahora-quiere-hacer-exactamente-100-000-drones-kamikaze",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzQ2p6Wkd5RGxTME11YVNLMDZiOV9jazNZYzVTdGFiODRVRGdvdmh4Si1GU0tmUzExR1FIc3ZMUFVJUGlCRnE5ZVk3Y1hQd1k2bFEtQlpvaG9OTzZS0gFiQVVfeXFMTXFzd2N1WWZBZHZQcWhmelBxX3dJSnJLcmhkZ3BMdUExZzZsa3g4OTg4ZWFmbTBPX09SaHRXbTM1Mkl5ZnJXV3JmNnFla3RnZmFmQ0pXQUU3UXVKcGVDejZNZFE?oc=5",
-    "https://www.expansion.com/economia/politica/2026/12/13/israel-anuncia-regreso-embajadora-espana.html"
+    "https://www.expansion.com/economia/politica/2026/12/13/israel-anuncia-regreso-embajadora-espana.html",
+    "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html"
   ],
   "processedSignatures": [
+    {
+      "title": "RED DE CONTRAPODERES PROGRESISTAS CONDICIONARÁ LA AGENDA DEL NUEVO GOBIERNO",
+      "normalizedTokens": [
+        "red",
+        "contrapoderes",
+        "progresistas",
+        "condicionara",
+        "agenda",
+        "nuevo",
+        "gobierno"
+      ],
+      "date": "2026-12-14T02:18:54.954Z"
+    },
+    {
+      "title": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
+      "normalizedTokens": [
+        "red",
+        "contrapoderes",
+        "manos",
+        "progresistas",
+        "embridara",
+        "nuevo",
+        "gobierno"
+      ],
+      "date": "2026-12-14T02:18:54.951Z"
+    },
     {
       "title": "ISRAEL REVIERTE EL BOICOT DIPLOMÁTICO Y RETORNA EMBAJADORES EN EUROPA",
       "normalizedTokens": [
@@ -7611,36 +7638,6 @@
         "next"
       ],
       "date": "2026-11-23T23:06:30.302Z"
-    },
-    {
-      "title": "EL BANCO NACIONAL SUIZO ALISTA SUBIDA DE TIPOS TRAS INFLACIÓN DEL 1,5%",
-      "normalizedTokens": [
-        "banco",
-        "nacional",
-        "suizo",
-        "alista",
-        "subida",
-        "tipos",
-        "inflacion"
-      ],
-      "date": "2026-11-23T13:37:27.507Z"
-    },
-    {
-      "title": "Martin del SNB pone la mira en los efectos de segunda ronda tras el repunte de la inflación al 1,5%, con una subida a la vista",
-      "normalizedTokens": [
-        "martin",
-        "snb",
-        "pone",
-        "mira",
-        "efectos",
-        "segunda",
-        "ronda",
-        "repunte",
-        "inflacion",
-        "subida",
-        "vista"
-      ],
-      "date": "2026-11-23T13:37:27.504Z"
     }
   ]
 }
