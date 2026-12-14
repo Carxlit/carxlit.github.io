@@ -542,9 +542,34 @@
     "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
     "https://www.europapress.es/internacional/noticia-terremoto-magnitud-58-deja-menos-16-muertos-norte-china-20261214025733.html",
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xMGxHX003TnN1TGhfR3Q0Y1pCYVRLZFhUY2NiYUhuWGxxQmkzLUEyVTRDR3J6SHBLTjB2OXgyQnYyMFhXQlc1b0pSRlRnaGNqcURGWmo3ajNBSUFUdDZjR0k5Y3F4MW5tSlVlZng1WFJBZmZvNVZ1UGs3VTQwdw?oc=5",
-    "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
+    "https://www.dw.com/es/australia-honra-a-víctimas-de-masacre-de-bondi-en-primer-aniversario/a-80214642?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "AUSTRALIA CONMEMORA MASACRE DE BONDI ENTRE LA INDIGNACIÓN",
+      "normalizedTokens": [
+        "australia",
+        "conmemora",
+        "masacre",
+        "bondi",
+        "indignacion"
+      ],
+      "date": "2026-12-14T05:46:34.234Z"
+    },
+    {
+      "title": "Australia honra a víctimas de masacre de Bondi en primer aniversario",
+      "normalizedTokens": [
+        "australia",
+        "honra",
+        "victimas",
+        "masacre",
+        "bondi",
+        "primer",
+        "aniversario"
+      ],
+      "date": "2026-12-14T05:46:34.230Z"
+    },
     {
       "title": "ACTUALIZACIÓN: AUMENTAN A 14 LOS MUERTOS EN FÁBRICA SERBIA",
       "normalizedTokens": [
@@ -7601,38 +7626,6 @@
         "noviembre"
       ],
       "date": "2026-11-24T03:08:17.979Z"
-    },
-    {
-      "title": "RETORNO DE JENSEN HUANG DISPARA MERCADO SEMICONDUCTOR ASIÁTICO",
-      "normalizedTokens": [
-        "retorno",
-        "jensen",
-        "huang",
-        "dispara",
-        "mercado",
-        "semiconductor",
-        "asiatico"
-      ],
-      "date": "2026-11-24T02:11:37.948Z"
-    },
-    {
-      "title": "Asian Nvidia-related stocks jump after Huang's return, with Taiwan's near price limits",
-      "normalizedTokens": [
-        "asian",
-        "nvidia",
-        "related",
-        "stocks",
-        "jump",
-        "after",
-        "huang",
-        "return",
-        "with",
-        "taiwan",
-        "near",
-        "price",
-        "limits"
-      ],
-      "date": "2026-11-24T02:11:37.946Z"
     }
   ]
 }

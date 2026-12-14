@@ -1,9 +1,4 @@
 {
-  "7a230364983d6f88:n980fu4h8": {
-    "relevant": true,
-    "reason": "La imagen muestra cátodos de cobre apilados, representando adecuadamente al metal rojo mencionado en el titular.",
-    "at": "2026-11-09T13:23:10.982Z"
-  },
   "34ce1235f9b912bf:qrwp9owpx": {
     "relevant": true,
     "reason": "La imagen muestra a Jensen Huang, el director ejecutivo (CEO) de Nvidia mencionado en el titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra la vista aérea de las instalaciones de una fábrica completamente destruidas tras una explosión, representando directamente el lugar del suceso.",
     "at": "2026-12-14T05:31:49.718Z"
+  },
+  "38e06ed5b3aaff35:fy3y838yl": {
+    "relevant": true,
+    "reason": "La imagen muestra una vigilia nocturna masiva con luces de teléfonos, acorde con una conmemoración emotiva por víctimas.",
+    "at": "2026-12-14T05:46:31.168Z"
   }
 }
