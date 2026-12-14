@@ -1,9 +1,4 @@
 {
-  "ee616cc3bcc6c159:qphy5ck0o": {
-    "relevant": true,
-    "reason": "La imagen muestra las labores de rescate y los daños tras el choque de trenes reportado en la noticia.",
-    "at": "2026-11-09T15:27:47.769Z"
-  },
   "7109f07310626f82:l3p8lx6rc": {
     "relevant": false,
     "reason": "Muestra un incendio forestal y dos personas observándolo, lo cual no representa de manera directa una cumbre climática global o acuerdos de electrificación.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a una persona mayor en un banco de la calle, lo cual ilustra visualmente el concepto de los pensionistas a los que afecta la revalorización de las pensiones.",
     "at": "2026-12-14T11:02:38.848Z"
+  },
+  "d36885700ad33daf:4bzemkmo3": {
+    "relevant": true,
+    "reason": "Muestra a Donald Trump y al mandatario vietnamita Tô Lâm firmando un acuerdo formal con las banderas de Estados Unidos y Vietnam de fondo.",
+    "at": "2026-12-14T23:04:37.445Z"
   }
 }
