@@ -1,9 +1,4 @@
 {
-  "ba23fba818289e32:9t45xk4tv": {
-    "relevant": false,
-    "reason": "La imagen es un gráfico educativo genérico sobre el concepto de ciberespacio y redes sociales, no sobre un sabotaje digital específico de Irán a frigoríficos franceses.",
-    "at": "2026-11-09T20:56:01.420Z"
-  },
   "f84e54c8dcb006f0:4beog9t2v": {
     "relevant": true,
     "reason": "La imagen muestra una planta siderúrgica industrial que coincide con el lugar del accidente descrito en la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra al gabinete israelí en una reunión de gobierno, lo cual es relevante para la noticia sobre una decisión oficial del Estado.",
     "at": "2026-12-15T06:02:09.206Z"
+  },
+  "c776ebc0f02b63d2:r7qhu3y6x": {
+    "relevant": true,
+    "reason": "Muestra a equipos de rescate chinos desplazándose con camillas por un terreno montañoso y nevado tras el sismo en Gansu.",
+    "at": "2026-12-15T06:32:39.838Z"
   }
 }

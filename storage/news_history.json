@@ -550,9 +550,40 @@
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRHlHenF2MzVNVEI3YV90cWstVFRmS3Z3YkVKbkU2QXV4UzFwa0dUWmMxbG9pWkZ6U1lHOExHc2lUaWk1aXlLc01HLXBEVHZXbl9QMlg4XzUwdzd0cWl4WkxPUDJQOVRLRjZQR0psWFdDaXhmOThXdVJUY09RNVNTb0xpOUtGaG9xa1VodXhnYWZOV0ZTd1pyd20tLVRHT05mQWJpaVd2QkpSZ2hwM1FoWWx5bzRQQm9wZUZtWlVsWnJnLTFj?oc=5",
     "https://elpais.com/america-colombia/2026-12-15/abelardo-de-la-espriella-rompe-relaciones-con-cuba-y-nicaragua.html",
     "https://www.dw.com/es/serbia-declara-estado-de-desastre-por-explosión-y-pide-ayuda-a-la-ue/a-80225219?maca=spa-rss-sp-all-1122-rdf",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaTNYTWNwWlVPX25ydkxWcmw5d3NzUmY0anpmS2Y5Y18wajN4T2poUXN1QnpWTG9qa2ZpQ0NmN1N0aTBBb3I1X0RXOXhUa09ZTDZhMEs4ZDBaZHJkb19mT3ZTalhXNW11WHNKemlSRFhVeHFnNkFDR2NwNjlLM2JZTm9Nd0h6cEdxOHFHOTJMVUxsYUgwT2Y0eDBReVVnclpZdzhnc1c1cw?oc=5"
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaTNYTWNwWlVPX25ydkxWcmw5d3NzUmY0anpmS2Y5Y18wajN4T2poUXN1QnpWTG9qa2ZpQ0NmN1N0aTBBb3I1X0RXOXhUa09ZTDZhMEs4ZDBaZHJkb19mT3ZTalhXNW11WHNKemlSRFhVeHFnNkFDR2NwNjlLM2JZTm9Nd0h6cEdxOHFHOTJMVUxsYUgwT2Y0eDBReVVnclpZdzhnc1c1cw?oc=5",
+    "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-"
   ],
   "processedSignatures": [
+    {
+      "title": "SISMO EN GANSU EXPONE VULNERABILIDAD RURAL Y CONTROL ESTATAL",
+      "normalizedTokens": [
+        "sismo",
+        "gansu",
+        "expone",
+        "vulnerabilidad",
+        "rural",
+        "control",
+        "estatal"
+      ],
+      "date": "2026-12-15T06:32:44.394Z"
+    },
+    {
+      "title": "People displaced by earthquake in northwestern China face freezing temperatures as relief efforts continue",
+      "normalizedTokens": [
+        "people",
+        "displaced",
+        "earthquake",
+        "northwestern",
+        "china",
+        "face",
+        "freezing",
+        "temperatures",
+        "relief",
+        "efforts",
+        "continue"
+      ],
+      "date": "2026-12-15T06:32:44.392Z"
+    },
     {
       "title": "ISRAEL APRUEBA COMISIÓN ESTATAL DE INVESTIGACIÓN SOBRE EL 7 DE OCTUBRE",
       "normalizedTokens": [
@@ -7575,35 +7606,6 @@
         "armada"
       ],
       "date": "2026-11-25T01:02:27.192Z"
-    },
-    {
-      "title": "MERCADO DE AUDIO ABIERTO REDEFINIRÁ ESTRATEGIA DE DISPOSITIVOS PORTÁTILES",
-      "normalizedTokens": [
-        "mercado",
-        "audio",
-        "abierto",
-        "redefinira",
-        "estrategia",
-        "dispositivos",
-        "portatiles"
-      ],
-      "date": "2026-11-24T23:53:41.550Z"
-    },
-    {
-      "title": "Los mejores audífonos abiertos para regalar en Navidad: bonitos, útiles y por menos de 400 dólares",
-      "normalizedTokens": [
-        "mejores",
-        "audifonos",
-        "abiertos",
-        "regalar",
-        "navidad",
-        "bonitos",
-        "utiles",
-        "menos",
-        "400",
-        "dolares"
-      ],
-      "date": "2026-11-24T23:53:41.540Z"
     }
   ]
 }
