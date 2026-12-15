@@ -1,9 +1,4 @@
 {
-  "5ed7844e0908ee52:9t45xk4tv": {
-    "relevant": false,
-    "reason": "Es una ilustración abstracta y genérica de ciberseguridad, no muestra a los protagonistas, instituciones o el sabotaje específico mencionado.",
-    "at": "2026-11-09T20:55:57.717Z"
-  },
   "ba23fba818289e32:9t45xk4tv": {
     "relevant": false,
     "reason": "La imagen es un gráfico educativo genérico sobre el concepto de ciberespacio y redes sociales, no sobre un sabotaje digital específico de Irán a frigoríficos franceses.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra una zona industrial destruida por una explosión junto a un río, lo que ilustra visualmente la catástrofe en la fábrica.",
     "at": "2026-12-15T05:16:36.376Z"
+  },
+  "7763d3f8abf45eaf:cs90s096u": {
+    "relevant": true,
+    "reason": "Muestra al gabinete israelí en una reunión de gobierno, lo cual es relevante para la noticia sobre una decisión oficial del Estado.",
+    "at": "2026-12-15T06:02:09.206Z"
   }
 }

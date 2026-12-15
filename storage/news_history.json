@@ -549,9 +549,41 @@
     "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRHlHenF2MzVNVEI3YV90cWstVFRmS3Z3YkVKbkU2QXV4UzFwa0dUWmMxbG9pWkZ6U1lHOExHc2lUaWk1aXlLc01HLXBEVHZXbl9QMlg4XzUwdzd0cWl4WkxPUDJQOVRLRjZQR0psWFdDaXhmOThXdVJUY09RNVNTb0xpOUtGaG9xa1VodXhnYWZOV0ZTd1pyd20tLVRHT05mQWJpaVd2QkpSZ2hwM1FoWWx5bzRQQm9wZUZtWlVsWnJnLTFj?oc=5",
     "https://elpais.com/america-colombia/2026-12-15/abelardo-de-la-espriella-rompe-relaciones-con-cuba-y-nicaragua.html",
-    "https://www.dw.com/es/serbia-declara-estado-de-desastre-por-explosión-y-pide-ayuda-a-la-ue/a-80225219?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/serbia-declara-estado-de-desastre-por-explosión-y-pide-ayuda-a-la-ue/a-80225219?maca=spa-rss-sp-all-1122-rdf",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaTNYTWNwWlVPX25ydkxWcmw5d3NzUmY0anpmS2Y5Y18wajN4T2poUXN1QnpWTG9qa2ZpQ0NmN1N0aTBBb3I1X0RXOXhUa09ZTDZhMEs4ZDBaZHJkb19mT3ZTalhXNW11WHNKemlSRFhVeHFnNkFDR2NwNjlLM2JZTm9Nd0h6cEdxOHFHOTJMVUxsYUgwT2Y0eDBReVVnclpZdzhnc1c1cw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ISRAEL APRUEBA COMISIÓN ESTATAL DE INVESTIGACIÓN SOBRE EL 7 DE OCTUBRE",
+      "normalizedTokens": [
+        "israel",
+        "aprueba",
+        "comision",
+        "estatal",
+        "investigacion",
+        "octubre"
+      ],
+      "date": "2026-12-15T06:02:11.658Z"
+    },
+    {
+      "title": "Israel's new government approves powerful state inquiry into failures around the Oct. 7 attack",
+      "normalizedTokens": [
+        "israel",
+        "new",
+        "government",
+        "approves",
+        "powerful",
+        "state",
+        "inquiry",
+        "into",
+        "failures",
+        "around",
+        "the",
+        "oct",
+        "attack"
+      ],
+      "date": "2026-12-15T06:02:11.655Z"
+    },
     {
       "title": "SERBIA DECLARA DESASTRE MILITAR Y CLAMA A LA UE",
       "normalizedTokens": [
@@ -7572,37 +7604,6 @@
         "dolares"
       ],
       "date": "2026-11-24T23:53:41.540Z"
-    },
-    {
-      "title": "MICROSOFT DECLARA CÓDIGO ROJO TRAS FALLO GLOBAL EN EXCHANGE ONLINE",
-      "normalizedTokens": [
-        "microsoft",
-        "declara",
-        "codigo",
-        "rojo",
-        "fallo",
-        "global",
-        "exchange",
-        "online"
-      ],
-      "date": "2026-11-24T23:04:21.564Z"
-    },
-    {
-      "title": "Microsoft declara un \"Código Rojo\" tras la caída global de 24 horas que afectó a Outlook, Teams y otros servicios",
-      "normalizedTokens": [
-        "microsoft",
-        "declara",
-        "codigo",
-        "rojo",
-        "caida",
-        "global",
-        "horas",
-        "afecto",
-        "outlook",
-        "teams",
-        "servicios"
-      ],
-      "date": "2026-11-24T23:04:21.555Z"
     }
   ]
 }
