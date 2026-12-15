@@ -556,6 +556,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "INTELIGENCIA BRITÁNICA PREVÉ MAYOR GUERRA HÍBRIDA SIN ENFRENTAMIENTO DIRECTO",
+      "normalizedTokens": [
+        "inteligencia",
+        "britanica",
+        "preve",
+        "mayor",
+        "guerra",
+        "hibrida",
+        "enfrentamiento",
+        "directo"
+      ],
+      "date": "2026-12-15T12:16:27.232Z"
+    },
+    {
+      "title": "Inteligencia británica dice que Rusia intensificará ataques en Ucrania y evitará guerra con la OTAN",
+      "normalizedTokens": [
+        "inteligencia",
+        "britanica",
+        "rusia",
+        "intensificara",
+        "ataques",
+        "ucrania",
+        "evitara",
+        "guerra",
+        "otan"
+      ],
+      "date": "2026-12-15T12:16:27.231Z"
+    },
+    {
       "title": "BRECHA EN REDSYS EXPONE VULNERABILIDAD CRÍTICA DEL SISTEMA BANCARIO ESPAÑOL",
       "normalizedTokens": [
         "brecha",
@@ -7574,33 +7603,6 @@
         "colombia"
       ],
       "date": "2026-11-25T05:01:38.515Z"
-    },
-    {
-      "title": "TRIBUNAL DE ESTADOS UNIDOS CONDENA A HUAWEI POR ESPIONAJE Y FRAUDE",
-      "normalizedTokens": [
-        "tribunal",
-        "estados",
-        "unidos",
-        "condena",
-        "huawei",
-        "espionaje",
-        "fraude"
-      ],
-      "date": "2026-11-25T02:56:38.651Z"
-    },
-    {
-      "title": "US jury convicts Huawei of violating sanctions, stealing trade secrets",
-      "normalizedTokens": [
-        "jury",
-        "convicts",
-        "huawei",
-        "violating",
-        "sanctions",
-        "stealing",
-        "trade",
-        "secrets"
-      ],
-      "date": "2026-11-25T02:56:38.649Z"
     }
   ]
 }
