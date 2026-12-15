@@ -551,9 +551,35 @@
     "https://elpais.com/america-colombia/2026-12-15/abelardo-de-la-espriella-rompe-relaciones-con-cuba-y-nicaragua.html",
     "https://www.dw.com/es/serbia-declara-estado-de-desastre-por-explosión-y-pide-ayuda-a-la-ue/a-80225219?maca=spa-rss-sp-all-1122-rdf",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaTNYTWNwWlVPX25ydkxWcmw5d3NzUmY0anpmS2Y5Y18wajN4T2poUXN1QnpWTG9qa2ZpQ0NmN1N0aTBBb3I1X0RXOXhUa09ZTDZhMEs4ZDBaZHJkb19mT3ZTalhXNW11WHNKemlSRFhVeHFnNkFDR2NwNjlLM2JZTm9Nd0h6cEdxOHFHOTJMVUxsYUgwT2Y0eDBReVVnclpZdzhnc1c1cw?oc=5",
-    "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-"
+    "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-",
+    "https://elpais.com/america-colombia/2026-12-14/varios-muertos-y-heridos-en-una-masacre-en-padilla-cauca.html"
   ],
   "processedSignatures": [
+    {
+      "title": "VIOLENCIA GUERRILLERA EN CAUCA DEJA CATORCE MUERTOS EN PADILLA",
+      "normalizedTokens": [
+        "violencia",
+        "guerrillera",
+        "cauca",
+        "deja",
+        "catorce",
+        "muertos",
+        "padilla"
+      ],
+      "date": "2026-12-15T06:47:22.947Z"
+    },
+    {
+      "title": "Al menos 14 muertos y 7 heridos en una masacre en Padilla, Cauca",
+      "normalizedTokens": [
+        "menos",
+        "muertos",
+        "heridos",
+        "masacre",
+        "padilla",
+        "cauca"
+      ],
+      "date": "2026-12-15T06:47:22.945Z"
+    },
     {
       "title": "SISMO EN GANSU EXPONE VULNERABILIDAD RURAL Y CONTROL ESTATAL",
       "normalizedTokens": [
@@ -7577,35 +7603,6 @@
         "erronea"
       ],
       "date": "2026-11-25T01:56:59.506Z"
-    },
-    {
-      "title": "ACTUALIZACIÓN: ESCALADA ARMADA EN COLOMBIA TRAS NUEVOS ATENTADOS CON EXPLOSIVOS",
-      "normalizedTokens": [
-        "actualizacion",
-        "escalada",
-        "armada",
-        "colombia",
-        "nuevos",
-        "atentados",
-        "explosivos"
-      ],
-      "date": "2026-11-25T01:02:27.194Z"
-    },
-    {
-      "title": "Colombia registra al menos 25 heridos por un coche bomba en medio del resurgir de la violencia armada",
-      "normalizedTokens": [
-        "colombia",
-        "registra",
-        "menos",
-        "heridos",
-        "coche",
-        "bomba",
-        "medio",
-        "resurgir",
-        "violencia",
-        "armada"
-      ],
-      "date": "2026-11-25T01:02:27.192Z"
     }
   ]
 }

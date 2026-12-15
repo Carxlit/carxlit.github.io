@@ -1,14 +1,4 @@
 {
-  "f84e54c8dcb006f0:4beog9t2v": {
-    "relevant": true,
-    "reason": "La imagen muestra una planta siderúrgica industrial que coincide con el lugar del accidente descrito en la noticia.",
-    "at": "2026-11-10T05:01:36.591Z"
-  },
-  "f193e36f10602aa6:xtsh4dijh": {
-    "relevant": true,
-    "reason": "Muestra ambulancias turcas y personal de emergencia respondiendo al accidente en las instalaciones de la planta industrial.",
-    "at": "2026-11-10T05:16:54.340Z"
-  },
   "703bc639ccf10fa6:of8t6pzup": {
     "relevant": false,
     "reason": "La imagen corresponde al terremoto de Haití de 2021 y no a un sismo en Colombia.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "Muestra a equipos de rescate chinos desplazándose con camillas por un terreno montañoso y nevado tras el sismo en Gansu.",
     "at": "2026-12-15T06:32:39.838Z"
+  },
+  "9d4d0994b7e5520c:cggvznlz7": {
+    "relevant": false,
+    "reason": "La imagen muestra un vehículo militar con la bandera e insignias de Venezuela, por lo que no representa los hechos ni el lugar de la noticia en Cauca, Colombia.",
+    "at": "2026-12-15T06:47:12.913Z"
+  },
+  "58ab653be1240557:cggvznlz7": {
+    "relevant": true,
+    "reason": "La imagen muestra a Abelardo de la Espriella, cuyo mandato se menciona como el marco temporal de la masacre.",
+    "at": "2026-12-15T06:47:20.579Z"
   }
 }
