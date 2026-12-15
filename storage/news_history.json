@@ -556,6 +556,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "BRECHA EN REDSYS EXPONE VULNERABILIDAD CRÍTICA DEL SISTEMA BANCARIO ESPAÑOL",
+      "normalizedTokens": [
+        "brecha",
+        "redsys",
+        "expone",
+        "vulnerabilidad",
+        "critica",
+        "sistema",
+        "bancario",
+        "espanol"
+      ],
+      "date": "2026-12-15T11:15:29.344Z"
+    },
+    {
+      "title": "Redsys confirma un ciberataque con unas 500.000 tarjetas bancarias potencialmente afectadas en España",
+      "normalizedTokens": [
+        "redsys",
+        "confirma",
+        "ciberataque",
+        "unas",
+        "500",
+        "000",
+        "tarjetas",
+        "bancarias",
+        "potencialmente",
+        "afectadas",
+        "espana"
+      ],
+      "date": "2026-12-15T11:15:29.341Z"
+    },
+    {
       "title": "VIOLENCIA GUERRILLERA EN CAUCA DEJA CATORCE MUERTOS EN PADILLA",
       "normalizedTokens": [
         "violencia",
@@ -7570,39 +7601,6 @@
         "secrets"
       ],
       "date": "2026-11-25T02:56:38.649Z"
-    },
-    {
-      "title": "MIGRANTE SALVADOREÑO KILMAR ABREGO SALDRÁ DE ESTADOS UNIDOS",
-      "normalizedTokens": [
-        "migrante",
-        "salvadoreno",
-        "kilmar",
-        "abrego",
-        "saldra",
-        "estados",
-        "unidos"
-      ],
-      "date": "2026-11-25T01:56:59.514Z"
-    },
-    {
-      "title": "Kilmar Abrego García, migrante salvadoreño expulsado y devuelto a EE. UU., saldrá del país tras 20 meses de batalla legal por su deportación errónea",
-      "normalizedTokens": [
-        "kilmar",
-        "abrego",
-        "garcia",
-        "migrante",
-        "salvadoreno",
-        "expulsado",
-        "devuelto",
-        "saldra",
-        "pais",
-        "meses",
-        "batalla",
-        "legal",
-        "deportacion",
-        "erronea"
-      ],
-      "date": "2026-11-25T01:56:59.506Z"
     }
   ]
 }
