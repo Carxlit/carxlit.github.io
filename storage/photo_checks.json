@@ -1,19 +1,4 @@
 {
-  "196a480d38af748f:l3p8lx6rc": {
-    "relevant": false,
-    "reason": "muestra a Ursula von der Leyen ante la bandera europea y no la cumbre del clima COP31 en Antalya ni el acuerdo de electrificación.",
-    "at": "2026-11-09T17:11:10.124Z"
-  },
-  "dd7ec1c595d1c703:l3p8lx6rc": {
-    "relevant": true,
-    "reason": "Muestra el cartel oficial de la COP31 en Antalya, Turquía, lugar central del titular.",
-    "at": "2026-11-09T17:11:14.732Z"
-  },
-  "74dd4cebc819cf60:ofh5c4whg": {
-    "relevant": true,
-    "reason": "Es un dibujo de la corte que representa al protagonista de la noticia, Russell Brand.",
-    "at": "2026-11-09T18:17:41.821Z"
-  },
   "bd5e726d400c3283:sqsft7es0": {
     "relevant": true,
     "reason": "La imagen muestra al Papa León XIV en una visita pública rodeado de personas, lo que ilustra adecuadamente su llegada y contacto con la gente en el contexto de su gira.",
@@ -2498,5 +2483,20 @@
     "relevant": true,
     "reason": "Ilustra visualmente el uso de tarjetas de crédito y pagos online relacionados con la brecha de Redsys.",
     "at": "2026-12-15T00:13:41.197Z"
+  },
+  "6da78a651d332291:q4pnxb937": {
+    "relevant": false,
+    "reason": "La imagen muestra una casa destruida en una zona de conflicto directo, mientras que la noticia trata sobre guerra híbrida y sabotaje en Europa sin enfrentamiento militar directo co",
+    "at": "2026-12-15T01:20:06.508Z"
+  },
+  "815dcb937b961256:q4pnxb937": {
+    "relevant": false,
+    "reason": "La imagen muestra la destrucción de una guerra convencional directa, mientras que el titular aborda una futura guerra híbrida sin enfrentamiento abierto.",
+    "at": "2026-12-15T01:20:50.871Z"
+  },
+  "d2d465f8226c6ff8:q4pnxb937": {
+    "relevant": false,
+    "reason": "La imagen muestra un vehículo dañado en Serbia y no representa a la inteligencia británica ni el tema de la guerra híbrida.",
+    "at": "2026-12-15T01:21:22.498Z"
   }
 }
