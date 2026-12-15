@@ -547,9 +547,33 @@
     "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
     "https://www.infobae.com/estados-unidos/2026/12/14/en-vivo-cumbre-del-g20-en-miami/",
     "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRHlHenF2MzVNVEI3YV90cWstVFRmS3Z3YkVKbkU2QXV4UzFwa0dUWmMxbG9pWkZ6U1lHOExHc2lUaWk1aXlLc01HLXBEVHZXbl9QMlg4XzUwdzd0cWl4WkxPUDJQOVRLRjZQR0psWFdDaXhmOThXdVJUY09RNVNTb0xpOUtGaG9xa1VodXhnYWZOV0ZTd1pyd20tLVRHT05mQWJpaVd2QkpSZ2hwM1FoWWx5bzRQQm9wZUZtWlVsWnJnLTFj?oc=5"
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRHlHenF2MzVNVEI3YV90cWstVFRmS3Z3YkVKbkU2QXV4UzFwa0dUWmMxbG9pWkZ6U1lHOExHc2lUaWk1aXlLc01HLXBEVHZXbl9QMlg4XzUwdzd0cWl4WkxPUDJQOVRLRjZQR0psWFdDaXhmOThXdVJUY09RNVNTb0xpOUtGaG9xa1VodXhnYWZOV0ZTd1pyd20tLVRHT05mQWJpaVd2QkpSZ2hwM1FoWWx5bzRQQm9wZUZtWlVsWnJnLTFj?oc=5",
+    "https://elpais.com/america-colombia/2026-12-15/abelardo-de-la-espriella-rompe-relaciones-con-cuba-y-nicaragua.html"
   ],
   "processedSignatures": [
+    {
+      "title": "COLOMBIA ROMPE RELACIONES CON CUBA Y NICARAGUA",
+      "normalizedTokens": [
+        "colombia",
+        "rompe",
+        "relaciones",
+        "cuba",
+        "nicaragua"
+      ],
+      "date": "2026-12-15T02:26:37.192Z"
+    },
+    {
+      "title": "Abelardo de la Espriella rompe relaciones con Cuba y Nicaragua",
+      "normalizedTokens": [
+        "abelardo",
+        "espriella",
+        "rompe",
+        "relaciones",
+        "cuba",
+        "nicaragua"
+      ],
+      "date": "2026-12-15T02:26:37.181Z"
+    },
     {
       "title": "INTELIGENCIA BRITÁNICA PREVÉ MAYOR GUERRA HÍBRIDA SIN ENFRENTAMIENTO DIRECTO",
       "normalizedTokens": [
@@ -7584,35 +7608,6 @@
         "autobus"
       ],
       "date": "2026-11-24T15:47:32.695Z"
-    },
-    {
-      "title": "MITO DEL AGOTAMIENTO CARDIOVASCULAR EN EL ENVEJECIMIENTO ACTIVO",
-      "normalizedTokens": [
-        "mito",
-        "agotamiento",
-        "cardiovascular",
-        "envejecimiento",
-        "activo"
-      ],
-      "date": "2026-11-24T13:25:34.139Z"
-    },
-    {
-      "title": "Ángela Isla, entrenadora personal: \"Subir escaleras hasta quedar agotado no significa que estés ganando fuerza\"",
-      "normalizedTokens": [
-        "angela",
-        "isla",
-        "entrenadora",
-        "personal",
-        "subir",
-        "escaleras",
-        "quedar",
-        "agotado",
-        "significa",
-        "estes",
-        "ganando",
-        "fuerza"
-      ],
-      "date": "2026-11-24T13:25:34.136Z"
     }
   ]
 }

@@ -1,9 +1,4 @@
 {
-  "bd5e726d400c3283:sqsft7es0": {
-    "relevant": true,
-    "reason": "La imagen muestra al Papa León XIV en una visita pública rodeado de personas, lo que ilustra adecuadamente su llegada y contacto con la gente en el contexto de su gira.",
-    "at": "2026-11-09T19:13:18.975Z"
-  },
   "7b6b674f678ac4be:9t45xk4tv": {
     "relevant": false,
     "reason": "Muestra estanterías vacías de un supermercado, lo cual no ilustra un ciberataque a sistemas de frío de frigoríficos.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "La imagen muestra un vehículo dañado en Serbia y no representa a la inteligencia británica ni el tema de la guerra híbrida.",
     "at": "2026-12-15T01:21:22.498Z"
+  },
+  "dbea53c585447fb8:fnyjtz0lk": {
+    "relevant": true,
+    "reason": "Muestra al presidente Abelardo de la Espriella dando un discurso institucional, adecuado para ilustrar una decisión diplomática del gobierno colombiano.",
+    "at": "2026-12-15T02:26:32.577Z"
   }
 }

@@ -1,5 +1,100 @@
 [
   {
+    "slug": "ruptura-diplomatica-colombia-cuba-nicaragua-bajo-txt1",
+    "path": "noticias/ruptura-diplomatica-colombia-cuba-nicaragua-bajo-txt1/",
+    "title": "La ruptura diplomática de Colombia con Cuba y Nicaragua bajo la lupa de la austeridad",
+    "headline": "COLOMBIA ROMPE RELACIONES CON CUBA Y NICARAGUA",
+    "dek": "El presidente Abelardo de la Espriella ordenó el cese de vínculos con La Habana y Managua, combinando una postura de rechazo a regímenes autoritarios con un drástico recorte del gasto público.",
+    "category": "PODER & SOCIEDAD",
+    "sourceName": "El País América",
+    "image": "img/ruptura-diplomatica-colombia-cuba-nicaragua-bajo-txt1.jpg",
+    "photo": "img/ruptura-diplomatica-colombia-cuba-nicaragua-bajo-txt1-foto.jpg",
+    "publishedAt": "2026-12-15T02:26:36.919Z",
+    "article": {
+      "slug": "ruptura-diplomatica-colombia-cuba-nicaragua-bajo-txt1",
+      "title": "La ruptura diplomática de Colombia con Cuba y Nicaragua bajo la lupa de la austeridad",
+      "dek": "El presidente Abelardo de la Espriella ordenó el cese de vínculos con La Habana y Managua, combinando una postura de rechazo a regímenes autoritarios con un drástico recorte del gasto público.",
+      "keyFacts": [
+        "Abelardo de la Espriella asumió la presidencia de Colombia.",
+        "Se anunció la ruptura formal de relaciones con Cuba y Nicaragua.",
+        "Los gobiernos de La Habana y Managua fueron calificados como autoritarios y tiranías.",
+        "La medida diplomática coincidió con el anuncio de un recorte adicional al gasto público."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El gobierno de Colombia, encabezado por el presidente Abelardo de la Espriella, formalizó la ruptura de relaciones diplomáticas con Cuba y Nicaragua. Según la cobertura de medios internacionales como AP News, CNN en Español, DW y France 24, el mandatario justificó la medida bajo el argumento de que en su administración no habrá vínculo alguno con lo que denominó tiranías y regímenes autoritarios.",
+            "El anuncio diplomático no llegó solo. De manera paralela, la administración colombiana confirmó la implementación de un recorte adicional al gasto público, vinculando la reestructuración de la política exterior con las medidas de ajuste fiscal interno."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La decisión representa un giro drástico en la tradición diplomática colombiana, caracterizada históricamente por mantener canales abiertos de comunicación con sus vecinos latinoamericanos a pesar de las profundas diferencias ideológicas. Con este paso, la administración actual entierra cualquier posibilidad de mediación o pragmatismo diplomático frente a los gobiernos de Cuba y Nicaragua.",
+            "Medios internacionales han destacado la contundencia de las declaraciones presidenciales, señalando que el mandatario ha decidido trazar una línea roja inflexible que alinea al Estado colombiano con el bloque de derecha regional más crítico hacia las administraciones caribeñas y centroamericanas."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Si bien la narrativa oficial se sustenta en la defensa de los valores democráticos y en el rechazo frontal a los regímenes autoritarios, el análisis de Punto Ciego revela que la simultaneidad de esta ruptura con el recorte del gasto público sugiere una estrategia de contención y redireccionamiento de la atención interna.",
+            "Aislar formalmente a Cuba y Nicaragua no solo satisface a las bases ideológicas del gobierno, sino que también reduce costos operativos estatales en un momento donde la austeridad fiscal es la prioridad anunciada por la Casa de Nariño."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el tablero regional, el Ejecutivo gana capital político interno al mostrar firmeza y coherencia con su discurso de confrontación hacia la izquierda continental. Por otro lado, los principales perdedores son los espacios de diálogo diplomático multilateral en el Caribe, donde Colombia pierde cualquier capacidad potencial de influencia o mediación.",
+            "Asimismo, los costos de esta decisión recaerán sobre los canales bilaterales preexistentes, los cuales quedarán suspendidos de manera indefinida."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es imperativo monitorear la ejecución del recorte al gasto público anunciado por la administración de De la Espriella y verificar si la ruptura diplomática se traduce en sanciones comerciales o en un aislamiento mayor dentro de los organismos multilaterales de la región. El tablero geopolítico latinoamericano entra en una fase de polarización aguda."
+          ]
+        }
+      ],
+      "tags": [
+        "Colombia",
+        "Cuba",
+        "Nicaragua",
+        "Diplomacia",
+        "Gasto Público"
+      ],
+      "sources": [
+        {
+          "name": "El País América",
+          "title": "Abelardo de la Espriella rompe relaciones con Cuba y Nicaragua",
+          "url": "https://elpais.com/america-colombia/2026-12-15/abelardo-de-la-espriella-rompe-relaciones-con-cuba-y-nicaragua.html"
+        },
+        {
+          "name": "AP News",
+          "title": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua al considerarlos \"autoritarios\"",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUG9UZnNhczhCZHZhZEFhT3BPZ1hyN3pOOWpJcFpwaXRERXRGM1BqVHFZdTU4MGJyd3psYjd5cHpYVEJrbFlnNzgwX2VzeUtLSTRKTnp4aDhaMmdLZUFLRWJTM2N3Rms1cjhhU0hIeU15NHdIUFZoV0xEV0E1Ui1PekUxb0Q0QWs1SXJSZ3RkeTNldjBhWWtMb3NqTnNKVEc4Q2c?oc=5"
+        },
+        {
+          "name": "CNN en Español",
+          "title": "De la Espriella rompe relaciones con Cuba y Nicaragua: \"En mi Gobierno no habrá vínculo alguno con tiranías\"",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbmRwaUtSYlJETjN2cHZJV3BvMWZVRlR3dHdlckh4cVpSQ21menQtM2xaUW1ybXZHN3lGMVlBUnZCR2N4YUMwbk5kWU1KNXNaU2l6SXFYUlhWN1dRUTA1S0g4UHFjb0JPRGppT184YzBZdVZJREtPV1Y2Zm02b3NkS3o0MHhuUUUtMkZqdmdoU2ZQc2NKRnhIMzhxbE1USkdD?oc=5"
+        },
+        {
+          "name": "DW.com",
+          "title": "De la Espriella anuncia que Colombia rompe formalmente relaciones con Cuba y Nicaragua",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ0dUcmsyaF9MeUZwTHp5TXFObnROWU9uSHZGUEVzU09GaVphbWlGV0NaeXNZWVF3QjEwSDJpQmRMNVFQck5uVldJX0hZNkNvMHVVOVRXN19JMHByWUU3cmhpNU5HUm5PZ2lKMEtQVFNDZjNUTF9mb3pmWXJ1Ri1NRUdoWkJlTDJEOUgzcnlTcTNLMDVqNXfSAZYBQVVfeXFMT2VxenlTX1NEaUhpR0J0Sjgzdkc1MmNsNThCa0tLOUc2VXFySFphdVg2d2JMVFN5aU4ybUxxOHlUd0NPY0huTHdBV1NuYU1LbzB2OHpjaEhCNWtLc1AxT2tpT2tLTWtJUFVHcmZVSDN0QmtXLUZjdTBid0VWTXgzZmFfSXlDSDdFaG5GbHAxV1ZFXzJPTUln?oc=5"
+        },
+        {
+          "name": "France 24",
+          "title": "El presidente de Colombia anuncia la ruptura de relaciones con Cuba y Nicaragua",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa215V3UxbXJMeFNKSzVfV3NzaDkwdHJ6Z0ZYZ1AyNE5NbEtRTnk0UlotbHd6VE5NTWNNRWxVcTVyVHUtVkpucFdyYkZfd3JYTU5SUGV0NmlETUNHVTZkZVZhVC16Rm5sZlQycm9MODk2RDNIT0xKMWt2U0RSRGMyV09TYjJMdE9tUVRZQTB0SENUSGd6ckY3SVdYdTd3VW8tVnJDeU51TEpMTUZfOEpKRzNMN1RhMW1Wc3FnaDZRemRnbnpZQnRvOXZhWlNfT2JpY2c?oc=5"
+        }
+      ],
+      "wordCount": 434
+    },
+    "blindSpot": "Mientras la narrativa oficial se centra en la postura ideológica contra las tiranías regionales, la sincronización de este giro diplomático radical con un profundo recorte del gasto público sugiere una maniobra para desviar la atención interna y reconfigurar la diplomacia comercial del país bajo un realismo ideológico estricto."
+  },
+  {
     "slug": "rusia-intensificara-guerra-hibrida-europa-mientras-j21u",
     "path": "noticias/rusia-intensificara-guerra-hibrida-europa-mientras-j21u/",
     "title": "Rusia intensificará la guerra híbrida en Europa mientras evita el conflicto directo con la OTAN",
