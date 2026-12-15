@@ -25760,5 +25760,126 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-14T23:04:41.905Z"
+  },
+  {
+    "id": "queue-1797293625035-bvjm9",
+    "news": {
+      "id": "h6of2bbh9",
+      "originalUrl": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana",
+      "originalTitle": "Redsys confirma un ciberataque con unas 500.000 tarjetas bancarias potencialmente afectadas en España",
+      "sourceName": "Xataka",
+      "category": "TECNOLOGÍA & IA",
+      "urgencyScore": 86,
+      "headline": "BRECHA EN REDSYS EXPONE VULNERABILIDAD CRÍTICA DEL SISTEMA BANCARIO ESPAÑOL",
+      "subHeadline": "La plataforma que gestiona los pagos electrónicos en España admite un ciberataque tras la campaña del Cyber Monday. Mientras la compañía limita el impacto a 500.000 tarjetas, fuentes del sector financiero elevan la cifra hasta los tres millones.",
+      "blindSpotAngle": "El foco público se ha centrado en el número de tarjetas afectadas, pero el verdadero riesgo radica en la extrema concentración de la infraestructura financiera española. Un informe del Banco Central Europeo de octubre de 2025 advirtió que los grandes bancos del país dependen de un único proveedor tecnológico. Además, la demora de catorce días entre la neutralización del incidente y su comunicación pública evidencia tensiones en los protocolos de gestión de crisis de la banca nacional.",
+      "facebookPost": "El pasado 30 de noviembre, en pleno pico de compras por el Cyber Monday, la plataforma tecnológica Redsys sufrió un ciberataque que afectó a las operaciones de pago electrónico en España. La compañía ha tardado dos semanas en hacer pública la brecha, asegurando que el impacto se limita a 500.000 tarjetas bancarias utilizadas en compras donde los datos se introdujeron de forma manual.\n\nSin embargo, la narrativa oficial difiere significativamente del diagnóstico del sector. Fuentes bancarias citadas por El Confidencial estiman que entre dos y tres millones de tarjetas habrían quedado expuestas, incluyendo datos sensibles como el número completo, la fecha de caducidad y el código CVV. Más allá de la discrepancia en las cifras, el incidente revela una dependencia estructural problemática: según un informe del Banco Central Europeo publicado en octubre de 2025, la totalidad de los grandes bancos españoles externaliza el procesamiento de sus tarjetas en este único proveedor, que solo en 2025 gestionó más de 3.200 millones de operaciones de comercio electrónico.\n\n¿Deberían las autoridades financieras limitar la concentración de infraestructuras de pago en un solo actor privado para evitar riesgos sistémicos?\n\nFuente: Xataka\n\n#SeguridadDigital #BancaEspañola #PuntoCiego",
+      "telegramPost": "<b>REDSYS CONFIRMA CIBERATAQUE Y EXPONE LA VULNERABILIDAD DE LA BANCA ESPAÑOLA</b>\n\n• <b>Qué ocurrió:</b> Redsys reconoció haber sufrido un ciberataque el 30 de noviembre durante las compras del Cyber Monday. La firma limita el impacto a 500.000 tarjetas en compras online manuales, pero fuentes bancarias elevan la cifra a entre dos y tres millones de tarjetas comprometidas.\n\n• <b>Por qué importa:</b> El caso revela un riesgo de concentración sistémica. Un informe del Banco Central Europeo de octubre de 2025 confirma que los grandes bancos españoles externalizan la emisión y procesamiento de pagos en Redsys, entidad que procesó más de 3.200 millones de operaciones e-commerce en 2025.\n\n• <b>Qué sigue:</b> Se anticipa una mayor supervisión por parte de la Autoridad Bancaria Europea sobre los plazos de notificación de brechas de seguridad y la resiliencia operativa de los proveedores de infraestructura tecnológica financiera.",
+      "linkedInPost": "El ciberataque sufrido por Redsys durante la campaña del Cyber Monday sobrepasa la dimensión de un incidente de seguridad convencional para convertirse en un caso de estudio sobre riesgo operacional e infraestructura crítica.\n\nLa discrepancia entre la versión corporativa (500.000 tarjetas potencialmente afectadas) y las valoraciones del sector financiero (de dos a tres millones de tarjetas expuestas) pone de relieve los dilemas de comunicación en la gestión de crisis. No obstante, el factor determinante es la vulnerabilidad de la cadena de suministro tecnológico: un informe del Banco Central Europeo de octubre de 2025 subrayó la alta dependencia de la banca española respecto a un único procesador que ejecutó más de 3.200 millones de transacciones de comercio electrónico en 2025.\n\nAunque la autenticación reforzada exigida en la Unión Europea logró mitigar el impacto inmediato e interceptar compras fraudulentas estimadas entre 200 y 300 millones de euros según fuentes del sector, el episodio obligará a las instituciones financieras a evaluar el riesgo de concentración corporativa y a endurecer los niveles de servicio exigidos a sus proveedores tecnológicos estratégicos.\n\nFuente: Xataka\n\n#Cybersecurity #FinancialRisk #PuntoCiego",
+      "blueskyPost": "Redsys admite un ataque a 500.000 tarjetas tras dos semanas de silencio; la banca eleva la cifra a tres millones. Concentrar los pagos de todo un país en un solo proveedor genera un riesgo sistémico incuestionable. #PuntoCiego #Tecnología",
+      "copies": {
+        "facebook": "El pasado 30 de noviembre, en pleno pico de compras por el Cyber Monday, la plataforma tecnológica Redsys sufrió un ciberataque que afectó a las operaciones de pago electrónico en España. La compañía ha tardado dos semanas en hacer pública la brecha, asegurando que el impacto se limita a 500.000 tarjetas bancarias utilizadas en compras donde los datos se introdujeron de forma manual.\n\nSin embargo, la narrativa oficial difiere significativamente del diagnóstico del sector. Fuentes bancarias citadas por El Confidencial estiman que entre dos y tres millones de tarjetas habrían quedado expuestas, incluyendo datos sensibles como el número completo, la fecha de caducidad y el código CVV. Más allá de la discrepancia en las cifras, el incidente revela una dependencia estructural problemática: según un informe del Banco Central Europeo publicado en octubre de 2025, la totalidad de los grandes bancos españoles externaliza el procesamiento de sus tarjetas en este único proveedor, que solo en 2025 gestionó más de 3.200 millones de operaciones de comercio electrónico.\n\n¿Deberían las autoridades financieras limitar la concentración de infraestructuras de pago en un solo actor privado para evitar riesgos sistémicos?\n\n#SeguridadDigital #BancaEspañola #PuntoCiego",
+        "telegram": "<b>REDSYS CONFIRMA CIBERATAQUE Y EXPONE LA VULNERABILIDAD DE LA BANCA ESPAÑOLA</b>\n\n• <b>Qué ocurrió:</b> Redsys reconoció haber sufrido un ciberataque el 30 de noviembre durante las compras del Cyber Monday. La firma limita el impacto a 500.000 tarjetas en compras online manuales, pero fuentes bancarias elevan la cifra a entre dos y tres millones de tarjetas comprometidas.\n\n• <b>Por qué importa:</b> El caso revela un riesgo de concentración sistémica. Un informe del Banco Central Europeo de octubre de 2025 confirma que los grandes bancos españoles externalizan la emisión y procesamiento de pagos en Redsys, entidad que procesó más de 3.200 millones de operaciones e-commerce en 2025.\n\n• <b>Qué sigue:</b> Se anticipa una mayor supervisión por parte de la Autoridad Bancaria Europea sobre los plazos de notificación de brechas de seguridad y la resiliencia operativa de los proveedores de infraestructura tecnológica financiera.",
+        "bluesky": "Redsys admite un ataque a 500.000 tarjetas tras dos semanas de silencio; la banca eleva la cifra a tres millones. Concentrar los pagos de todo un país en un solo proveedor genera un riesgo sistémico incuestionable. #PuntoCiego #Tecnología",
+        "linkedIn": "El ciberataque sufrido por Redsys durante la campaña del Cyber Monday sobrepasa la dimensión de un incidente de seguridad convencional para convertirse en un caso de estudio sobre riesgo operacional e infraestructura crítica.\n\nLa discrepancia entre la versión corporativa (500.000 tarjetas potencialmente afectadas) y las valoraciones del sector financiero (de dos a tres millones de tarjetas expuestas) pone de relieve los dilemas de comunicación en la gestión de crisis. No obstante, el factor determinante es la vulnerabilidad de la cadena de suministro tecnológico: un informe del Banco Central Europeo de octubre de 2025 subrayó la alta dependencia de la banca española respecto a un único procesador que ejecutó más de 3.200 millones de transacciones de comercio electrónico en 2025.\n\nAunque la autenticación reforzada exigida en la Unión Europea logró mitigar el impacto inmediato e interceptar compras fraudulentas estimadas entre 200 y 300 millones de euros según fuentes del sector, el episodio obligará a las instituciones financieras a evaluar el riesgo de concentración corporativa y a endurecer los niveles de servicio exigidos a sus proveedores tecnológicos estratégicos.\n\n#Cybersecurity #FinancialRisk #PuntoCiego"
+      },
+      "article": {
+        "slug": "ciberataque-redsys-evidencia-riesgos-concentracion-infraestructura-svgo",
+        "title": "El ciberataque a Redsys evidencia los riesgos de concentración en la infraestructura bancaria española",
+        "dek": "La brecha detectada tras el Cyber Monday afecta a cientos de miles de tarjetas bancarias en operaciones electrónicas. El incidente reabre el debate sobre la dependencia sistémica de la banca respecto a un único proveedor de pagos.",
+        "keyFacts": [
+          "Redsys sufrió un ciberataque el 30 de noviembre, pero no lo hizo público hasta el 14 de diciembre.",
+          "La empresa reconoce 500.000 tarjetas potencialmente afectadas, mientras fuentes bancarias elevan la cifra a entre 2 y 3 millones.",
+          "Un informe del Banco Central Europeo de octubre de 2025 señala que la gran banca española externaliza el procesamiento de pagos en Redsys.",
+          "Redsys procesó más de 3.200 millones de operaciones de comercio electrónico durante el año 2025.",
+          "Se habrían neutralizado intentos de compras fraudulentas por un importe de entre 200 y 300 millones de euros."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "La empresa de servicios tecnológicos de pago Redsys reconoció este lunes haber sido objeto de un ciberataque perpetrado a finales de noviembre, coincidiendo con la jornada de elevadas ventas del Cyber Monday. De acuerdo con las explicaciones ofrecidas por la propia compañía a la publicación tecnológica Xataka, el incidente fue detectado y neutralizado el 30 de noviembre, si bien la información no trascendió de manera pública hasta el 14 de diciembre.",
+              "Según la versión oficial proporcionada por Redsys, las tarjetas potencialmente expuestas se sitúan en torno a las 500.000 unidades, lo que representa menos del 0,34% de las transacciones operadas en su plataforma. La firma asegura que la vulnerabilidad se restringió de manera exclusiva a compras en el comercio electrónico donde los usuarios teclearon manualmente las credenciales de su tarjeta, excluyendo los pagos mediante datáfonos en tiendas físicas, las operaciones a través de Bizum y las transacciones online con tarjetas previamente vinculadas."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "Redsys no opera como un banco convencional, sino como una sociedad participada por las principales entidades financieras de España para gestionar los procesos tecnológicos de cobro y pago. Su peso en el tejido económico nacional es determinante: durante el año 2025, la compañía procesó más de 3.200 millones de operaciones de comercio electrónico.",
+              "La relevancia de esta firma quedó plasmada en un informe de supervisión del Banco Central Europeo publicado en octubre de 2025, donde se constataba que los mayores bancos que operan en España externalizan de forma masiva los servicios de procesamiento de emisión y adquirencia de tarjetas en la infraestructura de Redsys. Esta arquitectura genera un entorno operativo altamente eficiente, pero simultáneamente crea un punto único de fallo para el conjunto del sistema financiero nacional."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "El aspecto más crítico del suceso no reside únicamente en el volumen de tarjetas vulneradas, sino en la acusada discrepancia entre la versión corporativa y las evaluaciones internas del sector financiero. Fuentes bancarias consultadas por El Confidencial sitúan el impacto real entre los dos y tres millones de tarjetas comprometidas, abarcando la filtración de números completos, fechas de caducidad y códigos de verificación CVV o CVC, si bien Redsys sostiene que los nombres de los titulares no fueron expuestos.",
+              "Asimismo, resulta relevante el margen de catorce días transcurrido entre la detección del ataque y su divulgación general. Esta demora pone en evidencia las tensiones entre los requisitos de transparencia operativa y el deseo de las entidades financieras de contener el pánico reputacional. A pesar de que la aplicación de la autenticación reforzada exigida por la normativa europea permitió bloquear pagos fraudulentos calculados entre 200 y 300 millones de euros, el lapso de opacidad expone la fragilidad de los mecanismos de alerta temprana para los usuarios."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "En el balance de costes e impactos, los proveedores alternativos de pasarelas de pago e infraestructuras de ciberseguridad obtienen un argumento decisivo para ofrecer soluciones de redundancia a las entidades bancarias. Asimismo, las autoridades reguladoras refuerzan su posición para exigir mayores controles a las empresas de servicios tecnológicos externalizados.",
+              "Por el contrario, Redsys sufre un menoscabo reputacional directo al ver cuestionada la seguridad de su plataforma en la época de mayor volumen operativo del año. La banca comercial española, por su parte, asume el coste operativo de monitorear o reexpedir millones de plásticos bancarios y debe responder ante un cliente final desencantado con la falta de comunicación inmediata."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "En las próximas semanas corresponderá observar la intervención de la Agencia Española de Protección de Datos y de la Autoridad Bancaria Europea en relación con el cumplimiento de los plazos reglamentarios de notificación de brechas de seguridad. La regulación europea sobre resiliencia operativa digital impondrá auditorías más severas a las firmas tecnológicas que actúan como columna vertebral de los pagos.",
+              "Adicionalmente, será imprescindible seguir las decisiones operativas de las grandes entidades financieras españolas respecto a si mantendrán la concentración de sus servicios de procesamiento en un único proveedor o si iniciarán planes de diversificación tecnológica para mitigar el riesgo sistémico de futuras interrupciones."
+            ]
+          }
+        ],
+        "tags": [
+          "Redsys",
+          "Ciberseguridad",
+          "Banca",
+          "Tarjetas",
+          "PagosElectrónicos",
+          "RegulaciónFinanciera"
+        ],
+        "sources": [
+          {
+            "name": "Xataka",
+            "title": "Redsys confirma un ciberataque con unas 500.000 tarjetas bancarias potencialmente afectadas en España",
+            "url": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana"
+          }
+        ],
+        "wordCount": 692
+      },
+      "videoScript": {
+        "hook": "¿Sabías que un solo fallo tecnológico puso en riesgo las tarjetas bancarias en España?",
+        "beats": [
+          "Ojo, Redsys admitió un ciberataque tras el Cyber Monday que afectó al menos a 500.000 tarjetas en compras online.",
+          "Y aquí viene lo interesante: fuentes del sector bancario elevan esa cifra hasta tres millones de tarjetas comprometidas.",
+          "Lo que nadie dice es que toda la banca española depende de este único proveedor que procesó 3.200 millones de pagos en 2025."
+        ],
+        "close": "Lee el análisis completo sobre este riesgo sistémico en el enlace de nuestro perfil."
+      },
+      "rawImageUrl": "https://i.blogs.es/e8eed4/redsys-tarjetas-brecha/840_560.jpeg",
+      "status": "pending",
+      "createdAt": "2026-12-15T00:13:42.553Z",
+      "cardImageUrl": "/news-cards/news-h6of2bbh9-1797293622553.jpg",
+      "reelCoverUrl": "/news-cards/news-h6of2bbh9-1797293623163-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-h6of2bbh9-1797293623700-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/ciberataque-redsys-evidencia-riesgos-concentracion-infraestructura-svgo/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-15T11:15:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-15T00:13:45.035Z"
   }
 ]

@@ -1,9 +1,4 @@
 {
-  "7109f07310626f82:l3p8lx6rc": {
-    "relevant": false,
-    "reason": "Muestra un incendio forestal y dos personas observándolo, lo cual no representa de manera directa una cumbre climática global o acuerdos de electrificación.",
-    "at": "2026-11-09T17:11:00.244Z"
-  },
   "196a480d38af748f:l3p8lx6rc": {
     "relevant": false,
     "reason": "muestra a Ursula von der Leyen ante la bandera europea y no la cumbre del clima COP31 en Antalya ni el acuerdo de electrificación.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a Donald Trump y al mandatario vietnamita Tô Lâm firmando un acuerdo formal con las banderas de Estados Unidos y Vietnam de fondo.",
     "at": "2026-12-14T23:04:37.445Z"
+  },
+  "fa4582eaabab68a4:h6of2bbh9": {
+    "relevant": true,
+    "reason": "Ilustra visualmente el uso de tarjetas de crédito y pagos online relacionados con la brecha de Redsys.",
+    "at": "2026-12-15T00:13:41.197Z"
   }
 }

@@ -545,9 +545,41 @@
     "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/es/australia-honra-a-víctimas-de-masacre-de-bondi-en-primer-aniversario/a-80214642?maca=spa-rss-sp-all-1122-rdf",
     "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
-    "https://www.infobae.com/estados-unidos/2026/12/14/en-vivo-cumbre-del-g20-en-miami/"
+    "https://www.infobae.com/estados-unidos/2026/12/14/en-vivo-cumbre-del-g20-en-miami/",
+    "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana"
   ],
   "processedSignatures": [
+    {
+      "title": "BRECHA EN REDSYS EXPONE VULNERABILIDAD CRÍTICA DEL SISTEMA BANCARIO ESPAÑOL",
+      "normalizedTokens": [
+        "brecha",
+        "redsys",
+        "expone",
+        "vulnerabilidad",
+        "critica",
+        "sistema",
+        "bancario",
+        "espanol"
+      ],
+      "date": "2026-12-15T00:13:45.054Z"
+    },
+    {
+      "title": "Redsys confirma un ciberataque con unas 500.000 tarjetas bancarias potencialmente afectadas en España",
+      "normalizedTokens": [
+        "redsys",
+        "confirma",
+        "ciberataque",
+        "unas",
+        "500",
+        "000",
+        "tarjetas",
+        "bancarias",
+        "potencialmente",
+        "afectadas",
+        "espana"
+      ],
+      "date": "2026-12-15T00:13:45.051Z"
+    },
     {
       "title": "EEUU Y VIETNAM FIRMAN PACTO COMERCIAL Y MILITAR EN MIAMI",
       "normalizedTokens": [
@@ -7583,36 +7615,6 @@
         "limits"
       ],
       "date": "2026-11-24T12:30:29.504Z"
-    },
-    {
-      "title": "JUSTICIA ANULA MULTA POR CONTRATACIÓN DOMÉSTICA Y SUBSIDIO DE DESEMPLEO",
-      "normalizedTokens": [
-        "justicia",
-        "anula",
-        "multa",
-        "contratacion",
-        "domestica",
-        "subsidio",
-        "desempleo"
-      ],
-      "date": "2026-11-24T11:22:48.475Z"
-    },
-    {
-      "title": "Contrata como empleada de hogar durante 4 meses a la mujer de un amigo y consigue que tenga derecho a paro en Vigo",
-      "normalizedTokens": [
-        "contrata",
-        "empleada",
-        "hogar",
-        "meses",
-        "mujer",
-        "amigo",
-        "consigue",
-        "tenga",
-        "derecho",
-        "paro",
-        "vigo"
-      ],
-      "date": "2026-11-24T11:22:48.473Z"
     }
   ]
 }

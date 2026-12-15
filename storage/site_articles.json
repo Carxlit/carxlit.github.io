@@ -1,5 +1,83 @@
 [
   {
+    "slug": "ciberataque-redsys-evidencia-riesgos-concentracion-infraestructura-svgo",
+    "path": "noticias/ciberataque-redsys-evidencia-riesgos-concentracion-infraestructura-svgo/",
+    "title": "El ciberataque a Redsys evidencia los riesgos de concentración en la infraestructura bancaria española",
+    "headline": "BRECHA EN REDSYS EXPONE VULNERABILIDAD CRÍTICA DEL SISTEMA BANCARIO ESPAÑOL",
+    "dek": "La brecha detectada tras el Cyber Monday afecta a cientos de miles de tarjetas bancarias en operaciones electrónicas. El incidente reabre el debate sobre la dependencia sistémica de la banca respecto a un único proveedor de pagos.",
+    "category": "TECNOLOGÍA & IA",
+    "sourceName": "Xataka",
+    "image": "img/ciberataque-redsys-evidencia-riesgos-concentracion-infraestructura-svgo.jpg",
+    "photo": "img/ciberataque-redsys-evidencia-riesgos-concentracion-infraestructura-svgo-foto.jpg",
+    "publishedAt": "2026-12-15T00:13:44.787Z",
+    "article": {
+      "slug": "ciberataque-redsys-evidencia-riesgos-concentracion-infraestructura-svgo",
+      "title": "El ciberataque a Redsys evidencia los riesgos de concentración en la infraestructura bancaria española",
+      "dek": "La brecha detectada tras el Cyber Monday afecta a cientos de miles de tarjetas bancarias en operaciones electrónicas. El incidente reabre el debate sobre la dependencia sistémica de la banca respecto a un único proveedor de pagos.",
+      "keyFacts": [
+        "Redsys sufrió un ciberataque el 30 de noviembre, pero no lo hizo público hasta el 14 de diciembre.",
+        "La empresa reconoce 500.000 tarjetas potencialmente afectadas, mientras fuentes bancarias elevan la cifra a entre 2 y 3 millones.",
+        "Un informe del Banco Central Europeo de octubre de 2025 señala que la gran banca española externaliza el procesamiento de pagos en Redsys.",
+        "Redsys procesó más de 3.200 millones de operaciones de comercio electrónico durante el año 2025.",
+        "Se habrían neutralizado intentos de compras fraudulentas por un importe de entre 200 y 300 millones de euros."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "La empresa de servicios tecnológicos de pago Redsys reconoció este lunes haber sido objeto de un ciberataque perpetrado a finales de noviembre, coincidiendo con la jornada de elevadas ventas del Cyber Monday. De acuerdo con las explicaciones ofrecidas por la propia compañía a la publicación tecnológica Xataka, el incidente fue detectado y neutralizado el 30 de noviembre, si bien la información no trascendió de manera pública hasta el 14 de diciembre.",
+            "Según la versión oficial proporcionada por Redsys, las tarjetas potencialmente expuestas se sitúan en torno a las 500.000 unidades, lo que representa menos del 0,34% de las transacciones operadas en su plataforma. La firma asegura que la vulnerabilidad se restringió de manera exclusiva a compras en el comercio electrónico donde los usuarios teclearon manualmente las credenciales de su tarjeta, excluyendo los pagos mediante datáfonos en tiendas físicas, las operaciones a través de Bizum y las transacciones online con tarjetas previamente vinculadas."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Redsys no opera como un banco convencional, sino como una sociedad participada por las principales entidades financieras de España para gestionar los procesos tecnológicos de cobro y pago. Su peso en el tejido económico nacional es determinante: durante el año 2025, la compañía procesó más de 3.200 millones de operaciones de comercio electrónico.",
+            "La relevancia de esta firma quedó plasmada en un informe de supervisión del Banco Central Europeo publicado en octubre de 2025, donde se constataba que los mayores bancos que operan en España externalizan de forma masiva los servicios de procesamiento de emisión y adquirencia de tarjetas en la infraestructura de Redsys. Esta arquitectura genera un entorno operativo altamente eficiente, pero simultáneamente crea un punto único de fallo para el conjunto del sistema financiero nacional."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El aspecto más crítico del suceso no reside únicamente en el volumen de tarjetas vulneradas, sino en la acusada discrepancia entre la versión corporativa y las evaluaciones internas del sector financiero. Fuentes bancarias consultadas por El Confidencial sitúan el impacto real entre los dos y tres millones de tarjetas comprometidas, abarcando la filtración de números completos, fechas de caducidad y códigos de verificación CVV o CVC, si bien Redsys sostiene que los nombres de los titulares no fueron expuestos.",
+            "Asimismo, resulta relevante el margen de catorce días transcurrido entre la detección del ataque y su divulgación general. Esta demora pone en evidencia las tensiones entre los requisitos de transparencia operativa y el deseo de las entidades financieras de contener el pánico reputacional. A pesar de que la aplicación de la autenticación reforzada exigida por la normativa europea permitió bloquear pagos fraudulentos calculados entre 200 y 300 millones de euros, el lapso de opacidad expone la fragilidad de los mecanismos de alerta temprana para los usuarios."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el balance de costes e impactos, los proveedores alternativos de pasarelas de pago e infraestructuras de ciberseguridad obtienen un argumento decisivo para ofrecer soluciones de redundancia a las entidades bancarias. Asimismo, las autoridades reguladoras refuerzan su posición para exigir mayores controles a las empresas de servicios tecnológicos externalizados.",
+            "Por el contrario, Redsys sufre un menoscabo reputacional directo al ver cuestionada la seguridad de su plataforma en la época de mayor volumen operativo del año. La banca comercial española, por su parte, asume el coste operativo de monitorear o reexpedir millones de plásticos bancarios y debe responder ante un cliente final desencantado con la falta de comunicación inmediata."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "En las próximas semanas corresponderá observar la intervención de la Agencia Española de Protección de Datos y de la Autoridad Bancaria Europea en relación con el cumplimiento de los plazos reglamentarios de notificación de brechas de seguridad. La regulación europea sobre resiliencia operativa digital impondrá auditorías más severas a las firmas tecnológicas que actúan como columna vertebral de los pagos.",
+            "Adicionalmente, será imprescindible seguir las decisiones operativas de las grandes entidades financieras españolas respecto a si mantendrán la concentración de sus servicios de procesamiento en un único proveedor o si iniciarán planes de diversificación tecnológica para mitigar el riesgo sistémico de futuras interrupciones."
+          ]
+        }
+      ],
+      "tags": [
+        "Redsys",
+        "Ciberseguridad",
+        "Banca",
+        "Tarjetas",
+        "PagosElectrónicos",
+        "RegulaciónFinanciera"
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "title": "Redsys confirma un ciberataque con unas 500.000 tarjetas bancarias potencialmente afectadas en España",
+          "url": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana"
+        }
+      ],
+      "wordCount": 692
+    },
+    "blindSpot": "El foco público se ha centrado en el número de tarjetas afectadas, pero el verdadero riesgo radica en la extrema concentración de la infraestructura financiera española. Un informe del Banco Central Europeo de octubre de 2025 advirtió que los grandes bancos del país dependen de un único proveedor tecnológico. Además, la demora de catorce días entre la neutralización del incidente y su comunicación pública evidencia tensiones en los protocolos de gestión de crisis de la banca nacional."
+  },
+  {
     "slug": "acuerdo-entre-washington-hanoi-reconfigura-mapa-jkxf",
     "path": "noticias/acuerdo-entre-washington-hanoi-reconfigura-mapa-jkxf/",
     "title": "El acuerdo entre Washington y Hanói reconfigura el mapa comercial y militar de Asia",
