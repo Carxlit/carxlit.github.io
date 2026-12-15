@@ -548,9 +548,34 @@
     "https://www.infobae.com/estados-unidos/2026/12/14/en-vivo-cumbre-del-g20-en-miami/",
     "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRHlHenF2MzVNVEI3YV90cWstVFRmS3Z3YkVKbkU2QXV4UzFwa0dUWmMxbG9pWkZ6U1lHOExHc2lUaWk1aXlLc01HLXBEVHZXbl9QMlg4XzUwdzd0cWl4WkxPUDJQOVRLRjZQR0psWFdDaXhmOThXdVJUY09RNVNTb0xpOUtGaG9xa1VodXhnYWZOV0ZTd1pyd20tLVRHT05mQWJpaVd2QkpSZ2hwM1FoWWx5bzRQQm9wZUZtWlVsWnJnLTFj?oc=5",
-    "https://elpais.com/america-colombia/2026-12-15/abelardo-de-la-espriella-rompe-relaciones-con-cuba-y-nicaragua.html"
+    "https://elpais.com/america-colombia/2026-12-15/abelardo-de-la-espriella-rompe-relaciones-con-cuba-y-nicaragua.html",
+    "https://www.dw.com/es/serbia-declara-estado-de-desastre-por-explosión-y-pide-ayuda-a-la-ue/a-80225219?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "SERBIA DECLARA DESASTRE MILITAR Y CLAMA A LA UE",
+      "normalizedTokens": [
+        "serbia",
+        "declara",
+        "desastre",
+        "militar",
+        "clama"
+      ],
+      "date": "2026-12-15T05:16:40.439Z"
+    },
+    {
+      "title": "Serbia declara estado de desastre por explosión y pide ayuda a la UE",
+      "normalizedTokens": [
+        "serbia",
+        "declara",
+        "estado",
+        "desastre",
+        "explosion",
+        "pide",
+        "ayuda"
+      ],
+      "date": "2026-12-15T05:16:40.436Z"
+    },
     {
       "title": "COLOMBIA ROMPE RELACIONES CON CUBA Y NICARAGUA",
       "normalizedTokens": [
@@ -7578,36 +7603,6 @@
         "servicios"
       ],
       "date": "2026-11-24T23:04:21.555Z"
-    },
-    {
-      "title": "ESPAÑA PRORROGA LAS SUBVENCIONES AL TRANSPORTE PÚBLICO HASTA 2027",
-      "normalizedTokens": [
-        "espana",
-        "prorroga",
-        "subvenciones",
-        "transporte",
-        "publico",
-        "2027"
-      ],
-      "date": "2026-11-24T15:47:32.704Z"
-    },
-    {
-      "title": "El Gobierno prorroga las ayudas al transporte público durante 2027: 1.213 millones para mantener los descuentos en tren y autobús",
-      "normalizedTokens": [
-        "gobierno",
-        "prorroga",
-        "ayudas",
-        "transporte",
-        "publico",
-        "2027",
-        "213",
-        "millones",
-        "mantener",
-        "descuentos",
-        "tren",
-        "autobus"
-      ],
-      "date": "2026-11-24T15:47:32.695Z"
     }
   ]
 }

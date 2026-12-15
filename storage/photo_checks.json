@@ -1,9 +1,4 @@
 {
-  "7b6b674f678ac4be:9t45xk4tv": {
-    "relevant": false,
-    "reason": "Muestra estanterías vacías de un supermercado, lo cual no ilustra un ciberataque a sistemas de frío de frigoríficos.",
-    "at": "2026-11-09T20:55:51.926Z"
-  },
   "5ed7844e0908ee52:9t45xk4tv": {
     "relevant": false,
     "reason": "Es una ilustración abstracta y genérica de ciberseguridad, no muestra a los protagonistas, instituciones o el sabotaje específico mencionado.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra al presidente Abelardo de la Espriella dando un discurso institucional, adecuado para ilustrar una decisión diplomática del gobierno colombiano.",
     "at": "2026-12-15T02:26:32.577Z"
+  },
+  "a54cb11825c9828a:ddv7shixl": {
+    "relevant": true,
+    "reason": "Muestra una zona industrial destruida por una explosión junto a un río, lo que ilustra visualmente la catástrofe en la fábrica.",
+    "at": "2026-12-15T05:16:36.376Z"
   }
 }
