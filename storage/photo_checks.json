@@ -1,9 +1,4 @@
 {
-  "703bc639ccf10fa6:of8t6pzup": {
-    "relevant": false,
-    "reason": "La imagen corresponde al terremoto de Haití de 2021 y no a un sismo en Colombia.",
-    "at": "2026-11-10T05:31:55.840Z"
-  },
   "16acc63cdf2ac8dd:of8t6pzup": {
     "relevant": true,
     "reason": "Muestra escombros, maquinaria pesada de remoción y personal en una zona afectada, lo cual ilustra visualmente el contexto de un desastre sísmico y las labores de reconstrucción.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a Abelardo de la Espriella, cuyo mandato se menciona como el marco temporal de la masacre.",
     "at": "2026-12-15T06:47:20.579Z"
+  },
+  "43550a757b64a4a3:66zyk5deb": {
+    "relevant": true,
+    "reason": "La imagen muestra monedas acumulándose, lo cual ilustra visualmente el concepto de tasa monetaria e inflación mencionado en el titular.",
+    "at": "2026-12-15T23:06:46.137Z"
   }
 }

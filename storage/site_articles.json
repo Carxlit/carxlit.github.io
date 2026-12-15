@@ -1,5 +1,102 @@
 [
   {
+    "slug": "banco-central-chile-encarece-credito-contener-4s3r",
+    "path": "noticias/banco-central-chile-encarece-credito-contener-4s3r/",
+    "title": "El Banco Central de Chile encarece el crédito para contener la inflación",
+    "headline": "CHILE SUBE LA TASA MONETARIA AL 4,75% ANTE LA ESCALADA INFLACIONARIA",
+    "dek": "El instituto emisor eleva la tasa de interés al 4,75% por primera vez en cuatro años. La decisión busca contener los precios, pero arriesga profundizar el debilitamiento de la economía interna.",
+    "category": "ECONOMÍA GLOBAL",
+    "sourceName": "EL PAÍS",
+    "image": "img/banco-central-chile-encarece-credito-contener-4s3r.jpg",
+    "photo": "img/banco-central-chile-encarece-credito-contener-4s3r-foto.jpg",
+    "publishedAt": "2026-12-15T23:06:50.069Z",
+    "article": {
+      "slug": "banco-central-chile-encarece-credito-contener-4s3r",
+      "title": "El Banco Central de Chile encarece el crédito para contener la inflación",
+      "dek": "El instituto emisor eleva la tasa de interés al 4,75% por primera vez en cuatro años. La decisión busca contener los precios, pero arriesga profundizar el debilitamiento de la economía interna.",
+      "keyFacts": [
+        "Subida de la Tasa de Política Monetaria en 25 puntos base hasta el 4,75%.",
+        "La inflación interanual de noviembre llegó al 4,8%, postergando la meta del 3% hasta mediados de 2028.",
+        "El Imacec no minero cayó un 1% anual en octubre y la desocupación alcanzó el 10% en el trimestre agosto-octubre.",
+        "Votación dividida: el vicepresidente Alberto Naudon propuso un incremento más agresivo de 50 puntos base.",
+        "Rosanna Costa mantendrá la presidencia del organismo emisor hasta el 3 de febrero de 2027."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El Consejo del Banco Central de Chile resolvió ajustar al alza la Tasa de Política Monetaria en 25 puntos base, situándola en un 4,75%. La medida representó la primera subida del costo del dinero en cuatro años y tomó por sorpresa a los agentes de mercado, que anticipaban una pausa o una postura de mayor flexibilidad dada la debilidad de la actividad económica.",
+            "La decisión se fundamentó en las persistentes presiones de precios. Según reportó el ente emisor, la inflación interanual se ubicó en un 4,8% en noviembre, superando las proyecciones trazadas en el informe de septiembre. Ante este panorama, el instituto emisor postergó la convergencia a la meta del 3% hasta mediados de 2028 y advirtió que la inflación se mantendrá cercana al 5% en los próximos meses."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El incremento de tipos ocurre en medio de un complejo escenario de desaceleración. Las cifras oficiales reflejan un consumo y una inversión por debajo de las previsiones en el tercer trimestre, sumado a una caída del 1% anual en el Imacec no minero registrado en octubre y una tasa de desempleo del 10% en el trimestre móvil agosto-octubre.",
+            "A nivel externo, las condiciones financieras globales se han vuelto más severas. El fortalecimiento del dólar estadounidense y la baja en las cotizaciones bursátiles se han combinado con una caída sustancial en el precio internacional del cobre, principal exportación chilena, lo que ha generado una depreciación de la divisa local e impulsado mayores tasas de interés en el mercado local."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El aspecto crítico de la decisión reside en la brecha entre la estrategia de la autoridad emsor y las recomendaciones del ecosistema analítico. El Grupo de Política Monetaria, un comité independiente de cinco economistas, sugirió que la debilidad de la demanda interna y la bajada del petróleo amortiguarían la inflación, desaconsejando un endurecimiento monetario. Asimismo, posturas de exautoridades monetarias apuntaban a iniciar una fase de recortes.",
+            "Al optar por la rigidez, el organismo emisor deja ver que su prioridad estratégica es evitar el deterioro cambiario y sostener la credibilidad del ancla inflacionaria a toda costa. La división interna en la votación —donde el vicepresidente Alberto Naudon postuló un alza de 50 puntos base— confirma que la directiva prioriza el riesgo de desanclaje de expectativas por sobre el impacto directo en el endeudamiento y la inversión productiva."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el corto plazo, ganan los tenedores de activos indexados y la credibilidad institucional del banco central en los mercados internacionales, al demostrar determinación en el cumplimiento de su mandato antiinflacionario. Se frena temporalmente una depreciación más drástica del peso chileno frente al dólar.",
+            "En contraparte, pierden las pequeñas y medianas empresas junto a los consumidores, quienes enfrentarán un financiamiento más costoso en una economía con señales de contracción. La persistencia de tasas elevadas en un contexto de desocupación al 10% añade presión sobre la masa salarial y la recuperación del empleo formal."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Será determinante monitorear la trayectoria de la inflación subyacente y la evolución del precio del cobre en los mercados internacionales durante el primer trimestre. Un desplome adicional del metal rojo podría forzar nuevos ajustes monetarios a pesar del estancamiento interno.",
+            "Asimismo, el foco estará puesto en la transición del liderazgo en el instituto emisor. La renuncia de Rosanna Costa, que se hará efectiva el 3 de febrero de 2027, abre un periodo de análisis sobre la continuidad de la política restrictiva de cara a los próximos dos años."
+          ]
+        }
+      ],
+      "tags": [
+        "Chile",
+        "Banco Central",
+        "Tasa de interés",
+        "Inflación",
+        "Economía Global"
+      ],
+      "sources": [
+        {
+          "name": "EL PAÍS",
+          "title": "El Banco Central de Chile sorprende y sube la tasa de interés en 25 puntos base, hasta el 4,75%",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOFcwT0M4Qk9GY2JCRlRCQy1oa09lN2hURmJfMzlnLTY4V0E4QUdFRkJ2S1kxS2FEdktrRDBlelBXZ3FvakFaV1drWldNbW1sMTRWb25KSjB5MmRIYmZtYWZzRFUzc0ZDeWVmbnF2M2lnZWdmb19ic1hzNE1YbERQRVUwOWR5dVBBby1reHplZ3REV0lRNERUZlJjMGNmb2VwQ0U0SnNONU9jWHczVU1fa1BtVWNIM2J5TTh2LXJJaWFOVnhTdjBOdHdrT2dCZ9IB4gFBVV95cUxPNy0xbkdVbUYwOTVRMWQ0U0dRZm1wcGxkcGJ4QWVXY2N4MVdmUmpvRUNUOTZjRV9LdlBMNDFSLW1yZHk5LWxPdjRLb05SdUdPdUxzMW5NY2JLTlhFNUZsSmlzN2hhZ2FzOVE3Z05HLXFoUzhCYl9yVzdmWHdzQko1Q3BlakctV1FPeXJyZVpxMGlTaVVMazdnQ29nQ0QwQUVjLTNjNW90T0hXU0hQNlZGOWN3T0dLUVlhMHc5R1BGZFZtM2JCU0pZUnRSRS1STnpvU1F0MlVQakpYSXdJcDliVnh3?oc=5"
+        },
+        {
+          "name": "MarketScreener España",
+          "title": "El banco central de Chile sube los tipos por sorpresa y retrasa su objetivo de inflación a mediados de 2028",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTzlBa1Y5MmRxakhiVVlTY1F1OXdEZG5wdW9RMjNCWTl5Wng4UllFT0NHNmZvVVZkQWdZNVBEYlozQWRGU0UyQzYyTHFkY2gtQmVyeUFYd2plc2lYQ3VuS2lZRElHcEhOWTg3Z3ZWMDJzaGhIbGJZcXBsOFJNUm5NZFNnbXI4dy1iR0loa2g4LWh6MEt0MXhwYm42TzZQR195UFBtWlJGUG83dnE2UXJwUWkwaG5YSGIwQlg1MzJJT2lUd0QxMEtGYmx2aVVPMVFEbFVUU0NIZm1hVVczWTFEV1dEem5aSU9HUVQ0?oc=5"
+        },
+        {
+          "name": "La Tercera",
+          "title": "Banco Central sorprende al mercado: sube la Tasa de Política Monetaria y ve la inflación en 3% recién a mediados del 2028",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbnIxbDRYNGFWU1NZUGVnb3Y2RlRLWjVXdk9kTXJlUE81T3NLdTF1WHlJTzIyeUstZ3ZJMVBQWlJnVUNiS1VlQTcwaS1zSWtwbGtRZEFDQ25CYVRoU1ZLVGNIQnVIYXE1cHd3UFEtRUZLWkVta3ZCTWEyN0w3UEV5V09maGNHZ1FsNHZoQ3pCVlJoUzBVdW5PeWtmMzlfMVlxU2FHZHYwS0ItQlFxOEkzTm5R?oc=5"
+        },
+        {
+          "name": "Portal Innova",
+          "title": "Banco Central sorprende y sube la tasa de interés a 4,75%, su primera alza en cuatro años",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IeEFfUDBzTURaSGJ0NkdDOF9ISEZvbVRjTFFYRnRSQ29ZNWQya2VXYlVfSXMxRkw1MGRaYjBzMGlSMjZDdnctZ1RFMDByTkgzT1A5dGVsX2kweXZPbWlyUjFXT1ZkMnhGZ2Z2UERVSWFXeW8xWEE?oc=5"
+        },
+        {
+          "name": "Finanzas, Bolsa y Forex",
+          "title": "Banco Central de Chile sorprende con primera alza de tasas desde 2022 - Investing.com México",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmpTay1Sc1Zscm91WDNFY2RGLU0xRGY3OS1kOWQxT0ZLT1MyX3FoejBpMV83blFHYkh6RTR0LUZBbjJrcERSdl9WcmM1bTc3MThtMmprSVVyWHNUSHotRWpVNkVQX2tHV2YycE9nRjBDNGpRRGNMSE5OYUNqakVHTklUeHlyNktXLUkxNmZoZ2F5cC13alU0ZWw4d05ldmVtN3ZfMlJwVmRKY25NYlhiZkZlUVJLdzVaNE1yS00tNWhCSjg?oc=5"
+        }
+      ],
+      "wordCount": 595
+    },
+    "blindSpot": "La decisión del emisor prioriza la defensa del peso y la credibilidad antiinflacionaria frente a la apreciación del dólar y el debilitamiento del cobre, ignorando las señales de contracción interna. Al encarecer el dinero en un escenario con desempleo del 10% y un Imacec no minero en caída del 1%, el banco frena la reactivación productiva y contraviene el criterio de analistas independientes que recomendaban pausar o reducir los tipos."
+  },
+  {
     "slug": "masacre-padilla-expone-brecha-control-territorial-iwpq",
     "path": "noticias/masacre-padilla-expone-brecha-control-territorial-iwpq/",
     "title": "Masacre en Padilla expone la brecha de control territorial y el relato de seguridad en el Cauca",
