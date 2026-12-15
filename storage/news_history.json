@@ -556,6 +556,29 @@
   ],
   "processedSignatures": [
     {
+      "title": "COLOMBIA ROMPE RELACIONES CON CUBA Y NICARAGUA",
+      "normalizedTokens": [
+        "colombia",
+        "rompe",
+        "relaciones",
+        "cuba",
+        "nicaragua"
+      ],
+      "date": "2026-12-15T13:25:29.545Z"
+    },
+    {
+      "title": "Abelardo de la Espriella rompe relaciones con Cuba y Nicaragua",
+      "normalizedTokens": [
+        "abelardo",
+        "espriella",
+        "rompe",
+        "relaciones",
+        "cuba",
+        "nicaragua"
+      ],
+      "date": "2026-12-15T13:25:29.542Z"
+    },
+    {
       "title": "INTELIGENCIA BRITÁNICA PREVÉ MAYOR GUERRA HÍBRIDA SIN ENFRENTAMIENTO DIRECTO",
       "normalizedTokens": [
         "inteligencia",
@@ -7578,31 +7601,6 @@
         "destinations"
       ],
       "date": "2026-11-25T05:16:48.955Z"
-    },
-    {
-      "title": "HOMBRES ARMADOS MANTIENEN REHENES EN SUPERMERCADO DE CARTAGENA",
-      "normalizedTokens": [
-        "hombres",
-        "armados",
-        "mantienen",
-        "rehenes",
-        "supermercado",
-        "cartagena"
-      ],
-      "date": "2026-11-25T05:01:38.517Z"
-    },
-    {
-      "title": "Hombres armados mantienen decenas de rehenes en un supermercado en Colombia",
-      "normalizedTokens": [
-        "hombres",
-        "armados",
-        "mantienen",
-        "decenas",
-        "rehenes",
-        "supermercado",
-        "colombia"
-      ],
-      "date": "2026-11-25T05:01:38.515Z"
     }
   ]
 }
