@@ -565,6 +565,30 @@
   ],
   "processedSignatures": [
     {
+      "title": "VENEZUELA EXIGE A LA UE RETIRAR LAS SANCIONES DE SU AGENDA DIPLOMÁTICA",
+      "normalizedTokens": [
+        "venezuela",
+        "exige",
+        "retirar",
+        "sanciones",
+        "agenda",
+        "diplomatica"
+      ],
+      "date": "2026-12-16T11:23:28.133Z"
+    },
+    {
+      "title": "Delcy Rodríguez pide a la UE retirar a Venezuela de su agenda",
+      "normalizedTokens": [
+        "delcy",
+        "rodriguez",
+        "pide",
+        "retirar",
+        "venezuela",
+        "agenda"
+      ],
+      "date": "2026-12-16T11:23:28.130Z"
+    },
+    {
       "title": "MISILES RUSOS IMPACTAN KIEV MIENTRAS TRUMP PRESIONA A ZELENSKY",
       "normalizedTokens": [
         "misiles",
@@ -7579,34 +7603,6 @@
         "evacuar"
       ],
       "date": "2026-11-26T03:03:50.816Z"
-    },
-    {
-      "title": "OPENAI DISPUTA HALLAZGO MATEMÁTICO Y DESENCADENA CRISIS EN LA CIENCIA",
-      "normalizedTokens": [
-        "openai",
-        "disputa",
-        "hallazgo",
-        "matematico",
-        "desencadena",
-        "crisis",
-        "ciencia"
-      ],
-      "date": "2026-11-26T02:04:52.651Z"
-    },
-    {
-      "title": "Inteligencia artificial: cómo una disputa entre matemáticos aviva el temor de que la IA pueda socavar la ciencia",
-      "normalizedTokens": [
-        "inteligencia",
-        "artificial",
-        "disputa",
-        "matematicos",
-        "aviva",
-        "temor",
-        "pueda",
-        "socavar",
-        "ciencia"
-      ],
-      "date": "2026-11-26T02:04:52.648Z"
     }
   ]
 }
