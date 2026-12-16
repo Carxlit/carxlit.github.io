@@ -1,9 +1,4 @@
 {
-  "7611cb2d3d35c427:529y7y70y": {
-    "relevant": true,
-    "reason": "Muestra una patrullera o embarcación oficial en aguas del mar Mediterráneo, acorde con la cobertura de rescates y operaciones de guardacostas frente a Grecia.",
-    "at": "2026-11-10T05:47:47.774Z"
-  },
   "a0829f1d2f24daac:vixhcwt29": {
     "relevant": true,
     "reason": "la imagen muestra a representantes de los aliados occidentales y de la OTAN reunidos en una mesa de negociación diplomática.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra un brazo robótico realizando pruebas de manipulación de objetos, lo que ilustra los ensayos en robótica y automatización.",
     "at": "2026-12-16T00:17:23.520Z"
+  },
+  "9631be4f5f48bfd6:3qpxexqbl": {
+    "relevant": true,
+    "reason": "Muestra a Delcy Rodríguez, vicepresidenta de Venezuela y representante clave del gobierno venezolano ante la exigencia del levantamiento de sanciones.",
+    "at": "2026-12-16T01:13:34.602Z"
   }
 }

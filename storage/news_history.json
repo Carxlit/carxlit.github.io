@@ -554,9 +554,34 @@
     "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-",
     "https://elpais.com/america-colombia/2026-12-14/varios-muertos-y-heridos-en-una-masacre-en-padilla-cauca.html",
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOFcwT0M4Qk9GY2JCRlRCQy1oa09lN2hURmJfMzlnLTY4V0E4QUdFRkJ2S1kxS2FEdktrRDBlelBXZ3FvakFaV1drWldNbW1sMTRWb25KSjB5MmRIYmZtYWZzRFUzc0ZDeWVmbnF2M2lnZWdmb19ic1hzNE1YbERQRVUwOWR5dVBBby1reHplZ3REV0lRNERUZlJjMGNmb2VwQ0U0SnNONU9jWHczVU1fa1BtVWNIM2J5TTh2LXJJaWFOVnhTdjBOdHdrT2dCZ9IB4gFBVV95cUxPNy0xbkdVbUYwOTVRMWQ0U0dRZm1wcGxkcGJ4QWVXY2N4MVdmUmpvRUNUOTZjRV9LdlBMNDFSLW1yZHk5LWxPdjRLb05SdUdPdUxzMW5NY2JLTlhFNUZsSmlzN2hhZ2FzOVE3Z05HLXFoUzhCYl9yVzdmWHdzQko1Q3BlakctV1FPeXJyZVpxMGlTaVVMazdnQ29nQ0QwQUVjLTNjNW90T0hXU0hQNlZGOWN3T0dLUVlhMHc5R1BGZFZtM2JCU0pZUnRSRS1STnpvU1F0MlVQakpYSXdJcDliVnh3?oc=5",
-    "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces"
+    "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
+    "https://www.abc.es/internacional/delcy-rodriguez-pide-ue-retirar-venezuela-agenda-20261215234647-nt.html"
   ],
   "processedSignatures": [
+    {
+      "title": "VENEZUELA EXIGE A LA UE RETIRAR LAS SANCIONES DE SU AGENDA DIPLOMÁTICA",
+      "normalizedTokens": [
+        "venezuela",
+        "exige",
+        "retirar",
+        "sanciones",
+        "agenda",
+        "diplomatica"
+      ],
+      "date": "2026-12-16T01:13:37.936Z"
+    },
+    {
+      "title": "Delcy Rodríguez pide a la UE retirar a Venezuela de su agenda",
+      "normalizedTokens": [
+        "delcy",
+        "rodriguez",
+        "pide",
+        "retirar",
+        "venezuela",
+        "agenda"
+      ],
+      "date": "2026-12-16T01:13:37.934Z"
+    },
     {
       "title": "PRUEBA EN ROBÓTICA REVELA FRACASO EN LA AUTOMATIZACIÓN INDUSTRIAL",
       "normalizedTokens": [
@@ -7577,36 +7602,6 @@
         "armada"
       ],
       "date": "2026-11-25T11:02:28.024Z"
-    },
-    {
-      "title": "UCRANIA ATACA EMBARCACIONES RUSAS EN BENGASI Y DEJA DOS MUERTOS",
-      "normalizedTokens": [
-        "ucrania",
-        "ataca",
-        "embarcaciones",
-        "rusas",
-        "bengasi",
-        "deja",
-        "dos",
-        "muertos"
-      ],
-      "date": "2026-11-25T06:31:57.485Z"
-    },
-    {
-      "title": "Live: Two Libyan soldiers killed in Ukrainian attack on Russian vessels in Benghazi",
-      "normalizedTokens": [
-        "live",
-        "two",
-        "libyan",
-        "soldiers",
-        "killed",
-        "ukrainian",
-        "attack",
-        "russian",
-        "vessels",
-        "benghazi"
-      ],
-      "date": "2026-11-25T06:31:57.483Z"
     }
   ]
 }
