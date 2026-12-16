@@ -1,9 +1,4 @@
 {
-  "e4ce40c13f7996dc:ls6kwv74j": {
-    "relevant": true,
-    "reason": "Muestra varios dispositivos de hardware físicos diseñados por la inteligencia artificial Claude.",
-    "at": "2026-11-10T11:30:02.676Z"
-  },
   "214c3b7396d40998:cqebc16ti": {
     "relevant": false,
     "reason": "La imagen muestra a un hombre sosteniendo a un niño entre escombros de edificios destruidos por bombardeos, no una escena de lluvias o inundaciones.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a Donald Trump y a Xi Jinping juntos en una reunión, representando visualmente a los dos líderes mencionados en el titular.",
     "at": "2026-12-16T02:21:46.646Z"
+  },
+  "eff839e423a65ac7:m3vfdx0uy": {
+    "relevant": true,
+    "reason": "Muestra un desfile militar en Corea del Norte con misiles y tropas, ilustrando el refuerzo de su arsenal.",
+    "at": "2026-12-16T04:01:23.004Z"
   }
 }
