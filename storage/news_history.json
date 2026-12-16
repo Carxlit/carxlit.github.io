@@ -558,9 +558,37 @@
     "https://www.abc.es/internacional/delcy-rodriguez-pide-ue-retirar-venezuela-agenda-20261215234647-nt.html",
     "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNW4walZnMkNCT01ScEJneFFHT2thRV85blV4d2Rzb3NLUmd3MDhoWjZzS1c3QTlXSlg5N3ZoZjNpc2pHRUthTWpZRXRXQnhvb0hjTjZJQzRvVDN5eHlFbEdYTGtacXNlYm5nWW9QR0RtZ29BVHR3RV9rZVZyZjMzMVJxalc2ZkFmWEpzVVpHdTlud2dpRjhVTmNGMDdnbkRnVm5jQUNCLUpHcTlZTjBXRHdTak5lVU4yTTgxeFVNUi1OTUhGbTBJaUNMaw?oc=5",
-    "https://es.euronews.com/video/2026/12/15/ucrania-recibe-a-500-soldados-liberados-en-el-mayor-canje-de-presos-desde-la-invasion-rusa"
+    "https://es.euronews.com/video/2026/12/15/ucrania-recibe-a-500-soldados-liberados-en-el-mayor-canje-de-presos-desde-la-invasion-rusa",
+    "https://www.france24.com/es/video/20261216-el-salvador-denuncias-por-presos-muertos-en-c%C3%A1rceles-enterrados-sin-aviso-a-sus-familias"
   ],
   "processedSignatures": [
+    {
+      "title": "FOSAS COMUNES Y PRESOS FALLECIDOS BAJO EL RÉGIMEN SALVADOREÑO",
+      "normalizedTokens": [
+        "fosas",
+        "comunes",
+        "presos",
+        "fallecidos",
+        "bajo",
+        "regimen",
+        "salvadoreno"
+      ],
+      "date": "2026-12-16T05:16:43.307Z"
+    },
+    {
+      "title": "El Salvador: denuncias por presos muertos en cárceles, enterrados sin aviso a sus familias",
+      "normalizedTokens": [
+        "salvador",
+        "denuncias",
+        "presos",
+        "muertos",
+        "carceles",
+        "enterrados",
+        "aviso",
+        "familias"
+      ],
+      "date": "2026-12-16T05:16:43.304Z"
+    },
     {
       "title": "UCRANIA Y RUSIA INICIAN HISTÓRICO CANJE DE TRES MIL PRISIONEROS",
       "normalizedTokens": [
@@ -7581,36 +7609,6 @@
         "utilizarla"
       ],
       "date": "2026-11-26T00:11:53.270Z"
-    },
-    {
-      "title": "EL GIRO BÉLICO DE LA INDUSTRIA AUTOMOTRIZ JAPONESA",
-      "normalizedTokens": [
-        "giro",
-        "belico",
-        "industria",
-        "automotriz",
-        "japonesa"
-      ],
-      "date": "2026-11-25T23:08:04.851Z"
-    },
-    {
-      "title": "Los autos eléctricos chinos golpearon tan fuerte a Japón que sus fábricas de autopartes ahora hacen drones de guerra",
-      "normalizedTokens": [
-        "autos",
-        "electricos",
-        "chinos",
-        "golpearon",
-        "tan",
-        "fuerte",
-        "japon",
-        "fabricas",
-        "autopartes",
-        "ahora",
-        "hacen",
-        "drones",
-        "guerra"
-      ],
-      "date": "2026-11-25T23:08:04.849Z"
     }
   ]
 }
