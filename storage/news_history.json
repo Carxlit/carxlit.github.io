@@ -560,9 +560,41 @@
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNW4walZnMkNCT01ScEJneFFHT2thRV85blV4d2Rzb3NLUmd3MDhoWjZzS1c3QTlXSlg5N3ZoZjNpc2pHRUthTWpZRXRXQnhvb0hjTjZJQzRvVDN5eHlFbEdYTGtacXNlYm5nWW9QR0RtZ29BVHR3RV9rZVZyZjMzMVJxalc2ZkFmWEpzVVpHdTlud2dpRjhVTmNGMDdnbkRnVm5jQUNCLUpHcTlZTjBXRHdTak5lVU4yTTgxeFVNUi1OTUhGbTBJaUNMaw?oc=5",
     "https://es.euronews.com/video/2026/12/15/ucrania-recibe-a-500-soldados-liberados-en-el-mayor-canje-de-presos-desde-la-invasion-rusa",
     "https://www.france24.com/es/video/20261216-el-salvador-denuncias-por-presos-muertos-en-c%C3%A1rceles-enterrados-sin-aviso-a-sus-familias",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY01EeC0ydjN2U0hnNjc1OEEzX19VcGdXdmRfaHNfbzA5TGxkMHNGemN5a254ZWtNdUxrTjNFdlRrczZPVFJMa3M5amlFVW0yWXJKNVIxU015eUFYenAtMWdMM19yTG9LbGJPN09CVm1TMktYRXpiVUY4Qm84RDZBT2VEd0dmTjVybnRabHphVVdaVUkyemIwSUlsYXNtZmMtUmkxVFpB?oc=5"
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY01EeC0ydjN2U0hnNjc1OEEzX19VcGdXdmRfaHNfbzA5TGxkMHNGemN5a254ZWtNdUxrTjNFdlRrczZPVFJMa3M5amlFVW0yWXJKNVIxU015eUFYenAtMWdMM19yTG9LbGJPN09CVm1TMktYRXpiVUY4Qm84RDZBT2VEd0dmTjVybnRabHphVVdaVUkyemIwSUlsYXNtZmMtUmkxVFpB?oc=5",
+    "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down"
   ],
   "processedSignatures": [
+    {
+      "title": "MISILES RUSOS IMPACTAN KIEV MIENTRAS TRUMP PRESIONA A ZELENSKY",
+      "normalizedTokens": [
+        "misiles",
+        "rusos",
+        "impactan",
+        "kiev",
+        "mientras",
+        "trump",
+        "presiona",
+        "zelensky"
+      ],
+      "date": "2026-12-16T06:31:35.956Z"
+    },
+    {
+      "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
+      "normalizedTokens": [
+        "live",
+        "russian",
+        "missile",
+        "attack",
+        "kills",
+        "ukraine",
+        "trump",
+        "encourages",
+        "zelensky",
+        "step",
+        "down"
+      ],
+      "date": "2026-12-16T06:31:35.950Z"
+    },
     {
       "title": "OFENSIVA ANTIPANDILLAS EN HAITÍ DEJA AL MENOS 297 MUERTOS",
       "normalizedTokens": [
@@ -7575,40 +7607,6 @@
         "ciencia"
       ],
       "date": "2026-11-26T02:04:52.648Z"
-    },
-    {
-      "title": "BANCO CENTRAL DE VENEZUELA Y ASEGURADORAS INSTALAN MESAS TÉCNICAS",
-      "normalizedTokens": [
-        "banco",
-        "central",
-        "venezuela",
-        "aseguradoras",
-        "instalan",
-        "mesas",
-        "tecnicas"
-      ],
-      "date": "2026-11-26T01:10:47.551Z"
-    },
-    {
-      "title": "Banco Central de Venezuela sostuvo reunión de trabajo con el sector asegurador del país | #EUVzla | #ElUniversal https://tinyurl.com/59bbz4ra",
-      "normalizedTokens": [
-        "banco",
-        "central",
-        "venezuela",
-        "sostuvo",
-        "reunion",
-        "trabajo",
-        "sector",
-        "asegurador",
-        "pais",
-        "euvzla",
-        "eluniversal",
-        "https",
-        "tinyurl",
-        "com",
-        "59bbz4ra"
-      ],
-      "date": "2026-11-26T01:10:47.544Z"
     }
   ]
 }

@@ -1,5 +1,85 @@
 [
   {
+    "slug": "ataque-sobre-kiev-presion-trump-zelensky-i82a",
+    "path": "noticias/ataque-sobre-kiev-presion-trump-zelensky-i82a/",
+    "title": "Ataque sobre Kiev y presión de Trump a Zelensky: la convergencia de la fuerza y la diplomacia coercitiva",
+    "headline": "MISILES RUSOS IMPACTAN KIEV MIENTRAS TRUMP PRESIONA A ZELENSKY",
+    "dek": "Un bombardeo letal en la capital ucraniana y las declaraciones de Donald Trump desde Florida revelan la profundización de la pinza internacional sobre el gobierno de Volodymyr Zelensky.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "France 24",
+    "image": "img/ataque-sobre-kiev-presion-trump-zelensky-i82a.jpg",
+    "photo": "img/ataque-sobre-kiev-presion-trump-zelensky-i82a-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "xhbtbyqkf7c",
+      "title": "Russian ballistic missile attack kills at least 7 in Kyiv",
+      "channel": "World Minute News"
+    },
+    "publishedAt": "2026-12-16T06:31:35.701Z",
+    "article": {
+      "slug": "ataque-sobre-kiev-presion-trump-zelensky-i82a",
+      "title": "Ataque sobre Kiev y presión de Trump a Zelensky: la convergencia de la fuerza y la diplomacia coercitiva",
+      "dek": "Un bombardeo letal en la capital ucraniana y las declaraciones de Donald Trump desde Florida revelan la profundización de la pinza internacional sobre el gobierno de Volodymyr Zelensky.",
+      "keyFacts": [
+        "Al menos 7 personas murieron y 10 resultaron heridas en el ataque con misiles rusos contra Kiev el martes por la noche.",
+        "El presidente de Estados Unidos, Donald Trump, sugirió desde la cumbre del G20 en Florida que Zelensky debería dar un paso al costado si eso ayuda a terminar la guerra.",
+        "La información fue confirmada a través de la cobertura en directo y los reportes de terreno emitidos por la cadena France 24."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Las fuerzas armadas rusas ejecutaron un ataque con misiles la noche del martes contra la capital ucraniana, Kiev. Según los reportes iniciales difundidos por France 24, el bombardeo dejó un saldo trágicamente preliminar de al menos 7 personas fallecidas y 10 heridos de diversa consideración.",
+            "De manera simultánea, en los márgenes de la cumbre del G20 que se celebra en Florida, el presidente estadounidense Donald Trump abordó el futuro del liderazgo ucraniano. El mandatario sugirió públicamente que Volodymyr Zelensky debería apartarse del poder si dicha dimisión contribuye a destrabar el fin del conflicto bélico con Rusia."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El ataque a Kiev se enmarca en la persistente campaña de desgaste contra los centros urbanos y la infraestructura esencial de Ucrania. Las sirenas y las detonaciones nocturnas se han convertido en la constante de una guerra de desgaste donde la población civil absorbe el costo humanitario más alto.",
+            "Por su parte, la intervención de Trump desde suelo estadounidense marca un punto de inflexión en la retórica de los aliados occidentales. Al condicionar de forma abierta la continuidad del jefe de Estado ucraniano a la viabilidad de un acuerdo de paz, Washington traslada el debate de la defensa territorial hacia la conveniencia de una transición política tutelada."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La coincidencia temporal entre el impacto de los misiles en Kiev y la exigencia de renuncia en Florida expone un mecanismo de pinza que los análisis convencionales suelen tratar por separado. Mientras Moscú presiona físicamente el terreno con potencia de fuego letal, Washington introduce el factor de la deslegitimación institucional desde el extranjero.",
+            "Nadie en los circuitos diplomáticos tradicionales está señalando con claridad cómo esta sincronización debilita la posición negociadora de Ucrania, transformando la ayuda militar y diplomática en una herramienta de coerción para forzar cambios internos en el gobierno de Kiev."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este tablero, el Kremlin obtiene una victoria táctica al comprobar que sus ofensivas no encuentran una respuesta unificada de disuasión occidental, sino un repliegue estratégico de sus socios hacia salidas negociadas que implican concesiones estructurales.",
+            "Volodymyr Zelensky y su administración quedan como los principales perdedores de esta ecuación, enfrentando una doble presión: la destrucción sistemática de su territorio por parte de Rusia y la pérdida de respaldo incondicional por parte de sus principales aliados occidentales, que ahora ven en su relevo una condición necesaria para cerrar el conflicto."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es imperativo monitorear la reacción del Parlamento ucraniano y de las estructuras de seguridad locales ante la exigencia de un cambio de mando impulsada desde el exterior. Asimismo, debe observarse si la administración estadounidense traduce sus sugerencias en recortes concretos de asistencia militar para forzar el cumplimiento de su visión diplomática."
+          ]
+        }
+      ],
+      "tags": [
+        "Ucrania",
+        "Rusia",
+        "Estados Unidos",
+        "G20",
+        "Geopolítica"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
+          "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down"
+        }
+      ],
+      "wordCount": 463
+    },
+    "blindSpot": "La sincronización entre la ofensiva letal del Kremlin sobre Kiev y la exigencia pública de Washington para desplazar al liderazgo ucraniano expone una pinza diplomática y militar. La presión externa busca acelerar concesiones territoriales bajo fuego, instrumentalizando el desgaste de la infraestructura crítica para forzar una transición política tutelada por la Casa Blanca."
+  },
+  {
     "slug": "ofensiva-antipandillas-haiti-limite-intervencion-armada-sy1d",
     "path": "noticias/ofensiva-antipandillas-haiti-limite-intervencion-armada-sy1d/",
     "title": "La ofensiva antipandillas en Haití y el límite de la intervención armada",
