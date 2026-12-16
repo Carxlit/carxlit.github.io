@@ -1,5 +1,111 @@
 [
   {
+    "id": "33i5y2pzr",
+    "originalUrl": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
+    "originalTitle": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
+    "sourceName": "Xataka",
+    "category": "TECNOLOGÍA & IA",
+    "urgencyScore": 82,
+    "headline": "PRUEBA EN ROBÓTICA REVELA FRACASO EN LA AUTOMATIZACIÓN INDUSTRIAL",
+    "subHeadline": "La evaluación RoboDeploy-0 de Midcentury demuestra que GPT-6.2 Astra, el mejor modelo analizado, falla en el 52% de los ensayos físicos.",
+    "blindSpotAngle": "Mientras la narrativa corporativa sostiene que la automatización fabril mediante inteligencia artificial está lista para su despliegue masivo, los ensayos muestran que 11 de 12 modelos especializados en robótica no superaron un solo ejercicio. El mercado financiero sobrevalora la capacidad real del software para operar en entornos físicos imprecisos y variables.",
+    "facebookPost": "Los vídeos promocionales muestran brazos robóticos ágiles capaces de manipular objetos con fluidez impecable. Sin embargo, los datos de laboratorio revelan una realidad distinta. La prueba RoboDeploy-0, desarrollada por Midcentury, sometió a 20 modelos de inteligencia artificial a pruebas físicas e industriales. El resultado superior lo obtuvo GPT-6.2 Astra con un 48% de éxito, lo que significa que erró en más de la mitad de sus intentos.\n\nEl punto ciego de este avance radica en el rendimiento del software especializado. De 12 modelos diseñados exclusivamente para robótica, 11 fracasaron por completo sin lograr superar ningún ejercicio. La industria tecnológica promueve la sustitución inminente del trabajo manual, pero la fragilidad de estos sistemas ante la fricción y la variación del entorno real demuestra que la autonomía fabril sigue siendo lejana.\n\n¿Están los mercados financieros inflando las proyecciones de productividad industrial basadas en una tecnología aún incapaz de garantizar la continuidad operativa?\n\nFuente: Xataka\n\n#Tecnología #Robótica #PuntoCiego",
+    "telegramPost": "<b>PRUEBA EN ROBÓTICA REVELA FRACASO EN LA AUTOMATIZACIÓN INDUSTRIAL</b>\n\n• <b>Qué ocurrió:</b> La evaluación RoboDeploy-0 probó 20 modelos de inteligencia artificial en tareas físicas. El modelo con mejor rendimiento, GPT-6.2 Astra, registró apenas un 48% de efectividad.\n• <b>Por qué importa:</b> 11 de los 12 modelos desarrollados específicamente para robótica obtuvieron un 0% de éxito, evidenciando que los modelos generalistas superan a los sistemas dedicados pero siguen siendo ineficientes para el trabajo industrial masivo.\n• <b>Qué sigue:</b> El sector industrial mantendrá esquemas de automatización tradicional mientras se ajustan los presupuestos de inversión en infraestructura de IA física.",
+    "linkedInPost": "Las proyecciones de reshoring y automatización industrial enfrentan una brecha severa entre expectativa y capacidad operativa. El reciente benchmark RoboDeploy-0, que evaluó 20 modelos de inteligencia artificial en 3.000 ensayos físicos y simulados, concluyó que el sistema más avanzado, GPT-6.2 Astra, falló en el 52% de los ejercicios prácticos.\n\nDesde la perspectiva del análisis de riesgo y eficiencia de capital, el dato más crítico es el colapso de los modelos especializados en robótica: 11 de 12 no completaron ningún ejercicio físico. El costo de tiempo por tarea y la falta de repetibilidad impiden actualmente la integración de estos sistemas en cadenas de suministro críticas.\n\nLas corporaciones que evalúen la implantación de IA física deberán recalcular sus retornos de inversión frente a la baja tasa de efectividad en entornos no estructurados.\n\nFuente: Xataka\n\n#EconomíaGlobal #Tecnología #PuntoCiego",
+    "blueskyPost": "Un test a 20 modelos de IA revela que el más avanzado falla el 52% de las veces en tareas físicas, y 11 de 12 modelos especializados obtuvieron un 0%. La automatización industrial aún es una promesa. #PuntoCiego #Tecnología",
+    "copies": {
+      "facebook": "Los vídeos promocionales muestran brazos robóticos ágiles capaces de manipular objetos con fluidez impecable. Sin embargo, los datos de laboratorio revelan una realidad distinta. La prueba RoboDeploy-0, desarrollada por Midcentury, sometió a 20 modelos de inteligencia artificial a pruebas físicas e industriales. El resultado superior lo obtuvo GPT-6.2 Astra con un 48% de éxito, lo que significa que erró en más de la mitad de sus intentos.\n\nEl punto ciego de este avance radica en el rendimiento del software especializado. De 12 modelos diseñados exclusivamente para robótica, 11 fracasaron por completo sin lograr superar ningún ejercicio. La industria tecnológica promueve la sustitución inminente del trabajo manual, pero la fragilidad de estos sistemas ante la fricción y la variación del entorno real demuestra que la autonomía fabril sigue siendo lejana.\n\n¿Están los mercados financieros inflando las proyecciones de productividad industrial basadas en una tecnología aún incapaz de garantizar la continuidad operativa?\n\n#Tecnología #Robótica #PuntoCiego",
+      "telegram": "<b>PRUEBA EN ROBÓTICA REVELA FRACASO EN LA AUTOMATIZACIÓN INDUSTRIAL</b>\n\n• <b>Qué ocurrió:</b> La evaluación RoboDeploy-0 probó 20 modelos de inteligencia artificial en tareas físicas. El modelo con mejor rendimiento, GPT-6.2 Astra, registró apenas un 48% de efectividad.\n• <b>Por qué importa:</b> 11 de los 12 modelos desarrollados específicamente para robótica obtuvieron un 0% de éxito, evidenciando que los modelos generalistas superan a los sistemas dedicados pero siguen siendo ineficientes para el trabajo industrial masivo.\n• <b>Qué sigue:</b> El sector industrial mantendrá esquemas de automatización tradicional mientras se ajustan los presupuestos de inversión en infraestructura de IA física.",
+      "bluesky": "Un test a 20 modelos de IA revela que el más avanzado falla el 52% de las veces en tareas físicas, y 11 de 12 modelos especializados obtuvieron un 0%. La automatización industrial aún es una promesa. #PuntoCiego #Tecnología",
+      "linkedIn": "Las proyecciones de reshoring y automatización industrial enfrentan una brecha severa entre expectativa y capacidad operativa. El reciente benchmark RoboDeploy-0, que evaluó 20 modelos de inteligencia artificial en 3.000 ensayos físicos y simulados, concluyó que el sistema más avanzado, GPT-6.2 Astra, falló en el 52% de los ejercicios prácticos.\n\nDesde la perspectiva del análisis de riesgo y eficiencia de capital, el dato más crítico es el colapso de los modelos especializados en robótica: 11 de 12 no completaron ningún ejercicio físico. El costo de tiempo por tarea y la falta de repetibilidad impiden actualmente la integración de estos sistemas en cadenas de suministro críticas.\n\nLas corporaciones que evalúen la implantación de IA física deberán recalcular sus retornos de inversión frente a la baja tasa de efectividad en entornos no estructurados.\n\n#EconomíaGlobal #Tecnología #PuntoCiego"
+    },
+    "article": {
+      "slug": "ilusion-robotica-industrial-ia-aun-falla-kj65",
+      "title": "La ilusión de la robótica industrial: por qué la IA aún falla en el mundo físico",
+      "dek": "La evaluación RoboDeploy-0 pone al descubierto la ineficiencia de los modelos actuales para ejecutar tareas industriales repetitivas. Ni las arquitecturas más avanzadas logran superar el 48% de efectividad en entornos de laboratorio.",
+      "keyFacts": [
+        "El benchmark RoboDeploy-0 evaluó 20 modelos de inteligencia artificial en 3.000 ensayos físicos y simulados.",
+        "El modelo con mayor tasa de éxito físico fue GPT-6.2 Astra con un 48%.",
+        "11 de los 12 modelos especializados en robótica no completaron ningún ejercicio físico.",
+        "Ningún modelo logró superar los cinco ejercicios físicos planteados en la prueba."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El 14 de diciembre, la firma Midcentury presentó RoboDeploy-0, una prueba de referencia orientada a medir el desempeño de la inteligencia artificial en tareas industriales reales. El diseño experimental incluyó 3.000 ensayos, divididos en 1.000 pruebas físicas con brazos robóticos y cámaras RGB-D, y 2.000 en entornos de simulación.",
+            "Los resultados mostraron deficiencias estructurales en la ejecución. El modelo que encabezó la clasificación en las pruebas físicas, GPT-6.2 Astra de OpenAI, obtuvo una tasa de éxito de apenas el 48%. Ninguno de los 20 modelos evaluados logró completar la totalidad de los cinco ejercicios propuestos, que abarcaban desde la clasificación de tornillos hasta la conexión de cables de red."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Las demostraciones públicas de robótica han generado la percepción de que la autonomía física se encuentra en una fase madura. No obstante, las pruebas de laboratorio suelen realizarse en escenarios altamente controlados que no replican las variaciones habituales de una cadena de montaje.",
+            "Para estructurar RoboDeploy-0, Midcentury analizó grabaciones de trabajadores industriales y recreó estaciones de trabajo específicas. Al medir la consistencia en la repetición de tareas básicas, la diferencia entre la simulación por software y la interacción física reveló un rendimiento marcadamente inferior."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El aspecto crítico desestimado por el sector es el colapso de los modelos diseñados específicamente para el control robótico. De acuerdo con el informe de Midcentury, 11 de los 12 modelos pertenecientes a las familias Vision-Language-Action (VLA) y World-Action Models (WAM) registraron una tasa de éxito del 0% en los ejercicios físicos.",
+            "La única excepción entre los especializados fue Dream-1, de Dream Labs, que logró un 28% de efectividad. Los modelos de lenguaje generalistas, como Gemini 4 Neon (36%) y Claude Fable 5.2 (24%), superaron a los sistemas especializados, demostrando que la capacidad de razonamiento general es hoy más útil que el entrenamiento puramente físico, aunque insuficiente para garantizar estándares industriales."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Las empresas desarrolladoras de software generalista consolidan su posición como proveedores dominantes frente a los laboratorios enfocados exclusivamente en robótica. No obstante, el sector industrial en su conjunto asume el costo de la lentitud en el despliegue tecnológico.",
+            "En términos de tiempo de ejecución, los datos también señalan ineficiencias severas. En el ejercicio de la cinta transportadora, GPT-6.2 Astra requirió una mediana de 4,3 minutos por intento para alcanzar un 30% de éxito, un margen inasumible para líneas de producción de alto volumen."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "El desarrollo de nuevas arquitecturas híbridas que combinen el razonamiento espacial con la precisión motora será la clave para determinar la viabilidad de la automatización avanzada. Mientras las tasas de fallo se mantengan por encima del 50%, la adopción masiva en fábricas seguirá siendo un objetivo de largo plazo.",
+            "Corresponderá observar la reasignación de capital de riesgo hacia empresas de hardware y sensores que reduzcan el margen de error en la percepción física de los robots."
+          ]
+        }
+      ],
+      "tags": [
+        "Robótica",
+        "Inteligencia Artificial",
+        "Industria",
+        "Automatización",
+        "RoboDeploy-0"
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "title": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
+          "url": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces"
+        },
+        {
+          "name": "El Ecosistema Startup",
+          "title": "Robots con IA: el mejor modelo acierta solo 48%",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVmZFZzNQSVl3Q2FIcC1DQXQwUzM1MWdpNlZ5RGhvT1BWakVNNk9ucDF6WUxtSG13Q0VyZ1FEcml0N0ZaVkFMYV9rc1JGbmgyY2t3bWNncWZfMnlxUGQ1d1RWX0NtblVyUm1oUEJzVlBhVl9uU0w1NGVhaDZoaEFhdlV3?oc=5"
+        }
+      ],
+      "wordCount": 495
+    },
+    "videoScript": {
+      "hook": "¿Realmente están los robots de inteligencia artificial listos para trabajar en fábricas?",
+      "beats": [
+        "Una evaluación con 20 modelos demostró que el mejor de ellos falló el 52% de las veces.",
+        "Además, 11 de los 12 modelos creados específicamente para robótica obtuvieron un 0% de éxito.",
+        "Ojo, lo que nadie dice es que la automatización total oculta un enorme vacío de precisión."
+      ],
+      "close": "Encuentra el análisis completo sobre la robótica actual en el enlace del perfil."
+    },
+    "rawImageUrl": "https://i.blogs.es/1942b7/rt-2-1/840_560.png",
+    "status": "published",
+    "createdAt": "2026-12-16T00:17:25.488Z",
+    "cardImageUrl": "/news-cards/news-33i5y2pzr-1797380245489.jpg",
+    "reelCoverUrl": "/news-cards/news-33i5y2pzr-1797380246043-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-33i5y2pzr-1797380246550-ig.jpg",
+    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/ilusion-robotica-industrial-ia-aun-falla-kj65/",
+    "publishedAt": "2026-12-16T03:57:45.049Z"
+  },
+  {
     "id": "66zyk5deb",
     "originalUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOFcwT0M4Qk9GY2JCRlRCQy1oa09lN2hURmJfMzlnLTY4V0E4QUdFRkJ2S1kxS2FEdktrRDBlelBXZ3FvakFaV1drWldNbW1sMTRWb25KSjB5MmRIYmZtYWZzRFUzc0ZDeWVmbnF2M2lnZWdmb19ic1hzNE1YbERQRVUwOWR5dVBBby1reHplZ3REV0lRNERUZlJjMGNmb2VwQ0U0SnNONU9jWHczVU1fa1BtVWNIM2J5TTh2LXJJaWFOVnhTdjBOdHdrT2dCZ9IB4gFBVV95cUxPNy0xbkdVbUYwOTVRMWQ0U0dRZm1wcGxkcGJ4QWVXY2N4MVdmUmpvRUNUOTZjRV9LdlBMNDFSLW1yZHk5LWxPdjRLb05SdUdPdUxzMW5NY2JLTlhFNUZsSmlzN2hhZ2FzOVE3Z05HLXFoUzhCYl9yVzdmWHdzQko1Q3BlakctV1FPeXJyZVpxMGlTaVVMazdnQ29nQ0QwQUVjLTNjNW90T0hXU0hQNlZGOWN3T0dLUVlhMHc5R1BGZFZtM2JCU0pZUnRSRS1STnpvU1F0MlVQakpYSXdJcDliVnh3?oc=5",
     "originalTitle": "El Banco Central de Chile sorprende y sube la tasa de interés en 25 puntos base, hasta el 4,75%",
@@ -22913,126 +23019,5 @@
     "instagramCardUrl": "/news-cards/news-dafkx4cpx-1795535251560-ig.jpg",
     "articleUrl": "https://puntociegoglobal.pages.dev/noticias/coste-oculto-blindaje-transporte-publico-hasta-peqs/",
     "publishedAt": "2026-11-25T00:59:44.889Z"
-  },
-  {
-    "id": "l947k46o0",
-    "originalUrl": "https://www.xataka.com.mx/medicina-y-salud/angela-isla-entrenadora-personal-subir-escaleras-quedar-agotado-no-significa-que-estes-ganando-fuerza",
-    "originalTitle": "Ángela Isla, entrenadora personal: \"Subir escaleras hasta quedar agotado no significa que estés ganando fuerza\"",
-    "sourceName": "Xataka México",
-    "category": "PODER & SOCIEDAD",
-    "urgencyScore": 74,
-    "headline": "MITO DEL AGOTAMIENTO CARDIOVASCULAR EN EL ENVEJECIMIENTO ACTIVO",
-    "subHeadline": "La confusión entre resistencia aeróbica y fuerza muscular expone la vulnerabilidad de las políticas de salud pública ante la sarcopenia. Un estudio de 2014 revela que subir escaleras no incrementa la fuerza máxima en adultos mayores.",
-    "blindSpotAngle": "Los programas gubernamentales y la industria del bienestar promueven la actividad física incidental como la panacea para la longevidad activa, enmascarando una crisis de pérdida muscular estructural. Al medir el éxito del ejercicio por el nivel de agotamiento o las calorías quemadas, se ignora que la falta de entrenamiento de fuerza progresivo incrementa los índices de dependencia funcional y los costos en la atención primaria de salud.",
-    "facebookPost": "La narrativa del ejercicio habitualmente vende el cansancio extremo como sinónimo de progreso. Sin embargo, la entrenadora personal Ángela Isla aclara que subir escaleras durante una hora no equivale a una sesión de fuerza muscular. Mientras que subir peldaños eleva la frecuencia cardíaca y estimula la resistencia, la masa muscular requiere cargas progresivas específicas para adaptarse y crecer, una distinción crítica que suele obviarse en los programas de salud preventiva.\n\nEl problema de fondo radica en cómo las instituciones miden el envejecimiento saludable. Datos del Módulo de Práctica Deportiva y Ejercicio Físico (MOPRADEF) 2025 del INEGI indican que el 37,6% de la población de 60 años o más en México realiza ejercicio, y de este grupo, el 60,8% alcanza niveles adecuados según duración e intensidad. No obstante, las estadísticas públicas no diferencian entre el trabajo cardiovascular y la retención de masa muscular. Al ignorar la sarcopenia, las políticas públicas dejan a los adultos mayores indefensos ante la pérdida gradual de autonomía física.\n\n¿Deben los sistemas públicos de salud rediseñar sus recomendaciones de actividad física e incorporar la preservación muscular como prioridad fiscal y sanitaria?\n\nFuente: Xataka México\n\n#PuntoCiego #SaludPública #PolíticasDeSalud",
-    "telegramPost": "<b>MITO DEL AGOTAMIENTO CARDIOVASCULAR EN EL ENVEJECIMIENTO ACTIVO</b>\n\n• <b>Qué ocurrió:</b> Especialistas en acondicionamiento físico advierten que actividades cardiovasculares de alta intensidad como subir escaleras no sustituyen los ejercicios de fuerza con cargas adaptadas, respaldados por evidencia científica sobre masa muscular en adultos mayores.\n• <b>Por qué importa:</b> Un estudio del <i>Scandinavian Journal of Medicine Science in Sports</i> realizado con 39 adultos de 70,5 años promedio demostró que tras ocho semanas de subir escaleras se mejoró el equilibrio dinámico, pero no se registraron cambios significativos en fuerza máxima ni potencia explosiva.\n• <b>Qué sigue:</b> El aumento en los costos de atención por dependencia física presionará a los presupuestos públicos si las recomendaciones de salud no integran el entrenamiento de fuerza de forma prioritaria a partir de los 50 años.",
-    "linkedInPost": "La sostenibilidad de los sistemas sanitarios en economías envejecidas depende directamente de la capacidad funcional de sus adultos mayores. Sin embargo, persiste una brecha metodológica en las estrategias corporativas y estatales de salud: la confusión entre la capacidad cardiovascular y la masa muscular. Citar la fatiga como indicador de eficacia preventiva es un error conceptual con ramificaciones económicas directas.\n\nEl análisis del MOPRADEF 2025 en México señala que el 37,6% de los adultos mayores de 60 años realiza actividad física, pero el indicador oficial no desglosa el impacto entre resistencia y fuerza. La pérdida acelerada de masa muscular (sarcopenia) genera un incremento directo en el riesgo de caídas, hospitalizaciones prolongadas e invalidez prematura, elevando los costos de aseguramiento y la pérdida de productividad indirecta.\n\nLas iniciativas de bienestar laboral y las políticas de salud pública deben abandonar la promoción simplista de la actividad física incidental. Garantizar la longevidad productiva exige infraestructuras y programas enfocados en el entrenamiento de fuerza con sobrecarga progresiva.\n\nFuente: Xataka México\n\n#PuntoCiego #SaludPública #EconomíaDeLaSalud",
-    "blueskyPost": "Quedar sin aliento subiendo escaleras no detiene la sarcopenia. Un ensayo en adultos de 70,5 años probó que el cardio mejora el equilibrio, pero no la fuerza máxima. El cansancio no equivale a salud muscular. #PuntoCiego #SaludPública",
-    "copies": {
-      "facebook": "La narrativa del ejercicio habitualmente vende el cansancio extremo como sinónimo de progreso. Sin embargo, la entrenadora personal Ángela Isla aclara que subir escaleras durante una hora no equivale a una sesión de fuerza muscular. Mientras que subir peldaños eleva la frecuencia cardíaca y estimula la resistencia, la masa muscular requiere cargas progresivas específicas para adaptarse y crecer, una distinción crítica que suele obviarse en los programas de salud preventiva.\n\nEl problema de fondo radica en cómo las instituciones miden el envejecimiento saludable. Datos del Módulo de Práctica Deportiva y Ejercicio Físico (MOPRADEF) 2025 del INEGI indican que el 37,6% de la población de 60 años o más en México realiza ejercicio, y de este grupo, el 60,8% alcanza niveles adecuados según duración e intensidad. No obstante, las estadísticas públicas no diferencian entre el trabajo cardiovascular y la retención de masa muscular. Al ignorar la sarcopenia, las políticas públicas dejan a los adultos mayores indefensos ante la pérdida gradual de autonomía física.\n\n¿Deben los sistemas públicos de salud rediseñar sus recomendaciones de actividad física e incorporar la preservación muscular como prioridad fiscal y sanitaria? #PuntoCiego #SaludPública #PolíticasDeSalud",
-      "telegram": "<b>MITO DEL AGOTAMIENTO CARDIOVASCULAR EN EL ENVEJECIMIENTO ACTIVO</b>\n\n• <b>Qué ocurrió:</b> Especialistas en acondicionamiento físico advierten que actividades cardiovasculares de alta intensidad como subir escaleras no sustituyen los ejercicios de fuerza con cargas adaptadas, respaldados por evidencia científica sobre masa muscular en adultos mayores.\n• <b>Por qué importa:</b> Un estudio del <i>Scandinavian Journal of Medicine Science in Sports</i> realizado con 39 adultos de 70,5 años promedio demostró que tras ocho semanas de subir escaleras se mejoró el equilibrio dinámico, pero no se registraron cambios significativos en fuerza máxima ni potencia explosiva.\n• <b>Qué sigue:</b> El aumento en los costos de atención por dependencia física presionará a los presupuestos públicos si las recomendaciones de salud no integran el entrenamiento de fuerza de forma prioritaria a partir de los 50 años.",
-      "bluesky": "Quedar sin aliento subiendo escaleras no detiene la sarcopenia. Un ensayo en adultos de 70,5 años probó que el cardio mejora el equilibrio, pero no la fuerza máxima. El cansancio no equivale a salud muscular. #PuntoCiego #SaludPública",
-      "linkedIn": "La sostenibilidad de los sistemas sanitarios en economías envejecidas depende directamente de la capacidad funcional de sus adultos mayores. Sin embargo, persiste una brecha metodológica en las estrategias corporativas y estatales de salud: la confusión entre la capacidad cardiovascular y la masa muscular. Citar la fatiga como indicador de eficacia preventiva es un error conceptual con ramificaciones económicas directas.\n\nEl análisis del MOPRADEF 2025 en México señala que el 37,6% de los adultos mayores de 60 años realiza actividad física, pero el indicador oficial no desglosa el impacto entre resistencia y fuerza. La pérdida acelerada de masa muscular (sarcopenia) genera un incremento directo en el riesgo de caídas, hospitalizaciones prolongadas e invalidez prematura, elevando los costos de aseguramiento y la pérdida de productividad indirecta.\n\nLas iniciativas de bienestar laboral y las políticas de salud pública deben abandonar la promoción simplista de la actividad física incidental. Garantizar la longevidad productiva exige infraestructuras y programas enfocados en el entrenamiento de fuerza con sobrecarga progresiva.\n\n#PuntoCiego #SaludPública #EconomíaDeLaSalud"
-    },
-    "article": {
-      "slug": "ilusion-esfuerzo-fisico-cardio-no-frenara-0zxs",
-      "title": "La ilusión del esfuerzo físico: por qué el cardio no frenará la crisis de sarcopenia",
-      "dek": "Subir escaleras mejora la resistencia cardiovascular pero no incrementa la fuerza muscular. La confusión entre fatiga y masa muscular amenaza la autonomía de los adultos mayores y tensiona la salud pública.",
-      "keyFacts": [
-        "Un ensayo publicado en 2014 en el Scandinavian Journal of Medicine Science in Sports evaluó a 39 participantes con una edad promedio de 70,5 años durante ocho semanas.",
-        "Los resultados del estudio mostraron mejoras en el equilibrio dinámico e indicadores cardiovasculares, pero ningún cambio estadísticamente significativo en la fuerza máxima o potencia explosiva.",
-        "Según el MOPRADEF 2025 del INEGI en México, el 37,9% de las personas entre 50 y 59 años y el 37,6% de las personas de 60 años o más realizan ejercicio en su tiempo libre.",
-        "Dentro del grupo de 60 años o más activo en México, el 60,8% alcanza un nivel suficiente de ejercicio de acuerdo con las recomendaciones oficiales de frecuencia e intensidad."
-      ],
-      "sections": [
-        {
-          "heading": "La confusión entre la fatiga y el estímulo muscular",
-          "paragraphs": [
-            "Terminar una caminata inclinada o subir varios pisos por la escalera genera una sensación inconfundible de agotamiento: agitación, pulso acelerado y sudoración. Sin embargo, esa respuesta metabólica no debe interpretarse como una ganancia en la estructura muscular. Según declaraciones de la entrenadora personal Ángela Isla recogidas por Radio Mitre y reproducidas por diversos medios, realizar una hora continua de escaleras no equivale a una sesión de entrenamiento de fuerza.",
-            "La diferencia radica en la naturaleza de la adaptación fisiológica. Subir peldaños involucra a los cuádriceps y glúteos para desplazar el peso corporal en un patrón de resistencia aeróbica. En contraste, el desarrollo y mantenimiento de la fuerza requieren una sobrecarga progresiva mediante pesas, máquinas o ejercicios de autocarga diseñados específicamente para exigir una respuesta neuromuscular superior."
-          ]
-        },
-        {
-          "heading": "La evidencia del alcance del ejercicio cardiovascular",
-          "paragraphs": [
-            "El límite del impacto muscular en la actividad cardiovascular ha sido documentado por la literatura científica. Una investigación publicada en 2014 por el Scandinavian Journal of Medicine Science in Sports analizó el efecto de subir escaleras tres veces por semana durante un periodo de ocho semanas en un grupo de 39 adultos mayores con una edad media de 70,5 años.",
-            "Los datos del estudio revelaron mejoras tangibles en la capacidad cardiovascular y en el equilibrio dinámico de los participantes. No obstante, los científicos constataron que no existieron variaciones estadísticamente significativas en la fuerza máxima ni en la potencia explosiva muscular. Aunque la actividad resulta valiosa para la salud del sistema circulatorio, resulta insuficiente para detener por sí sola el deterioro proteico del músculo."
-          ]
-        },
-        {
-          "heading": "El punto ciego: la ceguera estadística de las métricas públicas",
-          "paragraphs": [
-            "El análisis de Punto Ciego identifica una falla estructural en el modo en que los gobiernos miden la salud de la población envejecida. En México, los datos del Módulo de Práctica Deportiva y Ejercicio Físico (MOPRADEF) 2025 del INEGI señalan que el 37,6% de la población de 60 años en adelante realiza actividad física en su tiempo libre, y que de este sector, el 60,8% cumple con los niveles mínimos recomendados de duración e intensidad.",
-            "El sesgo del indicador radica en que homogeneiza la caminata, los deportes recreativos y el cardio ligero bajo el mismo término de 'ejercicio suficiente'. Al no evaluar la preservación de la masa muscular ni la prevención de la sarcopenia, las autoridades celebran indicadores de actividad mientras omiten el riesgo inminente de fragilidad física, caídas e incapacidad motora en la vejez."
-          ]
-        },
-        {
-          "heading": "Quién gana y quién pierde en el modelo actual",
-          "paragraphs": [
-            "En el esquema presente, el Estado y los sistemas de seguridad social asumen el mayor costo financiero. La falta de masa muscular en edades avanzadas se traduce en una mayor incidencia de fracturas de cadera, ingresos hospitalarios y necesidad de cuidados de larga duración, lo que presiona las finanzas públicas.",
-            "Por otro lado, la industria del bienestar y las aplicaciones de acondicionamiento físico se benefician al promover soluciones simples y de bajo umbral de entrada, enfocadas en la quema de calorías y la sudoración como métricas de éxito. El adulto mayor pierde su autonomía funcional al no recibir instrucción sobre la necesidad biológica del levantamiento de peso y la sobrecarga adaptativa."
-          ]
-        },
-        {
-          "heading": "Qué vigilar en las políticas sanitarias futuras",
-          "paragraphs": [
-            "Corresponde observar si los ministerios de salud y los organismos de estadística nacional comienzan a integrar la evaluación de la fuerza muscular en sus encuestas de salud poblacional. Asimismo, la evolución de los programas comunitarios para la tercera edad revelará si existe una transición real hacia el equipamiento de gimnasios públicos con peso adaptado o si la estrategia estatal continuará limitándose a la instalación de parques de caminata aeróbica.",
-            "La recomendación de los especialistas apunta a combinar la actividad cardiovascular con al menos dos sesiones semanales de fuerza específica, especialmente a partir de los 50 años. El seguimiento de estas pautas en las guías médicas oficiales determinará la capacidad de respuesta frente al envejecimiento demográfico global."
-          ]
-        }
-      ],
-      "tags": [
-        "salud pública",
-        "sarcopenia",
-        "envejecimiento activo",
-        "política sanitaria",
-        "fuerza muscular",
-        "INEGI"
-      ],
-      "sources": [
-        {
-          "name": "Xataka México",
-          "title": "Ángela Isla, entrenadora personal: \"Subir escaleras hasta quedar agotado no significa que estés ganando fuerza\"",
-          "url": "https://www.xataka.com.mx/medicina-y-salud/angela-isla-entrenadora-personal-subir-escaleras-quedar-agotado-no-significa-que-estes-ganando-fuerza"
-        },
-        {
-          "name": "TV Azteca",
-          "title": "Ángela Isla, entrenadora: “Subir escaleras una hora no equivale a una sesión de fuerza”",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRUw2VEZtVTZWck1oUWNvVG8wa0NCaF9QN3JQcTBKX2hwZm1IV1phRmxMXzFBd2JsTEJCX0V4UnlVWno0QjQ4ZS1HdTNVdW1TWFJpMS1uUXgyVGtUV1BWM3BFR0NQb2dFTDBiS2ozUEdjUTBwWWpkQmtkRDIyMzV6ZnJtb2d0SzFrcWRNQjFmOFYyaUgtZkRGTm5lWHBjaUUtUjJwSHlpY2tLSUFRazAxbFh1WU9va3RSeDAyRVVGYU5vSTRkNHZoZ2oxbGp2bkdZUmUxWlYtN0I3RUk?oc=5"
-        },
-        {
-          "name": "MARCA",
-          "title": "Ángela Isla, entrenadora: \"Si tuviera que elegir una sola máquina para una mujer de más de 50 años que empieza desde cero, elegiría la cinta inclinada\"",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOajM5U3VGZ0c5b2pPVUFDcWJ1c3VxbUZodkt3MGItTDhVMHRKMzZ4enZPNllBOXdxRnZrZ2d0LTR0UXFwdGZ1ZUZIenpTVFdXZGZVdDJfdUlPSUVsOE1NRW5BWldXTkQ0R2trak1TVF92d1VSWHBLdVJ0UmpxOFp4ZlI5XzJONEFuR2sxOXdncFdHazVJWjBBSlUwOGEzQTUwVWMxeEhTRHlVekdZd0dreFhUMWRJVW9NUFRFc0RhQzFGdGp2dFNxSnhzWmZndjVGZG1RUERtX28xZXJobDRWRWRuV3RmRnl2MDlhcW1zT3TSAfABQVVfeXFMTmozOVN1RmdHOW9qT1VBQ3FidXN1cW1GaHZLdzBiLUw4VTB0SjM2eHp2TzZZQTl3cUZ2a2dndC00dFFxcHRmdWVGSHp6U1RXV2RmVXQyX3VJT0lFbDhNTUVuQVpXV05ENEdra2pNU1RfdndVUlhwS3VSdFJqcThaeGZSOV8yTjRBbkdrMTl3Z3BXR2s1SVowQUpVMDhhM0E1MFVjMXhIU0R5VXpHWXdHa3hYVDFkSVVvTVBURXNEYUMxRnRqdnRTcUp4c1pmZ3Y1RmRtUVBEbV9vMWVyaGw0VkVkbld0ZkZ5djA5YXFtc090?oc=5"
-        },
-        {
-          "name": "Revista CLARA",
-          "title": "Varios entrenadores coinciden: \"Subir escaleras no equivale a una sesión de fuerza, por mucho que te canses, pero deberías incluirlo en tu rutina para quemar más calorías\"",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTmpBdk9CV1c2UWNUanZKOEQyMU56aHFrYTVsRGFxbk00a19EZlAteFhhOWlqOEpaa3VZd2dGeWlmTUU2MVgxRWFCUF9TRjdyYmJJaGx4eWdwdnI4b1FWaWEzVUFsYmc5cHhwa2t6QWJuUzdpMGU2bVE5UjkzbEEwdU5UMDNyZmpUbTBiMTZRSmgzQkg1aEE?oc=5"
-        },
-        {
-          "name": "Radio Mitre",
-          "title": "Los expertos en longevidad coinciden: estos son los hábitos en común que tienen las personas que llegan saludables a los 90 años",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVE1pUFJlYi0zdzMyS1h1U2hHZnNKOThiNnZoX3ZsZ01mb21NbHdnVGNOTGVXckE5WEVEV0xYWURkUExzcklnUnpyNnBsMmNmaVJncXZjYU5QZ0dvTFJjZEc0SWhqMXAzRWJGSnpCeWZCZVFlMEFmLV9IUXJEbG5ISm9JcExQbDNBNmdheWhsS0ZqLW4wdmhpbjlZbzZQRjRrZjRfNHE5Z2p2RVZuY1hfLVVwQXJ0ZlhwSnV0ejh6bVZlMmhBak1kMnk3VElVbHZiWUdQS21STVdQdl82QmlUWWVKS01QRHFmRWlYZUNycjZ1c015R2VfcnhQdXNNdlZ2OUp1SVFR?oc=5"
-        }
-      ],
-      "wordCount": 642
-    },
-    "videoScript": {
-      "hook": "Subir escaleras hasta quedar exhausto no te está haciendo más fuerte",
-      "beats": [
-        "Un ensayo científico con 39 personas de 70 años demostró que el cardio mejora el equilibrio pero no la fuerza máxima.",
-        "En México el 37,6% de los adultos mayores hace ejercicio pero las estadísticas oficiales ignoran la pérdida de masa muscular.",
-        "Y aquí viene lo interesante porque sin sobrecarga progresiva solo estás quemando calorías sin proteger tus músculos ante el envejecimiento."
-      ],
-      "close": "Lee el análisis completo sobre longevidad y salud pública en el enlace del perfil."
-    },
-    "status": "published",
-    "createdAt": "2026-11-24T13:25:32.412Z",
-    "cardImageUrl": "/news-cards/news-l947k46o0-1795526732413.jpg",
-    "reelCoverUrl": "/news-cards/news-l947k46o0-1795526732948-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-l947k46o0-1795526733441-ig.jpg",
-    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/ilusion-esfuerzo-fisico-cardio-no-frenara-0zxs/",
-    "publishedAt": "2026-11-24T23:51:42.696Z"
   }
 ]
