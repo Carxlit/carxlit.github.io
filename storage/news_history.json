@@ -555,9 +555,38 @@
     "https://elpais.com/america-colombia/2026-12-14/varios-muertos-y-heridos-en-una-masacre-en-padilla-cauca.html",
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOFcwT0M4Qk9GY2JCRlRCQy1oa09lN2hURmJfMzlnLTY4V0E4QUdFRkJ2S1kxS2FEdktrRDBlelBXZ3FvakFaV1drWldNbW1sMTRWb25KSjB5MmRIYmZtYWZzRFUzc0ZDeWVmbnF2M2lnZWdmb19ic1hzNE1YbERQRVUwOWR5dVBBby1reHplZ3REV0lRNERUZlJjMGNmb2VwQ0U0SnNONU9jWHczVU1fa1BtVWNIM2J5TTh2LXJJaWFOVnhTdjBOdHdrT2dCZ9IB4gFBVV95cUxPNy0xbkdVbUYwOTVRMWQ0U0dRZm1wcGxkcGJ4QWVXY2N4MVdmUmpvRUNUOTZjRV9LdlBMNDFSLW1yZHk5LWxPdjRLb05SdUdPdUxzMW5NY2JLTlhFNUZsSmlzN2hhZ2FzOVE3Z05HLXFoUzhCYl9yVzdmWHdzQko1Q3BlakctV1FPeXJyZVpxMGlTaVVMazdnQ29nQ0QwQUVjLTNjNW90T0hXU0hQNlZGOWN3T0dLUVlhMHc5R1BGZFZtM2JCU0pZUnRSRS1STnpvU1F0MlVQakpYSXdJcDliVnh3?oc=5",
     "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
-    "https://www.abc.es/internacional/delcy-rodriguez-pide-ue-retirar-venezuela-agenda-20261215234647-nt.html"
+    "https://www.abc.es/internacional/delcy-rodriguez-pide-ue-retirar-venezuela-agenda-20261215234647-nt.html",
+    "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP INTERVIENE EN NVIDIA Y DISCUTE A JENSEN HUANG CON XI",
+      "normalizedTokens": [
+        "trump",
+        "interviene",
+        "nvidia",
+        "discute",
+        "jensen",
+        "huang"
+      ],
+      "date": "2026-12-16T02:21:49.471Z"
+    },
+    {
+      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+      "normalizedTokens": [
+        "trump",
+        "says",
+        "spoke",
+        "about",
+        "allegations",
+        "against",
+        "nvidia",
+        "ceo",
+        "jensen",
+        "huang"
+      ],
+      "date": "2026-12-16T02:21:49.470Z"
+    },
     {
       "title": "VENEZUELA EXIGE A LA UE RETIRAR LAS SANCIONES DE SU AGENDA DIPLOMÁTICA",
       "normalizedTokens": [
@@ -7573,35 +7602,6 @@
         "clasificada"
       ],
       "date": "2026-11-25T12:51:58.901Z"
-    },
-    {
-      "title": "ACTUALIZACIÓN: ESCALADA ARMADA EN COLOMBIA TRAS NUEVOS ATENTADOS CON EXPLOSIVOS",
-      "normalizedTokens": [
-        "actualizacion",
-        "escalada",
-        "armada",
-        "colombia",
-        "nuevos",
-        "atentados",
-        "explosivos"
-      ],
-      "date": "2026-11-25T11:02:28.026Z"
-    },
-    {
-      "title": "Colombia registra al menos 25 heridos por un coche bomba en medio del resurgir de la violencia armada",
-      "normalizedTokens": [
-        "colombia",
-        "registra",
-        "menos",
-        "heridos",
-        "coche",
-        "bomba",
-        "medio",
-        "resurgir",
-        "violencia",
-        "armada"
-      ],
-      "date": "2026-11-25T11:02:28.024Z"
     }
   ]
 }

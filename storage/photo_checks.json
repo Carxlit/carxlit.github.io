@@ -1,9 +1,4 @@
 {
-  "a0829f1d2f24daac:vixhcwt29": {
-    "relevant": true,
-    "reason": "la imagen muestra a representantes de los aliados occidentales y de la OTAN reunidos en una mesa de negociación diplomática.",
-    "at": "2026-11-10T11:02:10.234Z"
-  },
   "e4ce40c13f7996dc:ls6kwv74j": {
     "relevant": true,
     "reason": "Muestra varios dispositivos de hardware físicos diseñados por la inteligencia artificial Claude.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a Delcy Rodríguez, vicepresidenta de Venezuela y representante clave del gobierno venezolano ante la exigencia del levantamiento de sanciones.",
     "at": "2026-12-16T01:13:34.602Z"
+  },
+  "b7f61f5563763225:je1s3uxro": {
+    "relevant": true,
+    "reason": "Muestra a Donald Trump y a Xi Jinping juntos en una reunión, representando visualmente a los dos líderes mencionados en el titular.",
+    "at": "2026-12-16T02:21:46.646Z"
   }
 }

@@ -1,5 +1,93 @@
 [
   {
+    "slug": "intervencion-donald-trump-nvidia-expone-tension-sggn",
+    "path": "noticias/intervencion-donald-trump-nvidia-expone-tension-sggn/",
+    "title": "La intervención de Donald Trump en Nvidia expone la tensión entre seguridad nacional y mercados",
+    "headline": "TRUMP INTERVIENE EN NVIDIA Y DISCUTE A JENSEN HUANG CON XI",
+    "dek": "El mandatario estadounidense confirmó conversaciones con el presidente chino Xi Jinping sobre las investigaciones contra Jensen Huang. La presión ejecutiva sobre la junta directiva del gigante de chips genera inquietud en el Congreso y los reguladores.",
+    "category": "ECONOMÍA GLOBAL",
+    "sourceName": "CNBC World",
+    "image": "img/intervencion-donald-trump-nvidia-expone-tension-sggn.jpg",
+    "photo": "img/intervencion-donald-trump-nvidia-expone-tension-sggn-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "DgrkZ4yeMoA",
+      "title": "El escándalo de Jensen Huang: ¿Por qué Nvidia perdió miles de millones?",
+      "channel": "Así Funciona el Dinero",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-16T02:21:49.303Z",
+    "article": {
+      "slug": "intervencion-donald-trump-nvidia-expone-tension-sggn",
+      "title": "La intervención de Donald Trump en Nvidia expone la tensión entre seguridad nacional y mercados",
+      "dek": "El mandatario estadounidense confirmó conversaciones con el presidente chino Xi Jinping sobre las investigaciones contra Jensen Huang. La presión ejecutiva sobre la junta directiva del gigante de chips genera inquietud en el Congreso y los reguladores.",
+      "keyFacts": [
+        "Según CNBC World, Donald Trump se atribuyó la negociación que permitió la restitución de Jensen Huang como presidente y CEO de Nvidia.",
+        "El PIB de Estados Unidos registró un crecimiento anualizado del 4,3% en el tercer trimestre de 2025, de acuerdo con cifras oficiales citadas en el informe.",
+        "El índice Nasdaq sufrió una contracción del 13% desde el 28 de octubre, fecha en que surgieron reportes sobre preocupaciones de inteligencia estadounidense.",
+        "La congresista Maxine Waters solicitó formalmente a la SEC investigar el rol del presidente en la junta directiva de Nvidia y posibles casos de información privilegiada."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El presidente de Estados Unidos, Donald Trump, confirmó desde la cumbre del G20 celebrada en Miami que mantuvo conversaciones directas con el presidente chino Xi Jinping sobre las controversias que rodean a Jensen Huang, consejero delegado de Nvidia. Según declaraciones recogidas por CNBC World, el mandatario estadounidense defendió la reinstalación de Huang al frente de la compañía, argumentando que la persecución de su figura podría motivarlo a trasladar sus capacidades tecnológicas a China.",
+            "Trump se atribuyó públicamente el mérito de haber persuadido a la junta directiva de Nvidia para reincorporar a Huang en sus funciones ejecutivas. El presidente sostuvo que la controversia bursátil estaba perjudicando a la economía nacional, a pesar de que los datos macroeconómicos oficiales reflejaron un crecimiento del producto interior bruto del 4,3% en el tercer trimestre, frente al 2,2% reportado en el segundo trimestre del mismo año."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La situación del ejecutivo de Nvidia se volvió crítica tras la publicación de informes periodísticos que señalaban inquietudes dentro de las agencias de inteligencia de Estados Unidos por su relación personal con Alice Huang, antigua ejecutiva de la firma de centros de datos Megaspeed, con sede en Singapur. Las autoridades estadounidenses mantienen abierta una investigación sobre Megaspeed por el presunto desvío no autorizado de semiconductores avanzados hacia territorio chino.",
+            "Aunque Jensen Huang admitió la relación ante los legisladores, negó rotundamente que la ejecutiva formara parte de la inteligencia china, una postura respaldada por desmentidos oficiales emitidos desde Pekín. En el plano judicial, el fiscal general Todd Blanche declaró el pasado 6 de diciembre que el Departamento de Justicia no ha hallado evidencias de la comisión de delitos por parte de Nvidia o de su consejero delegado."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El aspecto omitido en el debate público radica en la erosión de los mecanismos institucionales de supervisión corporativa cuando el Poder Ejecutivo interviene directamente en favor de una empresa privada estratégica. Al forzar la continuidad de Huang bajo el argumento de preservar la capitalización de mercado de Nvidia, la administración estadounidense invalida de facto los procedimientos de auditoría interna de la propia compañía.",
+            "Asimismo, la solicitud presentada por la representante demócrata Maxine Waters ante el presidente de la SEC, Paul Atkins, pone de relieve las sospechas de que las comunicaciones del Ejecutivo pudieron alterar el comportamiento bursátil de la acción. El cruce entre decisiones políticas y fluctuaciones del mercado perjudica la transparencia regulatoria necesaria para proteger el comercio exterior de microchips."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el corto plazo, Jensen Huang y la junta directiva de Nvidia consolidan una posición de protección política que les permite amortiguar la presión regulatoria inmediata. El gobierno de Pekín, por su parte, obtiene un importante margen de maniobra diplomático al convertir un caso de presunto espionaje e infracción arancelaria en un asunto de negociación bilateral de alto nivel.",
+            "Por el contrario, las agencias de inteligencia y los reguladores del mercado estadounidense ven debilitada su autoridad para aplicar sanciones o restricciones sobre transferencias tecnológicas sensibles. Los inversores minoristas asumen el coste de la alta volatilidad en los índices Nasdaq y Dow Jones, afectados por la incertidumbre jurídica alrededor del fabricante de chips."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Corresponderá dar seguimiento al curso que tome la petición formal enviada a la SEC para determinar si se iniciará una indagatoria formal sobre la divulgación de datos corporativos de Nvidia. Adicionalmente, el desarrollo de la investigación criminal sobre el entramado de distribución de Megaspeed dirimirá si existieron brechas en las restricciones de exportación impuestas por Washington."
+          ]
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Donald Trump",
+        "Jensen Huang",
+        "Semiconductores",
+        "EEUU",
+        "China"
+      ],
+      "sources": [
+        {
+          "name": "CNBC World",
+          "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+          "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
+        },
+        {
+          "name": "Yahoo",
+          "title": "'Extortion' | Inside Trump's plan to sell off Cuba's oil, land",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmR3d0pLWmxDVWtidDlwWWxUZHpWN1dMajExcV92a0JfX0l6N0oyMS1fVG9MMzk2c1o0dFJMYnNodUc3MzlyVy0zOVVFeE9UbzBIVDNndHRsVlNJRklRT3VBVDVvbWNVOGNuenFycVIwUTFjaEo4bElldUFMMUEzVURWd0hjTHdTajlKdDBB?oc=5"
+        }
+      ],
+      "wordCount": 602
+    },
+    "blindSpot": "La intervención directa de la Casa Blanca en la gobernanza interna de Nvidia vulnera la independencia corporativa e ignora los riesgos de seguridad nacional vinculados a presuntos desvíos de semiconductores a China mediante la firma Megaspeed. Al priorizar el impacto en los mercados sobre las evaluaciones de inteligencia, la administración sienta un precedente donde la presión ejecutiva sustituye el escrutinio regulatorio de la SEC y el Departamento de Justicia."
+  },
+  {
     "slug": "caracas-exige-bruselas-retirar-sanciones-mientras-axi0",
     "path": "noticias/caracas-exige-bruselas-retirar-sanciones-mientras-axi0/",
     "title": "Caracas exige a Bruselas retirar las sanciones mientras afianza pactos energéticos",
