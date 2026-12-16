@@ -565,6 +565,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "TRUMP INTERVIENE EN NVIDIA Y DISCUTE A JENSEN HUANG CON XI",
+      "normalizedTokens": [
+        "trump",
+        "interviene",
+        "nvidia",
+        "discute",
+        "jensen",
+        "huang"
+      ],
+      "date": "2026-12-16T12:27:26.269Z"
+    },
+    {
+      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+      "normalizedTokens": [
+        "trump",
+        "says",
+        "spoke",
+        "about",
+        "allegations",
+        "against",
+        "nvidia",
+        "ceo",
+        "jensen",
+        "huang"
+      ],
+      "date": "2026-12-16T12:27:26.267Z"
+    },
+    {
       "title": "VENEZUELA EXIGE A LA UE RETIRAR LAS SANCIONES DE SU AGENDA DIPLOMÁTICA",
       "normalizedTokens": [
         "venezuela",
@@ -7576,33 +7604,6 @@
         "ucrania"
       ],
       "date": "2026-11-26T05:01:28.180Z"
-    },
-    {
-      "title": "COMBATES EN CONGO FORZAN EVACUACIÓN DE MÉDICOS CONTRA EL ÉBOLA",
-      "normalizedTokens": [
-        "combates",
-        "congo",
-        "forzan",
-        "evacuacion",
-        "medicos",
-        "ebola"
-      ],
-      "date": "2026-11-26T03:03:50.825Z"
-    },
-    {
-      "title": "Combates en el Congo obligan a trabajadores médicos que luchan contra brote de ébola a evacuar",
-      "normalizedTokens": [
-        "combates",
-        "congo",
-        "obligan",
-        "trabajadores",
-        "medicos",
-        "luchan",
-        "brote",
-        "ebola",
-        "evacuar"
-      ],
-      "date": "2026-11-26T03:03:50.816Z"
     }
   ]
 }
