@@ -559,9 +559,37 @@
     "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNW4walZnMkNCT01ScEJneFFHT2thRV85blV4d2Rzb3NLUmd3MDhoWjZzS1c3QTlXSlg5N3ZoZjNpc2pHRUthTWpZRXRXQnhvb0hjTjZJQzRvVDN5eHlFbEdYTGtacXNlYm5nWW9QR0RtZ29BVHR3RV9rZVZyZjMzMVJxalc2ZkFmWEpzVVpHdTlud2dpRjhVTmNGMDdnbkRnVm5jQUNCLUpHcTlZTjBXRHdTak5lVU4yTTgxeFVNUi1OTUhGbTBJaUNMaw?oc=5",
     "https://es.euronews.com/video/2026/12/15/ucrania-recibe-a-500-soldados-liberados-en-el-mayor-canje-de-presos-desde-la-invasion-rusa",
-    "https://www.france24.com/es/video/20261216-el-salvador-denuncias-por-presos-muertos-en-c%C3%A1rceles-enterrados-sin-aviso-a-sus-familias"
+    "https://www.france24.com/es/video/20261216-el-salvador-denuncias-por-presos-muertos-en-c%C3%A1rceles-enterrados-sin-aviso-a-sus-familias",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY01EeC0ydjN2U0hnNjc1OEEzX19VcGdXdmRfaHNfbzA5TGxkMHNGemN5a254ZWtNdUxrTjNFdlRrczZPVFJMa3M5amlFVW0yWXJKNVIxU015eUFYenAtMWdMM19yTG9LbGJPN09CVm1TMktYRXpiVUY4Qm84RDZBT2VEd0dmTjVybnRabHphVVdaVUkyemIwSUlsYXNtZmMtUmkxVFpB?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "OFENSIVA ANTIPANDILLAS EN HAITÍ DEJA AL MENOS 297 MUERTOS",
+      "normalizedTokens": [
+        "ofensiva",
+        "antipandillas",
+        "haiti",
+        "deja",
+        "menos",
+        "297",
+        "muertos"
+      ],
+      "date": "2026-12-16T05:47:04.360Z"
+    },
+    {
+      "title": "La ONU reporta al menos 297 muertos en una ofensiva antipandillas en Haití",
+      "normalizedTokens": [
+        "onu",
+        "reporta",
+        "menos",
+        "297",
+        "muertos",
+        "ofensiva",
+        "antipandillas",
+        "haiti"
+      ],
+      "date": "2026-12-16T05:47:04.358Z"
+    },
     {
       "title": "FOSAS COMUNES Y PRESOS FALLECIDOS BAJO EL RÉGIMEN SALVADOREÑO",
       "normalizedTokens": [
@@ -7581,34 +7609,6 @@
         "59bbz4ra"
       ],
       "date": "2026-11-26T01:10:47.544Z"
-    },
-    {
-      "title": "WHATSAPP INTEGRA MENSAJES PROGRAMADOS PARA SUS DOS MIL MILLONES DE USUARIOS",
-      "normalizedTokens": [
-        "whatsapp",
-        "integra",
-        "mensajes",
-        "programados",
-        "dos",
-        "mil",
-        "millones",
-        "usuarios"
-      ],
-      "date": "2026-11-26T00:11:53.279Z"
-    },
-    {
-      "title": "WhatsApp estrena función para programar mensajes: así puedes utilizarla",
-      "normalizedTokens": [
-        "whatsapp",
-        "estrena",
-        "funcion",
-        "programar",
-        "mensajes",
-        "asi",
-        "puedes",
-        "utilizarla"
-      ],
-      "date": "2026-11-26T00:11:53.270Z"
     }
   ]
 }

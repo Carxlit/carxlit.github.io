@@ -1,9 +1,4 @@
 {
-  "5fabd184f31010f9:q2211v95f": {
-    "relevant": true,
-    "reason": "Muestra claramente a Pete Hegseth y el Capitolio de EE. UU., los cuales representan al sujeto y la institución central descritos en el titular.",
-    "at": "2026-11-10T12:32:17.336Z"
-  },
   "eeb3ae93f5c016b4:0dma3l1d4": {
     "relevant": true,
     "reason": "Muestra a Donald Trump, presidente de EE. UU. y figura central del conflicto con Irán al que hace referencia la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a una persona limpiando una tumba rudimentaria con cruz, lo cual ilustra visualmente el contexto de fosas y entierros bajo el régimen de excepción.",
     "at": "2026-12-16T05:16:40.769Z"
+  },
+  "ab90d639f3f2ee88:4g18xyiru": {
+    "relevant": true,
+    "reason": "La imagen muestra a un soldado en Haití ayudando a civiles, lo cual se alinea con el contexto de operaciones contra pandillas armadas.",
+    "at": "2026-12-16T05:47:00.921Z"
   }
 }
