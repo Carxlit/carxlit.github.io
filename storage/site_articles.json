@@ -1,5 +1,107 @@
 [
   {
+    "slug": "cumbre-miami-reabre-disputa-tecnologica-geopolitica-yln1",
+    "path": "noticias/cumbre-miami-reabre-disputa-tecnologica-geopolitica-yln1/",
+    "title": "La cumbre de Miami reabre la disputa tecnológica y geopolítica entre Washington y Beijing",
+    "headline": "TRUMP Y XI PACTAN COOPERACIÓN EN CHIPS TRAS CUMBRE",
+    "dek": "Un supuesto entendimiento sobre semiconductores anunciado por China deja al descubierto las tensiones soterradas en torno a Taiwán y el control de la inteligencia artificial.",
+    "category": "TECNOLOGÍA & IA",
+    "sourceName": "Ars Technica",
+    "image": "img/cumbre-miami-reabre-disputa-tecnologica-geopolitica-yln1.jpg",
+    "photo": "img/cumbre-miami-reabre-disputa-tecnologica-geopolitica-yln1-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "lS7Gun7tmmM",
+      "title": "China Says Trump Vowed to ‘Cooperate’ on Chips at G20",
+      "channel": "Bloomberg Television"
+    },
+    "publishedAt": "2026-12-16T23:06:48.070Z",
+    "article": {
+      "slug": "cumbre-miami-reabre-disputa-tecnologica-geopolitica-yln1",
+      "title": "La cumbre de Miami reabre la disputa tecnológica y geopolítica entre Washington y Beijing",
+      "dek": "Un supuesto entendimiento sobre semiconductores anunciado por China deja al descubierto las tensiones soterradas en torno a Taiwán y el control de la inteligencia artificial.",
+      "keyFacts": [
+        "Xi Jinping y Donald Trump se reunieron en una cena privada al final de la cumbre del G20 en Miami.",
+        "La agencia estatal Xinhua afirmó que ambos mandatarios acordaron cooperar en el sector de los chips.",
+        "La tregua comercial entre Estados Unidos y China tiene previsto expirar el próximo 10 de enero.",
+        "El Congreso estadounidense mantiene abierto un escrutinio sobre el acceso a la tecnología de Nvidia."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Los presidentes Donald Trump y Xi Jinping mantuvieron un encuentro bilateral enmarcado en una cena privada al término de la cumbre del G20 celebrada en Miami. Según la agencia de noticias estatal Xinhua, ambos líderes alcanzaron un entendimiento para cooperar en el sector de los semiconductores con el objetivo de lograr beneficios mutuos.",
+            "La cita representó el cuarto encuentro del año entre los mandatarios de ambas potencias. No obstante, hasta el momento la administración estadounidense no ha publicado un comunicado oficial que corrobore los detalles específicos difundidos por los medios de comunicación estatales chinos."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El supuesto ofrecimiento de flexibilización en las exportaciones de chips llega en un momento de máxima tensión institucional en Washington. Recientemente, el Congreso estadounidense incrementó su fiscalización sobre los mecanismos de adquisición de componentes avanzados de Nvidia, tras investigaciones relacionadas con intermediarios que habrían facilitado el acceso a clientes en territorio chino.",
+            "Antes de la cena en Miami, el propio Trump había señalado que la inteligencia artificial y el establecimiento de salvaguardas tecnológicas formarían parte de la agenda oficial. Sin embargo, el informe emitido por Xinhua omitió cualquier referencia a la regulación de la inteligencia artificial o a la prórroga de la tregua comercial bilateral, la cual expira el próximo 10 de enero."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Más allá de la retórica sobre los semiconductores, el verdadero calado político del encuentro se trasladó al tablero de Taiwán. Xinhua indicó que Trump reafirmó que la política exterior estadounidense hacia la isla no ha variado, pero añadió que Washington no respalda las acciones del liderazgo taiwanés actual.",
+            "Beijing, que mantiene una postura beligerante contra el presidente Lai Ching-te y ha intensificado sus maniobras militares en el estrecho, interpreta estas declaraciones como un espaldarazo a su narrativa. Analistas internacionales advierten que este tipo de declaraciones unilaterales agudizan la percepción de imprevisibilidad y debilitan la confianza en los compromisos estratégicos de Estados Unidos en la región."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el terreno diplomático, la administración de Xi Jinping capitaliza la cumbre para consolidar su influencia sobre la narrativa pública y presionar a Washington para que paralice la venta de armamento a Taipei aprobada previamente en el Congreso por un monto de 14 mil millones de dólares.",
+            "Por su parte, los aliados regionales de Estados Unidos, particularmente Taiwán, asumen el costo de la ambigüedad discursiva de la Casa Blanca, mientras que los fabricantes de tecnología occidental observan con inquietud cómo los acuerdos políticos de última hora amenazan con socavar los controles de exportación diseñados para proteger la seguridad nacional."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "El tablero inmediato estará determinado por la expiración de la tregua comercial prevista para el 10 de enero y por la confirmación o negativa formal de la Casa Blanca respecto a los términos del acuerdo de semiconductores difundido por Beijing.",
+            "Asimismo, será clave observar la respuesta legislativa en el Congreso ante cualquier intento de flexibilizar los controles de exportación tecnológica y la evolución de la presión militar china en el estrecho de Taiwán."
+          ]
+        }
+      ],
+      "tags": [
+        "Semiconductores",
+        "G20",
+        "Taiwán",
+        "Nvidia",
+        "Comercio exterior"
+      ],
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+          "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
+        },
+        {
+          "name": "Bloomberg.com",
+          "title": "China afirma que Trump prometió cooperar en materia de chips durante su cena con Xi",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRmhrOVVVUmJtWWhLV0hOVENoeVhfcm9YSmdUbDhLWUp2ZTNWM2lTcXdOOXlNNlZBU0Z5dThaZDZaTXg1VUJRUk4zSjBqd0pCaU8wWlpiTmpxcmRnb01pQWd5cXJGNUlvSHd1NC01d3BuZm0wYnJLaTQ3VERPRlNHNlFzMFJTWktJdl9hRHJIN0FhVi0yQnpkNVZFOTZaRGhyWVVDRngweHNURzcwd0lvVnJJNUFueUhuYXloUVFaaw?oc=5"
+        },
+        {
+          "name": "DW.com",
+          "title": "Trump dice que podría establecer límites a la Inteligencia Artificial si China lo hace",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVhwVTNheWVacTA3MGFCbzNIYndINV9VZDhPVlFYUHlQaDRycGt3NXYza0JmV0ZWVzNfelRDOUZZTGlUT3FVSWhGSE5DT01Wdi1VaDZ4UjNXUjNRUmhzQ3Ftenp6UlNvTlFTLTVfa2o1WERFWGRyTGlwTFpmYnNHOWhLUXA2dnVjNllMTWlvV1VtaGxZNHRjOHF5dzFsVF91ZENSWDFtU20xYmRs0gGsAUFVX3lxTE1GTFZDMlpoMk9FX0ItNDVLV1F6WmFPS3lRUWZJdlQ1QS1IenNfeHpaNEhjd1pHOG9VSUM4ZUFibE52SS1KQy1lc2M2b2dOWEhlZGRRR2pNd1E3bTVSZU5MWF9kaVlEQnQ0UU9TNkxkYWJWSUM2YXItSUtxNnVybUNFRFFwOXk3cTRUWEJfSHFEWGJBemNHZ3lXNzB0b0RlTzNWRFg0VzQweFMxdUo?oc=5"
+        },
+        {
+          "name": "Chicago Tribune",
+          "title": "Trump ofreció exportar más chips a China, según un comunicado oficial de Beijing",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmdPMUU0VHVqa3J3N2hjR25telhON24xZ3FwZEw3Q0I5VXNpWDR1ZWd6S0JMSGwybDhZbW4yNkZRZ3NjVHN5TDFQeTRWUFRQUnBUQmk5VEh6NFZKQVJDanVMa1I4a0ZKdHF5Rk05RUxOenhEbVhTbmtvZEU0aUJ5X3hFLVF2bnNUZTRJMy1NSEY4UEw3YXVUbklmSFR4Vk5aeVhES3RtMnFEQ0NGRlJMd0RFdlV1SGVHQl9r?oc=5"
+        },
+        {
+          "name": "La Nación",
+          "title": "China's Xi Jinping says Donald Trump told him the US could export more computing chips to China",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUlZKaXdNWjNOS2F1b1N5TXJjdlJTcTBzbDR3YnVVbDByQ0piQzZIWUgzV1Y3MGpLbndvVzE0QVEwanFYVm5VR2xVTHVuRVB3eDd1OE5GSV9GRUNxSnRjUk5nQmgxeWZ2bEVWV0tLc2FzOHpYcDV4aF9zQ3d2akEtLUlhamItM25uR0JuRHNNbTB1Y256bXd5RU81Y3VrSGtBOUZaNkl0Yk9ud3BfXzY5ZmhHMWF3Y01tclNyMkEzZjRRa09oNjAwTGYwQ0FWb3NUTlNlVDVB?oc=5"
+        }
+      ],
+      "wordCount": 509
+    },
+    "blindSpot": "Mientras la atención mediática se concentra en el supuesto acuerdo comercial sobre semiconductores, el verdadero triunfo geopolítico de Beijing radica en haber logrado que Trump critique públicamente al liderazgo taiwanés de Lai Ching-te, abriendo una peligrosa brecha sobre la fiabilidad de Washington en el Indo-Pacífico."
+  },
+  {
     "slug": "ataque-sobre-kiev-presion-trump-zelensky-i82a",
     "path": "noticias/ataque-sobre-kiev-presion-trump-zelensky-i82a/",
     "title": "Ataque sobre Kiev y presión de Trump a Zelensky: la convergencia de la fuerza y la diplomacia coercitiva",

@@ -561,9 +561,36 @@
     "https://es.euronews.com/video/2026/12/15/ucrania-recibe-a-500-soldados-liberados-en-el-mayor-canje-de-presos-desde-la-invasion-rusa",
     "https://www.france24.com/es/video/20261216-el-salvador-denuncias-por-presos-muertos-en-c%C3%A1rceles-enterrados-sin-aviso-a-sus-familias",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY01EeC0ydjN2U0hnNjc1OEEzX19VcGdXdmRfaHNfbzA5TGxkMHNGemN5a254ZWtNdUxrTjNFdlRrczZPVFJMa3M5amlFVW0yWXJKNVIxU015eUFYenAtMWdMM19yTG9LbGJPN09CVm1TMktYRXpiVUY4Qm84RDZBT2VEd0dmTjVybnRabHphVVdaVUkyemIwSUlsYXNtZmMtUmkxVFpB?oc=5",
-    "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down"
+    "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
+    "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP Y XI PACTAN COOPERACIÓN EN CHIPS TRAS CUMBRE",
+      "normalizedTokens": [
+        "trump",
+        "pactan",
+        "cooperacion",
+        "chips",
+        "cumbre"
+      ],
+      "date": "2026-12-16T23:06:48.258Z"
+    },
+    {
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "normalizedTokens": [
+        "china",
+        "says",
+        "donald",
+        "trump",
+        "and",
+        "jinping",
+        "agreed",
+        "cooperate",
+        "chips"
+      ],
+      "date": "2026-12-16T23:06:48.256Z"
+    },
     {
       "title": "COREA DEL NORTE REFUERZA ARSENAL NUCLEAR Y SEÑALA A JAPÓN",
       "normalizedTokens": [
@@ -7574,31 +7601,6 @@
         "cartagena"
       ],
       "date": "2026-11-26T05:31:35.895Z"
-    },
-    {
-      "title": "TRAGEDIA EN MINA ILEGAL DE ORO EN INDONESIA",
-      "normalizedTokens": [
-        "tragedia",
-        "mina",
-        "ilegal",
-        "oro",
-        "indonesia"
-      ],
-      "date": "2026-11-26T05:17:00.793Z"
-    },
-    {
-      "title": "Trece muertos y 13 desaparecidos tras inundación de mina ilegal de oro en Indonesia",
-      "normalizedTokens": [
-        "trece",
-        "muertos",
-        "desaparecidos",
-        "inundacion",
-        "mina",
-        "ilegal",
-        "oro",
-        "indonesia"
-      ],
-      "date": "2026-11-26T05:17:00.791Z"
     }
   ]
 }

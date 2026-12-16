@@ -1,19 +1,4 @@
 {
-  "693faab8223507fd:28sgjv507": {
-    "relevant": true,
-    "reason": "la imagen muestra la entrada del Banco Central de Brasil, la institución central mencionada en el titular.",
-    "at": "2026-11-10T14:31:49.154Z"
-  },
-  "9bd408380ba1a984:f7qc7sf6n": {
-    "relevant": false,
-    "reason": "La imagen muestra soldados en el terreno de conflicto y no representa las negociaciones diplomáticas en Abu Dabi que indica el titular.",
-    "at": "2026-11-10T16:11:18.192Z"
-  },
-  "9585ffcea660668f:f7qc7sf6n": {
-    "relevant": true,
-    "reason": "la imagen muestra al presidente ucraniano Volodímir Zelenski, uno de los principales actores del conflicto mencionado en el titular.",
-    "at": "2026-11-10T16:11:28.869Z"
-  },
   "513ae98b47a86255:csda2k0rg": {
     "relevant": true,
     "reason": "la imagen muestra el grave accidente vial múltiple ocurrido en Bulgaria, que es el tema central del titular.",
@@ -2498,5 +2483,20 @@
     "relevant": true,
     "reason": "La imagen muestra los daños y a los rescatistas en un edificio afectado por un ataque con misiles en Kiev, el lugar central de la noticia.",
     "at": "2026-12-16T06:31:32.749Z"
+  },
+  "af775eef34f08df3:fkkt6vh5k": {
+    "relevant": false,
+    "reason": "La imagen es un montaje generado por inteligencia artificial, ya que muestra a Donald Trump y Xi Jinping juntos en una cumbre en Miami vistiendo esmoquin y traje Mao, lo cual no co",
+    "at": "2026-12-16T23:05:22.262Z"
+  },
+  "e13317a01440193e:fkkt6vh5k": {
+    "relevant": false,
+    "reason": "La imagen muestra a Trump y a un asesor (Kim Jong Un no estuvo en el G20 de Miami; parece ser un error de identificación en la imagen generada o manipulada).",
+    "at": "2026-12-16T23:05:57.822Z"
+  },
+  "96b617abfad1d7b9:fkkt6vh5k": {
+    "relevant": true,
+    "reason": "Muestra a Donald Trump y Xi Jinping juntos en un evento oficial, coincidiendo con los protagonistas de la noticia.",
+    "at": "2026-12-16T23:06:44.053Z"
   }
 }
