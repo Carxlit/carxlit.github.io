@@ -557,9 +557,40 @@
     "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
     "https://www.abc.es/internacional/delcy-rodriguez-pide-ue-retirar-venezuela-agenda-20261215234647-nt.html",
     "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNW4walZnMkNCT01ScEJneFFHT2thRV85blV4d2Rzb3NLUmd3MDhoWjZzS1c3QTlXSlg5N3ZoZjNpc2pHRUthTWpZRXRXQnhvb0hjTjZJQzRvVDN5eHlFbEdYTGtacXNlYm5nWW9QR0RtZ29BVHR3RV9rZVZyZjMzMVJxalc2ZkFmWEpzVVpHdTlud2dpRjhVTmNGMDdnbkRnVm5jQUNCLUpHcTlZTjBXRHdTak5lVU4yTTgxeFVNUi1OTUhGbTBJaUNMaw?oc=5"
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNW4walZnMkNCT01ScEJneFFHT2thRV85blV4d2Rzb3NLUmd3MDhoWjZzS1c3QTlXSlg5N3ZoZjNpc2pHRUthTWpZRXRXQnhvb0hjTjZJQzRvVDN5eHlFbEdYTGtacXNlYm5nWW9QR0RtZ29BVHR3RV9rZVZyZjMzMVJxalc2ZkFmWEpzVVpHdTlud2dpRjhVTmNGMDdnbkRnVm5jQUNCLUpHcTlZTjBXRHdTak5lVU4yTTgxeFVNUi1OTUhGbTBJaUNMaw?oc=5",
+    "https://es.euronews.com/video/2026/12/15/ucrania-recibe-a-500-soldados-liberados-en-el-mayor-canje-de-presos-desde-la-invasion-rusa"
   ],
   "processedSignatures": [
+    {
+      "title": "UCRANIA Y RUSIA INICIAN HISTÓRICO CANJE DE TRES MIL PRISIONEROS",
+      "normalizedTokens": [
+        "ucrania",
+        "rusia",
+        "inician",
+        "historico",
+        "canje",
+        "tres",
+        "mil",
+        "prisioneros"
+      ],
+      "date": "2026-12-16T05:02:17.062Z"
+    },
+    {
+      "title": "Ucrania recibe a 500 soldados liberados en el mayor canje de presos desde la invasión rusa",
+      "normalizedTokens": [
+        "ucrania",
+        "recibe",
+        "500",
+        "soldados",
+        "liberados",
+        "mayor",
+        "canje",
+        "presos",
+        "invasion",
+        "rusa"
+      ],
+      "date": "2026-12-16T05:02:17.059Z"
+    },
     {
       "title": "COREA DEL NORTE REFUERZA ARSENAL NUCLEAR Y SEÑALA A JAPÓN",
       "normalizedTokens": [
@@ -7580,33 +7611,6 @@
         "guerra"
       ],
       "date": "2026-11-25T23:08:04.849Z"
-    },
-    {
-      "title": "TRIBUNAL DE ESTADOS UNIDOS CONDENA A HUAWEI POR ESPIONAJE Y FRAUDE",
-      "normalizedTokens": [
-        "tribunal",
-        "estados",
-        "unidos",
-        "condena",
-        "huawei",
-        "espionaje",
-        "fraude"
-      ],
-      "date": "2026-11-25T13:40:27.895Z"
-    },
-    {
-      "title": "US jury convicts Huawei of violating sanctions, stealing trade secrets",
-      "normalizedTokens": [
-        "jury",
-        "convicts",
-        "huawei",
-        "violating",
-        "sanctions",
-        "stealing",
-        "trade",
-        "secrets"
-      ],
-      "date": "2026-11-25T13:40:27.892Z"
     }
   ]
 }

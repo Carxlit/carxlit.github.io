@@ -1,9 +1,4 @@
 {
-  "214c3b7396d40998:cqebc16ti": {
-    "relevant": false,
-    "reason": "La imagen muestra a un hombre sosteniendo a un niño entre escombros de edificios destruidos por bombardeos, no una escena de lluvias o inundaciones.",
-    "at": "2026-11-10T11:39:14.015Z"
-  },
   "d07b4f7368d899cf:av63hc4sj": {
     "relevant": true,
     "reason": "La imagen muestra a Jensen Huang con expresión de preocupación junto a elementos clave de la noticia como un mapa de Taiwán con fábricas de chips, un procesador de NVIDIA roto, tra",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra un desfile militar en Corea del Norte con misiles y tropas, ilustrando el refuerzo de su arsenal.",
     "at": "2026-12-16T04:01:23.004Z"
+  },
+  "5b5d8d86b34c919a:6n9dcii97": {
+    "relevant": true,
+    "reason": "Muestra a soldados ucranianos liberados envueltos en banderas de su país tras un canje de prisioneros.",
+    "at": "2026-12-16T05:02:12.731Z"
   }
 }
