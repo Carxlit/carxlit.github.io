@@ -565,6 +565,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "COREA DEL NORTE REFUERZA ARSENAL NUCLEAR Y SEÑALA A JAPÓN",
+      "normalizedTokens": [
+        "corea",
+        "norte",
+        "refuerza",
+        "arsenal",
+        "nuclear",
+        "senala",
+        "japon"
+      ],
+      "date": "2026-12-16T13:33:26.794Z"
+    },
+    {
+      "title": "Corea del Norte fortalecerá su armamento nuclear y designa a Japón como un objetivo",
+      "normalizedTokens": [
+        "corea",
+        "norte",
+        "fortalecera",
+        "armamento",
+        "nuclear",
+        "designa",
+        "japon",
+        "objetivo"
+      ],
+      "date": "2026-12-16T13:33:26.791Z"
+    },
+    {
       "title": "TRUMP INTERVIENE EN NVIDIA Y DISCUTE A JENSEN HUANG CON XI",
       "normalizedTokens": [
         "trump",
@@ -7572,38 +7599,6 @@
         "indonesia"
       ],
       "date": "2026-11-26T05:17:00.791Z"
-    },
-    {
-      "title": "FILTRACIÓN REVELA MÁS DE SETECIENTAS MIL BAJAS MORTALES RUSAS",
-      "normalizedTokens": [
-        "filtracion",
-        "revela",
-        "mas",
-        "setecientas",
-        "mil",
-        "bajas",
-        "mortales",
-        "rusas"
-      ],
-      "date": "2026-11-26T05:01:28.182Z"
-    },
-    {
-      "title": "Más de 700.000 soldados rusos han muerto en casi cinco años de guerra en Ucrania",
-      "normalizedTokens": [
-        "mas",
-        "700",
-        "000",
-        "soldados",
-        "rusos",
-        "han",
-        "muerto",
-        "casi",
-        "cinco",
-        "anos",
-        "guerra",
-        "ucrania"
-      ],
-      "date": "2026-11-26T05:01:28.180Z"
     }
   ]
 }
