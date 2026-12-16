@@ -1,9 +1,4 @@
 {
-  "16acc63cdf2ac8dd:of8t6pzup": {
-    "relevant": true,
-    "reason": "Muestra escombros, maquinaria pesada de remoción y personal en una zona afectada, lo cual ilustra visualmente el contexto de un desastre sísmico y las labores de reconstrucción.",
-    "at": "2026-11-10T05:32:05.660Z"
-  },
   "7611cb2d3d35c427:529y7y70y": {
     "relevant": true,
     "reason": "Muestra una patrullera o embarcación oficial en aguas del mar Mediterráneo, acorde con la cobertura de rescates y operaciones de guardacostas frente a Grecia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra monedas acumulándose, lo cual ilustra visualmente el concepto de tasa monetaria e inflación mencionado en el titular.",
     "at": "2026-12-15T23:06:46.137Z"
+  },
+  "3d4b8fee41012d64:33i5y2pzr": {
+    "relevant": true,
+    "reason": "La imagen muestra un brazo robótico realizando pruebas de manipulación de objetos, lo que ilustra los ensayos en robótica y automatización.",
+    "at": "2026-12-16T00:17:23.520Z"
   }
 }

@@ -1,5 +1,86 @@
 [
   {
+    "slug": "ilusion-robotica-industrial-ia-aun-falla-kj65",
+    "path": "noticias/ilusion-robotica-industrial-ia-aun-falla-kj65/",
+    "title": "La ilusión de la robótica industrial: por qué la IA aún falla en el mundo físico",
+    "headline": "PRUEBA EN ROBÓTICA REVELA FRACASO EN LA AUTOMATIZACIÓN INDUSTRIAL",
+    "dek": "La evaluación RoboDeploy-0 pone al descubierto la ineficiencia de los modelos actuales para ejecutar tareas industriales repetitivas. Ni las arquitecturas más avanzadas logran superar el 48% de efectividad en entornos de laboratorio.",
+    "category": "TECNOLOGÍA & IA",
+    "sourceName": "Xataka",
+    "image": "img/ilusion-robotica-industrial-ia-aun-falla-kj65.jpg",
+    "photo": "img/ilusion-robotica-industrial-ia-aun-falla-kj65-foto.jpg",
+    "publishedAt": "2026-12-16T00:17:27.605Z",
+    "article": {
+      "slug": "ilusion-robotica-industrial-ia-aun-falla-kj65",
+      "title": "La ilusión de la robótica industrial: por qué la IA aún falla en el mundo físico",
+      "dek": "La evaluación RoboDeploy-0 pone al descubierto la ineficiencia de los modelos actuales para ejecutar tareas industriales repetitivas. Ni las arquitecturas más avanzadas logran superar el 48% de efectividad en entornos de laboratorio.",
+      "keyFacts": [
+        "El benchmark RoboDeploy-0 evaluó 20 modelos de inteligencia artificial en 3.000 ensayos físicos y simulados.",
+        "El modelo con mayor tasa de éxito físico fue GPT-6.2 Astra con un 48%.",
+        "11 de los 12 modelos especializados en robótica no completaron ningún ejercicio físico.",
+        "Ningún modelo logró superar los cinco ejercicios físicos planteados en la prueba."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El 14 de diciembre, la firma Midcentury presentó RoboDeploy-0, una prueba de referencia orientada a medir el desempeño de la inteligencia artificial en tareas industriales reales. El diseño experimental incluyó 3.000 ensayos, divididos en 1.000 pruebas físicas con brazos robóticos y cámaras RGB-D, y 2.000 en entornos de simulación.",
+            "Los resultados mostraron deficiencias estructurales en la ejecución. El modelo que encabezó la clasificación en las pruebas físicas, GPT-6.2 Astra de OpenAI, obtuvo una tasa de éxito de apenas el 48%. Ninguno de los 20 modelos evaluados logró completar la totalidad de los cinco ejercicios propuestos, que abarcaban desde la clasificación de tornillos hasta la conexión de cables de red."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Las demostraciones públicas de robótica han generado la percepción de que la autonomía física se encuentra en una fase madura. No obstante, las pruebas de laboratorio suelen realizarse en escenarios altamente controlados que no replican las variaciones habituales de una cadena de montaje.",
+            "Para estructurar RoboDeploy-0, Midcentury analizó grabaciones de trabajadores industriales y recreó estaciones de trabajo específicas. Al medir la consistencia en la repetición de tareas básicas, la diferencia entre la simulación por software y la interacción física reveló un rendimiento marcadamente inferior."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El aspecto crítico desestimado por el sector es el colapso de los modelos diseñados específicamente para el control robótico. De acuerdo con el informe de Midcentury, 11 de los 12 modelos pertenecientes a las familias Vision-Language-Action (VLA) y World-Action Models (WAM) registraron una tasa de éxito del 0% en los ejercicios físicos.",
+            "La única excepción entre los especializados fue Dream-1, de Dream Labs, que logró un 28% de efectividad. Los modelos de lenguaje generalistas, como Gemini 4 Neon (36%) y Claude Fable 5.2 (24%), superaron a los sistemas especializados, demostrando que la capacidad de razonamiento general es hoy más útil que el entrenamiento puramente físico, aunque insuficiente para garantizar estándares industriales."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Las empresas desarrolladoras de software generalista consolidan su posición como proveedores dominantes frente a los laboratorios enfocados exclusivamente en robótica. No obstante, el sector industrial en su conjunto asume el costo de la lentitud en el despliegue tecnológico.",
+            "En términos de tiempo de ejecución, los datos también señalan ineficiencias severas. En el ejercicio de la cinta transportadora, GPT-6.2 Astra requirió una mediana de 4,3 minutos por intento para alcanzar un 30% de éxito, un margen inasumible para líneas de producción de alto volumen."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "El desarrollo de nuevas arquitecturas híbridas que combinen el razonamiento espacial con la precisión motora será la clave para determinar la viabilidad de la automatización avanzada. Mientras las tasas de fallo se mantengan por encima del 50%, la adopción masiva en fábricas seguirá siendo un objetivo de largo plazo.",
+            "Corresponderá observar la reasignación de capital de riesgo hacia empresas de hardware y sensores que reduzcan el margen de error en la percepción física de los robots."
+          ]
+        }
+      ],
+      "tags": [
+        "Robótica",
+        "Inteligencia Artificial",
+        "Industria",
+        "Automatización",
+        "RoboDeploy-0"
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "title": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
+          "url": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces"
+        },
+        {
+          "name": "El Ecosistema Startup",
+          "title": "Robots con IA: el mejor modelo acierta solo 48%",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVmZFZzNQSVl3Q2FIcC1DQXQwUzM1MWdpNlZ5RGhvT1BWakVNNk9ucDF6WUxtSG13Q0VyZ1FEcml0N0ZaVkFMYV9rc1JGbmgyY2t3bWNncWZfMnlxUGQ1d1RWX0NtblVyUm1oUEJzVlBhVl9uU0w1NGVhaDZoaEFhdlV3?oc=5"
+        }
+      ],
+      "wordCount": 495
+    },
+    "blindSpot": "Mientras la narrativa corporativa sostiene que la automatización fabril mediante inteligencia artificial está lista para su despliegue masivo, los ensayos muestran que 11 de 12 modelos especializados en robótica no superaron un solo ejercicio. El mercado financiero sobrevalora la capacidad real del software para operar en entornos físicos imprecisos y variables."
+  },
+  {
     "slug": "banco-central-chile-encarece-credito-contener-4s3r",
     "path": "noticias/banco-central-chile-encarece-credito-contener-4s3r/",
     "title": "El Banco Central de Chile encarece el crédito para contener la inflación",

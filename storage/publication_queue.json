@@ -25756,5 +25756,129 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-15T23:06:50.301Z"
+  },
+  {
+    "id": "queue-1797380247837-xny8f",
+    "news": {
+      "id": "33i5y2pzr",
+      "originalUrl": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
+      "originalTitle": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
+      "sourceName": "Xataka",
+      "category": "TECNOLOGÍA & IA",
+      "urgencyScore": 82,
+      "headline": "PRUEBA EN ROBÓTICA REVELA FRACASO EN LA AUTOMATIZACIÓN INDUSTRIAL",
+      "subHeadline": "La evaluación RoboDeploy-0 de Midcentury demuestra que GPT-6.2 Astra, el mejor modelo analizado, falla en el 52% de los ensayos físicos.",
+      "blindSpotAngle": "Mientras la narrativa corporativa sostiene que la automatización fabril mediante inteligencia artificial está lista para su despliegue masivo, los ensayos muestran que 11 de 12 modelos especializados en robótica no superaron un solo ejercicio. El mercado financiero sobrevalora la capacidad real del software para operar en entornos físicos imprecisos y variables.",
+      "facebookPost": "Los vídeos promocionales muestran brazos robóticos ágiles capaces de manipular objetos con fluidez impecable. Sin embargo, los datos de laboratorio revelan una realidad distinta. La prueba RoboDeploy-0, desarrollada por Midcentury, sometió a 20 modelos de inteligencia artificial a pruebas físicas e industriales. El resultado superior lo obtuvo GPT-6.2 Astra con un 48% de éxito, lo que significa que erró en más de la mitad de sus intentos.\n\nEl punto ciego de este avance radica en el rendimiento del software especializado. De 12 modelos diseñados exclusivamente para robótica, 11 fracasaron por completo sin lograr superar ningún ejercicio. La industria tecnológica promueve la sustitución inminente del trabajo manual, pero la fragilidad de estos sistemas ante la fricción y la variación del entorno real demuestra que la autonomía fabril sigue siendo lejana.\n\n¿Están los mercados financieros inflando las proyecciones de productividad industrial basadas en una tecnología aún incapaz de garantizar la continuidad operativa?\n\nFuente: Xataka\n\n#Tecnología #Robótica #PuntoCiego",
+      "telegramPost": "<b>PRUEBA EN ROBÓTICA REVELA FRACASO EN LA AUTOMATIZACIÓN INDUSTRIAL</b>\n\n• <b>Qué ocurrió:</b> La evaluación RoboDeploy-0 probó 20 modelos de inteligencia artificial en tareas físicas. El modelo con mejor rendimiento, GPT-6.2 Astra, registró apenas un 48% de efectividad.\n• <b>Por qué importa:</b> 11 de los 12 modelos desarrollados específicamente para robótica obtuvieron un 0% de éxito, evidenciando que los modelos generalistas superan a los sistemas dedicados pero siguen siendo ineficientes para el trabajo industrial masivo.\n• <b>Qué sigue:</b> El sector industrial mantendrá esquemas de automatización tradicional mientras se ajustan los presupuestos de inversión en infraestructura de IA física.",
+      "linkedInPost": "Las proyecciones de reshoring y automatización industrial enfrentan una brecha severa entre expectativa y capacidad operativa. El reciente benchmark RoboDeploy-0, que evaluó 20 modelos de inteligencia artificial en 3.000 ensayos físicos y simulados, concluyó que el sistema más avanzado, GPT-6.2 Astra, falló en el 52% de los ejercicios prácticos.\n\nDesde la perspectiva del análisis de riesgo y eficiencia de capital, el dato más crítico es el colapso de los modelos especializados en robótica: 11 de 12 no completaron ningún ejercicio físico. El costo de tiempo por tarea y la falta de repetibilidad impiden actualmente la integración de estos sistemas en cadenas de suministro críticas.\n\nLas corporaciones que evalúen la implantación de IA física deberán recalcular sus retornos de inversión frente a la baja tasa de efectividad en entornos no estructurados.\n\nFuente: Xataka\n\n#EconomíaGlobal #Tecnología #PuntoCiego",
+      "blueskyPost": "Un test a 20 modelos de IA revela que el más avanzado falla el 52% de las veces en tareas físicas, y 11 de 12 modelos especializados obtuvieron un 0%. La automatización industrial aún es una promesa. #PuntoCiego #Tecnología",
+      "copies": {
+        "facebook": "Los vídeos promocionales muestran brazos robóticos ágiles capaces de manipular objetos con fluidez impecable. Sin embargo, los datos de laboratorio revelan una realidad distinta. La prueba RoboDeploy-0, desarrollada por Midcentury, sometió a 20 modelos de inteligencia artificial a pruebas físicas e industriales. El resultado superior lo obtuvo GPT-6.2 Astra con un 48% de éxito, lo que significa que erró en más de la mitad de sus intentos.\n\nEl punto ciego de este avance radica en el rendimiento del software especializado. De 12 modelos diseñados exclusivamente para robótica, 11 fracasaron por completo sin lograr superar ningún ejercicio. La industria tecnológica promueve la sustitución inminente del trabajo manual, pero la fragilidad de estos sistemas ante la fricción y la variación del entorno real demuestra que la autonomía fabril sigue siendo lejana.\n\n¿Están los mercados financieros inflando las proyecciones de productividad industrial basadas en una tecnología aún incapaz de garantizar la continuidad operativa?\n\n#Tecnología #Robótica #PuntoCiego",
+        "telegram": "<b>PRUEBA EN ROBÓTICA REVELA FRACASO EN LA AUTOMATIZACIÓN INDUSTRIAL</b>\n\n• <b>Qué ocurrió:</b> La evaluación RoboDeploy-0 probó 20 modelos de inteligencia artificial en tareas físicas. El modelo con mejor rendimiento, GPT-6.2 Astra, registró apenas un 48% de efectividad.\n• <b>Por qué importa:</b> 11 de los 12 modelos desarrollados específicamente para robótica obtuvieron un 0% de éxito, evidenciando que los modelos generalistas superan a los sistemas dedicados pero siguen siendo ineficientes para el trabajo industrial masivo.\n• <b>Qué sigue:</b> El sector industrial mantendrá esquemas de automatización tradicional mientras se ajustan los presupuestos de inversión en infraestructura de IA física.",
+        "bluesky": "Un test a 20 modelos de IA revela que el más avanzado falla el 52% de las veces en tareas físicas, y 11 de 12 modelos especializados obtuvieron un 0%. La automatización industrial aún es una promesa. #PuntoCiego #Tecnología",
+        "linkedIn": "Las proyecciones de reshoring y automatización industrial enfrentan una brecha severa entre expectativa y capacidad operativa. El reciente benchmark RoboDeploy-0, que evaluó 20 modelos de inteligencia artificial en 3.000 ensayos físicos y simulados, concluyó que el sistema más avanzado, GPT-6.2 Astra, falló en el 52% de los ejercicios prácticos.\n\nDesde la perspectiva del análisis de riesgo y eficiencia de capital, el dato más crítico es el colapso de los modelos especializados en robótica: 11 de 12 no completaron ningún ejercicio físico. El costo de tiempo por tarea y la falta de repetibilidad impiden actualmente la integración de estos sistemas en cadenas de suministro críticas.\n\nLas corporaciones que evalúen la implantación de IA física deberán recalcular sus retornos de inversión frente a la baja tasa de efectividad en entornos no estructurados.\n\n#EconomíaGlobal #Tecnología #PuntoCiego"
+      },
+      "article": {
+        "slug": "ilusion-robotica-industrial-ia-aun-falla-kj65",
+        "title": "La ilusión de la robótica industrial: por qué la IA aún falla en el mundo físico",
+        "dek": "La evaluación RoboDeploy-0 pone al descubierto la ineficiencia de los modelos actuales para ejecutar tareas industriales repetitivas. Ni las arquitecturas más avanzadas logran superar el 48% de efectividad en entornos de laboratorio.",
+        "keyFacts": [
+          "El benchmark RoboDeploy-0 evaluó 20 modelos de inteligencia artificial en 3.000 ensayos físicos y simulados.",
+          "El modelo con mayor tasa de éxito físico fue GPT-6.2 Astra con un 48%.",
+          "11 de los 12 modelos especializados en robótica no completaron ningún ejercicio físico.",
+          "Ningún modelo logró superar los cinco ejercicios físicos planteados en la prueba."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "El 14 de diciembre, la firma Midcentury presentó RoboDeploy-0, una prueba de referencia orientada a medir el desempeño de la inteligencia artificial en tareas industriales reales. El diseño experimental incluyó 3.000 ensayos, divididos en 1.000 pruebas físicas con brazos robóticos y cámaras RGB-D, y 2.000 en entornos de simulación.",
+              "Los resultados mostraron deficiencias estructurales en la ejecución. El modelo que encabezó la clasificación en las pruebas físicas, GPT-6.2 Astra de OpenAI, obtuvo una tasa de éxito de apenas el 48%. Ninguno de los 20 modelos evaluados logró completar la totalidad de los cinco ejercicios propuestos, que abarcaban desde la clasificación de tornillos hasta la conexión de cables de red."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "Las demostraciones públicas de robótica han generado la percepción de que la autonomía física se encuentra en una fase madura. No obstante, las pruebas de laboratorio suelen realizarse en escenarios altamente controlados que no replican las variaciones habituales de una cadena de montaje.",
+              "Para estructurar RoboDeploy-0, Midcentury analizó grabaciones de trabajadores industriales y recreó estaciones de trabajo específicas. Al medir la consistencia en la repetición de tareas básicas, la diferencia entre la simulación por software y la interacción física reveló un rendimiento marcadamente inferior."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "El aspecto crítico desestimado por el sector es el colapso de los modelos diseñados específicamente para el control robótico. De acuerdo con el informe de Midcentury, 11 de los 12 modelos pertenecientes a las familias Vision-Language-Action (VLA) y World-Action Models (WAM) registraron una tasa de éxito del 0% en los ejercicios físicos.",
+              "La única excepción entre los especializados fue Dream-1, de Dream Labs, que logró un 28% de efectividad. Los modelos de lenguaje generalistas, como Gemini 4 Neon (36%) y Claude Fable 5.2 (24%), superaron a los sistemas especializados, demostrando que la capacidad de razonamiento general es hoy más útil que el entrenamiento puramente físico, aunque insuficiente para garantizar estándares industriales."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "Las empresas desarrolladoras de software generalista consolidan su posición como proveedores dominantes frente a los laboratorios enfocados exclusivamente en robótica. No obstante, el sector industrial en su conjunto asume el costo de la lentitud en el despliegue tecnológico.",
+              "En términos de tiempo de ejecución, los datos también señalan ineficiencias severas. En el ejercicio de la cinta transportadora, GPT-6.2 Astra requirió una mediana de 4,3 minutos por intento para alcanzar un 30% de éxito, un margen inasumible para líneas de producción de alto volumen."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "El desarrollo de nuevas arquitecturas híbridas que combinen el razonamiento espacial con la precisión motora será la clave para determinar la viabilidad de la automatización avanzada. Mientras las tasas de fallo se mantengan por encima del 50%, la adopción masiva en fábricas seguirá siendo un objetivo de largo plazo.",
+              "Corresponderá observar la reasignación de capital de riesgo hacia empresas de hardware y sensores que reduzcan el margen de error en la percepción física de los robots."
+            ]
+          }
+        ],
+        "tags": [
+          "Robótica",
+          "Inteligencia Artificial",
+          "Industria",
+          "Automatización",
+          "RoboDeploy-0"
+        ],
+        "sources": [
+          {
+            "name": "Xataka",
+            "title": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
+            "url": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces"
+          },
+          {
+            "name": "El Ecosistema Startup",
+            "title": "Robots con IA: el mejor modelo acierta solo 48%",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVmZFZzNQSVl3Q2FIcC1DQXQwUzM1MWdpNlZ5RGhvT1BWakVNNk9ucDF6WUxtSG13Q0VyZ1FEcml0N0ZaVkFMYV9rc1JGbmgyY2t3bWNncWZfMnlxUGQ1d1RWX0NtblVyUm1oUEJzVlBhVl9uU0w1NGVhaDZoaEFhdlV3?oc=5"
+          }
+        ],
+        "wordCount": 495
+      },
+      "videoScript": {
+        "hook": "¿Realmente están los robots de inteligencia artificial listos para trabajar en fábricas?",
+        "beats": [
+          "Una evaluación con 20 modelos demostró que el mejor de ellos falló el 52% de las veces.",
+          "Además, 11 de los 12 modelos creados específicamente para robótica obtuvieron un 0% de éxito.",
+          "Ojo, lo que nadie dice es que la automatización total oculta un enorme vacío de precisión."
+        ],
+        "close": "Encuentra el análisis completo sobre la robótica actual en el enlace del perfil."
+      },
+      "rawImageUrl": "https://i.blogs.es/1942b7/rt-2-1/840_560.png",
+      "status": "pending",
+      "createdAt": "2026-12-16T00:17:25.488Z",
+      "cardImageUrl": "/news-cards/news-33i5y2pzr-1797380245489.jpg",
+      "reelCoverUrl": "/news-cards/news-33i5y2pzr-1797380246043-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-33i5y2pzr-1797380246550-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/ilusion-robotica-industrial-ia-aun-falla-kj65/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-16T03:57:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-16T00:17:27.837Z"
   }
 ]
