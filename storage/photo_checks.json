@@ -1,9 +1,4 @@
 {
-  "42e75b243b184783:fuocjdd84": {
-    "relevant": true,
-    "reason": "La imagen muestra los restos del naufragio de la embarcación en la costa de Senegal, ilustrando directamente la tragedia migratoria.",
-    "at": "2026-11-11T07:16:26.889Z"
-  },
   "37d3df296254d633:82brkr9ap": {
     "relevant": true,
     "reason": "Muestra la cafetera de la marca Ninja y los tipos de café que elabora, representando directamente el producto del titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "la imagen muestra vehículos de la ONU y cascos azules en la zona del incidente, lo cual ilustra adecuadamente la noticia sobre el ataque.",
     "at": "2026-12-17T05:48:18.735Z"
+  },
+  "67e7fdc76c44fcd4:2zrc404iy": {
+    "relevant": true,
+    "reason": "La imagen muestra un vehículo de la ONU (cascos azules), que son los protagonistas principales mencionados en el resumen del ataque.",
+    "at": "2026-12-17T06:31:49.467Z"
   }
 }

@@ -568,9 +568,37 @@
     "https://www.xataka.com.mx/robotica-e-ia/google-insistia-que-no-se-podia-tener-buscador-ia-acuerdo-record-1-000-millones-dolares-ftc-le-hizo-cambiar-opinion",
     "https://news.un.org/feed/view/en/story/2026/12/1169017",
     "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says",
-    "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaFhTb3NmVWpRTEJPSXBGUWRjSERnTDEtVkR1QndKYnNkSU8yM0xQRXBxYUdFREJGSFlOcVR2enBkSnh4Qm8yZmNaYzZleWVhRHcybS1hbC1Zd2pfYy1NSEVGcGtQbGVOT3g2ZU1fT0JRQnB1ZzFobzZPc25BR2JDU3ZSdm52OGl0R2c0akkzc1lpcjdCSGIybkJyODRTcTdpc0hR0gGjAUFVX3lxTFB6MnBkbVlEVmpxTWJBSm5jWmFCQlZxbkZFY2xTREprNndoSDdDLUJvR01IVW0yZVBFemMzcktWQTRDaGs1bEUzeTZJXzBucUtrWFJOQ3hhdHNlVHh0YzRpdXVnMnJLMVJ2cFhhWUx5SVIyYU5Lb2NGczJGZ0Fsbm5PQm9TZ01hR2xBa1czS1YyU1huMTJfNVRLRFVJMDVVb2MxWDA?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ACTUALIZACIÓN: ISRAEL ADMITE ERROR EN ATAQUE AL GOLÁN",
+      "normalizedTokens": [
+        "actualizacion",
+        "israel",
+        "admite",
+        "error",
+        "ataque",
+        "golan"
+      ],
+      "date": "2026-12-17T06:31:51.788Z"
+    },
+    {
+      "title": "Cuatro cascos azules muertos y 12 heridos en ataque israelí \"por error\" en Siria",
+      "normalizedTokens": [
+        "cuatro",
+        "cascos",
+        "azules",
+        "muertos",
+        "heridos",
+        "ataque",
+        "israeli",
+        "error",
+        "siria"
+      ],
+      "date": "2026-12-17T06:31:51.786Z"
+    },
     {
       "title": "ARTILLERÍA ISRAELÍ MATA A CUATRO CASCOS AZULES EN SIRIA",
       "normalizedTokens": [
@@ -7588,35 +7616,6 @@
         "ofertas"
       ],
       "date": "2026-11-27T00:08:32.900Z"
-    },
-    {
-      "title": "PABLO HERNÁNDEZ DE COS PRESIDIRÁ EL BANCO CENTRAL EUROPEO",
-      "normalizedTokens": [
-        "pablo",
-        "hernandez",
-        "cos",
-        "presidira",
-        "banco",
-        "central",
-        "europeo"
-      ],
-      "date": "2026-11-26T23:05:56.437Z"
-    },
-    {
-      "title": "La UE elige al exjefe del banco central de España como próximo presidente del Banco Central Europeo",
-      "normalizedTokens": [
-        "elige",
-        "exjefe",
-        "banco",
-        "central",
-        "espana",
-        "proximo",
-        "presidente",
-        "banco",
-        "central",
-        "europeo"
-      ],
-      "date": "2026-11-26T23:05:56.435Z"
     }
   ]
 }
