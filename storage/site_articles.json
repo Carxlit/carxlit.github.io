@@ -1,5 +1,87 @@
 [
   {
+    "slug": "muerte-cascos-azules-siria-desafia-liderazgo-jzbr",
+    "path": "noticias/muerte-cascos-azules-siria-desafia-liderazgo-jzbr/",
+    "title": "La muerte de cascos azules en Siria desafía el liderazgo de Gadi Eisenkot",
+    "headline": "ATAQUE ISRAELÍ A PUESTO DE LA ONU EN SIRIA",
+    "dek": "Un ataque de artillería israelí contra un puesto de la ONU en el sur de Siria causó la muerte de cuatro soldados nepalíes. El incidente complica los primeros días del nuevo gabinete y expone la frágil seguridad en la zona de distensión de los Altos del Golán.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "Euronews",
+    "image": "img/muerte-cascos-azules-siria-desafia-liderazgo-jzbr.jpg",
+    "photo": "img/muerte-cascos-azules-siria-desafia-liderazgo-jzbr-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "-8S10fOVchA",
+      "title": "The UN Death Toll in Syria Just Doubled to Four",
+      "channel": "War Watch Daily"
+    },
+    "publishedAt": "2026-12-17T05:01:45.422Z",
+    "article": {
+      "slug": "muerte-cascos-azules-siria-desafia-liderazgo-jzbr",
+      "title": "La muerte de cascos azules en Siria desafía el liderazgo de Gadi Eisenkot",
+      "dek": "Un ataque de artillería israelí contra un puesto de la ONU en el sur de Siria causó la muerte de cuatro soldados nepalíes. El incidente complica los primeros días del nuevo gabinete y expone la frágil seguridad en la zona de distensión de los Altos del Golán.",
+      "keyFacts": [
+        "Cuatro cascos azules de Nepal murieron en un ataque atribuido a un proyectil de artillería israelí desviado.",
+        "El primer ministro Gadi Eisenkot sucedió a Benjamin Netanyahu menos de una semana antes del incidente.",
+        "El secretario general de la ONU, António Guterres, confirmó que Israel reconoció el impacto involuntario.",
+        "Heridos fueron trasladados al hospital Ziv en la ciudad israelí de Safed."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Cuatro miembros de las fuerzas de paz de las Naciones Unidas procedentes de Nepal murieron el miércoles en el sur de Siria como consecuencia de un impacto de artillería. Según la información difundida por Euronews, las autoridades militares de Israel reconocieron que sus fuerzas dispararon el proyectil, el cual se habría desviado de su blanco original.",
+            "El secretario general saliente de la ONU, António Guterres, declaró ante los medios que Israel admitió el impacto involuntario sobre la posición. Los heridos fueron evacuados en helicóptero hacia territorio israelí para recibir atención médica en el hospital Ziv de Safed, donde se constató la gravedad de las lesiones, incluida la amputación parcial de una pierna en uno de los efectivos afectados."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El suceso marca el primer examen de peso en materia de seguridad para Gadi Eisenkot, quien asumió como primer ministro de Israel tras desplazar al dirigente de línea dura Benjamin Netanyahu con menos de una semana en el cargo. Eisenkot expresó su pesar por los decesos, ordenó una investigación interna y reiteró el compromiso de su administración con la seguridad del personal de la ONU.",
+            "La presencia militar israelí en la zona se intensificó hace dos años cuando tropas cruzaron hacia la zona de distensión patrullada por la ONU en Siria, estableciendo un perímetro de seguridad aprovechando la caída del régimen de Bashar al-Assad. Dicho corredor separa tradicionalmente a las fuerzas sirias de las israelíes en los Altos del Golán, un territorio capturado por Israel en 1967 cuya anexión no cuenta con el reconocimiento generalizado de la comunidad internacional."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La cobertura mediática internacional ha reducido el hecho a un error de cálculo táctico y a la predisposición del nuevo gobierno israelí para cooperar mediante una investigación formal. Sin embargo, este enfoque omite que el mantenimiento de posiciones militares dentro de zonas neutrales protegidas por la ONU facilita una expansión permanente del control territorial israelí en territorio sirio sin que exista un contrapeso efectivo por parte de Damasco.",
+            "Mientras la Unión Europea saluda la investigación y el ministro de Exteriores israelí, Yair Lapid, conversa con su homólogo de Nepal, el control operativo de la franja fronteriza se afianza irreversiblemente. Nepal, por su parte, mantiene una dependencia histórica de estas misiones como fuente de ingresos y prestigio internacional, lo que limita su margen de confrontación diplomática."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el tablero geopolítico regional, el gobierno de Eisenkot asume un costo reputacional temporal ante la Secretaría General de la ONU y los socios europeos, pero consolida sus posiciones estratégicas avanzadas en Siria. Por otro lado, la administración en Damasco pierde capacidad de supervisión y denuncia una obstrucción deliberada al impedir el acceso de ambulancias sirias al lugar de los hechos.",
+            "Las familias de los soldados nepalíes y la propia reputación de las misiones de paz de las Naciones Unidas cargan con el costo humano y operativo más alto, quedando expuestas en zonas de alta volatilidad donde el derecho internacional cede ante las necesidades de defensa de los Estados."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los próximos movimientos incluirán las conclusiones de la investigación militar interna prometida por Tel Aviv y la respuesta formal de Nepal ante la pérdida de sus ciudadanos. Asimismo, será clave observar si la presión de la ONU logra modificar la postura operativa israelí en la zona de distensión de los Altos del Golán o si el incidente queda archivado como un daño colateral aceptable."
+          ]
+        }
+      ],
+      "tags": [
+        "Siria",
+        "Israel",
+        "ONU",
+        "Gadi Eisenkot",
+        "Golan",
+        "Nepal"
+      ],
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Death toll from Israel's 'accidental strike' on UN outpost in Syria rises to four, UN says",
+          "url": "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says"
+        }
+      ],
+      "wordCount": 602
+    },
+    "blindSpot": "Mientras la diplomacia internacional se concentra en lamentar el error táctico y aplaudir la investigación prometida por Tel Aviv, se ignora que este incidente consolinde facto la presencia militar israelí en la zona de distensión de los Altos del Golán, violando acuerdos previos sin resistencia efectiva."
+  },
+  {
     "slug": "ataque-israeli-altos-golan-deja-cuatro-klbt",
     "path": "noticias/ataque-israeli-altos-golan-deja-cuatro-klbt/",
     "title": "Ataque israelí en los Altos del Golán deja cuatro cascos azules muertos",

@@ -566,9 +566,38 @@
     "https://www.eltiempo.com/mundo/eeuu-y-canada/abelardo-de-la-espriella-anuncia-acuerdo-entre-colombia-y-ee-uu-para-eliminar-aranceles-mas-del-80-de-las-exportaciones-entraria-sin-impuestos-3609881",
     "https://www.semana.com/vehiculos/articulo/muestran-como-funciona-y-cuanto-vale-el-nuevo-sistema-100-autonomo-de-tesla-que-llego-a-colombia/202603/",
     "https://www.xataka.com.mx/robotica-e-ia/google-insistia-que-no-se-podia-tener-buscador-ia-acuerdo-record-1-000-millones-dolares-ftc-le-hizo-cambiar-opinion",
-    "https://news.un.org/feed/view/en/story/2026/12/1169017"
+    "https://news.un.org/feed/view/en/story/2026/12/1169017",
+    "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says"
   ],
   "processedSignatures": [
+    {
+      "title": "ATAQUE ISRAELÍ A PUESTO DE LA ONU EN SIRIA",
+      "normalizedTokens": [
+        "ataque",
+        "israeli",
+        "puesto",
+        "onu",
+        "siria"
+      ],
+      "date": "2026-12-17T05:01:45.567Z"
+    },
+    {
+      "title": "Death toll from Israel's 'accidental strike' on UN outpost in Syria rises to four, UN says",
+      "normalizedTokens": [
+        "death",
+        "toll",
+        "from",
+        "israel",
+        "accidental",
+        "strike",
+        "outpost",
+        "syria",
+        "rises",
+        "four",
+        "says"
+      ],
+      "date": "2026-12-17T05:01:45.566Z"
+    },
     {
       "title": "CUATRO CASCOS AZULES DE NEPAL MUEREN TRAS ATAQUE ISRAELÍ",
       "normalizedTokens": [
@@ -7589,33 +7618,6 @@
         "chinas"
       ],
       "date": "2026-11-26T14:24:27.340Z"
-    },
-    {
-      "title": "COMBATES EN CONGO FORZAN EVACUACIÓN DE MÉDICOS CONTRA EL ÉBOLA",
-      "normalizedTokens": [
-        "combates",
-        "congo",
-        "forzan",
-        "evacuacion",
-        "medicos",
-        "ebola"
-      ],
-      "date": "2026-11-26T13:24:28.360Z"
-    },
-    {
-      "title": "Combates en el Congo obligan a trabajadores médicos que luchan contra brote de ébola a evacuar",
-      "normalizedTokens": [
-        "combates",
-        "congo",
-        "obligan",
-        "trabajadores",
-        "medicos",
-        "luchan",
-        "brote",
-        "ebola",
-        "evacuar"
-      ],
-      "date": "2026-11-26T13:24:28.358Z"
     }
   ]
 }
