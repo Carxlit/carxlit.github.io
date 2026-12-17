@@ -1,9 +1,4 @@
 {
-  "0b47497f74141204:x8amd8wlk": {
-    "relevant": true,
-    "reason": "la imagen muestra una unidad de bombeo de petróleo, representando de forma clara el tema principal del titular.",
-    "at": "2026-11-11T11:27:41.962Z"
-  },
   "9d5d559b5dfe767e:mwghejhg3": {
     "relevant": false,
     "reason": "La imagen muestra el Capitolio de Estados Unidos durante un evento oficial, lo cual no representa visualmente la detención de un militar por espionaje en el Reino Unido.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra los daños y un incendio tras el ataque ruso en Zaporiyia, ilustrando directamente el suceso descrito en el titular y el contexto.",
     "at": "2026-12-17T09:18:14.326Z"
+  },
+  "03751b4fff012954:8qmlg5muy": {
+    "relevant": true,
+    "reason": "Muestra el edificio del Banco Central de Chile, la institución central mencionada en el titular.",
+    "at": "2026-12-17T11:24:04.796Z"
   }
 }
