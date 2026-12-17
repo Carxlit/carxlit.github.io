@@ -1,171 +1,5 @@
 [
   {
-    "id": "queue-1796425480741-xpvzv",
-    "news": {
-      "id": "o4u17pqi5",
-      "originalUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzWGZFZlhjU19rUnZ1RlVMeFY5RjU4YzlsZHJTdmJGUVc4VHFqbXR6ZG41TlphYzVLb090YzAwaUs4aERMM05JaUtrTExqazJsWDNOdGRhWnhYV1RXVmFfaGdkTFY5Wm1vZzhUangtRVZjUGh3QmdHSg?oc=5",
-      "originalTitle": "Inflación de Argentina terminaría 2026 en 31,1%: encuesta banco central",
-      "sourceName": "TradingView",
-      "category": "ECONOMÍA GLOBAL",
-      "urgencyScore": 78,
-      "headline": "MERCADO AJUSTA EXPECTATIVAS DE INFLACIÓN Y DÓLAR EN ARGENTINA",
-      "subHeadline": "El Relevamiento de Expectativas de Mercado del banco central ubica la inflación proyectada para 2026 en 31,1%. Las consultoras privadas ajustaron sus previsiones anticipando también un tipo de cambio más elevado.",
-      "blindSpotAngle": "Detrás del optimismo oficial por la desinflación, el reajuste al alza en las expectativas privadas demuestra que el mercado anticipa tensiones cambiarias estructurales. La persistencia de un piso elevado de inflación revela tensiones no resueltas en el esquema monetario y dudas sobre la sostenibilidad del tipo de cambio.",
-      "facebookPost": "El Relevamiento de Expectativas de Mercado difundido por el banco central muestra que los analistas prevén una inflación acumulada del 31,1% para finales de 2026 en Argentina, junto con una cotización del dólar por encima de los cálculos previos.\n\nMientras la narrativa gubernamental celebra la desaceleración frente a periodos anteriores, la revisión al alza por parte del sector privado evidencia que los operadores desconfían del ritmo de convergencia de precios. Las presiones latentes sobre el tipo de cambio oficial impiden proyectar una estabilidad duradera sin mayores ajustes.\n\n¿Logrará el esquema monetario consolidar la desinflación sin provocar un atraso cambiario insostenible?\n\nFuente: TradingView\n\n#EconomíaGlobal #Argentina #PuntoCiego",
-      "telegramPost": "<b>MERCADO AJUSTA EXPECTATIVAS DE INFLACIÓN Y DÓLAR EN ARGENTINA</b>\n\n• <b>Qué ocurrió:</b> La encuesta del banco central ubica la inflación proyectada para 2026 en 31,1%, con un dólar más alto según datos de TradingView y Agencia Noticias Argentinas.\n• <b>Por qué importa:</b> El ajuste privado señala que los operadores económicos prevén presiones devaluatorias e inercia de costos persistente.\n• <b>Qué sigue:</b> La autoridad monetaria deberá equilibrar la acumulación de reservas sin recurrir a una devaluación discreta que reavive los precios.",
-      "linkedInPost": "La reciente actualización del Relevamiento de Expectativas de Mercado enviada al banco central de Argentina ubica la proyección de inflación para 2026 en 31,1%, acompañada por una perspectiva de mayor depreciación de la divisa local. Este reajuste del consenso privado introduce variables críticas en la planificación de riesgos corporativos. Las organizaciones con operaciones en la región deben evaluar el costo de cobertura financiera y el impacto del diferimiento en la apertura cambiaria sobre las cadenas de suministro.\n\nFuente: TradingView\n\n#EconomíaGlobal #RiesgoPaís #PuntoCiego",
-      "blueskyPost": "El mercado ajusta previsiones: la encuesta del banco central prevé una inflación de 31,1% para 2026 en Argentina y un dólar más alto. El sector privado duda del esquema cambiario. #EconomíaGlobal #PuntoCiego",
-      "copies": {
-        "facebook": "El Relevamiento de Expectativas de Mercado difundido por el banco central muestra que los analistas prevén una inflación acumulada del 31,1% para finales de 2026 en Argentina, junto con una cotización del dólar por encima de los cálculos previos.\n\nMientras la narrativa gubernamental celebra la desaceleración frente a periodos anteriores, la revisión al alza por parte del sector privado evidencia que los operadores desconfían del ritmo de convergencia de precios. Las presiones latentes sobre el tipo de cambio oficial impiden proyectar una estabilidad duradera sin mayores ajustes.\n\n¿Logrará el esquema monetario consolidar la desinflación sin provocar un atraso cambiario insostenible? #EconomíaGlobal #Argentina #PuntoCiego",
-        "telegram": "<b>MERCADO AJUSTA EXPECTATIVAS DE INFLACIÓN Y DÓLAR EN ARGENTINA</b>\n\n• <b>Qué ocurrió:</b> La encuesta del banco central ubica la inflación proyectada para 2026 en 31,1%, con un dólar más alto según datos de TradingView y Agencia Noticias Argentinas.\n• <b>Por qué importa:</b> El ajuste privado señala que los operadores económicos prevén presiones devaluatorias e inercia de costos persistente.\n• <b>Qué sigue:</b> La autoridad monetaria deberá equilibrar la acumulación de reservas sin recurrir a una devaluación discreta que reavive los precios.",
-        "bluesky": "El mercado ajusta previsiones: la encuesta del banco central prevé una inflación de 31,1% para 2026 en Argentina y un dólar más alto. El sector privado duda del esquema cambiario. #EconomíaGlobal #PuntoCiego",
-        "linkedIn": "La reciente actualización del Relevamiento de Expectativas de Mercado enviada al banco central de Argentina ubica la proyección de inflación para 2026 en 31,1%, acompañada por una perspectiva de mayor depreciación de la divisa local. Este reajuste del consenso privado introduce variables críticas en la planificación de riesgos corporativos. Las organizaciones con operaciones en la región deben evaluar el costo de cobertura financiera y el impacto del diferimiento en la apertura cambiaria sobre las cadenas de suministro. #EconomíaGlobal #RiesgoPaís #PuntoCiego"
-      },
-      "article": {
-        "slug": "mercado-argentino-recalcula-inflacion-proyectada-31-4i34",
-        "title": "El mercado argentino recalcula: inflación proyectada de 31,1% y dólar en alza para 2026",
-        "dek": "La encuesta mensual del banco central confirmó un ajuste al alza en las previsiones de precios y tipo de cambio. La lectura privada contrasta con las metas de convergencia rápida del programa oficial.",
-        "keyFacts": [
-          "Inflación proyectada para 2026 ubicada en 31,1% según el Relevamiento de Expectativas de Mercado.",
-          "Ajuste hacia un tipo de cambio nominal más alto proyectado por consultoras y bancos privados.",
-          "Información corroborada por las fuentes financieras TradingView y Agencia Noticias Argentinas."
-        ],
-        "sections": [
-          {
-            "heading": "Qué pasó",
-            "paragraphs": [
-              "El Relevamiento de Expectativas de Mercado difundido por el banco central de Argentina arrojó que los analistas privados prevén una inflación acumulada del 31,1% para el cierre del año 2026. Según reportaron los medios financieros TradingView y Agencia Noticias Argentinas, la encuesta registró además un reajuste al alza en la trayectoria esperada para el tipo de cambio frente al dólar estadounidense.",
-              "El informe oficial recopila mensualmente las estimaciones de bancos, consultoras y centros de investigación económica. La corrección en los indicadores refleja un consenso privado más prudente sobre la capacidad del sistema de absorber los reajustes de precios relativos y las presiones en el mercado cambiario sin generar fricciones adicionales."
-            ]
-          },
-          {
-            "heading": "El contexto",
-            "paragraphs": [
-              "La desaceleración de los índices de precios en comparación con los periodos de mayor volatilidad ha sido el argumento central de la gestión económica. No obstante, una proyección inflacionaria situada por encima del 30% a dos años vista señala que la inercia del sistema aún no se ha quebrado por completo.",
-              "De acuerdo con las fuentes consultadas, el reajuste en las previsiones cambiarias responde a la percepción de que el ancla del dólar podría perder eficacia sin una acumulación sustancial de reservas internacionales. Los operadores financieros ajustan sus carteras para prevenir eventuales correcciones en el mercado de divisas."
-            ]
-          },
-          {
-            "heading": "El punto ciego",
-            "paragraphs": [
-              "El análisis periodístico de Punto Ciego revela que, más allá del optimismo institucional, el sector privado está incorporando el costo del riesgo de liquidez. La previsión del 31,1% para 2026 sugiere que las empresas no anticipan un levantamiento de las restricciones cambiarias sin un salto previo en la cotización de la divisa.",
-              "Esta divergencia entre la narrativa de estabilización y las expectativas de los analistas limita la efectividad de las anclas nominales. Las decisiones de fijación de precios en el sector corporativo continúan cubriendo la posibilidad de tensiones cambiarias, lo que impide que la inflación baje al ritmo pretendido por las autoridades."
-            ]
-          },
-          {
-            "heading": "Quién gana y quién pierde",
-            "paragraphs": [
-              "Los actores con capacidad de cobertura financiera y acceso a activos dolarizados logran posicionarse favorablemente ante la corrección de las expectativas cambiarias. Asimismo, las grandes empresas con poder de mercado consiguen trasladar a sus precios los costos de protección ante eventuales devaluaciones.",
-              "Por el contrario, los asalariados y los sectores con ingresos no indexados absorben el costo directo de una inflación que se consolida en niveles elevados. Las pequeñas y medianas empresas orientadas al consumo interno enfrentan simultáneamente la contracción de las ventas y la persistencia de costos operativos elevados en moneda local."
-            ]
-          },
-          {
-            "heading": "Qué vigilar",
-            "paragraphs": [
-              "Será clave monitorear las intervenciones del banco central en los mercados financieros de deuda y divisas para sostener la pauta cambiaria. Cualquier desvío persistente entre la proyección del mercado y la meta oficial incrementará la presión sobre los tipos de cambio paralelos.",
-              "Asimismo, conviene observar si el consenso privado vuelve a modificar sus estimaciones en los próximos relevamientos del banco central. La evolución de la brecha cambiaría y el nivel de reservas netas determinarán si el mercado valida o corrige la trayectoria del 31,1% proyectada para 2026."
-            ]
-          }
-        ],
-        "tags": [
-          "Argentina",
-          "Inflación",
-          "Banco Central",
-          "Dólar",
-          "Economía Global"
-        ],
-        "sources": [
-          {
-            "name": "TradingView",
-            "title": "Inflación de Argentina terminaría 2026 en 31,1%: encuesta banco central",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzWGZFZlhjU19rUnZ1RlVMeFY5RjU4YzlsZHJTdmJGUVc4VHFqbXR6ZG41TlphYzVLb090YzAwaUs4aERMM05JaUtrTExqazJsWDNOdGRhWnhYV1RXVmFfaGdkTFY5Wm1vZzhUangtRVZjUGh3QmdHSg?oc=5"
-          },
-          {
-            "name": "Agencia Noticias Argentinas",
-            "title": "El mercado ajustó sus proyecciones: espera un dólar más alto y una inflación superior al 31% anual",
-            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMDZyWmJleFJLNTdYMkZIdWFyOWJfakRxM1h6d0RlRXYxQi1FaVZ4UXNUSzYzNjJnTExjSHBkZjd4RGx0dDFrZXgycmpVaGkwcjZReFJXY3NlMkJ0b2haNFFYYkNGbFpFNE1hVHlPOG9KMk9YSUNONGIzLVRieEUwNFZLOFIzRXFacjRHVWMtaXRQU21VR1Y5WmxUdU5YeDE4OTg1STFZRFJZWnpxT3ZmbFp5TVROTVgwZ1hTTVJWREllNHBqcEhGUUVKeHVmNXdwOExLUlIyZGM3SVVTM1NHSFBrM0V6NUZnZldTckJMakFIY0ZLcU1N0gGGAkFVX3lxTE45S19taFhFSUlzNXBxZ1pGQkZxTlhUUkZoZndUUFV1bXR0Y29HckUyamphTEl4aGUtZFd6VDFCTTlYZDZjaUFaTk14MTBFMlNIVEp2Z3MtNW9PaEFaRUxKU0RvSTJsMkU3MEtOTGZuWGlFeGViUjI5aWRJNkJBYXFsbUwzTkJyQmVoX1c5MUVKUTdwdDJ1bk5SdnlTN1FmTjlIU0pLZHpaaXRaMmJIb3IxVVFUSEQ2Q09YOEhMaFF1RXlXOHphY3gzSkdlS1dEUDBjdFhFVUphYWw3aG10Z0Vzc3V4NUpFVVAzMnBWTXVRVExNNVR3S2FyQXVQVU5WNWVUQVVyX1E?oc=5"
-          }
-        ],
-        "wordCount": 523
-      },
-      "videoScript": {
-        "hook": "¿Por qué el mercado prevé que la inflación argentina rozará el 31%?",
-        "beats": [
-          "La encuesta del banco central indica que la inflación terminará 2026 en 31,1%.",
-          "Además los analistas ajustaron sus cálculos y proyectan un dólar sensiblemente más alto.",
-          "Ojo porque esto revela que el sector privado duda de la sostenibilidad del esquema."
-        ],
-        "close": "Lee el análisis macroestratégico completo en el enlace de nuestro perfil."
-      },
-      "rawImageUrl": "https://alpha-app.tadevel-cdn.com/hostname/noticiasargentinas.com/api/v1/image/article/6b132cf332f95e28b4469906/facebook?v=ea0529fcf22be8179fcffd5530b24aed&s=c0bc4f1edefe74b3ecd16141e8481f53",
-      "status": "published",
-      "createdAt": "2026-12-04T23:04:38.269Z",
-      "cardImageUrl": "/news-cards/news-o4u17pqi5-1796425478270.jpg",
-      "reelCoverUrl": "/news-cards/news-o4u17pqi5-1796425478885-cover.jpg",
-      "instagramCardUrl": "/news-cards/news-o4u17pqi5-1796425479431-ig.jpg",
-      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/mercado-argentino-recalcula-inflacion-proyectada-31-4i34/",
-      "publishedAt": "2026-12-05T01:55:43.870Z"
-    },
-    "channels": {
-      "facebook": true,
-      "telegram": true,
-      "bluesky": true,
-      "linkedIn": false,
-      "instagram": true,
-      "facebookReel": true,
-      "mastodon": true,
-      "threads": true,
-      "youtube": true
-    },
-    "scheduledFor": "2026-12-05T01:55:00.000Z",
-    "status": "published",
-    "attempts": 1,
-    "maxAttempts": 3,
-    "createdAt": "2026-12-04T23:04:40.741Z",
-    "lastAttemptAt": "2026-12-05T01:55:15.353Z",
-    "results": {
-      "facebook": {
-        "success": true,
-        "postId": "122117564559532441",
-        "simulated": false
-      },
-      "telegram": {
-        "success": true,
-        "messageId": "477",
-        "simulated": false
-      },
-      "bluesky": {
-        "success": true,
-        "simulated": false,
-        "uri": "at://did:plc:yuuycuqoj4oddtxoqs7qprnq/app.bsky.feed.post/3n3v76plbbn2s"
-      },
-      "instagram": {
-        "success": false,
-        "skipped": true,
-        "error": "Estrategia IG: límite diario de 5 Reels alcanzado"
-      },
-      "facebookReel": {
-        "success": false,
-        "skipped": true,
-        "error": "Noticia sin video libre: solo post con imagen"
-      },
-      "mastodon": {
-        "success": true,
-        "url": "https://mastodon.social/@PuntoCiego/117731211944402446"
-      },
-      "threads": {
-        "success": true,
-        "postId": "17988839454102351"
-      },
-      "youtube": {
-        "success": false,
-        "skipped": true,
-        "error": "Noticia sin video libre: no se sube a YouTube"
-      }
-    },
-    "publishedAt": "2026-12-05T01:55:43.870Z"
-  },
-  {
     "id": "queue-1796428605694-ks98o",
     "news": {
       "id": "lsuatytbq",
@@ -24993,12 +24827,13 @@
         "title": "Nepali peacekeepers killed in Golan Heights: four dead, 12 injured in Israeli shelling. #Shorts",
         "channel": "Sparsha"
       },
-      "status": "pending",
+      "status": "published",
       "createdAt": "2026-12-17T03:22:41.181Z",
       "cardImageUrl": "/news-cards/news-a5ykx12l0-1797477761181.jpg",
       "reelCoverUrl": "/news-cards/news-a5ykx12l0-1797477761875-cover.jpg",
       "instagramCardUrl": "/news-cards/news-a5ykx12l0-1797477762357-ig.jpg",
-      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/ataque-israeli-altos-golan-deja-cuatro-klbt/"
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/ataque-israeli-altos-golan-deja-cuatro-klbt/",
+      "publishedAt": "2026-12-17T13:05:46.660Z"
     },
     "channels": {
       "facebook": true,
@@ -25012,10 +24847,52 @@
       "youtube": true
     },
     "scheduledFor": "2026-12-17T13:05:00.000Z",
-    "status": "queued",
-    "attempts": 0,
+    "status": "published",
+    "attempts": 1,
     "maxAttempts": 3,
-    "createdAt": "2026-12-17T03:22:43.013Z"
+    "createdAt": "2026-12-17T03:22:43.013Z",
+    "lastAttemptAt": "2026-12-17T13:05:15.389Z",
+    "results": {
+      "facebook": {
+        "success": true,
+        "postId": "122120604495532441",
+        "simulated": false
+      },
+      "telegram": {
+        "success": true,
+        "messageId": "592",
+        "simulated": false
+      },
+      "bluesky": {
+        "success": true,
+        "simulated": false,
+        "uri": "at://did:plc:yuuycuqoj4oddtxoqs7qprnq/app.bsky.feed.post/3n4uk7w35eb2c"
+      },
+      "instagram": {
+        "success": false,
+        "skipped": true,
+        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: solo post con imagen"
+      },
+      "mastodon": {
+        "success": true,
+        "url": "https://mastodon.social/@PuntoCiego/117801794463567192"
+      },
+      "threads": {
+        "success": true,
+        "postId": "18086167631361100"
+      },
+      "youtube": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: no se sube a YouTube"
+      }
+    },
+    "publishedAt": "2026-12-17T13:05:46.660Z"
   },
   {
     "id": "queue-1797483705556-snr6g",
@@ -25973,6 +25850,132 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-17T12:12:29.903Z",
+    "igDeferred": true
+  },
+  {
+    "id": "queue-1797512730624-2sfcl",
+    "news": {
+      "id": "a5ykx12l0",
+      "originalUrl": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+      "originalTitle": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+      "sourceName": "Noticias de la ONU",
+      "category": "SEGURIDAD & DEFENSA",
+      "urgencyScore": 88,
+      "headline": "CUATRO CASCOS AZULES DE NEPAL MUEREN TRAS ATAQUE ISRAELÍ",
+      "subHeadline": "Cuatro integrantes nepalíes de las fuerzas de paz de las Naciones Unidas fallecieron en la zona desmilitarizada del Golán tras recibir fuego de las Fuerzas de Defensa de Israel.",
+      "blindSpotAngle": "La erosión sistemática de las zonas de amortiguación internacional marca la pérdida de eficacia de los mandatos multilaterales. El incipiente riesgo reputacional e institucional para la ONU queda en segundo plano frente a la consolidación del control operacional israelí en la frontera con Siria.",
+      "facebookPost": "Un ataque con fuego de las Fuerzas de Defensa de Israel contra una posición de las Naciones Unidas en los Altos del Golán dejó un saldo de cuatro cascos azules de nacionalidad nepalí fallecidos a primeras horas del miércoles, según confirmó Noticias de la ONU.\n\nEl incidente ocurrió en la franja desmilitarizada que delimita la frontera entre Israel y Siria. Más allá de las declaraciones formales de condena, el hecho evidencia el desgaste irreversible del mandato de la ONU en escenarios donde las reglas de empeñamiento unilateral sustituyen al derecho internacional público.\n\n¿Hasta qué punto la inoperancia para proteger el personal diplomático y militar internacional desmantela las misiones de paz globales?\n\nFuente: Noticias de la ONU\n\n📖 Análisis completo y fuentes en el primer comentario 👇\n\n#SeguridadYDefensa #Golán #PuntoCiego",
+      "telegramPost": "<b>CUATRO CASCOS AZULES DE NEPAL MUEREN TRAS ATAQUE ISRAELÍ</b>\n\n• <b>Qué ocurrió:</b> Cuatro cascos azules de Nepal murieron a primeras horas del miércoles tras recibir disparos de las Fuerzas de Defensa de Israel contra una posición de las Naciones Unidas en los Altos del Golán.\n\n• <b>Por qué importa:</b> El ataque dentro de la zona desmilitarizada entre Israel y Siria pone en evidencia la invalidez práctica de las zonas de amortiguación y la nula capacidad de disuasión de las misiones de paz de la ONU frente a operaciones de estados soberanos.\n\n• <b>Qué sigue:</b> Se anticipan presiones diplomáticas sobre el Consejo de Seguridad, aunque la falta de consensos mantendrá impunes las violaciones a los perímetros internacionales en el Golán.",
+      "linkedInPost": "La muerte de cuatro cascos azules nepalíes tras un ataque de las Fuerzas de Defensa de Israel en la zona desmilitarizada de los Altos del Golán subraya una transformación crítica en los riesgos geopolíticos regionales.\n\nPara los analistas de gestión de riesgo y gobernanza global, este suceso confirma la rápida erosión de los protocolos internacionales que protegen el personal neutral. La incapacidad del sistema multilateral para garantizar la integridad de las misiones multinacionales de observación altera los marcos de estabilidad regulatoria y comercial en los corredores fronterizos de Medio Oriente.\n\nLas corporaciones e instituciones financieras deben evaluar cómo el colapso de las normas internacionales de intermediación incrementa la volatilidad del riesgo país en las zonas limítrofes operadas por la ONU.\n\nFuente: Noticias de la ONU\n\nAnálisis completo: https://puntociegoglobal.pages.dev/noticias/ataque-israeli-altos-golan-deja-cuatro-klbt/\n\n#RiesgoGeopolítico #SeguridadInternacional #PuntoCiego",
+      "blueskyPost": "Un ataque israelí en la zona desmilitarizada del Golán dejó 4 cascos azules nepalíes muertos. La eficacia de las misiones de observación de la ONU vuelve a quedar reducida a cero. #PuntoCiego #Seguridad",
+      "copies": {
+        "facebook": "Un ataque con fuego de las Fuerzas de Defensa de Israel contra una posición de las Naciones Unidas en los Altos del Golán dejó un saldo de cuatro cascos azules de nacionalidad nepalí fallecidos a primeras horas del miércoles, según confirmó Noticias de la ONU.\n\nEl incidente ocurrió en la franja desmilitarizada que delimita la frontera entre Israel y Siria. Más allá de las declaraciones formales de condena, el hecho evidencia el desgaste irreversible del mandato de la ONU en escenarios donde las reglas de empeñamiento unilateral sustituyen al derecho internacional público.\n\n¿Hasta qué punto la inoperancia para proteger el personal diplomático y militar internacional desmantela las misiones de paz globales? #SeguridadYDefensa #Golán #PuntoCiego",
+        "telegram": "<b>CUATRO CASCOS AZULES DE NEPAL MUEREN TRAS ATAQUE ISRAELÍ</b>\n\n• <b>Qué ocurrió:</b> Cuatro cascos azules de Nepal murieron a primeras horas del miércoles tras recibir disparos de las Fuerzas de Defensa de Israel contra una posición de las Naciones Unidas en los Altos del Golán.\n\n• <b>Por qué importa:</b> El ataque dentro de la zona desmilitarizada entre Israel y Siria pone en evidencia la invalidez práctica de las zonas de amortiguación y la nula capacidad de disuasión de las misiones de paz de la ONU frente a operaciones de estados soberanos.\n\n• <b>Qué sigue:</b> Se anticipan presiones diplomáticas sobre el Consejo de Seguridad, aunque la falta de consensos mantendrá impunes las violaciones a los perímetros internacionales en el Golán.",
+        "bluesky": "Un ataque israelí en la zona desmilitarizada del Golán dejó 4 cascos azules nepalíes muertos. La eficacia de las misiones de observación de la ONU vuelve a quedar reducida a cero. #PuntoCiego #Seguridad",
+        "linkedIn": "La muerte de cuatro cascos azules nepalíes tras un ataque de las Fuerzas de Defensa de Israel en la zona desmilitarizada de los Altos del Golán subraya una transformación crítica en los riesgos geopolíticos regionales.\n\nPara los analistas de gestión de riesgo y gobernanza global, este suceso confirma la rápida erosión de los protocolos internacionales que protegen el personal neutral. La incapacidad del sistema multilateral para garantizar la integridad de las misiones multinacionales de observación altera los marcos de estabilidad regulatoria y comercial en los corredores fronterizos de Medio Oriente.\n\nLas corporaciones e instituciones financieras deben evaluar cómo el colapso de las normas internacionales de intermediación incrementa la volatilidad del riesgo país en las zonas limítrofes operadas por la ONU.\n\n#RiesgoGeopolítico #SeguridadInternacional #PuntoCiego"
+      },
+      "article": {
+        "slug": "ataque-israeli-altos-golan-deja-cuatro-klbt",
+        "title": "Ataque israelí en los Altos del Golán deja cuatro cascos azules muertos",
+        "dek": "Cuatro integrantes de la misión de paz nepalí de la ONU fallecieron tras disparos de las Fuerzas de Defensa de Israel en la frontera siria. El suceso expone la inutilidad de las zonas desmilitarizadas multilaterales.",
+        "keyFacts": [
+          "4 cascos azules de nacionalidad nepalí fallecidos en combate.",
+          "Ataque efectuado por las Fuerzas de Defensa de Israel (FDI).",
+          "El suceso ocurrió en la zona desmilitarizada entre Israel y Siria en los Altos del Golán.",
+          "Información confirmada formalmente por Noticias de la ONU."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "Cuatro miembros nepalíes de las fuerzas de mantenimiento de la paz de las Naciones Unidas perdieron la vida en las primeras horas del miércoles. El incidente se produjo cuando la posición diplomática y militar que ocupaban en la región de los Altos del Golán fue alcanzada por fuego de las Fuerzas de Defensa de Israel, según precisó el portal oficial Noticias de la ONU.",
+              "La instalación afectada se encuentra situada en la franja desmilitarizada establecida formalmente para separar el territorio controlado por Israel de la frontera con Siria. Las autoridades del organismo multilateral confirmaron el deceso del personal y abrieron las indagaciones correspondientes para determinar las condiciones operativas en las que se produjo el ataque directo contra el puesto de observación."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "La región de los Altos del Golán se mantiene como uno de los frentes de mayor fricción del mapa estratégico de Medio Oriente. Tras décadas de administración y patrullaje bajo la supervisión de contingentes internacionales, la franja neutral concebida para evitar enfrentamientos directos entre las fuerzas terrestres ha perdido de forma progresiva su cualidad disuasoria.",
+              "Las tropas de Nepal forman parte de las contribuciones históricas de personal militar que países en desarrollo aportan a las operaciones de cascos azules. Estas misiones operan bajo mandatos restringidos que impiden responder con fuerza bélica pesada, dejando a los observadores en una situación de vulnerabilidad extrema cuando las hostilidades bilaterales escalan sin respetar los acuerdos previos de demarcación."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "El análisis que la diplomacia tradicional suele omitir es la progresiva anulación del estatuto de neutralidad de las instalaciones de la ONU. Los ataques a posiciones internacionales en zonas de conflicto dejaron de ser eventos fortuitos para convertirse en daños colaterales asumidos sin consecuencias políticas significativas por las fuerzas beligerantes.",
+              "Al no existir mecanismos punitivos efectivos ni un respaldo operativo con capacidad de respuesta por parte de las Naciones Unidas, la presencia militar de terceros países queda supeditada por completo a la doctrina táctica de las Fuerzas de Defensa de Israel. El mensaje estratégico implícito es que el control del perímetro defensivo prima sobre cualquier tratado multilateral vigente."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "Israel refuerza su margen de maniobra militar sin restricciones dentro y fuera de la zona de amortiguación, demostrando que no permitirá que la presencia diplomática interfiera con sus imperativos de seguridad. Las fuerzas armadas israelíes imponen su supremacía operativa en los límites de Siria sin asumir costes diplomáticos sustanciales.",
+              "En contraste, pierden las Naciones Unidas y los países aportantes de tropas como Nepal, que asumen la cuota de sangre de un sistema multilateral colapsado. La arquitectura de paz global pierde credibilidad y capacidad de despliegue en escenarios de alto riesgo, lo que disuadirá a otros Estados soberanos de enviar tropas bajo bandera de las Naciones Unidas."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "Es preciso dar seguimiento a la respuesta formal del gobierno de Nepal respecto a la seguridad de sus contingentes desplazados en zonas de guerra activa. Una eventual retirada o reducción de personal nepalí marcaría un precedente crítico para el mantenimiento de las misiones internacionales.",
+              "Asimismo, resulta clave observar si el Consejo de Seguridad de la ONU intentará aprobar un pronunciamiento vinculante o si, por el contrario, el bloqueo veto paralizará cualquier resolución de condena, ratificando la irrelevancia del derecho internacional en el frente del Golán."
+            ]
+          }
+        ],
+        "tags": [
+          "Altos del Golán",
+          "Cascos Azules",
+          "Israel",
+          "ONU",
+          "Nepal",
+          "Seguridad Internacional"
+        ],
+        "sources": [
+          {
+            "name": "Noticias de la ONU",
+            "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169017"
+          }
+        ],
+        "wordCount": 569
+      },
+      "videoScript": {
+        "hook": "Cuatro cascos azules de la ONU acaban de ser asesinados en el Golán",
+        "beats": [
+          "Fueron 4 cascos azules nepalíes los que cayeron en la zona desmilitarizada de la frontera con Siria.",
+          "El puesto fue atacado a primeras horas por fuego directo de las Fuerzas de Defensa de Israel.",
+          "Y lo que nadie dice es que la neutralidad de la ONU hoy no sirve para proteger a nadie."
+        ],
+        "close": "Lee el análisis estratégico completo ingresando al enlace de nuestro perfil."
+      },
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "DE7g6AunL6s",
+        "title": "Nepali peacekeepers killed in Golan Heights: four dead, 12 injured in Israeli shelling. #Shorts",
+        "channel": "Sparsha"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-17T03:22:41.181Z",
+      "cardImageUrl": "/news-cards/news-a5ykx12l0-1797477761181.jpg",
+      "reelCoverUrl": "/news-cards/news-a5ykx12l0-1797477761875-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-a5ykx12l0-1797477762357-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/ataque-israeli-altos-golan-deja-cuatro-klbt/"
+    },
+    "channels": {
+      "facebook": false,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": false,
+      "mastodon": false,
+      "threads": false,
+      "youtube": false
+    },
+    "scheduledFor": "2026-12-17T23:00:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-17T13:05:30.624Z",
     "igDeferred": true
   }
 ]

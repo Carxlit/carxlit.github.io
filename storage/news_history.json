@@ -575,6 +575,36 @@
   ],
   "processedSignatures": [
     {
+      "title": "CUATRO CASCOS AZULES DE NEPAL MUEREN TRAS ATAQUE ISRAELÍ",
+      "normalizedTokens": [
+        "cuatro",
+        "cascos",
+        "azules",
+        "nepal",
+        "mueren",
+        "ataque",
+        "israeli"
+      ],
+      "date": "2026-12-17T13:05:30.643Z"
+    },
+    {
+      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+      "normalizedTokens": [
+        "four",
+        "nepalese",
+        "peacekeepers",
+        "killed",
+        "after",
+        "israeli",
+        "military",
+        "strikes",
+        "position",
+        "the",
+        "golan"
+      ],
+      "date": "2026-12-17T13:05:30.640Z"
+    },
+    {
       "title": "GOOGLE PAGA MIL MILLONES TRAS FORZAR IA ESCOLAR",
       "normalizedTokens": [
         "google",
@@ -7593,32 +7623,6 @@
         "leon"
       ],
       "date": "2026-11-27T05:03:18.062Z"
-    },
-    {
-      "title": "ATAQUE IRANÍ EN KUWAIT MATA A TÉCNICOS PRIVADOS EUROPEOS",
-      "normalizedTokens": [
-        "ataque",
-        "irani",
-        "kuwait",
-        "mata",
-        "tecnicos",
-        "privados",
-        "europeos"
-      ],
-      "date": "2026-11-27T03:06:19.958Z"
-    },
-    {
-      "title": "Dos italianos mueren en ataque iraní con drones en Kuwait",
-      "normalizedTokens": [
-        "dos",
-        "italianos",
-        "mueren",
-        "ataque",
-        "irani",
-        "drones",
-        "kuwait"
-      ],
-      "date": "2026-11-27T03:06:19.956Z"
     }
   ]
 }
