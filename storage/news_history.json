@@ -569,9 +569,37 @@
     "https://news.un.org/feed/view/en/story/2026/12/1169017",
     "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says",
     "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaFhTb3NmVWpRTEJPSXBGUWRjSERnTDEtVkR1QndKYnNkSU8yM0xQRXBxYUdFREJGSFlOcVR2enBkSnh4Qm8yZmNaYzZleWVhRHcybS1hbC1Zd2pfYy1NSEVGcGtQbGVOT3g2ZU1fT0JRQnB1ZzFobzZPc25BR2JDU3ZSdm52OGl0R2c0akkzc1lpcjdCSGIybkJyODRTcTdpc0hR0gGjAUFVX3lxTFB6MnBkbVlEVmpxTWJBSm5jWmFCQlZxbkZFY2xTREprNndoSDdDLUJvR01IVW0yZVBFemMzcktWQTRDaGs1bEUzeTZJXzBucUtrWFJOQ3hhdHNlVHh0YzRpdXVnMnJLMVJ2cFhhWUx5SVIyYU5Lb2NGczJGZ0Fsbm5PQm9TZ01hR2xBa1czS1YyU1huMTJfNVRLRFVJMDVVb2MxWDA?oc=5"
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaFhTb3NmVWpRTEJPSXBGUWRjSERnTDEtVkR1QndKYnNkSU8yM0xQRXBxYUdFREJGSFlOcVR2enBkSnh4Qm8yZmNaYzZleWVhRHcybS1hbC1Zd2pfYy1NSEVGcGtQbGVOT3g2ZU1fT0JRQnB1ZzFobzZPc25BR2JDU3ZSdm52OGl0R2c0akkzc1lpcjdCSGIybkJyODRTcTdpc0hR0gGjAUFVX3lxTFB6MnBkbVlEVmpxTWJBSm5jWmFCQlZxbkZFY2xTREprNndoSDdDLUJvR01IVW0yZVBFemMzcktWQTRDaGs1bEUzeTZJXzBucUtrWFJOQ3hhdHNlVHh0YzRpdXVnMnJLMVJ2cFhhWUx5SVIyYU5Lb2NGczJGZ0Fsbm5PQm9TZ01hR2xBa1czS1YyU1huMTJfNVRLRFVJMDVVb2MxWDA?oc=5",
+    "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured"
   ],
   "processedSignatures": [
+    {
+      "title": "ATAQUE RUSO EN ZAPORIYIA DEJA UN MUERTO Y VENTITRÉS HERIDOS",
+      "normalizedTokens": [
+        "ataque",
+        "ruso",
+        "zaporiyia",
+        "deja",
+        "muerto",
+        "ventitres",
+        "heridos"
+      ],
+      "date": "2026-12-17T09:18:17.880Z"
+    },
+    {
+      "title": "Russian attack on Zaporizhzhia leaves one dead and 23 injured",
+      "normalizedTokens": [
+        "russian",
+        "attack",
+        "zaporizhzhia",
+        "leaves",
+        "one",
+        "dead",
+        "and",
+        "injured"
+      ],
+      "date": "2026-12-17T09:18:17.878Z"
+    },
     {
       "title": "ACTUALIZACIÓN: ISRAEL ADMITE ERROR EN ATAQUE AL GOLÁN",
       "normalizedTokens": [
@@ -7590,32 +7618,6 @@
         "ucrania"
       ],
       "date": "2026-11-27T01:09:41.273Z"
-    },
-    {
-      "title": "FABRICANTES DE HARDWARE ACELERAN LIQUIDACIÓN DE DISPOSITIVOS EN BLACK FRIDAY",
-      "normalizedTokens": [
-        "fabricantes",
-        "hardware",
-        "aceleran",
-        "liquidacion",
-        "dispositivos",
-        "black",
-        "friday"
-      ],
-      "date": "2026-11-27T00:08:32.902Z"
-    },
-    {
-      "title": "Ya está aquí el Black Friday 2026: Estas son las mejores ofertas",
-      "normalizedTokens": [
-        "aqui",
-        "black",
-        "friday",
-        "2026",
-        "estas",
-        "mejores",
-        "ofertas"
-      ],
-      "date": "2026-11-27T00:08:32.900Z"
     }
   ]
 }

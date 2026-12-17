@@ -1,9 +1,4 @@
 {
-  "37d3df296254d633:82brkr9ap": {
-    "relevant": true,
-    "reason": "Muestra la cafetera de la marca Ninja y los tipos de café que elabora, representando directamente el producto del titular.",
-    "at": "2026-11-11T11:01:47.781Z"
-  },
   "0b47497f74141204:x8amd8wlk": {
     "relevant": true,
     "reason": "la imagen muestra una unidad de bombeo de petróleo, representando de forma clara el tema principal del titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra un vehículo de la ONU (cascos azules), que son los protagonistas principales mencionados en el resumen del ataque.",
     "at": "2026-12-17T06:31:49.467Z"
+  },
+  "9508bcb28008a623:05w4visc9": {
+    "relevant": true,
+    "reason": "La imagen muestra los daños y un incendio tras el ataque ruso en Zaporiyia, ilustrando directamente el suceso descrito en el titular y el contexto.",
+    "at": "2026-12-17T09:18:14.326Z"
   }
 }
