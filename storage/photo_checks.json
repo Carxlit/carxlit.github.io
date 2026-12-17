@@ -1,9 +1,4 @@
 {
-  "9d5d559b5dfe767e:mwghejhg3": {
-    "relevant": false,
-    "reason": "La imagen muestra el Capitolio de Estados Unidos durante un evento oficial, lo cual no representa visualmente la detención de un militar por espionaje en el Reino Unido.",
-    "at": "2026-11-11T11:32:03.762Z"
-  },
   "dff5b4c4aced7927:mwghejhg3": {
     "relevant": false,
     "reason": "La imagen muestra una supuesta detención de Nicolás Maduro por la DEA y no tiene relación con el militar estadounidense arrestado en el Reino Unido.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra el edificio del Banco Central de Chile, la institución central mencionada en el titular.",
     "at": "2026-12-17T11:24:04.796Z"
+  },
+  "783dd9f74e06547e:qu5py90uj": {
+    "relevant": true,
+    "reason": "La imagen es una ilustración de tribunal que representa a los acusados (con rasgos de Nicolás Maduro y Cilia Flores) en el proceso judicial ante la justicia de EE. UU.",
+    "at": "2026-12-17T23:04:56.148Z"
   }
 }

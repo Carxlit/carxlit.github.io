@@ -571,9 +571,39 @@
     "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaFhTb3NmVWpRTEJPSXBGUWRjSERnTDEtVkR1QndKYnNkSU8yM0xQRXBxYUdFREJGSFlOcVR2enBkSnh4Qm8yZmNaYzZleWVhRHcybS1hbC1Zd2pfYy1NSEVGcGtQbGVOT3g2ZU1fT0JRQnB1ZzFobzZPc25BR2JDU3ZSdm52OGl0R2c0akkzc1lpcjdCSGIybkJyODRTcTdpc0hR0gGjAUFVX3lxTFB6MnBkbVlEVmpxTWJBSm5jWmFCQlZxbkZFY2xTREprNndoSDdDLUJvR01IVW0yZVBFemMzcktWQTRDaGs1bEUzeTZJXzBucUtrWFJOQ3hhdHNlVHh0YzRpdXVnMnJLMVJ2cFhhWUx5SVIyYU5Lb2NGczJGZ0Fsbm5PQm9TZ01hR2xBa1czS1YyU1huMTJfNVRLRFVJMDVVb2MxWDA?oc=5",
     "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTm44UjVON05xNjk2Yl9LUW1YTllVMi11ZFlkemlpS21vUjFYQkdqOW9zTmRTNGt5MVowemYwR3o3d3d5VVU0N0tyQy1qSTdJdW5PdmpuYzFBLVpYekFKMHNaZHp6M0h5YUZjOWlFdmRveFl2RDZUdW1UZ0pYRDRWTVR2LUMySGNvNWhaRk1IRDZ2Ni12SzZLNA?oc=5"
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTm44UjVON05xNjk2Yl9LUW1YTllVMi11ZFlkemlpS21vUjFYQkdqOW9zTmRTNGt5MVowemYwR3o3d3d5VVU0N0tyQy1qSTdJdW5PdmpuYzFBLVpYekFKMHNaZHp6M0h5YUZjOWlFdmRveFl2RDZUdW1UZ0pYRDRWTVR2LUMySGNvNWhaRk1IRDZ2Ni12SzZLNA?oc=5",
+    "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html"
   ],
   "processedSignatures": [
+    {
+      "title": "MADURO RECLAMA INMUNIDAD ANTE JUSTICIA DE ESTADOS UNIDOS",
+      "normalizedTokens": [
+        "maduro",
+        "reclama",
+        "inmunidad",
+        "justicia",
+        "estados",
+        "unidos"
+      ],
+      "date": "2026-12-17T23:05:04.229Z"
+    },
+    {
+      "title": "Nicolás Maduro y Cilia Flores defienden su “inmunidad soberana” en la corte federal de Nueva York",
+      "normalizedTokens": [
+        "nicolas",
+        "maduro",
+        "cilia",
+        "flores",
+        "defienden",
+        "inmunidad",
+        "soberana",
+        "corte",
+        "federal",
+        "nueva",
+        "york"
+      ],
+      "date": "2026-12-17T23:05:04.218Z"
+    },
     {
       "title": "KAST NOMBRA A JUAN ANDRÉS FONTAINE EN EL BANCO CENTRAL",
       "normalizedTokens": [
@@ -7598,34 +7628,6 @@
         "unido"
       ],
       "date": "2026-11-27T11:04:36.574Z"
-    },
-    {
-      "title": "TRUMP Y RUTTE EXIGEN A MOSCÚ NO EXPANDIR LA GUERRA",
-      "normalizedTokens": [
-        "trump",
-        "rutte",
-        "exigen",
-        "moscu",
-        "expandir",
-        "guerra"
-      ],
-      "date": "2026-11-27T11:02:31.866Z"
-    },
-    {
-      "title": "Trump y el jefe de la OTAN instan a Rusia a evitar acciones que amplíen la guerra en Ucrania",
-      "normalizedTokens": [
-        "trump",
-        "jefe",
-        "otan",
-        "instan",
-        "rusia",
-        "evitar",
-        "acciones",
-        "amplien",
-        "guerra",
-        "ucrania"
-      ],
-      "date": "2026-11-27T11:02:31.863Z"
     }
   ]
 }
