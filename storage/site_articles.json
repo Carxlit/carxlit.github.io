@@ -1,5 +1,88 @@
 [
   {
+    "slug": "muerte-cuatro-cascos-azules-siria-desnuda-vzi3",
+    "path": "noticias/muerte-cuatro-cascos-azules-siria-desnuda-vzi3/",
+    "title": "La muerte de cuatro cascos azules en Siria desnuda los riesgos de la ocupación militar israelí",
+    "headline": "ARTILLERÍA ISRAELÍ MATA A CUATRO CASCOS AZULES EN SIRIA",
+    "dek": "Un ataque de artillería israelí en el Monte Hermon mató a cuatro miembros de la misión de la ONU, dejando en evidencia la vulnerabilidad de los observadores en la zona desmilitarizada siria.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "BBC News",
+    "image": "img/muerte-cuatro-cascos-azules-siria-desnuda-vzi3.jpg",
+    "photo": "img/muerte-cuatro-cascos-azules-siria-desnuda-vzi3-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "DVmR82vBzGk",
+      "title": "Israeli Shell Kills 4 UN Peacekeepers in Syria",
+      "channel": "Daily News Explained",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-17T05:48:21.367Z",
+    "article": {
+      "slug": "muerte-cuatro-cascos-azules-siria-desnuda-vzi3",
+      "title": "La muerte de cuatro cascos azules en Siria desnuda los riesgos de la ocupación militar israelí",
+      "dek": "Un ataque de artillería israelí en el Monte Hermon mató a cuatro miembros de la misión de la ONU, dejando en evidencia la vulnerabilidad de los observadores en la zona desmilitarizada siria.",
+      "keyFacts": [
+        "Cuatro cascos azules de Nepal murieron en el incidente.",
+        "Doce efectivos nepalíes resultaron heridos en el ataque.",
+        "El hecho ocurrió en el área del Monte Hermon, en los Altos del Golán, según la ONU.",
+        "El ejército israelí aseguró que el impacto fue involuntario y anunció una investigación."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Cuatro cascos azules procedentes de Nepal perdieron la vida cuando su posición en el sur de Siria fue alcanzada por fuego de artillería israelí, de acuerdo con la confirmación oficial de la Organización de las Naciones Unidas. Jean-Pierre Lacroix, secretario general adjunto de Operaciones de Paz de la ONU, calificó el suceso como un día profundamente triste para la organización.",
+            "El secretario general António Guterres expresó su profundo pesar y trasladó sus condolencias a los familiares de los caídos. Previamente, el organismo internacional había reportado que otros doce efectivos de la Fuerza de Observación de la Separación de la ONU (UNDOF) resultaron heridos en el mismo episodio registrado en el área del Monte Hermon."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El incidente se produce en un escenario de profunda alteración territorial en el sur sirio. Desde la caída del régimen de Bashar al-Assad dos años atrás, las fuerzas armadas de Israel ingresaron a la zona que previamente funcionaba como un búfer desmilitarizado entre los Altos del Golán ocupados y territorio sirio, tomando posiciones en varias localidades y cumbres estratégicas.",
+            "El gobierno israelí justificó su permanencia al señalar que mantendría una zona de seguridad de carácter indefinido para disuadir ataques de grupos armados contra civiles israelíes. Desde entonces, las incursiones y operaciones militares en pueblos y aldeas vecinas se han convertido en una constante operativa en la región."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la atención mediática e institucional se concentra en las expresiones de pesar de Tel Aviv, la promesa de una investigación interna y el traslado de heridos a hospitales israelíes, el análisis de fondo apunta a la insostenibilidad de mantener una misión de paz diseñada para un acuerdo de disolución territorial que ya no existe.",
+            "La presencia de los cascos azules en una franja ahora controlada militarmente de forma unilateral por Israel sitúa a los observadores en un fuego cruzado estructural. La narrativa del error táctico desvía la atención de la incompatibilidad entre una ocupación militar indefinida y la neutralidad operativa de las fuerzas multilaterales."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el plano estratégico, el gobierno de Israel mantiene intacto su despliegue y control sobre la frontera norte a pesar de los costos reputacionales de incidentes con fuerzas internacionales. El primer ministro de Nepal, Balendra Shah, calificó el ataque como inaceptable, mientras que el ministerio de Asuntos Exteriores nepalí denunció una grave violación del derecho internacional.",
+            "Por su parte, el gobierno sirio condenó la acción en los términos más severos posibles. Los grandes perdedores institucionales son la credibilidad y la seguridad operativa de las misiones de la ONU, incapaces de garantizar su propia protección frente a ejércitos estatales que operan sin restricciones en zonas de amortiguamiento."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Las conclusiones de la investigación prometida por las Fuerzas de Defensa de Israel serán determinantes para medir la rendición de cuentas operativa en la zona. Asimismo, la respuesta diplomática de Katmandú y la postura del Consejo de Seguridad de la ONU respecto al futuro y mandato de la UNDOF marcarán el pulso de la crisis en los próximos meses."
+          ]
+        }
+      ],
+      "tags": [
+        "Siria",
+        "Israel",
+        "ONU",
+        "Nepal",
+        "Gofán",
+        "Defensa"
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "wordCount": 523
+    },
+    "blindSpot": "Mientras la atención diplomática se centra en la disculpa israelí y la investigación anunciada, se omite el impacto estructural de la ocupación indefinida de la zona desmilitarizada establecida tras la caída de Bashar al-Assad, un territorio donde las fuerzas israelíes operan sin contrapesos institucionales internacionales."
+  },
+  {
     "slug": "muerte-cascos-azules-siria-desafia-liderazgo-jzbr",
     "path": "noticias/muerte-cascos-azules-siria-desafia-liderazgo-jzbr/",
     "title": "La muerte de cascos azules en Siria desafía el liderazgo de Gadi Eisenkot",
