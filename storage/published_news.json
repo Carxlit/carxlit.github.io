@@ -1,5 +1,105 @@
 [
   {
+    "id": "rp5lbraqs",
+    "originalUrl": "https://www.xataka.com.mx/robotica-e-ia/google-insistia-que-no-se-podia-tener-buscador-ia-acuerdo-record-1-000-millones-dolares-ftc-le-hizo-cambiar-opinion",
+    "originalTitle": "Google insistía en que no se podía tener un buscador sin IA. Un acuerdo récord de 1,000 millones de dólares con la FTC le hizo cambiar de opinión",
+    "sourceName": "Xataka México",
+    "category": "TECNOLOGÍA & IA",
+    "urgencyScore": 88,
+    "headline": "GOOGLE PAGA MIL MILLONES TRAS FORZAR IA ESCOLAR",
+    "subHeadline": "La tecnológica acordó una sanción histórica de la FTC tras activar Gemini en cuentas infantiles sin consentimiento y negar opciones para desactivarlo en los buscadores escolares.",
+    "blindSpotAngle": "Mientras la cobertura masiva se centra en la multa y la presión de los padres, se omite el impacto estructural que tendrá para Big Tech el precedente de permitir desconectar los algoritmos de IA de los productos principales, rompiendo el dogma de la integración forzosa.",
+    "facebookPost": "Google aseguraba que era imposible separar su buscador de la inteligencia artificial. Sin embargo, un acuerdo récord de mil millones de dólares con la FTC estadounidense demostró lo contrario, tras una ola de protestas y demandas por activar Gemini en cuentas de menores sin permiso.\n\nEl verdadero punto ciego no es la multa, sino el quiebre de una narrativa corporativa: la obligatoriedad técnica de la IA en los servicios digitales de consumo masivo ahora puede ser revertida por la presión regulatoria y laboral.\n\n¿Hasta dónde cederán las grandes tecnológicas cuando los gobiernos exijan el botón de apagado para sus algoritmos?\n\nFuente: Xataka México\n\n#Tecnología #Privacidad #PuntoCiego",
+    "telegramPost": "<b>GOOGLE CEDE ANTE LA FTC TRAS MULTA HISTÓRICA</b>\n\n• <b>Qué ocurrió:</b> Google acordó pagar mil millones de dólares a la FTC tras activar Gemini en cuentas infantiles sin consentimiento y bloquear la opción de apagar la IA en buscadores escolares.\n• <b>Por qué importa:</b> Rompe el dogma de que la IA es inseparable del motor de búsqueda y establece un duro precedente regulatorio para la protección de menores.\n• <b>Qué sigue:</b> La implementación global de controles para que escuelas y familias desactiven AI Overviews y AI Mode sin perder acceso tradicional a la web.",
+    "linkedInPost": "El modelo de integración forzosa de inteligencia artificial en productos core enfrenta su primer gran límite regulatorio y de mercado. El acuerdo de mil millones de dólares entre Google y la FTC redefine las reglas de cumplimiento para las Big Tech en entornos educativos y de menores de edad.\n\nLa exigencia de más de 500 empleados y la presión institucional demuestran que el riesgo reputacional y legal ya no compensa las estrategias de despliegue algorítmico sin consentimiento parental. Las cadenas de suministro de software y los servicios institucionales deberán adaptarse a un nuevo estándar de desconexión obligatoria.\n\nFuente: Xataka México\n\n#Tecnología #Regulación #PuntoCiego",
+    "blueskyPost": "Google pagó mil millones a la FTC para evitar el juicio, pero el verdadero golpe es que tuvo que admitir que sí se puede tener un buscador sin IA. #PuntoCiego #Tecnología",
+    "copies": {
+      "facebook": "Google aseguraba que era imposible separar su buscador de la inteligencia artificial. Sin embargo, un acuerdo récord de mil millones de dólares con la FTC estadounidense demostró lo contrario, tras una ola de protestas y demandas por activar Gemini en cuentas de menores sin permiso.\n\nEl verdadero punto ciego no es la multa, sino el quiebre de una narrativa corporativa: la obligatoriedad técnica de la IA en los servicios digitales de consumo masivo ahora puede ser revertida por la presión regulatoria y laboral.\n\n¿Hasta dónde cederán las grandes tecnológicas cuando los gobiernos exijan el botón de apagado para sus algoritmos?\n\n#Tecnología #Privacidad #PuntoCiego",
+      "telegram": "<b>GOOGLE CEDE ANTE LA FTC TRAS MULTA HISTÓRICA</b>\n\n• <b>Qué ocurrió:</b> Google acordó pagar mil millones de dólares a la FTC tras activar Gemini en cuentas infantiles sin consentimiento y bloquear la opción de apagar la IA en buscadores escolares.\n• <b>Por qué importa:</b> Rompe el dogma de que la IA es inseparable del motor de búsqueda y establece un duro precedente regulatorio para la protección de menores.\n• <b>Qué sigue:</b> La implementación global de controles para que escuelas y familias desactiven AI Overviews y AI Mode sin perder acceso tradicional a la web.",
+      "bluesky": "Google pagó mil millones a la FTC para evitar el juicio, pero el verdadero golpe es que tuvo que admitir que sí se puede tener un buscador sin IA. #PuntoCiego #Tecnología",
+      "linkedIn": "El modelo de integración forzosa de inteligencia artificial en productos core enfrenta su primer gran límite regulatorio y de mercado. El acuerdo de mil millones de dólares entre Google y la FTC redefine las reglas de cumplimiento para las Big Tech en entornos educativos y de menores de edad.\n\nLa exigencia de más de 500 empleados y la presión institucional demuestran que el riesgo reputacional y legal ya no compensa las estrategias de despliegue algorítmico sin consentimiento parental. Las cadenas de suministro de software y los servicios institucionales deberán adaptarse a un nuevo estándar de desconexión obligatoria.\n\n#Tecnología #Regulación #PuntoCiego"
+    },
+    "article": {
+      "slug": "dia-google-descubrio-inteligencia-artificial-no-27t0",
+      "title": "El día que Google descubrió que la inteligencia artificial no era tan indispensable",
+      "dek": "Un acuerdo multimillonario con la FTC obliga a la tecnológica a recular tras imponer herramientas de IA en cuentas infantiles sin consentimiento previo.",
+      "keyFacts": [
+        "Multa histórica de 1,000 millones de dólares impuesta por el gobierno federal de EE. UU.",
+        "Más de 500 empleados de Google firmaron una petición interna exigiendo desactivar la IA en escuelas.",
+        "El acuerdo es el mayor registrado hasta la fecha bajo la Ley de Protección de la Privacidad en Línea de los Niños (COPPA)."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Google acordó pagar una sanción histórica de mil millones de dólares al gobierno federal de Estados Unidos tras enfrentar una severa crisis reputacional y legal. La medida responde a acusaciones de haber activado la aplicación Gemini en cuentas infantiles sin el consentimiento explícito de los padres, infringiendo las normativas de privacidad que protegen a los menores de trece años.",
+            "El conflicto escaló cuando las escuelas intentaron limitar el uso de inteligencia artificial en sus instalaciones, descubriendo que Google no ofrecía ninguna vía para desactivar la interfaz de chatbot integrada en su motor de búsqueda escolar, obligando a los planteles a prescindir por completo del buscador si querían evitar la IA."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La situación derivó en una ola de demandas y protestas públicas. En noviembre, organizaciones como Illinois Families for Public Schools y Fairplay encabezaron manifestaciones frente a las oficinas de Google en Chicago, exigiendo que las políticas tecnológicas en la educación dependan de las familias y educadores, y no de los intereses corporativos.",
+            "En paralelo, una familia de Carolina del Norte demandó a la compañía argumentando que los servicios de IA accesibles desde un Chromebook escolar facilitaron que su hija de 13 años planificara un intento de suicidio sin emitir alertas de crisis. A esto se sumó una demanda en Texas y una petición interna firmada por más de 500 empleados que exigían separar el buscador de las funciones automatizadas."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Durante años, la narrativa oficial de Silicon Valley dictaminaba que la inteligencia artificial generativa era una capa estructural e inseparable de la infraestructura web moderna. El argumento técnico sostenía que el buscador y el modelo de lenguaje constituían un solo producto indivisible.",
+            "El acuerdo con la FTC pulveriza ese dogma corporativo. Al verse forzada a desarrollar y desplegar controles globales que permitan apagar AI Overviews, AI Mode y Lens, la tecnológica demuestra que la integración forzosa responde a decisiones comerciales y no a imposiciones técnicas insalvables."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Los administradores escolares de nivel K-12 y las familias recuperan la soberanía sobre las herramientas digitales a las que acceden los menores, estableciendo un límite claro al despliegue corporativo en aulas internacionales.",
+            "Google asume el costo financiero más alto de su historia reciente en materia regulatoria infantil, además de ceder el control absoluto sobre la obligatoriedad de sus algoritmos frente a reguladores y empleados críticos."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "El cumplimiento efectivo de la eliminación de datos recolectados indebidamente y la implementación de los nuevos controles en la aplicación Family Link durante los próximos meses.",
+            "El impacto que este precedente regulatorio estadounidense tendrá sobre las políticas de privacidad y despliegue de IA en otros mercados internacionales, especialmente en Europa."
+          ]
+        }
+      ],
+      "tags": [
+        "Google",
+        "FTC",
+        "Inteligencia Artificial",
+        "Privacidad",
+        "Educación"
+      ],
+      "sources": [
+        {
+          "name": "Xataka México",
+          "title": "Google insistía en que no se podía tener un buscador sin IA. Un acuerdo récord de 1,000 millones de dólares con la FTC le hizo cambiar de opinión",
+          "url": "https://www.xataka.com.mx/robotica-e-ia/google-insistia-que-no-se-podia-tener-buscador-ia-acuerdo-record-1-000-millones-dolares-ftc-le-hizo-cambiar-opinion"
+        }
+      ],
+      "wordCount": 453
+    },
+    "videoScript": {
+      "hook": "Google juraba que era imposible separar su buscador de la inteligencia artificial",
+      "beats": [
+        "Una multa récord de 1000 millones de dólares de la FTC obligó a la empresa a cambiar de opinión",
+        "Activaron Gemini en cuentas infantiles sin permiso y sin dejar apagar la IA en los colegios",
+        "Lo que nadie dice es que tuvieron que admitir que la IA obligatoria era solo un negocio"
+      ],
+      "close": "Lee el análisis completo en el enlace del perfil"
+    },
+    "rawImageUrl": "https://i.headtopics.com/images/2026/12/17/xatakamexico/google-insist-a-en-que-no-se-pod-a-tener-un-buscad-google-insist-a-en-que-no-se-pod-a-tener-un-buscad-C63D4C2464FCF476D2C4DA9BC9F35589-16x9.webp",
+    "status": "published",
+    "createdAt": "2026-12-17T02:21:00.079Z",
+    "cardImageUrl": "/news-cards/news-rp5lbraqs-1797474060080.jpg",
+    "reelCoverUrl": "/news-cards/news-rp5lbraqs-1797474060615-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-rp5lbraqs-1797474061130-ig.jpg",
+    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/dia-google-descubrio-inteligencia-artificial-no-27t0/",
+    "publishedAt": "2026-12-17T12:12:45.964Z"
+  },
+  {
     "id": "hchf6r07i",
     "originalUrl": "https://www.semana.com/vehiculos/articulo/muestran-como-funciona-y-cuanto-vale-el-nuevo-sistema-100-autonomo-de-tesla-que-llego-a-colombia/202603/",
     "originalTitle": "Muestran cómo funciona y cuánto vale el nuevo sistema 100% autónomo de Tesla que llegó a Colombia",
@@ -22917,126 +23017,5 @@
     "instagramCardUrl": "/news-cards/news-ytbenemu2-1795671094714-ig.jpg",
     "articleUrl": "https://puntociegoglobal.pages.dev/noticias/desenlace-secuestro-cartagena-fragilidad-seguridad-urbana-e8fv/",
     "publishedAt": "2026-11-26T05:35:18.006Z"
-  },
-  {
-    "id": "6e5yzjcvr",
-    "originalUrl": "https://www.dw.com/es/trece-muertos-y-13-desaparecidos-tras-inundación-de-mina-ilegal-de-oro-en-indonesia/a-80056217?maca=spa-rss-sp-all-1122-rdf",
-    "originalTitle": "Trece muertos y 13 desaparecidos tras inundación de mina ilegal de oro en Indonesia",
-    "sourceName": "Deutsche Welle (DW)",
-    "category": "GEOPOLÍTICA",
-    "urgencyScore": 72,
-    "headline": "TRAGEDIA EN MINA ILEGAL DE ORO EN INDONESIA",
-    "subHeadline": "Trece muertos y trece desaparecidos dejó la inundación de una excavación clandestina en la isla de Java tras lluvias torrenciales.",
-    "blindSpotAngle": "La cobertura se limita a lamentar la tragedia climática, omitiendo la connivencia institucional y la voracidad económica global por los minerales extraídos al margen de la ley. Estas operaciones informales sostienen economías locales enteras ante la incapacidad estatal de ofrecer alternativas viables en el sudeste asiático.",
-    "facebookPost": "La tragedia en la mina ilegal de oro en la isla indonesia de Java vuelve a mostrar el rostro más oscuro de la extracción informal en el sudeste asiático, donde trece personas murieron y otras trece continúan desaparecidas tras quedar atrapadas por la crecida de las aguas.\n\nLa narrativa oficial culpa exclusivamente a las precipitaciones y a la precariedad de los socavones de cien metros de profundidad. Sin embargo, el verdadero punto ciego radica en la tolerancia sistémica hacia estas operaciones clandestinas, que operan a la vista de todos porque sostienen el sustento de comunidades enteras ante la ausencia total del Estado.\n\n¿Hasta qué punto el crecimiento económico global justifica mirar hacia otro lado ante la catástrofe humana y ambiental de la minería ilegal?\n\nFuente: Deutsche Welle (DW)\n\n#Indonesia #MineriaIlegal #PuntoCiego",
-    "telegramPost": "<b>TRAGEDIA EN MINA DE ORO DE INDONESIA DEJA TRECE MUERTOS</b>\n\n• <b>Qué ocurrió:</b> Trece cadáveres fueron rescatados y otras trece personas siguen desaparecidas tras la inundación de una mina ilegal en la isla de Java a causa de lluvias torrenciales.\n• <b>Por qué importa:</b> Evidencia la profunda vulnerabilidad estructural y la falta de regulación en las zonas mineras del archipiélago, donde la precariedad operativa es la norma y las alertas llegan con días de retraso.\n• <b>Qué sigue:</b> Las labores de rescate continúan en condiciones extremas mientras el gobierno enfrenta cuestionamientos sobre su capacidad para frenar la explotación clandestina de recursos.",
-    "linkedInPost": "La catástrofe en la mina de oro informal de Java expone los riesgos críticos de la economía sumergida en los mercados de materias primas del sudeste asiático. Con trece fallecidos y trece desaparecidos, el incidente subraya las deficiencias regulatorias y la falta de supervisión institucional en zonas ricas en recursos minerales. Para los inversores y analistas de riesgo país, la incapacidad de los gobiernos locales para formalizar la cadena de suministro minero perpetúa un ciclo de vulnerabilidad operativa, inestabilidad social y pasivos medioambientales incalculables.\n\nFuente: Deutsche Welle (DW)\n\n#RiesgoPais #EconomiaGlobal #PuntoCiego",
-    "blueskyPost": "Trece muertos y trece desaparecidos en una mina ilegal de oro en Java. El verdadero punto ciego no es el clima, sino la economía informal que el Estado tolera. #PuntoCiego #Geopolitica",
-    "copies": {
-      "facebook": "La tragedia en la mina ilegal de oro en la isla indonesia de Java vuelve a mostrar el rostro más oscuro de la extracción informal en el sudeste asiático, donde trece personas murieron y otras trece continúan desaparecidas tras quedar atrapadas por la crecida de las aguas.\n\nLa narrativa oficial culpa exclusivamente a las precipitaciones y a la precariedad de los socavones de cien metros de profundidad. Sin embargo, el verdadero punto ciego radica en la tolerancia sistémica hacia estas operaciones clandestinas, que operan a la vista de todos porque sostienen el sustento de comunidades enteras ante la ausencia total del Estado.\n\n¿Hasta qué punto el crecimiento económico global justifica mirar hacia otro lado ante la catástrofe humana y ambiental de la minería ilegal?\n\n#Indonesia #MineriaIlegal #PuntoCiego",
-      "telegram": "<b>TRAGEDIA EN MINA DE ORO DE INDONESIA DEJA TRECE MUERTOS</b>\n\n• <b>Qué ocurrió:</b> Trece cadáveres fueron rescatados y otras trece personas siguen desaparecidas tras la inundación de una mina ilegal en la isla de Java a causa de lluvias torrenciales.\n• <b>Por qué importa:</b> Evidencia la profunda vulnerabilidad estructural y la falta de regulación en las zonas mineras del archipiélago, donde la precariedad operativa es la norma y las alertas llegan con días de retraso.\n• <b>Qué sigue:</b> Las labores de rescate continúan en condiciones extremas mientras el gobierno enfrenta cuestionamientos sobre su capacidad para frenar la explotación clandestina de recursos.",
-      "bluesky": "Trece muertos y trece desaparecidos en una mina ilegal de oro en Java. El verdadero punto ciego no es el clima, sino la economía informal que el Estado tolera. #PuntoCiego #Geopolitica",
-      "linkedIn": "La catástrofe en la mina de oro informal de Java expone los riesgos críticos de la economía sumergida en los mercados de materias primas del sudeste asiático. Con trece fallecidos y trece desaparecidos, el incidente subraya las deficiencias regulatorias y la falta de supervisión institucional en zonas ricas en recursos minerales. Para los inversores y analistas de riesgo país, la incapacidad de los gobiernos locales para formalizar la cadena de suministro minero perpetúa un ciclo de vulnerabilidad operativa, inestabilidad social y pasivos medioambientales incalculables. #RiesgoPais #EconomiaGlobal #PuntoCiego"
-    },
-    "article": {
-      "slug": "tragedia-oculta-tras-inundacion-mina-ilegal-9ryp",
-      "title": "La tragedia oculta tras la inundación de la mina ilegal de oro en Java",
-      "dek": "Trece personas perdieron la vida y otras trece siguen desaparecidas tras quedar atrapadas en un socavón clandestino en Indonesia. Detrás de la emergencia climática se esconde una red de extracción desregulada tolerada por la necesidad económica.",
-      "keyFacts": [
-        "Trece cadáveres fueron rescatados de una mina de oro ilegal en la isla indonesia de Java.",
-        "Treinta y siete mineros se vieron afectados inicialmente, de los cuales once lograron salir a salvo.",
-        "Los pozos de excavación clandestinos alcanzan una profundidad aproximada de cien metros.",
-        "Las autoridades locales no fueron alertadas sobre el accidente hasta el martes, un día después de la inundación."
-      ],
-      "sections": [
-        {
-          "heading": "Qué pasó",
-          "paragraphs": [
-            "Trece personas murieron y otras trece permanecen desaparecidas tras la inundación de una mina de oro ilegal situada en la isla indonesia de Java, según informaron este jueves los servicios de rescate locales. Los mineros quedaron atrapados el lunes pasado después de que las lluvias torrenciales provocaran una repentina acumulación de agua dentro de los estrechos pozos de extracción.",
-            "Desiana Kartika Bahari, responsable de la agencia local de búsqueda y rescate, indicó en un comunicado que hasta la mañana del jueves se habían evacuado trece víctimas mortales. Las labores de búsqueda continúan en medio de condiciones sumamente adversas marcadas por la inestabilidad del terreno, la escasez de iluminación y la estrechez de las galerías, que alcanzan unos cien metros de profundidad."
-          ]
-        },
-        {
-          "heading": "El contexto",
-          "paragraphs": [
-            "El portavoz de la policía de Java Occidental, Hendra Rochmawan, detalló que once mineros consiguieron salir a salvo antes de que el agua inundara por completo los túneles el lunes. No obstante, la gravedad de la situación no trascendió de inmediato, ya que las autoridades solo fueron alertadas de la presencia de trabajadores atrapados hasta el martes.",
-            "Los accidentes en explotaciones mineras de este tipo son habituales en Indonesia, un archipiélago del sudeste asiático caracterizado por su riqueza en recursos minerales. En las minas que operan sin licencia oficial, las medidas de seguridad suelen ser deficientes o directamente inexistentes, exponiendo a los operarios a riesgos fatales de manera sistemática."
-          ]
-        },
-        {
-          "heading": "El punto ciego",
-          "paragraphs": [
-            "Mientras los boletines oficiales atribuyen la tragedia exclusivamente a las inclemencias meteorológicas y a la imprudencia operativa, el análisis de Punto Ciego revela una realidad más compleja. La existencia de estas minas ilegales no responde a un vacío accidental, sino a una economía de subsistencia tolerada tácitamente por las estructuras locales.",
-            "La falta de fiscalización efectiva refleja la incapacidad del Estado para proveer alternativas económicas viables en regiones periféricas. Así, la clandestinidad minera se convierte en la única vía de supervivencia para comunidades enteras, transformando la precariedad laboral en una bomba de tiempo humanitaria que solo acapara atención mediática cuando ocurre una catástrofe masiva."
-          ]
-        },
-        {
-          "heading": "Quién gana y quién pierde",
-          "paragraphs": [
-            "En este engranaje de extracción informal, los eslabones más débiles de la cadena, los mineros locales, asumen la totalidad del riesgo físico a cambio de ingresos marginales. Por otro lado, redes de intermediarios y compradores informales se benefician de la extracción de oro al margen de los controles fiscales y aduaneros del Estado.",
-            "El gobierno indonesio, en tanto, asume el costo político y operativo de gestionar emergencias recurrentes, mientras su soberanía reguladora sobre los recursos naturales se debilita frente a la proliferación de economías subterráneas imposibles de auditar."
-          ]
-        },
-        {
-          "heading": "Qué vigilar",
-          "paragraphs": [
-            "Será fundamental observar si el impacto mediático de este suceso obliga a Yakarta a desplegar operativos de control más estrictos en Java o si, por el contrario, la respuesta gubernamental se limita a un despliegue temporal de rescate sin alterar las condiciones estructurales de la minería ilegal.",
-            "Asimismo, conviene monitorear la presión sobre los precios locales del oro y las medidas de formalización que el Ministerio de Energía e Industria Mineral pueda anunciar en las próximas semanas para contener la expansión de los yacimientos clandestinos."
-          ]
-        }
-      ],
-      "tags": [
-        "Indonesia",
-        "Minera",
-        "Java",
-        "Seguridad",
-        "Economia"
-      ],
-      "sources": [
-        {
-          "name": "Deutsche Welle (DW)",
-          "title": "Trece muertos y 13 desaparecidos tras inundación de mina ilegal de oro en Indonesia",
-          "url": "https://www.dw.com/es/trece-muertos-y-13-desaparecidos-tras-inundación-de-mina-ilegal-de-oro-en-indonesia/a-80056217?maca=spa-rss-sp-all-1122-rdf"
-        },
-        {
-          "name": "DW.com",
-          "title": "Al menos 13 muertos por inundación en mina de oro en la isla indonesia de Java",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR2M4SDZYUXp5RGt0Y3hZYnlsU0hHM0h5MmF6eHFJNkFHM2hQVHR3V1BvR050OEZJSnlDdTN1MHZlX2VOSVVlcG44SXEybExHdHkxQk4tU1ZBQjVRMkdiaWx1cEUwQW5WZTdYaUcwODZuejN1WW5PWTFfM1JaektkVmJHUzhwUU1xREthOHp6YmtMWWl2dGJBOWk2MlBWVXdUNEhhLUZXOUxISDFFNzlobTJyYTQxUVEwY3dvS29n0gG-AUFVX3lxTFBZZTVCbUNiM1p6WnVxeWQ3djMycGIyMG5hVFlmWThtTUdZUTRINDlpV2xwZE5OZmpvcVNBMUVKOXpyY0VwX1ZnTklsRVFDUGs1WHlJX1ZFZjJJNXYtNldBbzBSa0RSb3lmWng3WVNEbHRLdXREOEVRei1MTll2alg5czhtMEs3a21YOUpPcXY5NGx1Nk8wNkJIeVNqQkFDcFV1RkxrbXdmWUhEMHpaU1o5T0ZrU3dPRWZ2T0EwYVE?oc=5"
-        },
-        {
-          "name": "Infobae",
-          "title": "Indonesia busca desaparecidos y sube a 13 los muertos por la inundación de una mina de oro",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ0NFNXpIUFVjSU9oTXFWeERERjY5NG55b0tmNWtEa2R5VDhvcGlCUVhoeHRvNE1mT2NZWXY0U2VWUWlnWFJqMWpSVWY1RnE4UzVfUmVDYnNPWVc0M0F0dE9uN0ZHUEJyN0NSZlRoS1F0V2sxaEtGTGJuTXVrT1ZaQzl5NDM0eGhENjMtZFBkdVh3cUdPSUFHZ0hveGsxNnVEcGZYeWxGWm0zaFh2T1g1V1pRQkFhTlVaaU1hd1hKclpEQ3JtbmtSUkRFTXRqRnROVm83cExfUV8wSE3SAfYBQVVfeXFMTXFBZ290MExveU1NcU1qdy1TM0htSDFXaTRlUWN3MF93VnUyRUNrS0V3MExNRjlqRnVmVUdqeDZiMmc2ZnJnZFhyOFVuMk9OcUI2eDBJSFcyR1NBcC1lZy16MnpnZXhldkZuVjVsZGJZeFpEdmZUVVZfWTU3SkxLeWdpN0JfOUR5d1pqMTRsNHNmSzBWQk5ZVElNSTBHNWcyNTZYb1lsdW9UeVh1NFEzejhPMnU2UFNnV0RvVmNOeW1DVzhXcklVbzF1Yk9yWmM1aG53b1hMVTdzbTJ2dnR2M1NMMGI4bGp6ekVWNjRMWXkweTlHYXB3?oc=5"
-        },
-        {
-          "name": "Quinta Fuerza",
-          "title": "Inundación en mina de oro ilegal deja seis muertos y 20 desaparecidos en Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHlnV1pUb2JwRmRDeGZTODl6akNGek8waDdCcTlVX0l0bVRjRmUyUE9VcFZvbVV2djZLYTlzamVMLUc1VW1OSjBTNFowd0dWTDYzUDFQemZmazV1RFlsVGVjRm1DTXpGdXJSU1FHZWRYTmR4b3VVQzNvLXNicGpKbUhKcUcxMjZDT1ZsRk5qbmRaRTJLRlFrSXdyVDltTlFs?oc=5"
-        },
-        {
-          "name": "Diario Río Negro",
-          "title": "Tres muertos tras la inundación de un mina de oro en Indonesia: hay 23 desaparecidos",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTTRGMnIyaENFY2N3RjlDV3ZvS2lXSm1JMW4wdDhNRVFSNkJvWnNDcloxUTdYYmVla1JiUjZneVZiRUc5eUdWczNwMVlSMnBJZ2R6ZFFfa0E5eHRia25jMzY4N3U1Z21DUTZ4OHA5eW9tNkRrZWtGTEc2bGNuQkxBTTgxVVFKLVh0RnRINU9BSnBxWVZERlFrMVhhd2lkTzFZQy1MSVB5YUhuRi11SXZmQXRoV08zYzJIQ25MZ2FObUxVV25R0gHMAUFVX3lxTE1idTBDY3pOeDJUTzhlRFU4OThWaXEtWDlmVUJoaVdrRl9JLURTV1I4ZWtzNjV1dnNmazVneFkzQ2ltRTYwNlRRVnpQM3lKTjUyUE1yN0labVF1cDI2QmcxZW1LdXF5cnVWU0VhTGxPWDNrS1ZPMmJmR0M0RHlmbkFaLTFRc0h3UDJRTlRGOXlDUEllcllteXIwVWtBTW5vSmVqdDJiVG1fQ01jX1ZtYlhaX2lnUzgyTXlzdkNDYXFkZGxpQWx3Y3JLbkZwZA?oc=5"
-        }
-      ],
-      "wordCount": 543
-    },
-    "videoScript": {
-      "hook": "Trece muertos y trece desaparecidos deja una mina ilegal en Indonesia.",
-      "beats": [
-        "Las fuertes lluvias inundaron pozos de cien metros de profundidad en la isla de Java.",
-        "Los equipos de rescate luchan contra terrenos inestables para hallar a los supervivientes.",
-        "Lo que nadie dice es que estas minas clandestinas sostienen economías locales enteras ante la ausencia del Estado."
-      ],
-      "close": "Lee el análisis completo en el enlace del perfil."
-    },
-    "rawImageUrl": "https://static.dw.com/image/80051239_6.jpg",
-    "status": "published",
-    "createdAt": "2026-11-26T05:16:56.459Z",
-    "cardImageUrl": "/news-cards/news-6e5yzjcvr-1795670216460.jpg",
-    "reelCoverUrl": "/news-cards/news-6e5yzjcvr-1795670218796-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-6e5yzjcvr-1795670219392-ig.jpg",
-    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/tragedia-oculta-tras-inundacion-mina-ilegal-9ryp/",
-    "publishedAt": "2026-11-26T05:20:42.899Z"
   }
 ]

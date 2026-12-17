@@ -575,6 +575,38 @@
   ],
   "processedSignatures": [
     {
+      "title": "GOOGLE PAGA MIL MILLONES TRAS FORZAR IA ESCOLAR",
+      "normalizedTokens": [
+        "google",
+        "paga",
+        "mil",
+        "millones",
+        "forzar",
+        "escolar"
+      ],
+      "date": "2026-12-17T12:12:29.917Z"
+    },
+    {
+      "title": "Google insistía en que no se podía tener un buscador sin IA. Un acuerdo récord de 1,000 millones de dólares con la FTC le hizo cambiar de opinión",
+      "normalizedTokens": [
+        "google",
+        "insistia",
+        "podia",
+        "tener",
+        "buscador",
+        "acuerdo",
+        "record",
+        "000",
+        "millones",
+        "dolares",
+        "ftc",
+        "hizo",
+        "cambiar",
+        "opinion"
+      ],
+      "date": "2026-12-17T12:12:29.915Z"
+    },
+    {
       "title": "KAST NOMBRA A JUAN ANDRÉS FONTAINE EN EL BANCO CENTRAL",
       "normalizedTokens": [
         "kast",
@@ -7587,38 +7619,6 @@
         "kuwait"
       ],
       "date": "2026-11-27T03:06:19.956Z"
-    },
-    {
-      "title": "TRES INFORMES EXPONEN LA CRISIS PALESTINA EN GAZA",
-      "normalizedTokens": [
-        "tres",
-        "informes",
-        "exponen",
-        "crisis",
-        "palestina",
-        "gaza"
-      ],
-      "date": "2026-11-27T02:12:21.742Z"
-    },
-    {
-      "title": "Tres informes exponen la crisis palestina: emergencia por el invierno en Gaza, denuncias de tortura y despidos de la UNRWA sin pruebas suficientes",
-      "normalizedTokens": [
-        "tres",
-        "informes",
-        "exponen",
-        "crisis",
-        "palestina",
-        "emergencia",
-        "invierno",
-        "gaza",
-        "denuncias",
-        "tortura",
-        "despidos",
-        "unrwa",
-        "pruebas",
-        "suficientes"
-      ],
-      "date": "2026-11-27T02:12:21.740Z"
     }
   ]
 }
