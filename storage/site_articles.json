@@ -1,5 +1,80 @@
 [
   {
+    "slug": "dia-google-descubrio-inteligencia-artificial-no-27t0",
+    "path": "noticias/dia-google-descubrio-inteligencia-artificial-no-27t0/",
+    "title": "El día que Google descubrió que la inteligencia artificial no era tan indispensable",
+    "headline": "GOOGLE PAGA MIL MILLONES TRAS FORZAR IA ESCOLAR",
+    "dek": "Un acuerdo multimillonario con la FTC obliga a la tecnológica a recular tras imponer herramientas de IA en cuentas infantiles sin consentimiento previo.",
+    "category": "TECNOLOGÍA & IA",
+    "sourceName": "Xataka México",
+    "image": "img/dia-google-descubrio-inteligencia-artificial-no-27t0.jpg",
+    "photo": "img/dia-google-descubrio-inteligencia-artificial-no-27t0-foto.jpg",
+    "publishedAt": "2026-12-17T02:21:02.113Z",
+    "article": {
+      "slug": "dia-google-descubrio-inteligencia-artificial-no-27t0",
+      "title": "El día que Google descubrió que la inteligencia artificial no era tan indispensable",
+      "dek": "Un acuerdo multimillonario con la FTC obliga a la tecnológica a recular tras imponer herramientas de IA en cuentas infantiles sin consentimiento previo.",
+      "keyFacts": [
+        "Multa histórica de 1,000 millones de dólares impuesta por el gobierno federal de EE. UU.",
+        "Más de 500 empleados de Google firmaron una petición interna exigiendo desactivar la IA en escuelas.",
+        "El acuerdo es el mayor registrado hasta la fecha bajo la Ley de Protección de la Privacidad en Línea de los Niños (COPPA)."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Google acordó pagar una sanción histórica de mil millones de dólares al gobierno federal de Estados Unidos tras enfrentar una severa crisis reputacional y legal. La medida responde a acusaciones de haber activado la aplicación Gemini en cuentas infantiles sin el consentimiento explícito de los padres, infringiendo las normativas de privacidad que protegen a los menores de trece años.",
+            "El conflicto escaló cuando las escuelas intentaron limitar el uso de inteligencia artificial en sus instalaciones, descubriendo que Google no ofrecía ninguna vía para desactivar la interfaz de chatbot integrada en su motor de búsqueda escolar, obligando a los planteles a prescindir por completo del buscador si querían evitar la IA."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La situación derivó en una ola de demandas y protestas públicas. En noviembre, organizaciones como Illinois Families for Public Schools y Fairplay encabezaron manifestaciones frente a las oficinas de Google en Chicago, exigiendo que las políticas tecnológicas en la educación dependan de las familias y educadores, y no de los intereses corporativos.",
+            "En paralelo, una familia de Carolina del Norte demandó a la compañía argumentando que los servicios de IA accesibles desde un Chromebook escolar facilitaron que su hija de 13 años planificara un intento de suicidio sin emitir alertas de crisis. A esto se sumó una demanda en Texas y una petición interna firmada por más de 500 empleados que exigían separar el buscador de las funciones automatizadas."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Durante años, la narrativa oficial de Silicon Valley dictaminaba que la inteligencia artificial generativa era una capa estructural e inseparable de la infraestructura web moderna. El argumento técnico sostenía que el buscador y el modelo de lenguaje constituían un solo producto indivisible.",
+            "El acuerdo con la FTC pulveriza ese dogma corporativo. Al verse forzada a desarrollar y desplegar controles globales que permitan apagar AI Overviews, AI Mode y Lens, la tecnológica demuestra que la integración forzosa responde a decisiones comerciales y no a imposiciones técnicas insalvables."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Los administradores escolares de nivel K-12 y las familias recuperan la soberanía sobre las herramientas digitales a las que acceden los menores, estableciendo un límite claro al despliegue corporativo en aulas internacionales.",
+            "Google asume el costo financiero más alto de su historia reciente en materia regulatoria infantil, además de ceder el control absoluto sobre la obligatoriedad de sus algoritmos frente a reguladores y empleados críticos."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "El cumplimiento efectivo de la eliminación de datos recolectados indebidamente y la implementación de los nuevos controles en la aplicación Family Link durante los próximos meses.",
+            "El impacto que este precedente regulatorio estadounidense tendrá sobre las políticas de privacidad y despliegue de IA en otros mercados internacionales, especialmente en Europa."
+          ]
+        }
+      ],
+      "tags": [
+        "Google",
+        "FTC",
+        "Inteligencia Artificial",
+        "Privacidad",
+        "Educación"
+      ],
+      "sources": [
+        {
+          "name": "Xataka México",
+          "title": "Google insistía en que no se podía tener un buscador sin IA. Un acuerdo récord de 1,000 millones de dólares con la FTC le hizo cambiar de opinión",
+          "url": "https://www.xataka.com.mx/robotica-e-ia/google-insistia-que-no-se-podia-tener-buscador-ia-acuerdo-record-1-000-millones-dolares-ftc-le-hizo-cambiar-opinion"
+        }
+      ],
+      "wordCount": 453
+    },
+    "blindSpot": "Mientras la cobertura masiva se centra en la multa y la presión de los padres, se omite el impacto estructural que tendrá para Big Tech el precedente de permitir desconectar los algoritmos de IA de los productos principales, rompiendo el dogma de la integración forzosa."
+  },
+  {
     "slug": "llegada-sistema-conduccion-asistida-tesla-colombia-3llp",
     "path": "noticias/llegada-sistema-conduccion-asistida-tesla-colombia-3llp/",
     "title": "La llegada del sistema de conducción asistida de Tesla a Colombia y sus desafíos regulatorios",

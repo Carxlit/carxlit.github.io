@@ -1,14 +1,4 @@
 {
-  "ff2c5c95f70d1d71:2kt8rnd17": {
-    "relevant": true,
-    "reason": "Muestra a personas colaborando con cajas, lo cual ilustra el trabajo de los voluntarios mencionado en el contexto.",
-    "at": "2026-11-10T20:44:19.404Z"
-  },
-  "636a4e59d8f7e05c:s4yxhyi0o": {
-    "relevant": true,
-    "reason": "La imagen muestra a un agente de ICE con uniforme y un avión de deportación, lo cual ilustra adecuadamente la estrategia migratoria de la administración estadounidense.",
-    "at": "2026-11-10T22:09:51.129Z"
-  },
   "4513ab06a0adfd16:r9ak2pvqn": {
     "relevant": true,
     "reason": "Muestra una entrevista a una autoridad local y una vista aérea de los daños en Pereira, Colombia, tres meses después del sismo.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "Muestra el interior de un vehículo Tesla operando con la interfaz de su sistema de conducción supervisada en marcha.",
     "at": "2026-12-17T01:10:36.833Z"
+  },
+  "028a9e75484337eb:rp5lbraqs": {
+    "relevant": false,
+    "reason": "Es un logotipo genérico superpuesto que no representa los hechos del titular.",
+    "at": "2026-12-17T02:20:36.977Z"
+  },
+  "4be583e2343cb9f6:rp5lbraqs": {
+    "relevant": true,
+    "reason": "Muestra el logotipo de Google superpuesto a un aula con estudiantes, representando directamente a la compañía y el entorno escolar de la noticia.",
+    "at": "2026-12-17T02:20:58.259Z"
   }
 }
