@@ -1,9 +1,4 @@
 {
-  "513ae98b47a86255:csda2k0rg": {
-    "relevant": true,
-    "reason": "la imagen muestra el grave accidente vial múltiple ocurrido en Bulgaria, que es el tema central del titular.",
-    "at": "2026-11-10T17:56:15.526Z"
-  },
   "3441e67020a63754:9utwo3ssl": {
     "relevant": true,
     "reason": "Muestra directamente a Pete Hegseth, el sujeto principal de la noticia, en un entorno de audiencia oficial.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a Donald Trump y Xi Jinping juntos en un evento oficial, coincidiendo con los protagonistas de la noticia.",
     "at": "2026-12-16T23:06:44.053Z"
+  },
+  "96d171c1ac6a7964:pmzmw1h2n": {
+    "relevant": true,
+    "reason": "La imagen muestra a Donald Trump y a líderes políticos colombianos en un contexto diplomático que coincide con el anuncio de un acuerdo comercial bilateral.",
+    "at": "2026-12-17T00:04:32.485Z"
   }
 }
