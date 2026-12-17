@@ -1,14 +1,4 @@
 {
-  "4513ab06a0adfd16:r9ak2pvqn": {
-    "relevant": true,
-    "reason": "Muestra una entrevista a una autoridad local y una vista aérea de los daños en Pereira, Colombia, tres meses después del sismo.",
-    "at": "2026-11-11T05:01:25.022Z"
-  },
-  "ec96d45be7007c7a:pjz1t5n4e": {
-    "relevant": false,
-    "reason": "No es posible verificar que la persona o el lugar de la imagen correspondan directamente a los acusados por la justicia estadounidense en esta noticia.",
-    "at": "2026-11-11T06:32:30.140Z"
-  },
   "98f91c38887733c2:pjz1t5n4e": {
     "relevant": true,
     "reason": "La imagen muestra los retratos policiales de los tres acusados mencionados en la noticia.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "Muestra el logotipo de Google superpuesto a un aula con estudiantes, representando directamente a la compañía y el entorno escolar de la noticia.",
     "at": "2026-12-17T02:20:58.259Z"
+  },
+  "d3f192116b675a12:a5ykx12l0": {
+    "relevant": false,
+    "reason": "La imagen muestra soldados israelíes y personal médico de Magen David Adom, no a los cascos azules de Nepal mencionados en el titular.",
+    "at": "2026-12-17T03:22:35.905Z"
+  },
+  "5a06fb8134f0f1aa:a5ykx12l0": {
+    "relevant": false,
+    "reason": "La imagen muestra destrucción urbana por bombardeos en Gaza, lo cual no corresponde con la zona desmilitarizada del Golán mencionada en el titular.",
+    "at": "2026-12-17T03:22:41.179Z"
   }
 }

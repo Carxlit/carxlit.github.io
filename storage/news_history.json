@@ -565,9 +565,40 @@
     "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
     "https://www.eltiempo.com/mundo/eeuu-y-canada/abelardo-de-la-espriella-anuncia-acuerdo-entre-colombia-y-ee-uu-para-eliminar-aranceles-mas-del-80-de-las-exportaciones-entraria-sin-impuestos-3609881",
     "https://www.semana.com/vehiculos/articulo/muestran-como-funciona-y-cuanto-vale-el-nuevo-sistema-100-autonomo-de-tesla-que-llego-a-colombia/202603/",
-    "https://www.xataka.com.mx/robotica-e-ia/google-insistia-que-no-se-podia-tener-buscador-ia-acuerdo-record-1-000-millones-dolares-ftc-le-hizo-cambiar-opinion"
+    "https://www.xataka.com.mx/robotica-e-ia/google-insistia-que-no-se-podia-tener-buscador-ia-acuerdo-record-1-000-millones-dolares-ftc-le-hizo-cambiar-opinion",
+    "https://news.un.org/feed/view/en/story/2026/12/1169017"
   ],
   "processedSignatures": [
+    {
+      "title": "CUATRO CASCOS AZULES DE NEPAL MUEREN TRAS ATAQUE ISRAELÍ",
+      "normalizedTokens": [
+        "cuatro",
+        "cascos",
+        "azules",
+        "nepal",
+        "mueren",
+        "ataque",
+        "israeli"
+      ],
+      "date": "2026-12-17T03:22:43.039Z"
+    },
+    {
+      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+      "normalizedTokens": [
+        "four",
+        "nepalese",
+        "peacekeepers",
+        "killed",
+        "after",
+        "israeli",
+        "military",
+        "strikes",
+        "position",
+        "the",
+        "golan"
+      ],
+      "date": "2026-12-17T03:22:43.026Z"
+    },
     {
       "title": "GOOGLE PAGA MIL MILLONES TRAS FORZAR IA ESCOLAR",
       "normalizedTokens": [
@@ -7585,34 +7616,6 @@
         "evacuar"
       ],
       "date": "2026-11-26T13:24:28.358Z"
-    },
-    {
-      "title": "OPENAI DISPUTA HALLAZGO MATEMÁTICO Y DESENCADENA CRISIS EN LA CIENCIA",
-      "normalizedTokens": [
-        "openai",
-        "disputa",
-        "hallazgo",
-        "matematico",
-        "desencadena",
-        "crisis",
-        "ciencia"
-      ],
-      "date": "2026-11-26T12:29:27.470Z"
-    },
-    {
-      "title": "Inteligencia artificial: cómo una disputa entre matemáticos aviva el temor de que la IA pueda socavar la ciencia",
-      "normalizedTokens": [
-        "inteligencia",
-        "artificial",
-        "disputa",
-        "matematicos",
-        "aviva",
-        "temor",
-        "pueda",
-        "socavar",
-        "ciencia"
-      ],
-      "date": "2026-11-26T12:29:27.468Z"
     }
   ]
 }
