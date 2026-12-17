@@ -575,6 +575,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "KAST NOMBRA A JUAN ANDRÉS FONTAINE EN EL BANCO CENTRAL",
+      "normalizedTokens": [
+        "kast",
+        "nombra",
+        "juan",
+        "andres",
+        "fontaine",
+        "banco",
+        "central"
+      ],
+      "date": "2026-12-17T14:02:25.513Z"
+    },
+    {
+      "title": "Kast nomina a Juan Andrés Fontaine como consejero del Banco Central de Chile",
+      "normalizedTokens": [
+        "kast",
+        "nomina",
+        "juan",
+        "andres",
+        "fontaine",
+        "consejero",
+        "banco",
+        "central",
+        "chile"
+      ],
+      "date": "2026-12-17T14:02:25.510Z"
+    },
+    {
       "title": "CUATRO CASCOS AZULES DE NEPAL MUEREN TRAS ATAQUE ISRAELÍ",
       "normalizedTokens": [
         "cuatro",
@@ -7598,31 +7626,6 @@
         "ucrania"
       ],
       "date": "2026-11-27T11:02:31.863Z"
-    },
-    {
-      "title": "EXPLOSIÓN EN DUCTO DE PEMEX GOLPEA A NUEVO LEÓN",
-      "normalizedTokens": [
-        "explosion",
-        "ducto",
-        "pemex",
-        "golpea",
-        "nuevo",
-        "leon"
-      ],
-      "date": "2026-11-27T05:03:18.070Z"
-    },
-    {
-      "title": "Pemex registra fuerte explosión en ducto de Nuevo León",
-      "normalizedTokens": [
-        "pemex",
-        "registra",
-        "fuerte",
-        "explosion",
-        "ducto",
-        "nuevo",
-        "leon"
-      ],
-      "date": "2026-11-27T05:03:18.062Z"
     }
   ]
 }
