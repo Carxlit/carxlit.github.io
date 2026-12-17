@@ -1,9 +1,4 @@
 {
-  "3441e67020a63754:9utwo3ssl": {
-    "relevant": true,
-    "reason": "Muestra directamente a Pete Hegseth, el sujeto principal de la noticia, en un entorno de audiencia oficial.",
-    "at": "2026-11-10T18:58:51.990Z"
-  },
   "ff2c5c95f70d1d71:2kt8rnd17": {
     "relevant": true,
     "reason": "Muestra a personas colaborando con cajas, lo cual ilustra el trabajo de los voluntarios mencionado en el contexto.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a Donald Trump y a líderes políticos colombianos en un contexto diplomático que coincide con el anuncio de un acuerdo comercial bilateral.",
     "at": "2026-12-17T00:04:32.485Z"
+  },
+  "a0bb25af62899a85:hchf6r07i": {
+    "relevant": true,
+    "reason": "Muestra el interior de un vehículo Tesla operando con la interfaz de su sistema de conducción supervisada en marcha.",
+    "at": "2026-12-17T01:10:36.833Z"
   }
 }

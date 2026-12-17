@@ -1,5 +1,101 @@
 [
   {
+    "slug": "llegada-sistema-conduccion-asistida-tesla-colombia-3llp",
+    "path": "noticias/llegada-sistema-conduccion-asistida-tesla-colombia-3llp/",
+    "title": "La llegada del sistema de conducción asistida de Tesla a Colombia y sus desafíos regulatorios",
+    "headline": "LLEGA A COLOMBIA EL SISTEMA DE CONDUCCIÓN SUPERVISADA DE TESLA",
+    "dek": "Tesla habilita su función Full Self-Driving en Colombia bajo un modelo de suscripción mensual, trasladando la responsabilidad de supervisión directa a los conductores en entornos urbanos.",
+    "category": "PODER & SOCIEDAD",
+    "sourceName": "Semana",
+    "image": "img/llegada-sistema-conduccion-asistida-tesla-colombia-3llp.jpg",
+    "photo": "img/llegada-sistema-conduccion-asistida-tesla-colombia-3llp-foto.jpg",
+    "publishedAt": "2026-12-17T01:10:41.168Z",
+    "article": {
+      "slug": "llegada-sistema-conduccion-asistida-tesla-colombia-3llp",
+      "title": "La llegada del sistema de conducción asistida de Tesla a Colombia y sus desafíos regulatorios",
+      "dek": "Tesla habilita su función Full Self-Driving en Colombia bajo un modelo de suscripción mensual, trasladando la responsabilidad de supervisión directa a los conductores en entornos urbanos.",
+      "keyFacts": [
+        "Suscripción mensual de 383.999 pesos con IVA incluido en Colombia.",
+        "Costo anual estimado de 4.607.988 pesos sujeto a cambios de tarifa.",
+        "Prueba realizada en Medellín por el usuario @soyeldeloscarros.",
+        "Actualización desplegada de forma progresiva mediante descargas remotas."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Según la información difundida por Semana, Tesla comenzó a habilitar en territorio colombiano su tecnología Full Self-Driving en modalidad supervisada. La función se distribuye a través de una actualización de software remota dirigida a los propietarios de vehículos compatibles en el país.",
+            "De acuerdo con los datos oficiales de la compañía, el servicio opera mediante una suscripción mensual fijada en 383.999 pesos, IVA incluido. Quienes decidan mantener la funcionalidad activa durante un periodo de doce meses deberán desembolsar aproximadamente 4.607.988 pesos, siempre y cuando las tarifas se mantengan estables. La contratación y cancelación se gestionan directamente desde la aplicación móvil de la marca."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El despliegue de esta tecnología de asistencia se realiza de manera progresiva, por lo que la disponibilidad efectiva depende de la configuración específica de cada vehículo y de la versión de software instalada. En el ámbito local, el sistema ya ha comenzado a ser evaluado en condiciones reales de tráfico.",
+            "Un ejemplo de ello fue la prueba documentada en Medellín por el usuario @soyeldeloscarros, cuyos registros audiovisuales mostraron al vehículo ejecutando giros y siguiendo rutas predeterminadas en la pantalla central sin la intervención directa del conductor sobre los pedales."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "A pesar de la denominación comercial de la tecnología, las especificaciones de Tesla señalan que el sistema no convierte al automóvil en un vehículo totalmente autónomo. La plataforma exige una supervisión activa permanente y monitorea la atención de la persona al volante mediante alertas.",
+            "El análisis de Punto Ciego revela que este esquema comercializador desplaza los riesgos operativos y la responsabilidad legal de las pruebas de validación algorítmica directamente hacia los consumidores en infraestructuras viales locales que no han sido adaptadas para sistemas de conducción asistida de alta complejidad."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este tablero comercial, la corporación fabricante consolida un flujo constante de ingresos recurrentes por servicios de software en nuevos mercados internacionales, ampliando su base de datos telemétricos sin necesidad de realizar inversiones físicas locales en infraestructura de pruebas.",
+            "Por otro lado, los usuarios asumen el costo financiero de la suscripción y la totalidad del riesgo legal y físico derivado de la conducción en entornos urbanos complejos, donde cualquier fallo del sistema recae sobre la responsabilidad individual del operador humano."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Resulta imperativo observar cómo evolucionarán las políticas de tránsito y las normativas de las autoridades de movilidad frente al uso masivo de software de asistencia de nivel avanzado en las principales ciudades del país.",
+            "Asimismo, será clave monitorear la estabilidad de las tarifas de suscripción y la respuesta de los seguros ante siniestros viales donde se encuentren involucrados vehículos operando bajo estas funciones automatizadas."
+          ]
+        }
+      ],
+      "tags": [
+        "Tesla",
+        "Colombia",
+        "Movilidad",
+        "Tecnología",
+        "Economía"
+      ],
+      "sources": [
+        {
+          "name": "Semana",
+          "title": "Muestran cómo funciona y cuánto vale el nuevo sistema 100% autónomo de Tesla que llegó a Colombia",
+          "url": "https://www.semana.com/vehiculos/articulo/muestran-como-funciona-y-cuanto-vale-el-nuevo-sistema-100-autonomo-de-tesla-que-llego-a-colombia/202603/"
+        },
+        {
+          "name": "Revista Semana",
+          "title": "Muestran cómo funciona y cuánto vale el nuevo sistema 100% autónomo de Tesla que llegó a Colombia",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWk05ZllWNHZmNVBWQ3h1eDF2bjMzQzBTUGwwblBuSm56ck9fN214RHZCWFZZVjM0YmlaQmtxYmRRS0RrYW8tTnJ5UU5MZmlXbTJ0SzQtdEhZbDlKMVUtdHhRQ0lpV09fZy1IUUZkOFNuSEJOVlZwUS1LTFB3cVFIcGo1SXhYNm92b01qa1dsbldWTUNpU3JzVm5JUmRnQlcwTnR0WWxMcFJuMnNzcWswaUw2dGNaY1YtNVdpSzV6V3hieVRLWGRsUHd2Uk1Zb0NjTVd5SkNxcHpybHQyS3BZ?oc=5"
+        },
+        {
+          "name": "OrcaRouter",
+          "title": "Muse Video 2 vs Google Veo 3.1: Precio, Elo, Límites",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsejhZZGhRSzJqQ0E5dUV3ZHB0VF9wYnkzVFlPOGtGbWR6a24wNFMzTXNSSFFTbmhwU29rbkIxTWFQNWtOMlItbFBrb1Jkc3NXRnJRMllQaDh2WFhQcm1vVHR5Rmx6SU5zYmZFVW10YVFDUQ?oc=5"
+        },
+        {
+          "name": "El Ecosistema Startup",
+          "title": "Money Talks: startup que monetiza superfans musicales",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcVF6RGZjMXl4TlVzVkdNQ2VhQUE1aDVJbFdpRTNndXN6R2w2QnNiZUgyeVNvdWJ2akthYk5Ca294Z0RzQ0lzRWM5S3A2UlpPY1ZKV0c4MXgwcUtaOW16cnlJUjM3dHdXLUcteGhnQ0ptOF9iOFVZR0NCM0lKeUkxMnBJVDFHaTNWek9Z?oc=5"
+        },
+        {
+          "name": "Fello AI",
+          "title": "Reseña de Viro AI: ¿Es legítimo, gratuito y realmente ecológico?",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8yb3NBTk9taFlDblV1ZkZHaGg3NFNMWXE5U0xLbkxvQXhGSXVPREpHTmtUMUFCeDZDaC15UWtDY0Z6MVRrZU5VOEFvaDJzbFk?oc=5"
+        }
+      ],
+      "wordCount": 451
+    },
+    "blindSpot": "La comercialización del sistema como un software de suscripción mensual oculta un vacío normativo profundo en las ciudades latinoamericanas sobre la responsabilidad legal ante siniestros viales. Mientras se promociona como autonomía total, la letra pequeña exige vigilancia humana constante sin que las autoridades locales cuenten con marcos técnicos para auditar algoritmos de conducción."
+  },
+  {
     "slug": "costo-estrategico-detras-exencion-arancelaria-acordada-th78",
     "path": "noticias/costo-estrategico-detras-exencion-arancelaria-acordada-th78/",
     "title": "El costo estratégico detrás de la exención arancelaria acordada entre Bogotá y Washington",

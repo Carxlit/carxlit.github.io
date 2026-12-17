@@ -563,9 +563,39 @@
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY01EeC0ydjN2U0hnNjc1OEEzX19VcGdXdmRfaHNfbzA5TGxkMHNGemN5a254ZWtNdUxrTjNFdlRrczZPVFJMa3M5amlFVW0yWXJKNVIxU015eUFYenAtMWdMM19yTG9LbGJPN09CVm1TMktYRXpiVUY4Qm84RDZBT2VEd0dmTjVybnRabHphVVdaVUkyemIwSUlsYXNtZmMtUmkxVFpB?oc=5",
     "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
     "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-    "https://www.eltiempo.com/mundo/eeuu-y-canada/abelardo-de-la-espriella-anuncia-acuerdo-entre-colombia-y-ee-uu-para-eliminar-aranceles-mas-del-80-de-las-exportaciones-entraria-sin-impuestos-3609881"
+    "https://www.eltiempo.com/mundo/eeuu-y-canada/abelardo-de-la-espriella-anuncia-acuerdo-entre-colombia-y-ee-uu-para-eliminar-aranceles-mas-del-80-de-las-exportaciones-entraria-sin-impuestos-3609881",
+    "https://www.semana.com/vehiculos/articulo/muestran-como-funciona-y-cuanto-vale-el-nuevo-sistema-100-autonomo-de-tesla-que-llego-a-colombia/202603/"
   ],
   "processedSignatures": [
+    {
+      "title": "LLEGA A COLOMBIA EL SISTEMA DE CONDUCCIÓN SUPERVISADA DE TESLA",
+      "normalizedTokens": [
+        "llega",
+        "colombia",
+        "sistema",
+        "conduccion",
+        "supervisada",
+        "tesla"
+      ],
+      "date": "2026-12-17T01:10:41.457Z"
+    },
+    {
+      "title": "Muestran cómo funciona y cuánto vale el nuevo sistema 100% autónomo de Tesla que llegó a Colombia",
+      "normalizedTokens": [
+        "muestran",
+        "funciona",
+        "cuanto",
+        "vale",
+        "nuevo",
+        "sistema",
+        "100",
+        "autonomo",
+        "tesla",
+        "llego",
+        "colombia"
+      ],
+      "date": "2026-12-17T01:10:41.454Z"
+    },
     {
       "title": "COLOMBIA Y ESTADOS UNIDOS ACUERDAN ARANCEL CERO EN EXPORTACIONES",
       "normalizedTokens": [
@@ -7580,34 +7610,6 @@
         "chinas"
       ],
       "date": "2026-11-26T11:07:29.183Z"
-    },
-    {
-      "title": "TRAGEDIA VIAL EN EL CAIRO EXPONE INFRAESTRUCTURA VULNERABLE",
-      "normalizedTokens": [
-        "tragedia",
-        "vial",
-        "cairo",
-        "expone",
-        "infraestructura",
-        "vulnerable"
-      ],
-      "date": "2026-11-26T05:46:19.301Z"
-    },
-    {
-      "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
-      "normalizedTokens": [
-        "thirty",
-        "one",
-        "killed",
-        "massive",
-        "fire",
-        "fuel",
-        "tanker",
-        "crashes",
-        "cairo",
-        "highway"
-      ],
-      "date": "2026-11-26T05:46:19.300Z"
     }
   ]
 }
