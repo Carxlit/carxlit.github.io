@@ -1,9 +1,4 @@
 {
-  "2022150a3cbc54dc:mot42jtdj": {
-    "relevant": true,
-    "reason": "Muestra microchips y circuitos impresos, que están directamente relacionados con la fabricación de semiconductores de TSMC y la industria de inteligencia artificial.",
-    "at": "2026-11-11T13:40:13.794Z"
-  },
   "824fe3519317dc3f:e7zxdrb1q": {
     "relevant": false,
     "reason": "la imagen muestra los efectos del conflicto en Ucrania y no las negociaciones o diplomáticos de Moscú y Washington a los que hace referencia el titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra el deslizamiento de tierra (alud) en Huancavelica, Perú, que sepultó viviendas, coincidiendo exactamente con el suceso descrito en el titular y el contexto.",
     "at": "2026-12-18T05:03:51.715Z"
+  },
+  "bc5947d66bef5887:tq5kzk3dv": {
+    "relevant": true,
+    "reason": "Muestra un memorial con fotos y ofrendas florales relacionado con el atentado en Bondi, Australia.",
+    "at": "2026-12-18T05:16:37.948Z"
   }
 }
