@@ -25998,11 +25998,52 @@
       "threads": true,
       "youtube": true
     },
-    "scheduledFor": "2026-12-18T05:03:54.482Z",
+    "scheduledFor": "2026-12-18T05:11:49.567Z",
     "status": "queued",
-    "attempts": 0,
+    "attempts": 1,
     "maxAttempts": 3,
     "createdAt": "2026-12-18T05:03:54.482Z",
-    "isBreaking": true
+    "isBreaking": true,
+    "lastAttemptAt": "2026-12-18T05:05:19.908Z",
+    "results": {
+      "facebook": {
+        "success": true,
+        "postId": "122120753481532441",
+        "simulated": false
+      },
+      "telegram": {
+        "success": false,
+        "error": "The operation was aborted due to timeout"
+      },
+      "bluesky": {
+        "success": true,
+        "simulated": false,
+        "uri": "at://did:plc:yuuycuqoj4oddtxoqs7qprnq/app.bsky.feed.post/3n4w7we7dha23"
+      },
+      "instagram": {
+        "success": true,
+        "mediaId": "18086544671345255",
+        "permalink": "https://www.instagram.com/reel/DhE91o1R5iV/"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: solo post con imagen"
+      },
+      "mastodon": {
+        "success": true,
+        "url": "https://mastodon.social/@PuntoCiego/117805581251469701"
+      },
+      "threads": {
+        "success": true,
+        "postId": "18407543062200937"
+      },
+      "youtube": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: no se sube a YouTube"
+      }
+    },
+    "error": "Reintento 1/3: telegram: The operation was aborted due to timeout"
   }
 ]
