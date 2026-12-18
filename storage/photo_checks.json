@@ -1,9 +1,4 @@
 {
-  "9fb1bc05c8816119:2dpze7dhv": {
-    "relevant": false,
-    "reason": "La imagen muestra monedas de peso mexicano (con la ceca M° de México) y no moneda chilena o elementos relacionados con el Banco Central de Chile.",
-    "at": "2026-11-11T12:32:27.294Z"
-  },
   "2e3771f4bb224521:2dpze7dhv": {
     "relevant": false,
     "reason": "el texto superpuesto en la imagen indica una tasa del 11,25%, lo cual contradice la cifra del 4,5% anunciada en el titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a Poncho de Nigris, promotor y figura clave relacionada directamente con el evento Ring Royale mencionado en la noticia.",
     "at": "2026-12-18T02:17:13.851Z"
+  },
+  "c5593e8a9d7624ff:iw4cfktmx": {
+    "relevant": true,
+    "reason": "La imagen muestra un mapa de Chile resaltando el país y un sismograma, lo cual ilustra adecuadamente una noticia sobre un sismo en el país.",
+    "at": "2026-12-18T03:29:03.091Z"
   }
 }

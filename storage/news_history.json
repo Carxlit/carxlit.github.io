@@ -575,9 +575,35 @@
     "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TaFJfWEZ4MmZSTzNMRlNrOWV2UXkxVHlnUmxEOEg5YTZuemZpbUVWUnBhZHdJaW9XOFdZMXhnX2s0OW5yTUtvTUdGdmVveVFPQTA3U200SWdUdGZBX0tjbTczWUlTTGJ1RGxtWURpRy1TSjd1U1cxcA?oc=5",
     "https://www.xataka.com.mx/robotica-e-ia/anthropic-apuesta-100-millones-dolares-a-que-claude-puede-hacer-biologia-que-hizo-matematicas",
-    "https://www.infobae.com/mexico/2026/12/18/ellos-son-los-conductores-para-ring-royale-2-ambos-vienen-de-la-casa-de-los-famosos-mexico/"
+    "https://www.infobae.com/mexico/2026/12/18/ellos-son-los-conductores-para-ring-royale-2-ambos-vienen-de-la-casa-de-los-famosos-mexico/",
+    "https://www.infobae.com/noticias/2026/12/18/sismo-de-magnitud-41-sacude-en-camina-este-jueves-17-de-diciembre/"
   ],
   "processedSignatures": [
+    {
+      "title": "SISMO EN CAMIÑA PONE A PRUEBA RESILIENCIA SÍSMICA CHILENA",
+      "normalizedTokens": [
+        "sismo",
+        "camina",
+        "pone",
+        "prueba",
+        "resiliencia",
+        "sismica",
+        "chilena"
+      ],
+      "date": "2026-12-18T03:29:07.456Z"
+    },
+    {
+      "title": "Sismo de magnitud 4.1 sacude en Camiña este jueves 17 de diciembre",
+      "normalizedTokens": [
+        "sismo",
+        "magnitud",
+        "sacude",
+        "camina",
+        "jueves",
+        "diciembre"
+      ],
+      "date": "2026-12-18T03:29:07.453Z"
+    },
     {
       "title": "DEL REALITY AL RING EL NEGOCIO DEL ESPECTÁCULO EN MONTERREY",
       "normalizedTokens": [
@@ -7599,35 +7625,6 @@
         "kuwait"
       ],
       "date": "2026-11-27T13:54:27.723Z"
-    },
-    {
-      "title": "RUSIA INTENSIFICA ATAQUES CONTRA LA INFRAESTRUCTURA HÍDRICA Y ENERGÉTICA UCRANIANA",
-      "normalizedTokens": [
-        "rusia",
-        "intensifica",
-        "ataques",
-        "infraestructura",
-        "hidrica",
-        "energetica",
-        "ucraniana"
-      ],
-      "date": "2026-11-27T12:54:31.096Z"
-    },
-    {
-      "title": "Al menos dos muertos en un ataque ruso contra la red de suministro de agua en la provincia de Chernígov",
-      "normalizedTokens": [
-        "menos",
-        "dos",
-        "muertos",
-        "ataque",
-        "ruso",
-        "red",
-        "suministro",
-        "agua",
-        "provincia",
-        "chernigov"
-      ],
-      "date": "2026-11-27T12:54:31.086Z"
     }
   ]
 }
