@@ -1,9 +1,4 @@
 {
-  "2e3771f4bb224521:2dpze7dhv": {
-    "relevant": false,
-    "reason": "el texto superpuesto en la imagen indica una tasa del 11,25%, lo cual contradice la cifra del 4,5% anunciada en el titular.",
-    "at": "2026-11-11T12:32:58.396Z"
-  },
   "2022150a3cbc54dc:mot42jtdj": {
     "relevant": true,
     "reason": "Muestra microchips y circuitos impresos, que están directamente relacionados con la fabricación de semiconductores de TSMC y la industria de inteligencia artificial.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra un mapa de Chile resaltando el país y un sismograma, lo cual ilustra adecuadamente una noticia sobre un sismo en el país.",
     "at": "2026-12-18T03:29:03.091Z"
+  },
+  "05fa0345b7b9adc2:wjhq45d9m": {
+    "relevant": true,
+    "reason": "Muestra el deslizamiento de tierra (alud) en Huancavelica, Perú, que sepultó viviendas, coincidiendo exactamente con el suceso descrito en el titular y el contexto.",
+    "at": "2026-12-18T05:03:51.715Z"
   }
 }

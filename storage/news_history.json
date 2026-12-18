@@ -576,9 +576,40 @@
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TaFJfWEZ4MmZSTzNMRlNrOWV2UXkxVHlnUmxEOEg5YTZuemZpbUVWUnBhZHdJaW9XOFdZMXhnX2s0OW5yTUtvTUdGdmVveVFPQTA3U200SWdUdGZBX0tjbTczWUlTTGJ1RGxtWURpRy1TSjd1U1cxcA?oc=5",
     "https://www.xataka.com.mx/robotica-e-ia/anthropic-apuesta-100-millones-dolares-a-que-claude-puede-hacer-biologia-que-hizo-matematicas",
     "https://www.infobae.com/mexico/2026/12/18/ellos-son-los-conductores-para-ring-royale-2-ambos-vienen-de-la-casa-de-los-famosos-mexico/",
-    "https://www.infobae.com/noticias/2026/12/18/sismo-de-magnitud-41-sacude-en-camina-este-jueves-17-de-diciembre/"
+    "https://www.infobae.com/noticias/2026/12/18/sismo-de-magnitud-41-sacude-en-camina-este-jueves-17-de-diciembre/",
+    "https://es.euronews.com/2026/12/17/alud-sur-peru-deja-menos-13-muertos-4-desaparecidos-plena-emergencia-el-nino"
   ],
   "processedSignatures": [
+    {
+      "title": "UN ALUD EN HUANCAVELICA DEJA TRECE MUERTOS Y EVIDENCIA VULNERABILIDAD ESTATAL",
+      "normalizedTokens": [
+        "alud",
+        "huancavelica",
+        "deja",
+        "trece",
+        "muertos",
+        "evidencia",
+        "vulnerabilidad",
+        "estatal"
+      ],
+      "date": "2026-12-18T05:03:54.503Z"
+    },
+    {
+      "title": "Un alud en el sur de Perú deja al menos 13 muertos y 4 desaparecidos en plena emergencia por El Niño",
+      "normalizedTokens": [
+        "alud",
+        "sur",
+        "peru",
+        "deja",
+        "menos",
+        "muertos",
+        "desaparecidos",
+        "plena",
+        "emergencia",
+        "nino"
+      ],
+      "date": "2026-12-18T05:03:54.500Z"
+    },
     {
       "title": "SISMO EN CAMIÑA PONE A PRUEBA RESILIENCIA SÍSMICA CHILENA",
       "normalizedTokens": [
@@ -7599,32 +7630,6 @@
         "fisica"
       ],
       "date": "2026-11-27T23:05:52.708Z"
-    },
-    {
-      "title": "ATAQUE IRANÍ EN KUWAIT MATA A TÉCNICOS PRIVADOS EUROPEOS",
-      "normalizedTokens": [
-        "ataque",
-        "irani",
-        "kuwait",
-        "mata",
-        "tecnicos",
-        "privados",
-        "europeos"
-      ],
-      "date": "2026-11-27T13:54:27.725Z"
-    },
-    {
-      "title": "Dos italianos mueren en ataque iraní con drones en Kuwait",
-      "normalizedTokens": [
-        "dos",
-        "italianos",
-        "mueren",
-        "ataque",
-        "irani",
-        "drones",
-        "kuwait"
-      ],
-      "date": "2026-11-27T13:54:27.723Z"
     }
   ]
 }
