@@ -1,5 +1,124 @@
 [
   {
+    "id": "zg87f8tf6",
+    "originalUrl": "https://www.xataka.com.mx/robotica-e-ia/anthropic-apuesta-100-millones-dolares-a-que-claude-puede-hacer-biologia-que-hizo-matematicas",
+    "originalTitle": "Anthropic apuesta 100 millones de dólares a que Claude puede hacer con la biología lo que ya hizo con las matemáticas",
+    "sourceName": "Xataka México",
+    "category": "TECNOLOGÍA & IA",
+    "urgencyScore": 84,
+    "headline": "ANTHROPIC LANZA 100 MILLONES PARA VALIDAR HIPÓTESIS DE IA",
+    "subHeadline": "La compañía despliega miles de agentes de Claude para generar un catálogo de conjeturas biológicas y financia experimentos académicos.",
+    "blindSpotAngle": "Mientras se celebra la apertura científica y la colaboración filantrópica, la estrategia es una externalización masiva del trabajo de laboratorio y validación de propiedad intelectual. Anthropic utiliza a la academia para entrenar implícitamente su ventaja competitiva en biotecnología sin asumir los riesgos operativos directos.",
+    "facebookPost": "Anthropic acaba de presentar un catálogo con 270 conjeturas biológicas generadas por Claude tras analizar millones de pistas genómicas. Para comprobarlas en el mundo real, la empresa puso sobre la mesa un fondo de 100 millones de dólares en subvenciones destinadas a investigadores académicos que quieran hacer el trabajo de laboratorio.\n\nLa narrativa oficial celebra este hito como un triunfo de la ciencia abierta y la colaboración sin fines de lucro, donde los laboratorios mantienen la propiedad de sus datos y publican libremente en seis meses.\n\nEl punto ciego operativo es evidente: la compañía logra que cientos de científicos validen de forma gratuita y descentralizada la precisión de sus modelos en un sector tan crítico como la biotecnología, blindándose de los costes y riesgos regulatorios directos.\n\n¿Hasta qué punto la investigación académica independiente está cediendo su agenda a los intereses de las grandes corporaciones de IA?\n\nFuente: Xataka México\n\n#TecnologíaIA #BiologíaComputacional #PuntoCiego",
+    "telegramPost": "<b>ANTHROPIC FINANCIA LA VALIDACIÓN DE IA BIOLÓGICA</b>\n\n• <b>Qué ocurrió:</b> Anthropic lanzó un catálogo con 270 conjeturas biológicas generadas por agentes de Claude y abrió un fondo de 100 millones de dólares para subvencionar experimentos académicos de validación.\n• <b>Por qué importa:</b> La iniciativa traslada la computación avanzada de modelos lingüísticos al descubrimiento genómico y de proteínas, buscando replicar en biología el éxito obtenido previamente en matemáticas.\n• <b>Qué sigue:</b> Los laboratorios seleccionados recibirán financiación y créditos de plataforma, obligándose a publicar resultados en seis meses para alimentar indirectamente el ecosistema de datos de la compañía.",
+    "linkedInPost": "La incursión de Anthropic en la biología computacional mediante un fondo de 100 millones de dólares para investigadores académicos redefine la dinámica entre capital privado e investigación fundamental. Al financiar pruebas de laboratorio a cambio de validar conjeturas generadas por inteligencia artificial, la compañía externaliza el riesgo de I+D mientras consolida su infraestructura tecnológica en el sector científico. Las implicaciones para la propiedad intelectual y la soberanía de los datos académicos abren un debate urgente sobre el control de las próximas fronteras biotecnológicas.\n\nFuente: Xataka México\n\n#InteligenciaArtificial #Biotecnología #PuntoCiego",
+    "blueskyPost": "Anthropic destina 100 millones para que científicos validen en laboratorio las conjeturas biológicas de Claude. El verdadero objetivo: externalizar el coste de validación y entrenar su ventaja competitiva en biotecnología. #PuntoCiego #TecnologíaIA",
+    "copies": {
+      "facebook": "Anthropic acaba de presentar un catálogo con 270 conjeturas biológicas generadas por Claude tras analizar millones de pistas genómicas. Para comprobarlas en el mundo real, la empresa puso sobre la mesa un fondo de 100 millones de dólares en subvenciones destinadas a investigadores académicos que quieran hacer el trabajo de laboratorio.\n\nLa narrativa oficial celebra este hito como un triunfo de la ciencia abierta y la colaboración sin fines de lucro, donde los laboratorios mantienen la propiedad de sus datos y publican libremente en seis meses.\n\nEl punto ciego operativo es evidente: la compañía logra que cientos de científicos validen de forma gratuita y descentralizada la precisión de sus modelos en un sector tan crítico como la biotecnología, blindándose de los costes y riesgos regulatorios directos.\n\n¿Hasta qué punto la investigación académica independiente está cediendo su agenda a los intereses de las grandes corporaciones de IA? #TecnologíaIA #BiologíaComputacional #PuntoCiego",
+      "telegram": "<b>ANTHROPIC FINANCIA LA VALIDACIÓN DE IA BIOLÓGICA</b>\n\n• <b>Qué ocurrió:</b> Anthropic lanzó un catálogo con 270 conjeturas biológicas generadas por agentes de Claude y abrió un fondo de 100 millones de dólares para subvencionar experimentos académicos de validación.\n• <b>Por qué importa:</b> La iniciativa traslada la computación avanzada de modelos lingüísticos al descubrimiento genómico y de proteínas, buscando replicar en biología el éxito obtenido previamente en matemáticas.\n• <b>Qué sigue:</b> Los laboratorios seleccionados recibirán financiación y créditos de plataforma, obligándose a publicar resultados en seis meses para alimentar indirectamente el ecosistema de datos de la compañía.",
+      "bluesky": "Anthropic destina 100 millones para que científicos validen en laboratorio las conjeturas biológicas de Claude. El verdadero objetivo: externalizar el coste de validación y entrenar su ventaja competitiva en biotecnología. #PuntoCiego #TecnologíaIA",
+      "linkedIn": "La incursión de Anthropic en la biología computacional mediante un fondo de 100 millones de dólares para investigadores académicos redefine la dinámica entre capital privado e investigación fundamental. Al financiar pruebas de laboratorio a cambio de validar conjeturas generadas por inteligencia artificial, la compañía externaliza el riesgo de I+D mientras consolida su infraestructura tecnológica en el sector científico. Las implicaciones para la propiedad intelectual y la soberanía de los datos académicos abren un debate urgente sobre el control de las próximas fronteras biotecnológicas. #InteligenciaArtificial #Biotecnología #PuntoCiego"
+    },
+    "article": {
+      "slug": "anthropic-apuesta-100-millones-dolares-claude-diwz",
+      "title": "Anthropic apuesta 100 millones de dólares a que Claude puede transformar la biología",
+      "dek": "La empresa despliega un catálogo de conjeturas biológicas generadas por inteligencia artificial y financia a laboratorios académicos para comprobarlas en el mundo real.",
+      "keyFacts": [
+        "Anthropic lanzó un catálogo inicial con 270 conjeturas biológicas seleccionadas a partir de 2,3 millones de pistas únicas.",
+        "La compañía ofrece hasta 100 millones de dólares en subvenciones para investigadores académicos y sin ánimo de lucro.",
+        "Cada propuesta seleccionada recibe 120.000 dólares en efectivo y 100.000 dólares en créditos para la plataforma Claude.",
+        "Los laboratorios beneficiarios conservan la propiedad total de sus datos y deben compartir sus hallazgos en un plazo de seis meses."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Según informó Xataka México, el equipo de biología molecular de Anthropic desplegó miles de agentes de Claude durante dos meses para analizar bases de datos públicas de genomas y estructuras de proteínas. La instrucción impartida a los modelos fue simple: buscar patrones novedosos, inusuales o sin precedentes capaces de modificar la comprensión actual de la biología.",
+            "El proceso arrojó alrededor de 2,3 millones de pistas únicas. Tras el filtrado realizado por biólogos humanos para retener las más prometedoras, la compañía consolidó un catálogo inicial de 270 conjeturas. Para comprobar su veracidad en el mundo real, Anthropic anunció un programa de subvenciones dotado con hasta 100 millones de dólares dirigido exclusivamente a investigadores afiliados a instituciones académicas, públicas o de investigación sin fines de lucro."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El desarrollo de capacidades científicas avanzadas en los modelos de lenguaje ha sido una de las prioridades de los principales actores del sector tecnológico. Mientras fuentes del mercado como MarketScreener y El Ecosistema Startup reportan los movimientos financieros de la compañía en Wall Street y sus rondas de capital para infraestructura de chips con Nvidia, la diversificación hacia aplicaciones científicas busca demostrar utilidad práctica más allá del software convencional.",
+            "Anthropic define una conjetura como una afirmación científica más desarrollada que una hipótesis simple, respaldada por evidencia sólida aunque pendiente de revisión por pares o confirmación experimental. El laboratorio interno de la empresa ya obtuvo evidencia preliminar que respalda cuatro de estas conjeturas, incluyendo enzimas cortadoras de ADN guiadas por ARN y proteínas de coral capaces de degradar ADN viral."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La narrativa corporativa y la cobertura mediática habitual presentan la iniciativa como un ejercicio de filantropía científica abierta. Sin embargo, el análisis de Punto Ciego revela que este mecanismo constituye una externalización altamente eficiente del riesgo de validación experimental. Al condicionar la ayuda a la utilización de su plataforma y exigir la publicación de resultados en seis meses, la compañía acelera el perfeccionamiento de sus herramientas analíticas utilizando a la academia como infraestructura gratuita de pruebas."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este tablero, los ganadores directos son los investigadores académicos que logran financiación flexible para sus laboratorios manteniendo la autoría y el crédito de sus hallazgos, tal como destacó el investigador Stephen Fried de la Universidad Johns Hopkins. Por otro lado, las entidades con fines de lucro y los investigadores independientes quedan completamente excluidos del programa.",
+            "El sector corporativo tradicional de biotecnología asume una presión indirecta al ver cómo una empresa de inteligencia artificial canaliza recursos directamente hacia la base académica para dictar los vectores prioritarios de investigación molecular."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Será fundamental observar la tasa de éxito de los experimentos financiados en los próximos meses y el cumplimiento del plazo de seis meses para la publicación de los hallazgos. Asimismo, conviene monitorear si este modelo de subvenciones condicionadas se convierte en el estándar de colaboración entre las grandes corporaciones tecnológicas y los centros públicos de investigación."
+          ]
+        }
+      ],
+      "tags": [
+        "Inteligencia Artificial",
+        "Biología Computacional",
+        "Anthropic",
+        "Biotecnología",
+        "Investigación"
+      ],
+      "sources": [
+        {
+          "name": "Xataka México",
+          "title": "Anthropic apuesta 100 millones de dólares a que Claude puede hacer con la biología lo que ya hizo con las matemáticas",
+          "url": "https://www.xataka.com.mx/robotica-e-ia/anthropic-apuesta-100-millones-dolares-a-que-claude-puede-hacer-biologia-que-hizo-matematicas"
+        },
+        {
+          "name": "El Ecosistema Startup",
+          "title": "Anthropic sube 4,7% en Wall Street y entra al Nasdaq-100",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMC1idTUzc0RPNFl2ZmVGbXBVejNIOEtRaXp4ZXZ1MTk0WXN0X1hIRFpTTjZreFctVVlYZDBSaVhqVFJRdmY3N2RUaWJNcndZaVktVXBYV3RDZUlKem90R2lvaHNWYVc4aTJ0N21KT3oyc09qSmwxdVZTNlRmaHgzTXZDcFNGenA4RzhoMUF3?oc=5"
+        },
+        {
+          "name": "BitFinanzas",
+          "title": "El S&P 500 sube con Nvidia: Anthropic busca 17.000 millones para chips",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlUEFucGd2cnFRWm15UjFrOE1KVzEzMDJMOF85d3JLOUhBNHBXaGQ3dE5MQzFBNnlLNjUxTVhOS2lxMktFREEwaXNSbzNRS3dySkxmVkk4ZHJoWEliSUdkbGk5RVM?oc=5"
+        },
+        {
+          "name": "MarketScreener España",
+          "title": "Anthropic ofrece a los científicos hasta 100 millones USD en ayudas para comprobar \"conjeturas\" biológicas",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZDJUYmJQaE9PdjJXSTRkNENrSDZCRzdHWGNPQXN0ZXE1U1c5VjlHME5wTndWdjBnc0pwSmhYUTlsQnBOdmltdVNXX1BYTEJweVhSVEViUGJPZUNKcmRfNGNYR3BUWTR5NVMyaGpSQ0pXbHo5andtRV9oRXczdnpqZ0xFS3VPM2hmSGpTclB3UXgwNHowYkFHR0lXRXNmQV9teXRjU3Nna3pwOGRqb0pFME5KSS02UGE2T3RDU3Q1eDlBckNra3FJQjRPRHd4emJ0VVBjcllPVjF1ZVBudkdJUXU1VG1aaVNRLXc?oc=5"
+        },
+        {
+          "name": "https://fomoera.com/",
+          "title": "Anthropic busca 17,000 millones de dólares para comprar chips de Nvidia, según Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGS3VQYXlSYnJCQ3hzclQ2TmFGc3JCTnh0NnEyYk40TmxtYXVaS2NfRl91bkl1bHZMakdydzRqdzIwOTdyYmFEWEFvTkFESUpzVlNEbnJMT0hJMnlzVC1fT0pTWmk5ZDc5THc?oc=5"
+        }
+      ],
+      "wordCount": 497
+    },
+    "videoScript": {
+      "hook": "Anthropic apuesta 100 millones de dólares a que su inteligencia artificial puede revolucionar la biología.",
+      "beats": [
+        "Claude generó miles de conjeturas biológicas analizando genomas y estructuras de proteínas durante dos meses.",
+        "Para comprobar si son reales, la empresa financia con 120000 dólares a laboratorios académicos independientes.",
+        "El trasfondo es claro: externalizar la validación experimental para entrenar su propia ventaja en biotecnología."
+      ],
+      "close": "Lee el análisis completo en el enlace de nuestro perfil."
+    },
+    "rawImageUrl": "https://i.blogs.es/b2c90a/pexels-ivan-s-9629691/1366_2000.jpeg",
+    "status": "published",
+    "createdAt": "2026-12-18T01:13:36.741Z",
+    "cardImageUrl": "/news-cards/news-zg87f8tf6-1797556416741.jpg",
+    "reelCoverUrl": "/news-cards/news-zg87f8tf6-1797556418124-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-zg87f8tf6-1797556418637-ig.jpg",
+    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/anthropic-apuesta-100-millones-dolares-claude-diwz/",
+    "publishedAt": "2026-12-18T11:17:45.890Z"
+  },
+  {
     "id": "qau739sq2",
     "originalUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDhGazAyWTJ4OFB6WnBtMmhWNmxsWVZycWpKWktxUlR4MzZINEt1RjNJLXA3WGExb3JZbTRFM2F5bENKRHJ4TldDdFJ2SGkzbmVtVng4Ulp6YkVtREgyN1BmNlpNY3d5TzU4T0laZ3NYVTdEQ0JJZ0RqaFNxUGRfa1RTVlFMNlFFRnl1SWFQRGRhUQ?oc=5",
     "originalTitle": "US military says strike killed three in Caribbean",
@@ -22930,118 +23049,5 @@
     "instagramCardUrl": "/news-cards/news-37cgwh024-1795741779969-ig.jpg",
     "articleUrl": "https://puntociegoglobal.pages.dev/noticias/trump-otan-redefinen-diplomacia-sobre-ucrania-yea0/",
     "publishedAt": "2026-11-27T11:02:48.408Z"
-  },
-  {
-    "id": "gfwpf71gk",
-    "originalUrl": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-registra-fuerte-explosion-en-ducto-de-nuevo-leon/",
-    "originalTitle": "Pemex registra fuerte explosión en ducto de Nuevo León",
-    "sourceName": "Bloomberg Línea",
-    "category": "ECONOMÍA GLOBAL",
-    "urgencyScore": 75,
-    "headline": "EXPLOSIÓN EN DUCTO DE PEMEX GOLPEA A NUEVO LEÓN",
-    "subHeadline": "Un tramo de 250 metros lineales de un ducto de Pemex en Cadereyta registró un fuerte incendio, evidenciando los riesgos operativos crónicos de la petrolera estatal.",
-    "blindSpotAngle": "Más allá de la respuesta de emergencia, la atención mediática ignora el impacto financiero y de seguridad industrial de una infraestructura que opera un 27% por encima de su meta de accidentes establecida, afectando directamente la estabilidad operativa de la refinería local.",
-    "facebookPost": "La petrolera estatal Pemex enfrentó un nuevo incendio en un ducto ubicado en el ejido Las Palomitas, en el municipio de Cadereyta, Nuevo León, afectando un tramo de 250 metros lineales.\n\nMientras la empresa se limita a catalogar el evento como un incidente en revisión, los antecedentes muestran que el índice de frecuencia de accidentes de la compañía se mantiene un 27% por encima de la meta establecida para el periodo, lo que pone en evidencia la fragilidad de su infraestructura crítica.\n\n¿Hasta qué punto la falta de inversión en mantenimiento preventivo terminará por colapsar la capacidad de refinación estratégica del país?\n\nFuente: Bloomberg Línea\n\n#Pemex #Cadereyta #PuntoCiego",
-    "telegramPost": "<b>INCENDIO EN DUCTO DE PEMEX EN NUEVO LEÓN</b>\n\n• <b>Qué ocurrió:</b> Un fuerte estallido afectó un tramo de 250 metros lineales de un ducto en el municipio de Cadereyta, Nuevo León, generando una densa columna de humo negro.\n• <b>Por qué importa:</b> El evento ocurre en una zona industrial clave que alberga una refinería con capacidad para procesar 275.000 barriles diarios, en medio de un historial de siniestros y metas de seguridad incumplidas.\n• <b>Qué sigue:</b> La verificación oficial del origen del siniestro por parte de personal especializado, mientras persiste la presión sobre la gestión operativa de la compañía.",
-    "linkedInPost": "El incendio registrado en el ducto de Pemex en Cadereyta, Nuevo León, pone de manifiesto los riesgos estructurales en la gestión de infraestructura crítica para el sector energético mexicano.\n\nCon un índice de frecuencia de accidentes que supera en un 27% la meta establecida, la continuidad operativa y la seguridad industrial de los activos de refinación enfrentan desafíos complejos que impactan directamente en la confianza de los mercados y en la gestión de riesgos corporativos.\n\nFuente: Bloomberg Línea\n\n#Pemex #Infraestructura #PuntoCiego",
-    "blueskyPost": "Pemex reportó un incendio en 250 metros de un ducto en Cadereyta. El índice de accidentes de la petrolera sigue 27% arriba de su meta. #PuntoCiego #Pemex",
-    "copies": {
-      "facebook": "La petrolera estatal Pemex enfrentó un nuevo incendio en un ducto ubicado en el ejido Las Palomitas, en el municipio de Cadereyta, Nuevo León, afectando un tramo de 250 metros lineales.\n\nMientras la empresa se limita a catalogar el evento como un incidente en revisión, los antecedentes muestran que el índice de frecuencia de accidentes de la compañía se mantiene un 27% por encima de la meta establecida para el periodo, lo que pone en evidencia la fragilidad de su infraestructura crítica.\n\n¿Hasta qué punto la falta de inversión en mantenimiento preventivo terminará por colapsar la capacidad de refinación estratégica del país?\n\n#Pemex #Cadereyta #PuntoCiego",
-      "telegram": "<b>INCENDIO EN DUCTO DE PEMEX EN NUEVO LEÓN</b>\n\n• <b>Qué ocurrió:</b> Un fuerte estallido afectó un tramo de 250 metros lineales de un ducto en el municipio de Cadereyta, Nuevo León, generando una densa columna de humo negro.\n• <b>Por qué importa:</b> El evento ocurre en una zona industrial clave que alberga una refinería con capacidad para procesar 275.000 barriles diarios, en medio de un historial de siniestros y metas de seguridad incumplidas.\n• <b>Qué sigue:</b> La verificación oficial del origen del siniestro por parte de personal especializado, mientras persiste la presión sobre la gestión operativa de la compañía.",
-      "bluesky": "Pemex reportó un incendio en 250 metros de un ducto en Cadereyta. El índice de accidentes de la petrolera sigue 27% arriba de su meta. #PuntoCiego #Pemex",
-      "linkedIn": "El incendio registrado en el ducto de Pemex en Cadereyta, Nuevo León, pone de manifiesto los riesgos estructurales en la gestión de infraestructura crítica para el sector energético mexicano.\n\nCon un índice de frecuencia de accidentes que supera en un 27% la meta establecida, la continuidad operativa y la seguridad industrial de los activos de refinación enfrentan desafíos complejos que impactan directamente en la confianza de los mercados y en la gestión de riesgos corporativos.\n\n#Pemex #Infraestructura #PuntoCiego"
-    },
-    "article": {
-      "slug": "explosion-cadereyta-expone-vulnerabilidad-operativa-financiera-aesq",
-      "title": "La explosión en Cadereyta expone la vulnerabilidad operativa y financiera de Pemex",
-      "dek": "Un tramo de 250 metros de un ducto de Petróleos Mexicanos en Nuevo León sufrió una fuerte explosión. El hecho revive las dudas sobre la seguridad industrial de la petrolera.",
-      "keyFacts": [
-        "El incendio abarcó un tramo de 250 metros lineales de un ducto en el ejido Las Palomitas, municipio de Cadereyta, Nuevo León.",
-        "La refinería de Pemex en Cadereyta tiene una capacidad de proceso de 275.000 barriles diarios de crudo.",
-        "El índice de frecuencia de accidentes de Pemex se ubicó en 0,28 accidentes por cada millón de horas-hombre, un 27% por encima de la meta establecida de 0,22."
-      ],
-      "sections": [
-        {
-          "heading": "Qué pasó",
-          "paragraphs": [
-            "Petróleos Mexicanos enfrentó un fuerte incendio en un ducto situado en el ejido Las Palomitas, dentro del municipio de Cadereyta, en el estado de Nuevo León. El estallido ocurrió cerca de las 17:00 horas y generó una bola de fuego seguida de una densa columna de humo negro.",
-            "Protección Civil de Nuevo León informó que las llamas afectaron un tramo de 250 metros lineales del ducto. Personal especializado de la compañía acudió a la zona para atender la emergencia y verificar las condiciones del sitio, según los reportes oficiales difundidos en redes sociales."
-          ]
-        },
-        {
-          "heading": "El contexto",
-          "paragraphs": [
-            "La zona industrial de Cadereyta alberga una de las refinerías más importantes de la empresa estatal, con una capacidad de proceso de 275.000 barriles diarios de crudo. Dicha instalación ha sido objeto de críticas recurrentes por parte de la población aledaña debido a sus emisiones contaminantes, particularmente de dióxido de azufre.",
-            "El historial de siniestros de la petrolera incluye episodios críticos como el registrado en enero de 2019 en el estado de Hidalgo, donde 137 personas perdieron la vida en una toma clandestina. A pesar de las reducciones marginales reportadas en sus estadísticas internas, la seguridad operativa sigue bajo escrutinio."
-          ]
-        },
-        {
-          "heading": "El punto ciego",
-          "paragraphs": [
-            "Mientras la compañía cataloga el hecho bajo el término genérico de 'incidente', los datos internos de desempeño revelan una brecha persistente entre los objetivos corporativos y la realidad en campo. El índice de frecuencia de accidentes se situó en 0,28 por cada millón de horas-hombre expuestas al riesgo.",
-            "Aunque la propia empresa destacó una disminución del 12,5% respecto al año previo en este indicador, la cifra se mantiene 27% por encima de la meta establecida para el periodo, que era de 0,22, evidenciando problemas estructurales en el mantenimiento preventivo de la red de transporte."
-          ]
-        },
-        {
-          "heading": "Quién gana y quién pierde",
-          "paragraphs": [
-            "La reiteración de fallas operativas en los sistemas de transporte de hidrocarburos debilita la posición financiera de la empresa y presiona el gasto público destinado a subsidiarlas. Las comunidades locales cargan con el costo ambiental y de seguridad, mientras que la falta de respuestas inmediatas a consultas de medios refleja debilidades en la comunicación de crisis de la corporación."
-          ]
-        },
-        {
-          "heading": "Qué vigilar",
-          "paragraphs": [
-            "Los resultados de las inspecciones técnicas que Pemex realice para determinar el origen exacto del incidente en Las Palomitas serán determinantes. Asimismo, es necesario monitorear si este evento repercutirá en auditorías externas sobre la integridad de la red de ductos en el noreste del país."
-          ]
-        }
-      ],
-      "tags": [
-        "Pemex",
-        "Nuevo León",
-        "Energía",
-        "Economía Global",
-        "Infraestructura"
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg Línea",
-          "title": "Pemex registra fuerte explosión en ducto de Nuevo León",
-          "url": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-registra-fuerte-explosion-en-ducto-de-nuevo-leon/"
-        },
-        {
-          "name": "Facebook",
-          "title": "🚨 #AlMomento | Una explosión en una línea de ducto de Pemex fue reportada la tarde de este jueves 26 de noviembre en la zona de Las Palomitas, en el municipio de Cadereyta, Nuevo León. Al sitio acudieron elementos estatales, personal de Protección Ci",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMExhR3ZCTDRmU2E0VE92NHEzS1J1N0p4bDJsa3JlUW11X0xuUXV2WGxGUjJCd1JQR2V0Y29seWdhd3BwT0c1SUpELS1pdzA4elpQcFRfSGpnbHlvTmN4anUwdFBub1NzY2RlYXdla2YxQUh6bUtGTUVja1ItOEx0X2VMN0dkMTJSTnN2cTRaSFhoWktYT3ZTRUJqZElnTTF0X2JQMHNBZTZ1WWluQUpLRDJSekVXOVJLa2lNWjdxeVIzSmJScUJqcnpMbUM2aTJ0YkwwZEQ5aDk0U0p0bzM1S0daT2dyV2N6?oc=5"
-        },
-        {
-          "name": "Facebook",
-          "title": "MILENIO. . 🚨 Se registra un incendio cerca del sistema de transporte de Pemex Logística, en la localidad de Las Palomitas, municipio de Cadereyta Jiménez. Al momento, se desconocen las causas. Al sitio acudieron elementos estatales, personal de Protecc",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONVpCc2hYZWFyeXMzN2N2bUI5Y0hMZ1QxdnNzNHBzaUZsVnhLYnF2aTZTNWZDeDE1OE5pTTJFMlc5d3FZRnFqcHlGZHpjTWJjLU0xWVJJWWZpS1M4cjBWY0JSWHFCb2oxSVNFOHR5WHNSLUtJM3J0aGUxblBrWDNvNnczQ2l1Y3k5NVRFSlhaaV9tdXBQWW91SGFMamtCUjBwOXNWUDM1WXFnR3RoMjN0bkNRSnZwcE13a2hvb25SVWhoRlJMNWxsTF96Z2c1aUVldVhGWTMwSDYxYXROMW10YS1LUQ?oc=5"
-        },
-        {
-          "name": "MVS Noticias",
-          "title": "Reportan fuerte explosión en ducto de Pemex en Cadereyta",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSzloWndwYlZSakRIMmNsazZjRmFkUWFjd0pEYURoR2pOOXJSU1N0c0lpdDlGbVNwQXVPY2I5VWFGQXZyZU1IM0RlWjc0M1lqZkRQbFVBZEpCaXBlSjBLaWV3a1BzeG9qWkJvcWM4ejZ6TEZfQlRaVk0xcG56cVR2WDI0WExCU296VWVtM0JKc3YxNEdVYWJaMW0zNTA1dG5IU3pyVjZWV1l5YmFGOFBFakJIUjc?oc=5"
-        }
-      ],
-      "wordCount": 421
-    },
-    "videoScript": {
-      "hook": "Un nuevo estallido en ductos de Pemex sacude al estado de Nuevo León.",
-      "beats": [
-        "El fuego consumió un tramo de 250 metros lineales en el municipio de Cadereyta.",
-        "La refinería local procesa 275.000 barriles diarios en medio de constantes críticas ambientales.",
-        "El verdadero problema es que los accidentes superan en 27% la meta interna de la empresa."
-      ],
-      "close": "Lee el análisis completo de este conflicto en el enlace de nuestro perfil."
-    },
-    "rawImageUrl": "https://www.bloomberglinea.com/resizer/v2/PELGJNUTMJE7BP6PX3H6RZINJA.jpg?auth=9116e1e4b7c9107fca313463851da3bc925390c2354efca7c09b5d04b22730a6&smart=true&width=1200&height=675",
-    "status": "published",
-    "createdAt": "2026-11-27T05:03:13.231Z",
-    "cardImageUrl": "/news-cards/news-gfwpf71gk-1795755793231.jpg",
-    "reelCoverUrl": "/news-cards/news-gfwpf71gk-1795755796385-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-gfwpf71gk-1795755796906-ig.jpg",
-    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/explosion-cadereyta-expone-vulnerabilidad-operativa-financiera-aesq/",
-    "publishedAt": "2026-11-27T05:06:33.710Z"
   }
 ]

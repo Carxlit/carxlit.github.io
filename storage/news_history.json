@@ -584,6 +584,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "ANTHROPIC LANZA 100 MILLONES PARA VALIDAR HIPÓTESIS DE IA",
+      "normalizedTokens": [
+        "anthropic",
+        "lanza",
+        "100",
+        "millones",
+        "validar",
+        "hipotesis"
+      ],
+      "date": "2026-12-18T11:17:26.632Z"
+    },
+    {
+      "title": "Anthropic apuesta 100 millones de dólares a que Claude puede hacer con la biología lo que ya hizo con las matemáticas",
+      "normalizedTokens": [
+        "anthropic",
+        "apuesta",
+        "100",
+        "millones",
+        "dolares",
+        "claude",
+        "puede",
+        "hacer",
+        "biologia",
+        "hizo",
+        "matematicas"
+      ],
+      "date": "2026-12-18T11:17:26.629Z"
+    },
+    {
       "title": "ACTUALIZACIÓN: OPERACIÓN ESTADOUNIDENSE EN EL CARIBE DEJA TRES MUERTOS",
       "normalizedTokens": [
         "actualizacion",
@@ -7592,32 +7621,6 @@
         "opep"
       ],
       "date": "2026-11-28T03:17:57.025Z"
-    },
-    {
-      "title": "EL FENÓMENO DE EL NIÑO DEJA 34 MUERTOS EN ECUADOR",
-      "normalizedTokens": [
-        "fenomeno",
-        "nino",
-        "deja",
-        "muertos",
-        "ecuador"
-      ],
-      "date": "2026-11-28T02:17:02.179Z"
-    },
-    {
-      "title": "Inundaciones por el fenómeno del Niño ya dejan 34 muertos y cerca de 47.000 damnificados en Ecuador",
-      "normalizedTokens": [
-        "inundaciones",
-        "fenomeno",
-        "nino",
-        "dejan",
-        "muertos",
-        "cerca",
-        "000",
-        "damnificados",
-        "ecuador"
-      ],
-      "date": "2026-11-28T02:17:02.170Z"
     }
   ]
 }
