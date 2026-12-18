@@ -1,9 +1,4 @@
 {
-  "b1bb9eef8e4eb8fb:2dpze7dhv": {
-    "relevant": false,
-    "reason": "La imagen muestra el interior de la Bolsa de Madrid en España, mientras que el titular se refiere al Banco Central de Chile.",
-    "at": "2026-11-11T12:32:09.404Z"
-  },
   "9fb1bc05c8816119:2dpze7dhv": {
     "relevant": false,
     "reason": "La imagen muestra monedas de peso mexicano (con la ceca M° de México) y no moneda chilena o elementos relacionados con el Banco Central de Chile.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra tubos de ensayo y material de laboratorio, lo cual ilustra adecuadamente la investigación biológica y de hipótesis con IA mencionada en el contexto.",
     "at": "2026-12-18T01:13:35.053Z"
+  },
+  "741fa12621adc029:esh8miyfh": {
+    "relevant": true,
+    "reason": "La imagen muestra a Poncho de Nigris, promotor y figura clave relacionada directamente con el evento Ring Royale mencionado en la noticia.",
+    "at": "2026-12-18T02:17:13.851Z"
   }
 }
