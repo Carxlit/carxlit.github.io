@@ -1,9 +1,4 @@
 {
-  "b58966e6ef37b544:vhqicywef": {
-    "relevant": false,
-    "reason": "La imagen muestra al presidente argentino Javier Milei y al Papa Francisco, lo cual no tiene relación con el titular sobre Teherán y las Fuerzas Armadas argentinas.",
-    "at": "2026-11-11T21:17:21.627Z"
-  },
   "5588a9860ab27264:vhqicywef": {
     "relevant": false,
     "reason": "La imagen muestra al presidente de Argentina y autoridades eclesiásticas junto a un avión, sin relación con fuerzas armadas ni Teherán.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a Dmitri Peskov, portavoz del Kremlin, quien es la figura oficial que representa la postura de Moscú en este tipo de declaraciones diplomáticas.",
     "at": "2026-12-18T13:28:45.340Z"
+  },
+  "c834f7a8d3426f1e:ussqw2ptu": {
+    "relevant": true,
+    "reason": "Muestra un tren y una estación de Renfe, la empresa mencionada en el titular.",
+    "at": "2026-12-18T23:06:50.297Z"
   }
 }

@@ -1,5 +1,101 @@
 [
   {
+    "slug": "brecha-seguridad-renfe-expone-vulnerabilidad-infraestructuras-m2ch",
+    "path": "noticias/brecha-seguridad-renfe-expone-vulnerabilidad-infraestructuras-m2ch/",
+    "title": "La brecha de seguridad en Renfe expone la vulnerabilidad de las infraestructuras críticas",
+    "headline": "RENFE CONFIRMA ROBO DE DATOS TRAS CIBERATAQUE EN DICIEMBRE",
+    "dek": "La operadora ferroviaria confirmó la extracción de datos personales tras un ciberataque perpetrado en diciembre. El incidente coincide con brechas en Aena y Redsys, encendiendo las alarmas sobre la seguridad digital en sectores estratégicos.",
+    "category": "TECNOLOGÍA & IA",
+    "sourceName": "Xataka",
+    "image": "img/brecha-seguridad-renfe-expone-vulnerabilidad-infraestructuras-m2ch.jpg",
+    "photo": "img/brecha-seguridad-renfe-expone-vulnerabilidad-infraestructuras-m2ch-foto.jpg",
+    "publishedAt": "2026-12-18T23:06:54.241Z",
+    "article": {
+      "slug": "brecha-seguridad-renfe-expone-vulnerabilidad-infraestructuras-m2ch",
+      "title": "La brecha de seguridad en Renfe expone la vulnerabilidad de las infraestructuras críticas",
+      "dek": "La operadora ferroviaria confirmó la extracción de datos personales tras un ciberataque perpetrado en diciembre. El incidente coincide con brechas en Aena y Redsys, encendiendo las alarmas sobre la seguridad digital en sectores estratégicos.",
+      "keyFacts": [
+        "El ciberataque a Renfe comenzó el viernes 11 de diciembre de acuerdo con las primeras investigaciones.",
+        "La extracción efectiva de los datos se produjo el domingo 13 de diciembre.",
+        "Renfe Viajeros detectó el acceso no autorizado a sus sistemas corporativos el lunes 14 de diciembre.",
+        "La compañía presentó una denuncia ante la Guardia Civil y notificó el incidente a la Agencia Española de Protección de Datos (AEPD)."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Según la información facilitada por la operadora ferroviaria y recogida por Xataka, Renfe confirmó el robo de información personal de usuarios registrados en su página web tras sufrir un ciberataque. Las primeras conclusiones de la investigación interna sitúan el inicio de la intrusión el viernes 11 de diciembre, mientras que la extracción de los datos se materializó el domingo 13.",
+            "El acceso no autorizado no fue detectado por los sistemas de control hasta el lunes 14 de diciembre por parte de Renfe Viajeros. La compañía mantiene abierta una investigación forense con el apoyo de especialistas externos para acotar el alcance total del incidente, sin que hasta el momento se haya precisado el número exacto de usuarios afectados por la brecha."
+          ]
+        },
+        {
+          "heading": "El contexto de las infraestructuras críticas",
+          "paragraphs": [
+            "Lo ocurrido en la operadora ferroviaria se enmarca en una semana especialmente compleja para la seguridad digital de grandes entidades en España. En paralelo al caso de Renfe, Aena comunicó un incidente de seguridad cuyas primeras indagaciones apuntan a una filtración de información, al tiempo que el Banco de España emitió recomendaciones específicas para el sector financiero tras el ataque sufrido por Redsys.",
+            "La reutilización de credenciales y la vulnerabilidad en la protección de claves mediante funciones hash continúan siendo flancos abiertos. Aunque una función hash transforma las contraseñas en huellas digitales para evitar su almacenamiento en texto plano, los atacantes disponen de métodos para intentar descifrar claves débiles mediante la comparación masiva de combinaciones."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El foco mediático suele detenerse en la recomendación rutinaria al usuario para que modifique su contraseña o desconfíe de comunicaciones sospechosas. Sin embargo, el verdadero punto ciego radica en la incapacidad estructural de las grandes corporaciones públicas y estratégicas para blindar sus perímetros frente a ataques en cadena.",
+            "La sucesión de incidentes en Renfe, Aena y Redsys en un breve espacio temporal sugiere que los sistemas de prevención y detección temprana operan con retrasos críticos, trasladando de forma sistemática el coste de la mitigación y el riesgo de suplantación de identidad al consumidor final."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este escenario, los principales perjudicados son los usuarios, cuyos datos de contacto pasan a engrosar bases de datos comercializadas en mercados negros de internet, facilitando campañas de suplantación mediante phising o llamadas fraudulentas. Aunque Renfe aseguró que no consta el uso fraudulento de la información ni el compromiso de tarjetas bancarias, el riesgo latente es elevado.",
+            "Por el contrario, los actores beneficiados de manera indirecta son las redes de ciberdelincuencia especializadas en ingeniería social, que capitalizan la información sustraída. Las firmas de ciberseguridad y consultoría forense externa asumen un rol protagónico en la gestión de la crisis, mientras el Estado y sus empresas adscritas absorben el desgaste reputacional."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Las próximas semanas exigirán un escrutinio riguroso sobre las conclusiones definitivas de la investigación forense que lidera Renfe junto a la Guardia Civil y la AEPD. Será determinante comprobar si la Agencia Española de Protección de Datos abre expedientes sancionadores y qué medidas correctoras se implementan en el sector del transporte.",
+            "Asimismo, conviene vigilar la evolución de las recomendaciones del Banco de España y los protocolos en Aena para determinar si el tejido de infraestructuras críticas de España acelera una verdadera transformación hacia arquitecturas de seguridad de confianza cero."
+          ]
+        }
+      ],
+      "tags": [
+        "Renfe",
+        "Ciberseguridad",
+        "Privacidad",
+        "AEPD",
+        "Tecnología"
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "title": "Renfe confirma el robo de datos de usuarios tras detectar un ciberataque el pasado lunes",
+          "url": "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes"
+        },
+        {
+          "name": "El Ecosistema Startup",
+          "title": "Renfe confirma robo de datos de usuarios tras ciberataque",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX1IzZjFZVWZCbXQwVGpERnl2aGk5NmJLOHNsbXlib0N1bk9RS3VZMFJsMGJPbUtjdk5vMkp0YkE3U3Jlb3RSTzkycTFJajZOaVFrbzRORXRpWFVzckQ3NWJySnVoWDN2WHoyQTJZb3NPSHkybGltTkVWUmxFbTg3WHVEOHRUYVUxVEd6NXJxeEJiZw?oc=5"
+        },
+        {
+          "name": "Libertad Digital",
+          "title": "Renfe sufre un segundo ciberataque y confirma el robo de datos de usuarios",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU1ZxMG4wd3hOQzdPLU9ldmt6YUdRVlduQ3hQampEYVRCVEI0SC00RGp4SzFMLVlhbm9HVjB0bG9JLXJ4M1psNXdMSUhnQW5DVGdxTVVDYkVySDhuNWNCNE9yNW1NUEZnejNoc1g0WmxlVnNCVFdLTDVWMWd5M052VnFDY2tvankzRTl3MzhrT1lUbzN2RnVLMDNKN0dTejNENlVLSWZieE8xX2xJZlE5NkhUcVc2aFZwazhZaGpqTnlqbjkzQnVpSXRuWkZ3WmVJcy1jeFVn?oc=5"
+        },
+        {
+          "name": "El Conciso",
+          "title": "Renfe confirma un ciberataque y el robo de datos de usuarios",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdjQ2QVhRM1ItaEd5U29jVXBpMXZSNkhNaXQ0SldFcDNyaEwzV09QZHBXeHBudE9EbGZiNy1haUlWU1V5X041QUpmOWVNRWVfMFFjeGg1TGRlNllOSU1MMkFYdEtTYmZwNFlVU1RtamZKS0JDWkZUcHY3eG9FdTlpZUlxTURacHlZdEZ3S01VMlRhaXhVbkNOZlBaSWVPd1HSAaQBQVVfeXFMUDlEOXNEZWQ0c3IyRmdmZ252RWxMRzNjZ016UkxBR3hMYy1zRXAtcmpzZnVZSGNuMS1hUmExc3VBVlFZdDBRcFlzQVUtbVdUVTBoRjFjTGg4Vy0zc3ZqVDNLT3ZtOXhsdFRWNDlRaTdvR0NhcEFDU2ZxQjBzcExfejVONlRJaTdZZnMzeVFLWTNNR3pUSWVKbWE2aXI1ck1ReEp4bEQ?oc=5"
+        },
+        {
+          "name": "El Mundo",
+          "title": "Renfe reconoce que sufrió un nuevo ciberataque el pasado viernes y confirma el robo de datos y contraseñas de usuarios",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSHdUeVVlbTV3U0lGRFp0RVZodXdhMmtBSU90NzdsN2hxR3ZUM1RYU01tQ2t2YkFrSm45MjJSbXFRdmV2Y2pHOFAxVmxGZTNxZldFekNxQkc5Xzg1c1VUSUZjU1A5SXpSS2R5UERENEVQZWIyMUtpLTlSdGRSZHNGMlpKUk5nUm110gGIAUFVX3lxTE1nS3JERDlTTFliSW1VZEpnY0g1d005cExzNVpTUndRTlN5SE5tNXJpQnh0S2VTUFpYaDFkSG44OUs4blhkdlJEUnhUbEQ3Y3RUU3Q2NGs0Y1NyOFBTMERndWw3UG5YZGhST3NrYnRveGxlWEl3MmVvLXJCM1RWcXQ2WnRFTWpFc0Q?oc=5"
+        }
+      ],
+      "wordCount": 561
+    },
+    "blindSpot": "Más allá de la filtración de credenciales en Renfe, el trasfondo apunta a una vulnerabilidad sistémica en infraestructuras críticas españolas, evidenciada por los incidentes paralelos en Aena y Redsys. La opacidad sobre el número exacto de afectados oculta la falta de resiliencia real en la digitalización del sector público y semipúblico."
+  },
+  {
     "slug": "diplomacia-escepticismo-moscu-ignora-propuesta-paz-6i1q",
     "path": "noticias/diplomacia-escepticismo-moscu-ignora-propuesta-paz-6i1q/",
     "title": "La diplomacia del escepticismo: Moscú ignora la propuesta de paz de Estados Unidos",

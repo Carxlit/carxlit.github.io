@@ -582,9 +582,37 @@
     "https://www.dw.com/es/tres-muertos-en-nuevo-ataque-de-ee-uu-contra-una-lancha-en-el-caribe/a-80260452?maca=spa-rss-sp-all-1122-rdf",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDhGazAyWTJ4OFB6WnBtMmhWNmxsWVZycWpKWktxUlR4MzZINEt1RjNJLXA3WGExb3JZbTRFM2F5bENKRHJ4TldDdFJ2SGkzbmVtVng4Ulp6YkVtREgyN1BmNlpNY3d5TzU4T0laZ3NYVTdEQ0JJZ0RqaFNxUGRfa1RTVlFMNlFFRnl1SWFQRGRhUQ?oc=5",
     "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV01MYnlKYlVkYm5rZEFFTEh6N0wwbTZOX2l5RWNPWUU5ZUdSY1pvdDc3dVdrUy1vZ2VvMHdnbk1GakhuaWJzNVlqVzZuZWhnVEFqcVhPSklBc3daaG8wa3ZyeXptZUlCN0o2ZzhiczRRNVpSVzg2RVpkWUhmczRMSnp3WnVlOUdBYUxoYmRHdFhGQzBJSm81dEtXN0UzMmhyXzVPM3ZsLTVrc3BTZzExeHNNQjFKcDJwQ3RjbFc4VDFYcU1PYWRfVnFvSEtxUm95YmV4WVJwd3V0YTNJaWc?oc=5"
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV01MYnlKYlVkYm5rZEFFTEh6N0wwbTZOX2l5RWNPWUU5ZUdSY1pvdDc3dVdrUy1vZ2VvMHdnbk1GakhuaWJzNVlqVzZuZWhnVEFqcVhPSklBc3daaG8wa3ZyeXptZUlCN0o2ZzhiczRRNVpSVzg2RVpkWUhmczRMSnp3WnVlOUdBYUxoYmRHdFhGQzBJSm81dEtXN0UzMmhyXzVPM3ZsLTVrc3BTZzExeHNNQjFKcDJwQ3RjbFc4VDFYcU1PYWRfVnFvSEtxUm95YmV4WVJwd3V0YTNJaWc?oc=5",
+    "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes"
   ],
   "processedSignatures": [
+    {
+      "title": "RENFE CONFIRMA ROBO DE DATOS TRAS CIBERATAQUE EN DICIEMBRE",
+      "normalizedTokens": [
+        "renfe",
+        "confirma",
+        "robo",
+        "datos",
+        "ciberataque",
+        "diciembre"
+      ],
+      "date": "2026-12-18T23:06:54.526Z"
+    },
+    {
+      "title": "Renfe confirma el robo de datos de usuarios tras detectar un ciberataque el pasado lunes",
+      "normalizedTokens": [
+        "renfe",
+        "confirma",
+        "robo",
+        "datos",
+        "usuarios",
+        "detectar",
+        "ciberataque",
+        "pasado",
+        "lunes"
+      ],
+      "date": "2026-12-18T23:06:54.524Z"
+    },
     {
       "title": "MOSCÚ DESMIENTE CONTACTOS SOBRE EL NUEVO PLAN DE PAZ DE WASHINGTON",
       "normalizedTokens": [
@@ -7600,31 +7628,6 @@
         "nino"
       ],
       "date": "2026-11-28T06:02:06.215Z"
-    },
-    {
-      "title": "CAÍDA DE HELICÓPTERO MILITAR EN PERÚ REVELA VULNERABILIDAD EN VRAEM",
-      "normalizedTokens": [
-        "caida",
-        "helicoptero",
-        "militar",
-        "peru",
-        "revela",
-        "vulnerabilidad",
-        "vraem"
-      ],
-      "date": "2026-11-28T05:32:35.958Z"
-    },
-    {
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "normalizedTokens": [
-        "eight",
-        "killed",
-        "peruvian",
-        "military",
-        "helicopter",
-        "crash"
-      ],
-      "date": "2026-11-28T05:32:35.956Z"
     }
   ]
 }
