@@ -572,9 +572,38 @@
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaFhTb3NmVWpRTEJPSXBGUWRjSERnTDEtVkR1QndKYnNkSU8yM0xQRXBxYUdFREJGSFlOcVR2enBkSnh4Qm8yZmNaYzZleWVhRHcybS1hbC1Zd2pfYy1NSEVGcGtQbGVOT3g2ZU1fT0JRQnB1ZzFobzZPc25BR2JDU3ZSdm52OGl0R2c0akkzc1lpcjdCSGIybkJyODRTcTdpc0hR0gGjAUFVX3lxTFB6MnBkbVlEVmpxTWJBSm5jWmFCQlZxbkZFY2xTREprNndoSDdDLUJvR01IVW0yZVBFemMzcktWQTRDaGs1bEUzeTZJXzBucUtrWFJOQ3hhdHNlVHh0YzRpdXVnMnJLMVJ2cFhhWUx5SVIyYU5Lb2NGczJGZ0Fsbm5PQm9TZ01hR2xBa1czS1YyU1huMTJfNVRLRFVJMDVVb2MxWDA?oc=5",
     "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTm44UjVON05xNjk2Yl9LUW1YTllVMi11ZFlkemlpS21vUjFYQkdqOW9zTmRTNGt5MVowemYwR3o3d3d5VVU0N0tyQy1qSTdJdW5PdmpuYzFBLVpYekFKMHNaZHp6M0h5YUZjOWlFdmRveFl2RDZUdW1UZ0pYRDRWTVR2LUMySGNvNWhaRk1IRDZ2Ni12SzZLNA?oc=5",
-    "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html"
+    "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TaFJfWEZ4MmZSTzNMRlNrOWV2UXkxVHlnUmxEOEg5YTZuemZpbUVWUnBhZHdJaW9XOFdZMXhnX2s0OW5yTUtvTUdGdmVveVFPQTA3U200SWdUdGZBX0tjbTczWUlTTGJ1RGxtWURpRy1TSjd1U1cxcA?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "BANCO CENTRAL DE BRASIL ELEVA INFLACIÓN Y RECORTA CRECIMIENTO",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "brasil",
+        "eleva",
+        "inflacion",
+        "recorta",
+        "crecimiento"
+      ],
+      "date": "2026-12-18T00:03:03.426Z"
+    },
+    {
+      "title": "Banco Central de Brasil prevé que inflación supere el 6%, recorta perspectivas de crecimiento",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "brasil",
+        "preve",
+        "inflacion",
+        "supere",
+        "recorta",
+        "perspectivas",
+        "crecimiento"
+      ],
+      "date": "2026-12-18T00:03:03.424Z"
+    },
     {
       "title": "MADURO RECLAMA INMUNIDAD ANTE JUSTICIA DE ESTADOS UNIDOS",
       "normalizedTokens": [
@@ -7600,34 +7629,6 @@
         "huti"
       ],
       "date": "2026-11-27T11:32:05.614Z"
-    },
-    {
-      "title": "REINO UNIDO DESCONECTA SERVICIOS DEL MINISTERIO DE TRABAJO TRAS CIBERATAQUE",
-      "normalizedTokens": [
-        "reino",
-        "unido",
-        "desconecta",
-        "servicios",
-        "ministerio",
-        "trabajo",
-        "ciberataque"
-      ],
-      "date": "2026-11-27T11:04:36.577Z"
-    },
-    {
-      "title": "Un ciberataque suspende numerosos servicios del Ministerio de Trabajo y Pensiones de Reino Unido",
-      "normalizedTokens": [
-        "ciberataque",
-        "suspende",
-        "numerosos",
-        "servicios",
-        "ministerio",
-        "trabajo",
-        "pensiones",
-        "reino",
-        "unido"
-      ],
-      "date": "2026-11-27T11:04:36.574Z"
     }
   ]
 }

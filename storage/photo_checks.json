@@ -1,9 +1,4 @@
 {
-  "dff5b4c4aced7927:mwghejhg3": {
-    "relevant": false,
-    "reason": "La imagen muestra una supuesta detención de Nicolás Maduro por la DEA y no tiene relación con el militar estadounidense arrestado en el Reino Unido.",
-    "at": "2026-11-11T11:32:09.648Z"
-  },
   "062314e2d1502339:gzriujbq1": {
     "relevant": true,
     "reason": "la imagen muestra una manifestación con banderas rojas y pancartas que ilustra adecuadamente una protesta sindical en España.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen es una ilustración de tribunal que representa a los acusados (con rasgos de Nicolás Maduro y Cilia Flores) en el proceso judicial ante la justicia de EE. UU.",
     "at": "2026-12-17T23:04:56.148Z"
+  },
+  "811ff4736760202d:mt1h47x30": {
+    "relevant": true,
+    "reason": "Muestra la actividad industrial y productiva de una fábrica, lo que representa el crecimiento económico y el sector productivo del país.",
+    "at": "2026-12-18T00:02:58.933Z"
   }
 }

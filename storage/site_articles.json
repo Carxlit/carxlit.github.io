@@ -1,5 +1,100 @@
 [
   {
+    "slug": "banco-central-brasil-preve-mayor-inflacion-rjuj",
+    "path": "noticias/banco-central-brasil-preve-mayor-inflacion-rjuj/",
+    "title": "El Banco Central de Brasil prevé mayor inflación y recorta el crecimiento al 0,7%",
+    "headline": "BANCO CENTRAL DE BRASIL ELEVA INFLACIÓN Y RECORTA CRECIMIENTO",
+    "dek": "La autoridad monetaria brasileña eleva las expectativas de inflación por encima del 6% y reduce a la mitad sus estimaciones de PIB para 2027. El deterioro del panorama macroeconómico tensiona la política fiscal de la región.",
+    "category": "ECONOMÍA GLOBAL",
+    "sourceName": "TradingView",
+    "image": "img/banco-central-brasil-preve-mayor-inflacion-rjuj.jpg",
+    "photo": "img/banco-central-brasil-preve-mayor-inflacion-rjuj-foto.jpg",
+    "publishedAt": "2026-12-18T00:03:03.222Z",
+    "article": {
+      "slug": "banco-central-brasil-preve-mayor-inflacion-rjuj",
+      "title": "El Banco Central de Brasil prevé mayor inflación y recorta el crecimiento al 0,7%",
+      "dek": "La autoridad monetaria brasileña eleva las expectativas de inflación por encima del 6% y reduce a la mitad sus estimaciones de PIB para 2027. El deterioro del panorama macroeconómico tensiona la política fiscal de la región.",
+      "keyFacts": [
+        "El Banco Central de Brasil prevé que la inflación supere el 6%.",
+        "La estimación de crecimiento del PIB para 2027 se redujo a la mitad.",
+        "El nuevo pronóstico de crecimiento para 2027 queda fijado en 0,7%."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El Banco Central de Brasil ha modificado sus proyecciones económicas oficiales, anticipando un deterioro en los principales indicadores macroeconómicos del país. Según los reportes procedentes de fuentes como MarketScreener España y El Nuevo Herald, la entidad prevé que el índice de inflación supere el 6% en el horizonte proyectado.",
+            "Paralelamente, la institución financiera recortó de forma severa sus proyecciones de actividad económica. De acuerdo con información divulgada por Bloomberg Línea, la autoridad monetaria redujo a la mitad su pronóstico de crecimiento del Producto Interior Bruto para 2027, ubicándolo en una tasa de apenas 0,7%."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La revisión de las expectativas de la entidad emisora se produce en un contexto de presiones sobre los precios de bienes y servicios que no ceden al ritmo deseado por las autoridades. La persistentemente alta inflación ha obligado al banco central a mantener una postura monetaria firme para evitar un desanclaje de las expectativas del mercado.",
+            "Sin embargo, el mantenimiento de tasas de interés elevadas para mitigar la inflación termina impactando el costo del crédito al consumo e inversión. La consecuente contracción de la demanda agregada explica en gran medida la reducción drástica de las expectativas de expansión de la producción nacional para los próximos años."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El debate público en torno a la economía brasileña suele concentrarse en la tasa de inflación diaria y el precio de los alimentos. Sin embargo, el punto ciego del problema radica en el estrangulamiento de la capacidad de gestión fiscal del Estado. Con una economía cuyo crecimiento para 2027 se proyecta en un modesto 0,7%, la recaudación tributaria registrará un estancamiento en términos reales.",
+            "A su vez, el costo de servir la deuda pública aumentará debido a los altos rendimientos requeridos para financiar el déficit bajo una inflación superior al 6%. Esta dinámica genera una pinza peligrosa: el gobierno enfrenta menores ingresos fiscales al mismo tiempo que aumentan las exigencias de gasto social y los costos financieros de su deuda."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Los principales ganadores en este escenario de corto plazo son los inversores y tenedores de títulos de renta fija indexados a la inflación o a la tasa de interés de referencia, quienes capturan rendimientos reales elevados sin asumir riesgos en el sector productivo.",
+            "Por el contrario, el sector industrial, la pequeña y mediana empresa y las familias trabajadoras sufren las mayores pérdidas. El encarecimiento de los préstamos paraliza proyectos de expansión, reduce la contratación de mano de obra y erosiona el poder adquisitivo de los hogares golpeados por el alza de precios."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "En el corto y mediano plazo, será decisivo observar las decisiones sobre los tipos de interés que tome el comité de política monetaria del Banco Central de Brasil en sus próximas reuniones. El nivel de firmeza de sus comunicados ofrecerá señales claras sobre si priorizará el control estricto de los precios sobre la reactivación productiva.",
+            "Asimismo, será fundamental dar seguimiento a las medidas del Ministerio de Hacienda para cumplir con las metas de equilibrio fiscal y al comportamiento del tipo de cambio frente al dólar, variable clave para anticipar la presión sobre los costos de importación de la mayor economía de la región."
+          ]
+        }
+      ],
+      "tags": [
+        "Brasil",
+        "Economía Global",
+        "Inflación",
+        "Banco Central",
+        "América Latina"
+      ],
+      "sources": [
+        {
+          "name": "TradingView",
+          "title": "Banco Central de Brasil prevé que inflación supere el 6%, recorta perspectivas de crecimiento",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TaFJfWEZ4MmZSTzNMRlNrOWV2UXkxVHlnUmxEOEg5YTZuemZpbUVWUnBhZHdJaW9XOFdZMXhnX2s0OW5yTUtvTUdGdmVveVFPQTA3U200SWdUdGZBX0tjbTczWUlTTGJ1RGxtWURpRy1TSjd1U1cxcA?oc=5"
+        },
+        {
+          "name": "El Nuevo Herald",
+          "title": "Banco Central de Brasil prevé que inflación supere el 6%, recorta perspectivas de crecimiento",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcVBhRWNfQ3N4NTM2dG9JaEs5Qi12YzBOak1CaWJLaGJBcHdXMkVudFFRU005VUI3ME1zbjBrZFZTVFU5OUpEcHBWMGhnQkExalBGdTJLWTllQUMtUncwekY2bUxtWG94eGlKNlQ0aFZLZUNXU3hDalltV2s1WWttUQ?oc=5"
+        },
+        {
+          "name": "Yahoo",
+          "title": "BCE prevé que la inflación no baje del 3% hasta 2028, lo que retrasa el objetivo del 2% para 2029",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLW9uS2dlRlRoQ3h2Q2I2S3JZMXVERk1yaTE2aXBKUi1mUU9EbEFtR2lkS0h0YXZtejRkWGk3Y25hZ1ZKdVNfX1V6TTAwRVhKdF9oM0VBM0xYeXpPWXN0a1lEVDhEWm1RcmxPVWJQYkU0S3JZeElLZ2Fkd0dtcEhvZ3JxWkp6WkFMSlBrbw?oc=5"
+        },
+        {
+          "name": "MarketScreener España",
+          "title": "El Banco Central de Brasil prevé que la inflación supere el 6% ante el empeoramiento de las perspectivas de crecimiento",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOczJjWmVWZ1lXQ2hwdFdmMFZJZ1lBYWdkVVVnSEYzZjF4TVk4WjZCc1h2VDgxNEtTSWhfVXlDcFphSjJxcWtZZGM5djQzSDRiZTlqRkxwVXRiV3RuVXdXcmk4V3N1MTBpaXM5OXBxNGoxSkE2c0dqYVJ1VmRfTnYwUDg1UEhJNmhpaXFSX1JxaGlLN3pGWU1oMllERERPakhOWl84N2NRM2ZqaUpiNkRMWk4zVWNpc1FFUWNPa0prVl9nVURYT19KYTFJTXFTeXIyNmtnNkNqc192T25qZnZyRF91b0dDZ3lMLVVr?oc=5"
+        },
+        {
+          "name": "Bloomberg Línea",
+          "title": "Banco Central de Brasil reduce a la mitad su pronóstico de crecimiento para 2027, hasta 0,7%",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeWo2Q0o5MW11NVc1emdXbEVMclFHRXBYNlFUSVVxNmozZDhVa2o2c0ZIdXF6U1ZiWXhTYmVvb0hEdWVhRGJvR251ZWdmNWFNZ2lSdk8zUzBpbldnZXZPcHdHWXdCVGZ5Rml2TzNwT1k5cjBCSTdLd3JTVFFBa0JJNkQ1eE1CZGlMbHZhUlVJTGFOYU05bU1IWjZ0Y2Ewb3NqQzNNZXRkblEtM0RLU1FqbkFSUlR3QXgzMG54QjlWdkxZSGlEUDVMMGpEdnFNYUE5dzNxYWxxdnpaQdIB7gFBVV95cUxOTEhSR2ttOHlreEF3eGVnZjF6S3RQbS03dHhYY2YxYWlGc1B5Tk9sakhsODFFRVkxSlRkZ3llWi05VXBXemhNY0R1bzZPOHozcTV2TWhsTGJ5SlpFTmpCbjVEN1BmSWtPYk5jN2lhWEZWRG1YV1o0c19IZlBVc0NpZmJEeTcxQXdEcFBITGJHejJublM5V0ZKcnAxRlIxZV9rWG9MckcwREVabWpHOGllcS1pbElBTkVsV1FvVXhiRWgxdzBtcVpuRFJzUXQ3cGtXQkExTzJrMnI3MGp2eGhLSjRWTExNZWMyU2w3ZnZB?oc=5"
+        }
+      ],
+      "wordCount": 551
+    },
+    "blindSpot": "La combinación de inflación desbocada sobre la meta y una brusca desaceleración de la actividad económica expone las profundas grietas entre la política monetaria y el gasto público en la mayor economía de América Latina. Mientras el banco central mantiene altas las tasas para sofocar los precios, el encarecimiento del crédito asfixia la inversión productiva, amenazando la sostenibilidad fiscal y el atractivo de mercado del país."
+  },
+  {
     "slug": "dilema-inmunidad-soberana-nicolas-maduro-ante-jxad",
     "path": "noticias/dilema-inmunidad-soberana-nicolas-maduro-ante-jxad/",
     "title": "El dilema de la inmunidad soberana de Nicolás Maduro ante la justicia de Manhattan",
