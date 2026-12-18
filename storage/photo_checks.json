@@ -1,9 +1,4 @@
 {
-  "3c1a770de1a93398:vhqicywef": {
-    "relevant": false,
-    "reason": "La imagen muestra al presidente argentino Javier Milei inspeccionando tropas, pero la noticia trata sobre la designación de Teherán contra las fuerzas armadas.",
-    "at": "2026-11-11T21:17:10.245Z"
-  },
   "b58966e6ef37b544:vhqicywef": {
     "relevant": false,
     "reason": "La imagen muestra al presidente argentino Javier Milei y al Papa Francisco, lo cual no tiene relación con el titular sobre Teherán y las Fuerzas Armadas argentinas.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "Muestra un mercado de abastos o frutería, lo cual no representa el contenido económico y macroeconómico del titular sobre inflación y desempleo del Banco de España.",
     "at": "2026-12-18T12:25:09.718Z"
+  },
+  "a7425dfcc3f3a4fb:pq6nox2g5": {
+    "relevant": true,
+    "reason": "La imagen muestra a Dmitri Peskov, portavoz del Kremlin, quien es la figura oficial que representa la postura de Moscú en este tipo de declaraciones diplomáticas.",
+    "at": "2026-12-18T13:28:45.340Z"
   }
 }
