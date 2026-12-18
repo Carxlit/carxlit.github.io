@@ -573,9 +573,39 @@
     "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTm44UjVON05xNjk2Yl9LUW1YTllVMi11ZFlkemlpS21vUjFYQkdqOW9zTmRTNGt5MVowemYwR3o3d3d5VVU0N0tyQy1qSTdJdW5PdmpuYzFBLVpYekFKMHNaZHp6M0h5YUZjOWlFdmRveFl2RDZUdW1UZ0pYRDRWTVR2LUMySGNvNWhaRk1IRDZ2Ni12SzZLNA?oc=5",
     "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TaFJfWEZ4MmZSTzNMRlNrOWV2UXkxVHlnUmxEOEg5YTZuemZpbUVWUnBhZHdJaW9XOFdZMXhnX2s0OW5yTUtvTUdGdmVveVFPQTA3U200SWdUdGZBX0tjbTczWUlTTGJ1RGxtWURpRy1TSjd1U1cxcA?oc=5"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TaFJfWEZ4MmZSTzNMRlNrOWV2UXkxVHlnUmxEOEg5YTZuemZpbUVWUnBhZHdJaW9XOFdZMXhnX2s0OW5yTUtvTUdGdmVveVFPQTA3U200SWdUdGZBX0tjbTczWUlTTGJ1RGxtWURpRy1TSjd1U1cxcA?oc=5",
+    "https://www.xataka.com.mx/robotica-e-ia/anthropic-apuesta-100-millones-dolares-a-que-claude-puede-hacer-biologia-que-hizo-matematicas"
   ],
   "processedSignatures": [
+    {
+      "title": "ANTHROPIC LANZA 100 MILLONES PARA VALIDAR HIPÓTESIS DE IA",
+      "normalizedTokens": [
+        "anthropic",
+        "lanza",
+        "100",
+        "millones",
+        "validar",
+        "hipotesis"
+      ],
+      "date": "2026-12-18T01:13:39.859Z"
+    },
+    {
+      "title": "Anthropic apuesta 100 millones de dólares a que Claude puede hacer con la biología lo que ya hizo con las matemáticas",
+      "normalizedTokens": [
+        "anthropic",
+        "apuesta",
+        "100",
+        "millones",
+        "dolares",
+        "claude",
+        "puede",
+        "hacer",
+        "biologia",
+        "hizo",
+        "matematicas"
+      ],
+      "date": "2026-12-18T01:13:39.857Z"
+    },
     {
       "title": "BANCO CENTRAL DE BRASIL ELEVA INFLACIÓN Y RECORTA CRECIMIENTO",
       "normalizedTokens": [
@@ -7603,32 +7633,6 @@
         "suficientes"
       ],
       "date": "2026-11-27T12:51:28.692Z"
-    },
-    {
-      "title": "BOMBARDEO SAUDÍ EN YEMEN REAVIVA EL CONFLICTO REGIONAL",
-      "normalizedTokens": [
-        "bombardeo",
-        "saudi",
-        "yemen",
-        "reaviva",
-        "conflicto",
-        "regional"
-      ],
-      "date": "2026-11-27T11:32:05.616Z"
-    },
-    {
-      "title": "Un bombardeo saudita mata a 11 personas en Yemen, según prensa hutí",
-      "normalizedTokens": [
-        "bombardeo",
-        "saudita",
-        "mata",
-        "personas",
-        "yemen",
-        "segun",
-        "prensa",
-        "huti"
-      ],
-      "date": "2026-11-27T11:32:05.614Z"
     }
   ]
 }

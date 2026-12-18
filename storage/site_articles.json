@@ -1,5 +1,99 @@
 [
   {
+    "slug": "anthropic-apuesta-100-millones-dolares-claude-diwz",
+    "path": "noticias/anthropic-apuesta-100-millones-dolares-claude-diwz/",
+    "title": "Anthropic apuesta 100 millones de dólares a que Claude puede transformar la biología",
+    "headline": "ANTHROPIC LANZA 100 MILLONES PARA VALIDAR HIPÓTESIS DE IA",
+    "dek": "La empresa despliega un catálogo de conjeturas biológicas generadas por inteligencia artificial y financia a laboratorios académicos para comprobarlas en el mundo real.",
+    "category": "TECNOLOGÍA & IA",
+    "sourceName": "Xataka México",
+    "image": "img/anthropic-apuesta-100-millones-dolares-claude-diwz.jpg",
+    "photo": "img/anthropic-apuesta-100-millones-dolares-claude-diwz-foto.jpg",
+    "publishedAt": "2026-12-18T01:13:39.692Z",
+    "article": {
+      "slug": "anthropic-apuesta-100-millones-dolares-claude-diwz",
+      "title": "Anthropic apuesta 100 millones de dólares a que Claude puede transformar la biología",
+      "dek": "La empresa despliega un catálogo de conjeturas biológicas generadas por inteligencia artificial y financia a laboratorios académicos para comprobarlas en el mundo real.",
+      "keyFacts": [
+        "Anthropic lanzó un catálogo inicial con 270 conjeturas biológicas seleccionadas a partir de 2,3 millones de pistas únicas.",
+        "La compañía ofrece hasta 100 millones de dólares en subvenciones para investigadores académicos y sin ánimo de lucro.",
+        "Cada propuesta seleccionada recibe 120.000 dólares en efectivo y 100.000 dólares en créditos para la plataforma Claude.",
+        "Los laboratorios beneficiarios conservan la propiedad total de sus datos y deben compartir sus hallazgos en un plazo de seis meses."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Según informó Xataka México, el equipo de biología molecular de Anthropic desplegó miles de agentes de Claude durante dos meses para analizar bases de datos públicas de genomas y estructuras de proteínas. La instrucción impartida a los modelos fue simple: buscar patrones novedosos, inusuales o sin precedentes capaces de modificar la comprensión actual de la biología.",
+            "El proceso arrojó alrededor de 2,3 millones de pistas únicas. Tras el filtrado realizado por biólogos humanos para retener las más prometedoras, la compañía consolidó un catálogo inicial de 270 conjeturas. Para comprobar su veracidad en el mundo real, Anthropic anunció un programa de subvenciones dotado con hasta 100 millones de dólares dirigido exclusivamente a investigadores afiliados a instituciones académicas, públicas o de investigación sin fines de lucro."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El desarrollo de capacidades científicas avanzadas en los modelos de lenguaje ha sido una de las prioridades de los principales actores del sector tecnológico. Mientras fuentes del mercado como MarketScreener y El Ecosistema Startup reportan los movimientos financieros de la compañía en Wall Street y sus rondas de capital para infraestructura de chips con Nvidia, la diversificación hacia aplicaciones científicas busca demostrar utilidad práctica más allá del software convencional.",
+            "Anthropic define una conjetura como una afirmación científica más desarrollada que una hipótesis simple, respaldada por evidencia sólida aunque pendiente de revisión por pares o confirmación experimental. El laboratorio interno de la empresa ya obtuvo evidencia preliminar que respalda cuatro de estas conjeturas, incluyendo enzimas cortadoras de ADN guiadas por ARN y proteínas de coral capaces de degradar ADN viral."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La narrativa corporativa y la cobertura mediática habitual presentan la iniciativa como un ejercicio de filantropía científica abierta. Sin embargo, el análisis de Punto Ciego revela que este mecanismo constituye una externalización altamente eficiente del riesgo de validación experimental. Al condicionar la ayuda a la utilización de su plataforma y exigir la publicación de resultados en seis meses, la compañía acelera el perfeccionamiento de sus herramientas analíticas utilizando a la academia como infraestructura gratuita de pruebas."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este tablero, los ganadores directos son los investigadores académicos que logran financiación flexible para sus laboratorios manteniendo la autoría y el crédito de sus hallazgos, tal como destacó el investigador Stephen Fried de la Universidad Johns Hopkins. Por otro lado, las entidades con fines de lucro y los investigadores independientes quedan completamente excluidos del programa.",
+            "El sector corporativo tradicional de biotecnología asume una presión indirecta al ver cómo una empresa de inteligencia artificial canaliza recursos directamente hacia la base académica para dictar los vectores prioritarios de investigación molecular."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Será fundamental observar la tasa de éxito de los experimentos financiados en los próximos meses y el cumplimiento del plazo de seis meses para la publicación de los hallazgos. Asimismo, conviene monitorear si este modelo de subvenciones condicionadas se convierte en el estándar de colaboración entre las grandes corporaciones tecnológicas y los centros públicos de investigación."
+          ]
+        }
+      ],
+      "tags": [
+        "Inteligencia Artificial",
+        "Biología Computacional",
+        "Anthropic",
+        "Biotecnología",
+        "Investigación"
+      ],
+      "sources": [
+        {
+          "name": "Xataka México",
+          "title": "Anthropic apuesta 100 millones de dólares a que Claude puede hacer con la biología lo que ya hizo con las matemáticas",
+          "url": "https://www.xataka.com.mx/robotica-e-ia/anthropic-apuesta-100-millones-dolares-a-que-claude-puede-hacer-biologia-que-hizo-matematicas"
+        },
+        {
+          "name": "El Ecosistema Startup",
+          "title": "Anthropic sube 4,7% en Wall Street y entra al Nasdaq-100",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMC1idTUzc0RPNFl2ZmVGbXBVejNIOEtRaXp4ZXZ1MTk0WXN0X1hIRFpTTjZreFctVVlYZDBSaVhqVFJRdmY3N2RUaWJNcndZaVktVXBYV3RDZUlKem90R2lvaHNWYVc4aTJ0N21KT3oyc09qSmwxdVZTNlRmaHgzTXZDcFNGenA4RzhoMUF3?oc=5"
+        },
+        {
+          "name": "BitFinanzas",
+          "title": "El S&P 500 sube con Nvidia: Anthropic busca 17.000 millones para chips",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlUEFucGd2cnFRWm15UjFrOE1KVzEzMDJMOF85d3JLOUhBNHBXaGQ3dE5MQzFBNnlLNjUxTVhOS2lxMktFREEwaXNSbzNRS3dySkxmVkk4ZHJoWEliSUdkbGk5RVM?oc=5"
+        },
+        {
+          "name": "MarketScreener España",
+          "title": "Anthropic ofrece a los científicos hasta 100 millones USD en ayudas para comprobar \"conjeturas\" biológicas",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZDJUYmJQaE9PdjJXSTRkNENrSDZCRzdHWGNPQXN0ZXE1U1c5VjlHME5wTndWdjBnc0pwSmhYUTlsQnBOdmltdVNXX1BYTEJweVhSVEViUGJPZUNKcmRfNGNYR3BUWTR5NVMyaGpSQ0pXbHo5andtRV9oRXczdnpqZ0xFS3VPM2hmSGpTclB3UXgwNHowYkFHR0lXRXNmQV9teXRjU3Nna3pwOGRqb0pFME5KSS02UGE2T3RDU3Q1eDlBckNra3FJQjRPRHd4emJ0VVBjcllPVjF1ZVBudkdJUXU1VG1aaVNRLXc?oc=5"
+        },
+        {
+          "name": "https://fomoera.com/",
+          "title": "Anthropic busca 17,000 millones de dólares para comprar chips de Nvidia, según Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGS3VQYXlSYnJCQ3hzclQ2TmFGc3JCTnh0NnEyYk40TmxtYXVaS2NfRl91bkl1bHZMakdydzRqdzIwOTdyYmFEWEFvTkFESUpzVlNEbnJMT0hJMnlzVC1fT0pTWmk5ZDc5THc?oc=5"
+        }
+      ],
+      "wordCount": 497
+    },
+    "blindSpot": "Mientras se celebra la apertura científica y la colaboración filantrópica, la estrategia es una externalización masiva del trabajo de laboratorio y validación de propiedad intelectual. Anthropic utiliza a la academia para entrenar implícitamente su ventaja competitiva en biotecnología sin asumir los riesgos operativos directos."
+  },
+  {
     "slug": "banco-central-brasil-preve-mayor-inflacion-rjuj",
     "path": "noticias/banco-central-brasil-preve-mayor-inflacion-rjuj/",
     "title": "El Banco Central de Brasil prevé mayor inflación y recorta el crecimiento al 0,7%",
