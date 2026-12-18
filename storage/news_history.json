@@ -578,9 +578,34 @@
     "https://www.infobae.com/mexico/2026/12/18/ellos-son-los-conductores-para-ring-royale-2-ambos-vienen-de-la-casa-de-los-famosos-mexico/",
     "https://www.infobae.com/noticias/2026/12/18/sismo-de-magnitud-41-sacude-en-camina-este-jueves-17-de-diciembre/",
     "https://es.euronews.com/2026/12/17/alud-sur-peru-deja-menos-13-muertos-4-desaparecidos-plena-emergencia-el-nino",
-    "https://www.dw.com/es/descartan-fallo-de-inteligencia-en-atentado-antisemita-en-australia/a-80260385?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/descartan-fallo-de-inteligencia-en-atentado-antisemita-en-australia/a-80260385?maca=spa-rss-sp-all-1122-rdf",
+    "https://www.dw.com/es/tres-muertos-en-nuevo-ataque-de-ee-uu-contra-una-lancha-en-el-caribe/a-80260452?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "ESTADOS UNIDOS INTENSIFICA CAMPAÑA MILITAR EN EL CARIBE",
+      "normalizedTokens": [
+        "estados",
+        "unidos",
+        "intensifica",
+        "campana",
+        "militar",
+        "caribe"
+      ],
+      "date": "2026-12-18T06:02:58.178Z"
+    },
+    {
+      "title": "Tres muertos en nuevo ataque de EE.UU. contra una lancha en el Caribe",
+      "normalizedTokens": [
+        "tres",
+        "muertos",
+        "nuevo",
+        "ataque",
+        "lancha",
+        "caribe"
+      ],
+      "date": "2026-12-18T06:02:58.176Z"
+    },
     {
       "title": "DESCARTAN FALLO DE INTELIGENCIA EN ATENTADO ANTISEMITA EN AUSTRALIA",
       "normalizedTokens": [
@@ -7596,36 +7621,6 @@
         "incidentes"
       ],
       "date": "2026-11-28T01:23:57.789Z"
-    },
-    {
-      "title": "BRASIL INTEGRA A BINANCE EN SU MERCADO CAMBIARIO OFICIAL",
-      "normalizedTokens": [
-        "brasil",
-        "integra",
-        "binance",
-        "mercado",
-        "cambiario",
-        "oficial"
-      ],
-      "date": "2026-11-28T00:17:33.507Z"
-    },
-    {
-      "title": "Banco Central de Brasil concede licencia a Binance: abre la puerta a transferencias de hasta USD $500.000",
-      "normalizedTokens": [
-        "banco",
-        "central",
-        "brasil",
-        "concede",
-        "licencia",
-        "binance",
-        "abre",
-        "puerta",
-        "transferencias",
-        "usd",
-        "500",
-        "000"
-      ],
-      "date": "2026-11-28T00:17:33.505Z"
     }
   ]
 }
