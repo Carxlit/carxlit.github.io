@@ -580,9 +580,35 @@
     "https://es.euronews.com/2026/12/17/alud-sur-peru-deja-menos-13-muertos-4-desaparecidos-plena-emergencia-el-nino",
     "https://www.dw.com/es/descartan-fallo-de-inteligencia-en-atentado-antisemita-en-australia/a-80260385?maca=spa-rss-sp-all-1122-rdf",
     "https://www.dw.com/es/tres-muertos-en-nuevo-ataque-de-ee-uu-contra-una-lancha-en-el-caribe/a-80260452?maca=spa-rss-sp-all-1122-rdf",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDhGazAyWTJ4OFB6WnBtMmhWNmxsWVZycWpKWktxUlR4MzZINEt1RjNJLXA3WGExb3JZbTRFM2F5bENKRHJ4TldDdFJ2SGkzbmVtVng4Ulp6YkVtREgyN1BmNlpNY3d5TzU4T0laZ3NYVTdEQ0JJZ0RqaFNxUGRfa1RTVlFMNlFFRnl1SWFQRGRhUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDhGazAyWTJ4OFB6WnBtMmhWNmxsWVZycWpKWktxUlR4MzZINEt1RjNJLXA3WGExb3JZbTRFM2F5bENKRHJ4TldDdFJ2SGkzbmVtVng4Ulp6YkVtREgyN1BmNlpNY3d5TzU4T0laZ3NYVTdEQ0JJZ0RqaFNxUGRfa1RTVlFMNlFFRnl1SWFQRGRhUQ?oc=5",
+    "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html"
   ],
   "processedSignatures": [
+    {
+      "title": "BANCO DE ESPAÑA REBAJA INFLACIÓN Y ELEVA DESEMPLEO PARA 2027",
+      "normalizedTokens": [
+        "banco",
+        "espana",
+        "rebaja",
+        "inflacion",
+        "eleva",
+        "desempleo",
+        "2027"
+      ],
+      "date": "2026-12-18T12:25:14.400Z"
+    },
+    {
+      "title": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
+      "normalizedTokens": [
+        "banco",
+        "espana",
+        "aligera",
+        "prevision",
+        "inflacion",
+        "2027"
+      ],
+      "date": "2026-12-18T12:25:14.398Z"
+    },
     {
       "title": "ANTHROPIC LANZA 100 MILLONES PARA VALIDAR HIPÓTESIS DE IA",
       "normalizedTokens": [
@@ -7595,32 +7621,6 @@
         "canarias"
       ],
       "date": "2026-11-28T05:16:23.818Z"
-    },
-    {
-      "title": "ESTADOS UNIDOS PRESIONA A VENEZUELA E IRAK PARA DESMANTELAR LA OPEP",
-      "normalizedTokens": [
-        "estados",
-        "unidos",
-        "presiona",
-        "venezuela",
-        "irak",
-        "desmantelar",
-        "opep"
-      ],
-      "date": "2026-11-28T03:17:57.027Z"
-    },
-    {
-      "title": "Estados Unidos está presionando a Venezuela e Irak para que abandonen la OPEP.",
-      "normalizedTokens": [
-        "estados",
-        "unidos",
-        "presionando",
-        "venezuela",
-        "irak",
-        "abandonen",
-        "opep"
-      ],
-      "date": "2026-11-28T03:17:57.025Z"
     }
   ]
 }

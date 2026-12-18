@@ -1,9 +1,4 @@
 {
-  "5d9e8b6c2c043ed6:kqfetyuzm": {
-    "relevant": true,
-    "reason": "La imagen muestra personal médico y un cartel de alerta de ébola, elementos directamente relacionados con el manejo y contención de un brote de esta enfermedad.",
-    "at": "2026-11-11T19:20:33.934Z"
-  },
   "3c1a770de1a93398:vhqicywef": {
     "relevant": false,
     "reason": "La imagen muestra al presidente argentino Javier Milei inspeccionando tropas, pero la noticia trata sobre la designación de Teherán contra las fuerzas armadas.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "La imagen muestra una ciudad destruida en Medio Oriente (con mezquitas), mientras que la noticia trata sobre una operación estadounidense en el Caribe.",
     "at": "2026-12-18T06:47:56.705Z"
+  },
+  "4245a9790fff9641:dtryub1t3": {
+    "relevant": false,
+    "reason": "Muestra un mercado de abastos o frutería, lo cual no representa el contenido económico y macroeconómico del titular sobre inflación y desempleo del Banco de España.",
+    "at": "2026-12-18T12:25:09.718Z"
   }
 }
