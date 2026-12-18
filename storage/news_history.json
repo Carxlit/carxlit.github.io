@@ -579,9 +579,35 @@
     "https://www.infobae.com/noticias/2026/12/18/sismo-de-magnitud-41-sacude-en-camina-este-jueves-17-de-diciembre/",
     "https://es.euronews.com/2026/12/17/alud-sur-peru-deja-menos-13-muertos-4-desaparecidos-plena-emergencia-el-nino",
     "https://www.dw.com/es/descartan-fallo-de-inteligencia-en-atentado-antisemita-en-australia/a-80260385?maca=spa-rss-sp-all-1122-rdf",
-    "https://www.dw.com/es/tres-muertos-en-nuevo-ataque-de-ee-uu-contra-una-lancha-en-el-caribe/a-80260452?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/tres-muertos-en-nuevo-ataque-de-ee-uu-contra-una-lancha-en-el-caribe/a-80260452?maca=spa-rss-sp-all-1122-rdf",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDhGazAyWTJ4OFB6WnBtMmhWNmxsWVZycWpKWktxUlR4MzZINEt1RjNJLXA3WGExb3JZbTRFM2F5bENKRHJ4TldDdFJ2SGkzbmVtVng4Ulp6YkVtREgyN1BmNlpNY3d5TzU4T0laZ3NYVTdEQ0JJZ0RqaFNxUGRfa1RTVlFMNlFFRnl1SWFQRGRhUQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ACTUALIZACIÓN: OPERACIÓN ESTADOUNIDENSE EN EL CARIBE DEJA TRES MUERTOS",
+      "normalizedTokens": [
+        "actualizacion",
+        "operacion",
+        "estadounidense",
+        "caribe",
+        "deja",
+        "tres",
+        "muertos"
+      ],
+      "date": "2026-12-18T06:48:06.475Z"
+    },
+    {
+      "title": "US military says strike killed three in Caribbean",
+      "normalizedTokens": [
+        "military",
+        "says",
+        "strike",
+        "killed",
+        "three",
+        "caribbean"
+      ],
+      "date": "2026-12-18T06:48:06.473Z"
+    },
     {
       "title": "ESTADOS UNIDOS INTENSIFICA CAMPAÑA MILITAR EN EL CARIBE",
       "normalizedTokens": [
@@ -7592,35 +7618,6 @@
         "ecuador"
       ],
       "date": "2026-11-28T02:17:02.170Z"
-    },
-    {
-      "title": "BRECHA EN CLOUD ONE COMPROMETE LA LOGÍSTICA DE LA FUERZA AÉREA",
-      "normalizedTokens": [
-        "brecha",
-        "cloud",
-        "one",
-        "compromete",
-        "logistica",
-        "fuerza",
-        "aerea"
-      ],
-      "date": "2026-11-28T01:23:57.798Z"
-    },
-    {
-      "title": "Hackers vulneraron la nube logística de la Fuerza Aérea de EE. UU. Los expertos esperan más incidentes",
-      "normalizedTokens": [
-        "hackers",
-        "vulneraron",
-        "nube",
-        "logistica",
-        "fuerza",
-        "aerea",
-        "expertos",
-        "esperan",
-        "mas",
-        "incidentes"
-      ],
-      "date": "2026-11-28T01:23:57.789Z"
     }
   ]
 }

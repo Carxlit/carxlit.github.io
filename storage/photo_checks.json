@@ -1,14 +1,4 @@
 {
-  "39724d2149dfc13a:e7zxdrb1q": {
-    "relevant": false,
-    "reason": "la imagen muestra a Jared Kushner en los Abu Dhabi Peace Talks junto a una bandera de Ucrania, por lo que no representa negociaciones oficiales entre Moscú y Washington sobre la se",
-    "at": "2026-11-11T17:17:15.706Z"
-  },
-  "a6a35a6be5c18192:hbv8tulhz": {
-    "relevant": true,
-    "reason": "La imagen combina elementos de espionaje, tecnología (circuito y cámara) y una figura clásica, simbolizando adecuadamente el espionaje tecnológico y la investigación a Nvidia.",
-    "at": "2026-11-11T18:21:22.797Z"
-  },
   "5d9e8b6c2c043ed6:kqfetyuzm": {
     "relevant": true,
     "reason": "La imagen muestra personal médico y un cartel de alerta de ébola, elementos directamente relacionados con el manejo y contención de un brote de esta enfermedad.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "La imagen térmica muestra una operación militar en curso relacionada con el despliegue en el Caribe.",
     "at": "2026-12-18T06:02:51.861Z"
+  },
+  "a37761ac1b07d49e:qau739sq2": {
+    "relevant": false,
+    "reason": "La imagen muestra a una persona pegando carteles de personas desaparecidas en México, lo cual no tiene relación con un operativo militar estadounidense en el Caribe.",
+    "at": "2026-12-18T06:47:45.812Z"
+  },
+  "084606a65f0eb21b:qau739sq2": {
+    "relevant": false,
+    "reason": "La imagen muestra una ciudad destruida en Medio Oriente (con mezquitas), mientras que la noticia trata sobre una operación estadounidense en el Caribe.",
+    "at": "2026-12-18T06:47:56.705Z"
   }
 }
