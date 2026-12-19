@@ -1,9 +1,4 @@
 {
-  "5588a9860ab27264:vhqicywef": {
-    "relevant": false,
-    "reason": "La imagen muestra al presidente de Argentina y autoridades eclesiásticas junto a un avión, sin relación con fuerzas armadas ni Teherán.",
-    "at": "2026-11-11T21:17:29.142Z"
-  },
   "5bf8fe3908e0d5b0:75fjx6e20": {
     "relevant": true,
     "reason": "La imagen muestra una interfaz futurista relacionada con la inteligencia artificial, lo cual ilustra adecuadamente el debate sobre su regulación.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra un tren y una estación de Renfe, la empresa mencionada en el titular.",
     "at": "2026-12-18T23:06:50.297Z"
+  },
+  "563dc7fcb210e3d2:ntl68tjxm": {
+    "relevant": true,
+    "reason": "La imagen muestra la fachada principal del Banco de la República en Colombia, la institución central mencionada en la noticia.",
+    "at": "2026-12-19T00:13:10.124Z"
   }
 }

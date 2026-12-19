@@ -583,9 +583,34 @@
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDhGazAyWTJ4OFB6WnBtMmhWNmxsWVZycWpKWktxUlR4MzZINEt1RjNJLXA3WGExb3JZbTRFM2F5bENKRHJ4TldDdFJ2SGkzbmVtVng4Ulp6YkVtREgyN1BmNlpNY3d5TzU4T0laZ3NYVTdEQ0JJZ0RqaFNxUGRfa1RTVlFMNlFFRnl1SWFQRGRhUQ?oc=5",
     "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV01MYnlKYlVkYm5rZEFFTEh6N0wwbTZOX2l5RWNPWUU5ZUdSY1pvdDc3dVdrUy1vZ2VvMHdnbk1GakhuaWJzNVlqVzZuZWhnVEFqcVhPSklBc3daaG8wa3ZyeXptZUlCN0o2ZzhiczRRNVpSVzg2RVpkWUhmczRMSnp3WnVlOUdBYUxoYmRHdFhGQzBJSm81dEtXN0UzMmhyXzVPM3ZsLTVrc3BTZzExeHNNQjFKcDJwQ3RjbFc4VDFYcU1PYWRfVnFvSEtxUm95YmV4WVJwd3V0YTNJaWc?oc=5",
-    "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes"
+    "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DQVVEWjBIWDhWaXo4Y2FjSk9mTkIzc2xMQmNrQ01TRkdDLXM2SlFEUjBrdWlXWDN4dXE3RjB6SHh0Nk1NbS1EWXJkdEhYb2l6dDRGUFNheThLV21KWnJURGx0NTBpUF96b0hyR1k5X2JpQVNLQXZneA?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "BANCO CENTRAL DE COLOMBIA SUBE TASA A 12,50 POR CIENTO",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "colombia",
+        "sube",
+        "tasa",
+        "ciento"
+      ],
+      "date": "2026-12-19T00:13:12.354Z"
+    },
+    {
+      "title": "Banco Central de Colombia sube tasa de referencia a 12,50%",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "colombia",
+        "sube",
+        "tasa",
+        "referencia"
+      ],
+      "date": "2026-12-19T00:13:12.352Z"
+    },
     {
       "title": "RENFE CONFIRMA ROBO DE DATOS TRAS CIBERATAQUE EN DICIEMBRE",
       "normalizedTokens": [
@@ -7603,31 +7628,6 @@
         "kunar"
       ],
       "date": "2026-11-28T08:47:49.354Z"
-    },
-    {
-      "title": "ACTUALIZACIÓN: DESLIZAMIENTO EN MANABÍ ELEVA A 34 LOS FALLECIDOS",
-      "normalizedTokens": [
-        "actualizacion",
-        "deslizamiento",
-        "manabi",
-        "eleva",
-        "fallecidos"
-      ],
-      "date": "2026-11-28T06:02:06.218Z"
-    },
-    {
-      "title": "Sube a 34 la cifra de muertos en Ecuador por lluvias provocadas por el fenómenos de El Niño",
-      "normalizedTokens": [
-        "sube",
-        "cifra",
-        "muertos",
-        "ecuador",
-        "lluvias",
-        "provocadas",
-        "fenomenos",
-        "nino"
-      ],
-      "date": "2026-11-28T06:02:06.215Z"
     }
   ]
 }

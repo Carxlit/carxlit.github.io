@@ -1,5 +1,106 @@
 [
   {
+    "slug": "banca-central-colombia-eleva-tasa-12-qg8g",
+    "path": "noticias/banca-central-colombia-eleva-tasa-12-qg8g/",
+    "title": "La banca central de Colombia eleva su tasa al 12,50% en un giro restrictivo",
+    "headline": "BANCO CENTRAL DE COLOMBIA SUBE TASA A 12,50 POR CIENTO",
+    "dek": "El Banco de la República sorprende con un incremento de la tasa de interés de referencia. La medida busca contener la inflación pero profundiza el freno al crédito interno.",
+    "category": "ECONOMÍA GLOBAL",
+    "sourceName": "TradingView",
+    "image": "img/banca-central-colombia-eleva-tasa-12-qg8g.jpg",
+    "photo": "img/banca-central-colombia-eleva-tasa-12-qg8g-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "2HJZHRs8GzQ",
+      "title": "¡Sorpresa! El Banco Central sube la tasa a 4,75% #shorts",
+      "channel": "Actualidad Enchile"
+    },
+    "publishedAt": "2026-12-19T00:13:12.182Z",
+    "article": {
+      "slug": "banca-central-colombia-eleva-tasa-12-qg8g",
+      "title": "La banca central de Colombia eleva su tasa al 12,50% en un giro restrictivo",
+      "dek": "El Banco de la República sorprende con un incremento de la tasa de interés de referencia. La medida busca contener la inflación pero profundiza el freno al crédito interno.",
+      "keyFacts": [
+        "El Banco Central de Colombia elevó la tasa de interés de referencia al 12,50%.",
+        "La decisión fue calificada como una sorpresa por diversos analistas y agencias financieras.",
+        "El ajuste sitúa el tipo de interés en un nivel restrictivo para cerrar el ciclo económico."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El Banco de la República de Colombia incrementó de forma sorpresiva su tasa de interés de referencia hasta situarla en el 12,50%. La medida, reportada inicialmente por plataformas financieras y confirmada por medios internacionales como EFE, Bloomberg y El País, marca un endurecimiento en la postura monetaria del país.",
+            "La decisión oficial llega en un momento de reevaluación de los riesgos macroeconómicos, donde las autoridades monetarias optan por mantener una política restrictiva a pesar de las señales de desaceleración en la actividad productiva."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Según la cobertura de los principales analistas económicos, las presiones sobre el costo de la vida y la volatilidad en los mercados internacionales obligaron a la junta directiva del banco central a actuar con mayor firmeza de la que anticipaba el consenso del mercado.",
+            "Históricamente, los ajustes de esta magnitud buscan enviar una señal clara a los agentes económicos sobre el compromiso institucional con la estabilidad de precios, aunque esto implique encarecer de forma directa el financiamiento para empresas y hogares."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras el debate público se concentra en la efectividad de la tasa para enfriar el consumo y frenar el índice de precios, el análisis de Punto Ciego revela que el movimiento responde también a la urgencia imperiosa de retener capitales extranjeros y defender la moneda frente al encarecimiento global de la deuda.",
+            "La banca central asume el costo de estrangular el crédito interno para evitar una depreciación mayor, priorizando la estabilidad externa por encima de la recuperación económica a corto plazo."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este escenario, los tenedores de activos financieros y los inversores extranjeros orientados a renta fija se benefician de retornos más elevados, respaldados por la alta tasa de interés.",
+            "En la acera de enfrente, el costo lo pagan el sector productivo, las pequeñas empresas y los consumidores, quienes enfrentan condiciones de crédito más restrictivas que limitan la expansión y el consumo interno."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los próximos indicadores de actividad económica y los informes trimestrales del Banco de la República permitirán medir el impacto real de este apretón monetario.",
+            "El seguimiento debe centrarse en la evolución del crédito comercial y en la reacción de los flujos de inversión extranjera ante un panorama financiero sostenidamente alto."
+          ]
+        }
+      ],
+      "tags": [
+        "Banco Central",
+        "Colombia",
+        "Tasas de Interés",
+        "Inflación",
+        "Economía"
+      ],
+      "sources": [
+        {
+          "name": "TradingView",
+          "title": "Banco Central de Colombia sube tasa de referencia a 12,50%",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DQVVEWjBIWDhWaXo4Y2FjSk9mTkIzc2xMQmNrQ01TRkdDLXM2SlFEUjBrdWlXWDN4dXE3RjB6SHh0Nk1NbS1EWXJkdEhYb2l6dDRGUFNheThLV21KWnJURGx0NTBpUF96b0hyR1k5X2JpQVNLQXZneA?oc=5"
+        },
+        {
+          "name": "El Economista",
+          "title": "Banco Central de Colombia sorprende y sube su tasa de interés; cerrará el 2026 en 12.50%",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNWZVd0dzaktmUEhDWTV1WTJtTjdsREJheTY5VGgxaFpHWXA5NjlfLXhKVkh2R205VWFtSFBOSDlackFEQXEyRWw5OVNIREVLcWZrMnhHalhKMWxkZkVYVkR4Zlo0UEhBR0hhTWlPWjVGV1VaVWFhX3lyTUpLcmpCQ2JKRExZT1p1M1BhaWphMGFCM25yZV9SX0daRDdHRFJxTEt2bk0wV0pVSFpFRjRHVW5RUnNrTk5FUW53aWxsc0J1dHVOcGNxeVhsNmtXblktZFHSAdcBQVVfeXFMUDFwZGdLcTF0NU5zUERFLTVUazhpZ1dfbWROSjJrVGFDN3lBUTd5ek9FclNOaUtIYTA2ek9GSzItaTk4RllMVG9RZGhXZ2ZIampfYTRpRUQ4Sk02NUFTR1dveTRLSlpCM2Fvdk1ubTM4eHR1OVBrdDJyNGZsTkd6QnBZVl9oRXFVWnVxZHBhQVFmS000UXZwWmUya3hjZkVJRGJjZFpFZWJWVXowUW56X2p5dWZ0TmVKQVVWRUJwb1pIT2JnSVplOUQ2TVNSV1p6X3NqRmZVNkE?oc=5"
+        },
+        {
+          "name": "Agencia de noticias",
+          "title": "El banco central de Colombia eleva la tasa de interés hasta el 12,50 % - EFE",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRXNVLUthdzB4eEhYdVNpQ1RtcjVQWHVTVERISm02amM4U050bURxRl9UVlk5cE5rVno2LTNpeGpxdUw4TVVMdU5tQndRNTZXSVZSNWtrV2lYZjI5Q1hqXzBrdTlHczdTVXdFT0NoVHJxd04yQm5XM2tjVGtDXzF4M0llVnU2Qkc3d0g0YW5TbWQyQQ?oc=5"
+        },
+        {
+          "name": "EL PAÍS",
+          "title": "El Banco de la República sube las tasas de interés al 12,50% en Colombia",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVW9mYTJ6bEhyWHNtckNybnB4TXFmQkMyUWdBM3dqdzhaNFlBbjN4NnVuZmdHMEVxM29SaVdOcThVVFdLaExVOVpEY3NJbjRhV2g5YXRIUmJyUFMzRVVEY2VyVzFjZEdWdGhkZ0JvOVZmZm9IQU9uNWhpRm9wTFhLeHY0UUtjbmZBcUFidVkxbkQ5bEx1elNJWDVUNXVMSHJSZld1UGYzTDJKUHUzMXpxX2kwSmtVMThQU1pjaDNXWdIB0wFBVV95cUxOcGF3d1NIQWY5NE9GOUs0WWdma1Fna21Fc2gxVHQySGFpdHpIWDRPMnVhVUxLaC1LUE9SQ1VjejBHeXdLX0Y2TzhwakhJckxuM3hMQVFucVE4d1RiTEZGMjBfSVB3b3p4RTEzSVJiNlpLYjM1Qkw5SzU0cUszbmdGZEZCTHczSkVCQjVwdmZjWmhBSUx2VDJ6X1BTOFVTOWVSd1FNTWliRVZzMnFscl9SUklTeF9SRk13UGNCdHBFQ1p1bFR2R09Nek5BdnJaZjhnNGtJ?oc=5"
+        },
+        {
+          "name": "Howl.link",
+          "title": "BanRep sorprende en Colombia; sube tasa de interés clave a 12,5% - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5HSjJHSjJQTzNBaWVTMDJMUVFhMnJqT3VYUmlqUXJiOWpSTzVSWmdZcHRoeEdfSEtSUy1Z?oc=5"
+        }
+      ],
+      "wordCount": 386
+    },
+    "blindSpot": "Mientras los mercados financieros discuten el impacto en la inflación local, la decisión revela la extrema vulnerabilidad de la moneda frente a la salida de capitales extranjeros y la presión persistente de la deuda soberana en dólares. Las autoridades monetarias priorizan blindar las reservas por encima del crecimiento interno, asumiendo un costo recesivo que la narrativa oficial minimiza."
+  },
+  {
     "slug": "brecha-seguridad-renfe-expone-vulnerabilidad-infraestructuras-m2ch",
     "path": "noticias/brecha-seguridad-renfe-expone-vulnerabilidad-infraestructuras-m2ch/",
     "title": "La brecha de seguridad en Renfe expone la vulnerabilidad de las infraestructuras críticas",
