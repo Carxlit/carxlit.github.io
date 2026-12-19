@@ -591,9 +591,42 @@
     "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
     "https://www.rfi.fr/es/am%C3%A9ricas/20261219-las-inundaciones-provocadas-por-el-ni%C3%B1o-dejan-11-muertos-y-12-desaparecidos-en-ecuador",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWk02dU1rSl9iVmQ4OVpxcTRJZTZielNEU2hjTjlMQWlaWW5QMVRUTGl4enNXYjBwcmNBSUlVWElWYXhnZUFIWVZQQ09zN1JEQ1diX2pkVm5YazRhZ2NBb1J6eWhMSjNVektXYUFXMzMwREhvVFByaGNlRkVlMG1iM1NVclI2Qk0?oc=5",
-    "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss"
+    "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+    "https://www.genbeta.com/actualidad/borja-quiroga-nefrologo-comer-cada-dia-bocadillo-fuet-jamon-no-saludable-especialmente-cantidad-sal-que-contienen-1"
   ],
   "processedSignatures": [
+    {
+      "title": "EL TRIBUNAL SUPREMO REBAJA LA PENA A LOS PROPIETARIOS DE IDENTAL",
+      "normalizedTokens": [
+        "tribunal",
+        "supremo",
+        "rebaja",
+        "pena",
+        "propietarios",
+        "idental"
+      ],
+      "date": "2026-12-19T23:06:35.941Z"
+    },
+    {
+      "title": "Borja Quiroga, nefrólogo: “Comer cada día un bocadillo de fuet o jamón no es saludable, especialmente por la cantidad de sal que contienen”",
+      "normalizedTokens": [
+        "borja",
+        "quiroga",
+        "nefrologo",
+        "comer",
+        "cada",
+        "dia",
+        "bocadillo",
+        "fuet",
+        "jamon",
+        "saludable",
+        "especialmente",
+        "cantidad",
+        "sal",
+        "contienen"
+      ],
+      "date": "2026-12-19T23:06:35.938Z"
+    },
     {
       "title": "CONDENAN A BOMBEROS POR LOS MORTALES INCENDIOS EN CHILE",
       "normalizedTokens": [
@@ -7598,34 +7631,6 @@
         "dies"
       ],
       "date": "2026-11-29T07:31:56.681Z"
-    },
-    {
-      "title": "HEROE DE BONDI BEACH RECIBE MAXIMA CONDECORACION AUSTRALIANA",
-      "normalizedTokens": [
-        "heroe",
-        "bondi",
-        "beach",
-        "recibe",
-        "maxima",
-        "condecoracion",
-        "australiana"
-      ],
-      "date": "2026-11-29T07:01:44.216Z"
-    },
-    {
-      "title": "Bondi Beach attack hero receives Australia's highest bravery award",
-      "normalizedTokens": [
-        "bondi",
-        "beach",
-        "attack",
-        "hero",
-        "receives",
-        "australia",
-        "highest",
-        "bravery",
-        "award"
-      ],
-      "date": "2026-11-29T07:01:44.214Z"
     }
   ]
 }

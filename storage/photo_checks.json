@@ -1,9 +1,4 @@
 {
-  "09c1ba9290b7da38:yk1cpbs5j": {
-    "relevant": true,
-    "reason": "La imagen muestra a Gastón Taratuta, fundador y CEO de Aleph, la empresa argentina protagonista del acuerdo publicitario mencionado en la noticia.",
-    "at": "2026-11-12T11:33:10.015Z"
-  },
   "6576197075fda723:92j4f31fw": {
     "relevant": true,
     "reason": "Muestra al secretario general de la OTAN, Mark Rutte, en una conferencia de prensa de la organización.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra una protesta en Nepal contra el ataque israelí que mató a cascos azules nepalíes.",
     "at": "2026-12-19T09:05:01.624Z"
+  },
+  "cb6c901bfead60d9:5h91un4lh": {
+    "relevant": true,
+    "reason": "Representa la temática dental relacionada con el caso de las clínicas iDental mencionado en el titular.",
+    "at": "2026-12-19T23:06:31.829Z"
   }
 }
