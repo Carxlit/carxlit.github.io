@@ -1,9 +1,4 @@
 {
-  "ba8148f74644f52c:j9bmhwyx6": {
-    "relevant": true,
-    "reason": "Muestra un vehículo y personal de la misión de paz de la ONU en Sudán del Sur (UNMISS), representando directamente a las instituciones del titular.",
-    "at": "2026-11-12T06:01:14.799Z"
-  },
   "c2bffc9b37a29cac:z2bl87l97": {
     "relevant": true,
     "reason": "Muestra las labores de rescate y escombros de un colapso estructural en Nueva York.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a personas caminando por calles inundadas, lo cual ilustra adecuadamente el contexto de las intensas lluvias y desastres en Ecuador.",
     "at": "2026-12-19T06:17:01.106Z"
+  },
+  "4245a4b1a19e4d88:u1pmthq3z": {
+    "relevant": true,
+    "reason": "Muestra a una persona navegando por calles inundadas debido a las fuertes lluvias provocadas por El Niño en Ecuador.",
+    "at": "2026-12-19T07:01:37.944Z"
   }
 }

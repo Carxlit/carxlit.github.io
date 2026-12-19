@@ -588,9 +588,34 @@
     "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamNZS1VmX3RfNjB4VTg5Um9jVXQxbzNPQ015YThoSlA0RkI5UUdneWtXSWJmX3pWSXFUdlhtTUZTXzl2eGFmT2g4bnE4MlZfcnFsTmxQRVdqRjlmVnptWmVUWTR6am1wRDBXbDluWjdqQ3N1bGNtNWtzb3RBbS1FWDlxTi1xaVhSdGphQmJNa1N5eTdVTVhidlY5eVZZeXJ6?oc=5",
     "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
-    "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador"
+    "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
+    "https://www.rfi.fr/es/am%C3%A9ricas/20261219-las-inundaciones-provocadas-por-el-ni%C3%B1o-dejan-11-muertos-y-12-desaparecidos-en-ecuador"
   ],
   "processedSignatures": [
+    {
+      "title": "EL FENÓMENO DE EL NIÑO GOLPEA LA INFRAESTRUCTURA ECUATORIANA",
+      "normalizedTokens": [
+        "fenomeno",
+        "nino",
+        "golpea",
+        "infraestructura",
+        "ecuatoriana"
+      ],
+      "date": "2026-12-19T07:01:42.206Z"
+    },
+    {
+      "title": "Las inundaciones provocadas por El Niño dejan 11 muertos y 12 desaparecidos en Ecuador",
+      "normalizedTokens": [
+        "inundaciones",
+        "provocadas",
+        "nino",
+        "dejan",
+        "muertos",
+        "desaparecidos",
+        "ecuador"
+      ],
+      "date": "2026-12-19T07:01:42.204Z"
+    },
     {
       "title": "INUNDACIONES EN ECUADOR DESATAN ESTADO DE EMERGENCIA NACIONAL",
       "normalizedTokens": [
@@ -7604,33 +7629,6 @@
         "unaffected"
       ],
       "date": "2026-11-29T00:05:20.108Z"
-    },
-    {
-      "title": "EL WESTERN HOSTILES RECONFIGURA LA NARRATIVA SOBRE EL EXPANSIONISMO",
-      "normalizedTokens": [
-        "western",
-        "hostiles",
-        "reconfigura",
-        "narrativa",
-        "expansionismo"
-      ],
-      "date": "2026-11-28T23:04:28.482Z"
-    },
-    {
-      "title": "\"Una auténtica maravilla\": con una calificación de 4.1 sobre 5, este es el mejor western de 2017 y una de las mejores actuaciones de Christian Bale",
-      "normalizedTokens": [
-        "autentica",
-        "maravilla",
-        "calificacion",
-        "mejor",
-        "western",
-        "2017",
-        "mejores",
-        "actuaciones",
-        "christian",
-        "bale"
-      ],
-      "date": "2026-11-28T23:04:28.474Z"
     }
   ]
 }
