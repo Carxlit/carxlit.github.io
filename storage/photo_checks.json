@@ -1,14 +1,4 @@
 {
-  "69dceb29300986b3:m7ntgfkxd": {
-    "relevant": true,
-    "reason": "Muestra las instalaciones de un complejo hotelero en Ucrania representativo de la propiedad privada confiscada a la que hace referencia la noticia.",
-    "at": "2026-11-12T11:02:14.255Z"
-  },
-  "dd62c7fd669af28b:b1gbsxelf": {
-    "relevant": true,
-    "reason": "muestra una ilustración del mando de la primera PlayStation y un índice con sus videojuegos clásicos, representando a la consola de Sony.",
-    "at": "2026-11-12T11:25:17.161Z"
-  },
   "09c1ba9290b7da38:yk1cpbs5j": {
     "relevant": true,
     "reason": "La imagen muestra a Gastón Taratuta, fundador y CEO de Aleph, la empresa argentina protagonista del acuerdo publicitario mencionado en la noticia.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "Muestra a un funcionario de la Agencia Meteorológica de Japón explicando información oficial sobre el riesgo sísmico en Hokkaido.",
     "at": "2026-12-19T08:03:28.230Z"
+  },
+  "c6bd896bec9809d4:4fz3cczto": {
+    "relevant": false,
+    "reason": "Muestra una protesta en Nepal y no los hechos ocurridos en Siria.",
+    "at": "2026-12-19T09:04:58.915Z"
+  },
+  "44756dba0c5b4737:4fz3cczto": {
+    "relevant": true,
+    "reason": "Muestra una protesta en Nepal contra el ataque israelí que mató a cascos azules nepalíes.",
+    "at": "2026-12-19T09:05:01.624Z"
   }
 }

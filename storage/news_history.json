@@ -590,9 +590,37 @@
     "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
     "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
     "https://www.rfi.fr/es/am%C3%A9ricas/20261219-las-inundaciones-provocadas-por-el-ni%C3%B1o-dejan-11-muertos-y-12-desaparecidos-en-ecuador",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWk02dU1rSl9iVmQ4OVpxcTRJZTZielNEU2hjTjlMQWlaWW5QMVRUTGl4enNXYjBwcmNBSUlVWElWYXhnZUFIWVZQQ09zN1JEQ1diX2pkVm5YazRhZ2NBb1J6eWhMSjNVektXYUFXMzMwREhvVFByaGNlRkVlMG1iM1NVclI2Qk0?oc=5"
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWk02dU1rSl9iVmQ4OVpxcTRJZTZielNEU2hjTjlMQWlaWW5QMVRUTGl4enNXYjBwcmNBSUlVWElWYXhnZUFIWVZQQ09zN1JEQ1diX2pkVm5YazRhZ2NBb1J6eWhMSjNVektXYUFXMzMwREhvVFByaGNlRkVlMG1iM1NVclI2Qk0?oc=5",
+    "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "MUERTE DE CASCOS AZULES NEPALÍES EN SIRIA POR ISRAEL",
+      "normalizedTokens": [
+        "muerte",
+        "cascos",
+        "azules",
+        "nepalies",
+        "siria",
+        "israel"
+      ],
+      "date": "2026-12-19T09:05:06.655Z"
+    },
+    {
+      "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+      "normalizedTokens": [
+        "need",
+        "justice",
+        "families",
+        "mourn",
+        "nepali",
+        "soldiers",
+        "killed",
+        "israel",
+        "syria"
+      ],
+      "date": "2026-12-19T09:05:06.652Z"
+    },
     {
       "title": "JAPÓN  SOBRE MEGAINCIERTEZA SÍSMICA TRAS TERREMOTO EN HOKKAIDO",
       "normalizedTokens": [
@@ -7603,33 +7631,6 @@
         "clinic"
       ],
       "date": "2026-11-29T02:16:42.068Z"
-    },
-    {
-      "title": "SISMO DE MAGNITUD 5,0 SACUDE LA COSTA DE LOS ÁNGELES",
-      "normalizedTokens": [
-        "sismo",
-        "magnitud",
-        "sacude",
-        "costa",
-        "angeles"
-      ],
-      "date": "2026-11-29T01:14:26.979Z"
-    },
-    {
-      "title": "Numerosas réplicas se sienten tras un sismo de magnitud preliminar 5,0 frente a la costa cerca de Los Ángeles",
-      "normalizedTokens": [
-        "numerosas",
-        "replicas",
-        "sienten",
-        "sismo",
-        "magnitud",
-        "preliminar",
-        "frente",
-        "costa",
-        "cerca",
-        "angeles"
-      ],
-      "date": "2026-11-29T01:14:26.965Z"
     }
   ]
 }

@@ -1,5 +1,80 @@
 [
   {
+    "slug": "fragilidad-paz-ataque-israeli-golpea-nepal-died",
+    "path": "noticias/fragilidad-paz-ataque-israeli-golpea-nepal-died/",
+    "title": "La fragilidad de la paz: el ataque israelí que golpea a Nepal",
+    "headline": "MUERTE DE CASCOS AZULES NEPALÍES EN SIRIA POR ISRAEL",
+    "dek": "La muerte de cuatro soldados nepalíes en el sur de Siria expone los riesgos críticos de las misiones de la ONU. El gobierno de Katmandú exige rendición de cuentas tras la justificación de error militar de Israel.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "Al Jazeera",
+    "image": "img/fragilidad-paz-ataque-israeli-golpea-nepal-died.jpg",
+    "photo": "img/fragilidad-paz-ataque-israeli-golpea-nepal-died-foto.jpg",
+    "publishedAt": "2026-12-19T09:05:06.375Z",
+    "article": {
+      "slug": "fragilidad-paz-ataque-israeli-golpea-nepal-died",
+      "title": "La fragilidad de la paz: el ataque israelí que golpea a Nepal",
+      "dek": "La muerte de cuatro soldados nepalíes en el sur de Siria expone los riesgos críticos de las misiones de la ONU. El gobierno de Katmandú exige rendición de cuentas tras la justificación de error militar de Israel.",
+      "keyFacts": [
+        "Cuatro soldados de la misión UNDOF fallecieron en un ataque israelí el 16 de diciembre.",
+        "Once efectivos más resultaron heridos en la misma operación en el sur de Siria.",
+        "La misión UNDOF tiene como objetivo la vigilancia del desarme en la zona de los Altos del Golán.",
+        "Nepal ha solicitado formalmente una investigación independiente y pública sobre el incidente."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El 16 de diciembre, un ataque de las fuerzas israelíes en el sur de Siria, cerca de Jabal al-Sheikh, resultó en la muerte de cuatro soldados nepalíes que servían bajo la bandera de la ONU. Entre los fallecidos se encontraban Ranju Ale Magar, de 29 años, y Bikram Singh Karki, un veterano con 16 años de servicio en el ejército de Nepal.",
+            "El ejército israelí ha calificado el suceso como accidental, una versión que ha sido rechazada por las autoridades sirias, quienes sostienen que las bajas eran evitables y han culpado directamente a la presencia militar de Israel en territorio sirio."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Los efectivos formaban parte de la Fuerza de las Naciones Unidas de Observación de la Separación (UNDOF), una misión establecida originalmente para supervisar el cese al fuego entre Siria e Israel en los Altos del Golán. La región ha sido escenario de tensiones recurrentes, pero la muerte de personal de la ONU marca un punto de inflexión en la seguridad de los cascos azules.",
+            "Para las familias en Nepal, la noticia llegó en momentos de tragedia personal; mientras algunos celebraban nacimientos, otros recibían la confirmación de la pérdida de sus seres queridos en un conflicto que, hasta hace pocos días, parecía lejano para sus hogares en distritos como Tanahun o Gorkha."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Más allá de la tragedia humana, el incidente subraya la irrelevancia de las protecciones diplomáticas en un teatro de operaciones donde la superioridad militar israelí no admite restricciones. La narrativa del 'error' permite a Tel Aviv eludir una investigación profunda que podría revelar fallos críticos en sus protocolos de identificación de objetivos.",
+            "La ONU se enfrenta a una crisis de legitimidad: ¿cómo puede una misión de paz mantener la estabilidad si los propios observadores no están seguros en sus posiciones? La respuesta de la organización hasta ahora ha sido limitada, dejando a los países que aportan tropas en una posición de vulnerabilidad extrema."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Israel mantiene su libertad de acción militar en la frontera, aunque a costa de una mayor erosión de su imagen internacional. Por otro lado, Nepal pierde a cuatro de sus soldados más experimentados y se ve obligado a liderar una batalla diplomática por justicia que promete ser larga y compleja.",
+            "La ONU, como institución, es la principal perdedora, viendo cómo su capacidad de disuasión y protección se reduce a una nota diplomática que, por ahora, no ha logrado impedir nuevas víctimas."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "La principal incógnita es si el gobierno de Nepal logrará presionar para una investigación realmente imparcial o si el caso se diluirá ante la presión de los aliados de Israel. Asimismo, es necesario observar si otros países con tropas en la UNDOF comenzarán a retirar a sus efectivos ante el incremento del riesgo operativo."
+          ]
+        }
+      ],
+      "tags": [
+        "ONU",
+        "Israel",
+        "Siria",
+        "Nepal",
+        "UNDOF"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+          "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss"
+        }
+      ],
+      "wordCount": 487
+    },
+    "blindSpot": "El incidente expone la vulnerabilidad crítica de las fuerzas de paz en zonas de conflicto donde Israel opera con total libertad de acción. La narrativa del 'error' oculta una erosión sistémica de la inmunidad diplomática de la ONU frente a las operaciones militares en el Golán y el sur sirio."
+  },
+  {
     "slug": "vulnerabilidad-estructural-japon-ante-amenaza-megaterremoto-ht08",
     "path": "noticias/vulnerabilidad-estructural-japon-ante-amenaza-megaterremoto-ht08/",
     "title": "La vulnerabilidad estructural de Japón ante la amenaza de un megaterremoto",
