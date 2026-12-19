@@ -595,6 +595,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "LUIGI MANGIONE CONDENADO A MÁS DE TREINTA Y CINCO AÑOS DE PRISIÓN",
+      "normalizedTokens": [
+        "luigi",
+        "mangione",
+        "condenado",
+        "mas",
+        "treinta",
+        "cinco",
+        "anos",
+        "prision"
+      ],
+      "date": "2026-12-19T11:10:29.052Z"
+    },
+    {
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "normalizedTokens": [
+        "luigi",
+        "mangione",
+        "sentenced",
+        "more",
+        "than",
+        "years",
+        "prison",
+        "for",
+        "killing",
+        "healthcare",
+        "ceo"
+      ],
+      "date": "2026-12-19T11:10:29.049Z"
+    },
+    {
       "title": "MUERTE DE CASCOS AZULES NEPALÍES EN SIRIA POR ISRAEL",
       "normalizedTokens": [
         "muerte",
@@ -7598,39 +7629,6 @@
         "empresas"
       ],
       "date": "2026-11-29T03:08:10.182Z"
-    },
-    {
-      "title": "ATAQUE DE DRON ISRAELÍ MATA A DOS MIEMBROS DE MSF EN GAZA",
-      "normalizedTokens": [
-        "ataque",
-        "dron",
-        "israeli",
-        "mata",
-        "dos",
-        "miembros",
-        "msf",
-        "gaza"
-      ],
-      "date": "2026-11-29T02:16:42.069Z"
-    },
-    {
-      "title": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
-      "normalizedTokens": [
-        "msf",
-        "charity",
-        "condemns",
-        "israeli",
-        "drone",
-        "strike",
-        "that",
-        "killed",
-        "two",
-        "staff",
-        "outside",
-        "gaza",
-        "clinic"
-      ],
-      "date": "2026-11-29T02:16:42.068Z"
     }
   ]
 }
