@@ -1,9 +1,4 @@
 {
-  "af47ac454c732b26:7govb74so": {
-    "relevant": true,
-    "reason": "Muestra el edificio derrumbado en Brooklyn y los bomberos trabajando en las labores de rescate.",
-    "at": "2026-11-12T05:46:26.253Z"
-  },
   "ba8148f74644f52c:j9bmhwyx6": {
     "relevant": true,
     "reason": "Muestra un vehículo y personal de la misión de paz de la ONU en Sudán del Sur (UNMISS), representando directamente a las instituciones del titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra una zona residencial afectada por los graves incendios forestales en Chile.",
     "at": "2026-12-19T03:53:23.329Z"
+  },
+  "633b93ac729f426c:gltnz3v2u": {
+    "relevant": true,
+    "reason": "Muestra a personas caminando por calles inundadas, lo cual ilustra adecuadamente el contexto de las intensas lluvias y desastres en Ecuador.",
+    "at": "2026-12-19T06:17:01.106Z"
   }
 }

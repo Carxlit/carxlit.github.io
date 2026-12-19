@@ -1,5 +1,86 @@
 [
   {
+    "slug": "inundaciones-ecuador-exponen-fragilidad-estructural-ante-aybs",
+    "path": "noticias/inundaciones-ecuador-exponen-fragilidad-estructural-ante-aybs/",
+    "title": "Las inundaciones en Ecuador exponen la fragilidad estructural ante la emergencia climática",
+    "headline": "INUNDACIONES EN ECUADOR DESATAN ESTADO DE EMERGENCIA NACIONAL",
+    "dek": "La reciente declaración de emergencia nacional tras las lluvias en el oeste ecuatoriano pone al descubierto los límites de la capacidad estatal frente a crisis recurrentes.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "France 24",
+    "image": "img/inundaciones-ecuador-exponen-fragilidad-estructural-ante-aybs.jpg",
+    "photo": "img/inundaciones-ecuador-exponen-fragilidad-estructural-ante-aybs-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "QPi3aLTpeFY",
+      "title": "8 dead in Ecuador! 14 missing after El Niño rains in Manabí",
+      "channel": "Mundo al Día"
+    },
+    "publishedAt": "2026-12-19T06:17:04.660Z",
+    "article": {
+      "slug": "inundaciones-ecuador-exponen-fragilidad-estructural-ante-aybs",
+      "title": "Las inundaciones en Ecuador exponen la fragilidad estructural ante la emergencia climática",
+      "dek": "La reciente declaración de emergencia nacional tras las lluvias en el oeste ecuatoriano pone al descubierto los límites de la capacidad estatal frente a crisis recurrentes.",
+      "keyFacts": [
+        "Al menos 11 personas fallecieron debido a las inundaciones.",
+        "Una docena de personas permanece desaparecida en el oeste de Ecuador.",
+        "Las intensas lluvias ocurrieron la semana pasada.",
+        "El presidente de Ecuador declaró el estado de emergencia nacional."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Un temporal de intensas lluvias azotó la región occidental de Ecuador la semana pasada, provocando inundaciones severas que han dejado un saldo preliminar de al menos 11 personas fallecidas y aproximadamente una docena de desaparecidos, según reportes de los equipos de rescate.",
+            "La magnitud de los daños materiales y el riesgo inminente en las zonas afectadas llevaron al presidente del país a decretar un estado de emergencia nacional para agilizar la movilización de recursos y la respuesta institucional."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "De acuerdo con la información difundida por medios internacionales como France 24, el temporal impactó de forma directa en las provincias occidentales, colapsando los sistemas de drenaje local y obligando a evacuaciones de emergencia en zonas vulnerables.",
+            "La respuesta inicial del gobierno se ha centrado en las labores de búsqueda y rescate, así como en la habilitación de albergues temporales para los damnificados por el desborde de ríos y anegamientos masivos."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Más allá de la cobertura sobre el impacto humanitario y las operaciones de rescate, el análisis de Punto Ciego apunta hacia una falla sistémica más profunda: la incapacidad crónica de la infraestructura pública en Ecuador para resistir eventos climáticos extremos previsibles.",
+            "La declaración de un estado de emergencia nacional funciona como un mecanismo de excepción que posterga el debate sobre la inversión insuficiente en obras de mitigación y la ausencia de una estrategia de planificación territorial a largo plazo."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el corto plazo, las agencias de seguridad y los contratistas de obra civil estatales ganan protagonismo en la gestión de fondos de emergencia, mientras que el erario público asume el costo financiero de la reconstrucción.",
+            "Por otro lado, la población de las zonas rurales y costeras más vulnerables absorbe el costo humano y material, quedando expuesta a la repetición de ciclos de catástrofes sin garantías de transformación estructural."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es imperativo monitorear la ejecución transparente de los fondos extraordinarios liberados bajo el decreto de emergencia y observar si el gobierno central implementa políticas de reordenamiento territorial o si la crisis se diluye hasta el próximo episodio de lluvias intensas."
+          ]
+        }
+      ],
+      "tags": [
+        "Ecuador",
+        "Inundaciones",
+        "Emergencia",
+        "Geopolítica",
+        "Infraestructura"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "Several dead and many missing after floods in Ecuador",
+          "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador"
+        }
+      ],
+      "wordCount": 363
+    },
+    "blindSpot": "Mientras la atención mediática se concentra en el drama humanitario inmediato, la crisis expone la extrema fragilidad de la infraestructura crítica en el litoral ecuatoriano y la incapacidad estructural del Estado para gestionar catástrofes climáticas recurrentes sin comprometer la estabilidad fiscal."
+  },
+  {
     "slug": "trama-oculta-tras-condena-bomberos-megaincendio-h8ik",
     "path": "noticias/trama-oculta-tras-condena-bomberos-megaincendio-h8ik/",
     "title": "La trama oculta tras la condena a bomberos por el megaincendio en Chile",

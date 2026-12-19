@@ -25921,5 +25921,130 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-19T03:53:27.466Z"
+  },
+  {
+    "id": "queue-1797661024830-r9tbp",
+    "news": {
+      "id": "gltnz3v2u",
+      "originalUrl": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
+      "originalTitle": "Several dead and many missing after floods in Ecuador",
+      "sourceName": "France 24",
+      "category": "GEOPOLÍTICA",
+      "urgencyScore": 75,
+      "headline": "INUNDACIONES EN ECUADOR DESATAN ESTADO DE EMERGENCIA NACIONAL",
+      "subHeadline": "Al menos 11 personas murieron y una docena están desaparecidas tras intensas lluvias en el oeste de Ecuador, lo que obligó al Ejecutivo a decretar la emergencia.",
+      "blindSpotAngle": "Mientras la atención mediática se concentra en el drama humanitario inmediato, la crisis expone la extrema fragilidad de la infraestructura crítica en el litoral ecuatoriano y la incapacidad estructural del Estado para gestionar catástrofes climáticas recurrentes sin comprometer la estabilidad fiscal.",
+      "facebookPost": "Al menos 11 muertos y una docena de desaparecidos tras las inundaciones en el oeste de Ecuador llevaron al gobierno a declarar el estado de emergencia nacional. La narrativa oficial se limita a la respuesta de los equipos de rescate y a la asistencia humanitaria urgente en las zonas afectadas.\n\nSin embargo, el verdadero trasfondo radica en la vulnerabilidad crónica de la infraestructura frente a fenómenos climáticos y la precariedad de la gestión estatal ante crisis de esta magnitud, comprometiendo la estabilidad fiscal a largo plazo.\n\n¿Hasta qué punto los gobiernos de la región seguirán respondiendo a desastres previsibles con medidas de emergencia temporales en lugar de reformas estructurales?\n\nFuente: France 24\n\n#Ecuador #Geopolítica #PuntoCiego",
+      "telegramPost": "<b>INUNDACIONES EN ECUADOR DESATAN ESTADO DE EMERGENCIA NACIONAL</b>\n\n• <b>Qué ocurrió:</b> Intensas lluvias en el oeste de Ecuador dejaron al menos 11 muertos y una docena de desaparecidos, obligando al Ejecutivo a declarar el estado de emergencia nacional.\n• <b>Por qué importa:</b> La crisis revela la extrema vulnerabilidad de la infraestructura nacional y la falta de capacidad estructural para amortiguar catástrofes climáticas sin tensionar las finanzas públicas.\n• <b>Qué sigue:</b> El desvío de recursos fiscales hacia la reconstrucción de emergencia y el incremento de la presión política sobre el gobierno central.",
+      "linkedInPost": "La declaración de estado de emergencia nacional en Ecuador tras las recientes inundaciones en el oeste del país pone de relieve la vulnerabilidad macroeconómica ante catástrofes naturales. Con un saldo preliminar de 11 fallecidos y una docena de desaparecidos, el impacto trasciende el drama humanitario para incidir directamente en la asignación presupuestaria y la estabilidad de la infraestructura crítica. Las respuestas coyunturales evidencian la urgencia de repensar la gestión de riesgos en las cadenas de suministro y la resiliencia institucional en economías emergentes de la región.\n\nFuente: France 24\n\n#Ecuador #EconomíaGlobal #PuntoCiego",
+      "blueskyPost": "11 muertos y una docena de desaparecidos por inundaciones en Ecuador fuerzan un estado de emergencia. Más allá del rescate, la crisis desnuda la fragilidad fiscal e infraestructura del Estado. #PuntoCiego #Geopolítica",
+      "copies": {
+        "facebook": "Al menos 11 muertos y una docena de desaparecidos tras las inundaciones en el oeste de Ecuador llevaron al gobierno a declarar el estado de emergencia nacional. La narrativa oficial se limita a la respuesta de los equipos de rescate y a la asistencia humanitaria urgente en las zonas afectadas.\n\nSin embargo, el verdadero trasfondo radica en la vulnerabilidad crónica de la infraestructura frente a fenómenos climáticos y la precariedad de la gestión estatal ante crisis de esta magnitud, comprometiendo la estabilidad fiscal a largo plazo.\n\n¿Hasta qué punto los gobiernos de la región seguirán respondiendo a desastres previsibles con medidas de emergencia temporales en lugar de reformas estructurales? #Ecuador #Geopolítica #PuntoCiego",
+        "telegram": "<b>INUNDACIONES EN ECUADOR DESATAN ESTADO DE EMERGENCIA NACIONAL</b>\n\n• <b>Qué ocurrió:</b> Intensas lluvias en el oeste de Ecuador dejaron al menos 11 muertos y una docena de desaparecidos, obligando al Ejecutivo a declarar el estado de emergencia nacional.\n• <b>Por qué importa:</b> La crisis revela la extrema vulnerabilidad de la infraestructura nacional y la falta de capacidad estructural para amortiguar catástrofes climáticas sin tensionar las finanzas públicas.\n• <b>Qué sigue:</b> El desvío de recursos fiscales hacia la reconstrucción de emergencia y el incremento de la presión política sobre el gobierno central.",
+        "bluesky": "11 muertos y una docena de desaparecidos por inundaciones en Ecuador fuerzan un estado de emergencia. Más allá del rescate, la crisis desnuda la fragilidad fiscal e infraestructura del Estado. #PuntoCiego #Geopolítica",
+        "linkedIn": "La declaración de estado de emergencia nacional en Ecuador tras las recientes inundaciones en el oeste del país pone de relieve la vulnerabilidad macroeconómica ante catástrofes naturales. Con un saldo preliminar de 11 fallecidos y una docena de desaparecidos, el impacto trasciende el drama humanitario para incidir directamente en la asignación presupuestaria y la estabilidad de la infraestructura crítica. Las respuestas coyunturales evidencian la urgencia de repensar la gestión de riesgos en las cadenas de suministro y la resiliencia institucional en economías emergentes de la región. #Ecuador #EconomíaGlobal #PuntoCiego"
+      },
+      "article": {
+        "slug": "inundaciones-ecuador-exponen-fragilidad-estructural-ante-aybs",
+        "title": "Las inundaciones en Ecuador exponen la fragilidad estructural ante la emergencia climática",
+        "dek": "La reciente declaración de emergencia nacional tras las lluvias en el oeste ecuatoriano pone al descubierto los límites de la capacidad estatal frente a crisis recurrentes.",
+        "keyFacts": [
+          "Al menos 11 personas fallecieron debido a las inundaciones.",
+          "Una docena de personas permanece desaparecida en el oeste de Ecuador.",
+          "Las intensas lluvias ocurrieron la semana pasada.",
+          "El presidente de Ecuador declaró el estado de emergencia nacional."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "Un temporal de intensas lluvias azotó la región occidental de Ecuador la semana pasada, provocando inundaciones severas que han dejado un saldo preliminar de al menos 11 personas fallecidas y aproximadamente una docena de desaparecidos, según reportes de los equipos de rescate.",
+              "La magnitud de los daños materiales y el riesgo inminente en las zonas afectadas llevaron al presidente del país a decretar un estado de emergencia nacional para agilizar la movilización de recursos y la respuesta institucional."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "De acuerdo con la información difundida por medios internacionales como France 24, el temporal impactó de forma directa en las provincias occidentales, colapsando los sistemas de drenaje local y obligando a evacuaciones de emergencia en zonas vulnerables.",
+              "La respuesta inicial del gobierno se ha centrado en las labores de búsqueda y rescate, así como en la habilitación de albergues temporales para los damnificados por el desborde de ríos y anegamientos masivos."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "Más allá de la cobertura sobre el impacto humanitario y las operaciones de rescate, el análisis de Punto Ciego apunta hacia una falla sistémica más profunda: la incapacidad crónica de la infraestructura pública en Ecuador para resistir eventos climáticos extremos previsibles.",
+              "La declaración de un estado de emergencia nacional funciona como un mecanismo de excepción que posterga el debate sobre la inversión insuficiente en obras de mitigación y la ausencia de una estrategia de planificación territorial a largo plazo."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "En el corto plazo, las agencias de seguridad y los contratistas de obra civil estatales ganan protagonismo en la gestión de fondos de emergencia, mientras que el erario público asume el costo financiero de la reconstrucción.",
+              "Por otro lado, la población de las zonas rurales y costeras más vulnerables absorbe el costo humano y material, quedando expuesta a la repetición de ciclos de catástrofes sin garantías de transformación estructural."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "Es imperativo monitorear la ejecución transparente de los fondos extraordinarios liberados bajo el decreto de emergencia y observar si el gobierno central implementa políticas de reordenamiento territorial o si la crisis se diluye hasta el próximo episodio de lluvias intensas."
+            ]
+          }
+        ],
+        "tags": [
+          "Ecuador",
+          "Inundaciones",
+          "Emergencia",
+          "Geopolítica",
+          "Infraestructura"
+        ],
+        "sources": [
+          {
+            "name": "France 24",
+            "title": "Several dead and many missing after floods in Ecuador",
+            "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador"
+          }
+        ],
+        "wordCount": 363
+      },
+      "videoScript": {
+        "hook": "Las inundaciones en ecuador revelan una crisis que va mucho más allá del clima",
+        "beats": [
+          "El temporal en el oeste del país dejó 11 muertos y una docena de desaparecidos",
+          "La emergencia obligó al gobierno nacional a decretar el estado de excepción",
+          "El verdadero problema es la falta de infraestructura para evitar estas tragedias"
+        ],
+        "close": "Lee el análisis completo sobre el impacto oculto en el enlace del perfil"
+      },
+      "rawImageUrl": "https://s.france24.com/media/display/57a9c192-fb70-11f1-9a99-93f4f5b28d02/w:1024/p:16x9/AP26353032830893.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "QPi3aLTpeFY",
+        "title": "8 dead in Ecuador! 14 missing after El Niño rains in Manabí",
+        "channel": "Mundo al Día"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-19T06:17:01.107Z",
+      "cardImageUrl": "/news-cards/news-gltnz3v2u-1797661021107.jpg",
+      "reelCoverUrl": "/news-cards/news-gltnz3v2u-1797661023100-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-gltnz3v2u-1797661023635-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/inundaciones-ecuador-exponen-fragilidad-estructural-ante-aybs/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-19T06:17:04.830Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-19T06:17:04.830Z",
+    "isBreaking": true
   }
 ]

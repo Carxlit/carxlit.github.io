@@ -587,9 +587,36 @@
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DQVVEWjBIWDhWaXo4Y2FjSk9mTkIzc2xMQmNrQ01TRkdDLXM2SlFEUjBrdWlXWDN4dXE3RjB6SHh0Nk1NbS1EWXJkdEhYb2l6dDRGUFNheThLV21KWnJURGx0NTBpUF96b0hyR1k5X2JpQVNLQXZneA?oc=5",
     "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamNZS1VmX3RfNjB4VTg5Um9jVXQxbzNPQ015YThoSlA0RkI5UUdneWtXSWJmX3pWSXFUdlhtTUZTXzl2eGFmT2g4bnE4MlZfcnFsTmxQRVdqRjlmVnptWmVUWTR6am1wRDBXbDluWjdqQ3N1bGNtNWtzb3RBbS1FWDlxTi1xaVhSdGphQmJNa1N5eTdVTVhidlY5eVZZeXJ6?oc=5",
-    "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
+    "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador"
   ],
   "processedSignatures": [
+    {
+      "title": "INUNDACIONES EN ECUADOR DESATAN ESTADO DE EMERGENCIA NACIONAL",
+      "normalizedTokens": [
+        "inundaciones",
+        "ecuador",
+        "desatan",
+        "estado",
+        "emergencia",
+        "nacional"
+      ],
+      "date": "2026-12-19T06:17:04.848Z"
+    },
+    {
+      "title": "Several dead and many missing after floods in Ecuador",
+      "normalizedTokens": [
+        "several",
+        "dead",
+        "and",
+        "many",
+        "missing",
+        "after",
+        "floods",
+        "ecuador"
+      ],
+      "date": "2026-12-19T06:17:04.846Z"
+    },
     {
       "title": "CONDENAN A BOMBEROS POR LOS MORTALES INCENDIOS EN CHILE",
       "normalizedTokens": [
@@ -7604,32 +7631,6 @@
         "bale"
       ],
       "date": "2026-11-28T23:04:28.474Z"
-    },
-    {
-      "title": "ESTADOS UNIDOS PRESIONA A VENEZUELA E IRAK PARA DESMANTELAR LA OPEP",
-      "normalizedTokens": [
-        "estados",
-        "unidos",
-        "presiona",
-        "venezuela",
-        "irak",
-        "desmantelar",
-        "opep"
-      ],
-      "date": "2026-11-28T13:48:27.255Z"
-    },
-    {
-      "title": "Estados Unidos está presionando a Venezuela e Irak para que abandonen la OPEP.",
-      "normalizedTokens": [
-        "estados",
-        "unidos",
-        "presionando",
-        "venezuela",
-        "irak",
-        "abandonen",
-        "opep"
-      ],
-      "date": "2026-11-28T13:48:27.253Z"
     }
   ]
 }
