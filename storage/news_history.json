@@ -595,6 +595,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "CONDENAN A BOMBEROS POR LOS MORTALES INCENDIOS EN CHILE",
+      "normalizedTokens": [
+        "condenan",
+        "bomberos",
+        "mortales",
+        "incendios",
+        "chile"
+      ],
+      "date": "2026-12-19T14:08:29.252Z"
+    },
+    {
+      "title": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
+      "normalizedTokens": [
+        "condenan",
+        "prision",
+        "bomberos",
+        "funcionarios",
+        "forestales",
+        "incendios",
+        "dejaron",
+        "mas",
+        "130",
+        "muertos",
+        "chile",
+        "2024"
+      ],
+      "date": "2026-12-19T14:08:29.250Z"
+    },
+    {
       "title": "FRANCIA INVESTIGA CIBERATAQUE Y EXTORSIÓN A LA GESTORA ARDIAN",
       "normalizedTokens": [
         "francia",
@@ -7597,36 +7626,6 @@
         "award"
       ],
       "date": "2026-11-29T07:01:44.214Z"
-    },
-    {
-      "title": "JUNTA MILITAR BIRMANA ESCALA BOMBARDEOS TRAS HISTÓRICO FALLO INTERNACIONAL",
-      "normalizedTokens": [
-        "junta",
-        "militar",
-        "birmana",
-        "escala",
-        "bombardeos",
-        "historico",
-        "fallo",
-        "internacional"
-      ],
-      "date": "2026-11-29T06:17:14.224Z"
-    },
-    {
-      "title": "Más de 40 muertos dejan bombardeos lanzados por el Gobierno militar en cinco regiones de Birmania",
-      "normalizedTokens": [
-        "mas",
-        "muertos",
-        "dejan",
-        "bombardeos",
-        "lanzados",
-        "gobierno",
-        "militar",
-        "cinco",
-        "regiones",
-        "birmania"
-      ],
-      "date": "2026-11-29T06:17:14.221Z"
     }
   ]
 }
