@@ -25812,5 +25812,123 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-19T01:20:15.515Z"
+  },
+  {
+    "id": "queue-1797646986985-lvvwf",
+    "news": {
+      "id": "c6cuzmawp",
+      "originalUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamNZS1VmX3RfNjB4VTg5Um9jVXQxbzNPQ015YThoSlA0RkI5UUdneWtXSWJmX3pWSXFUdlhtTUZTXzl2eGFmT2g4bnE4MlZfcnFsTmxQRVdqRjlmVnptWmVUWTR6am1wRDBXbDluWjdqQ3N1bGNtNWtzb3RBbS1FWDlxTi1xaVhSdGphQmJNa1N5eTdVTVhidlY5eVZZeXJ6?oc=5",
+      "originalTitle": "Francia abre investigación por ciberataque a empresa de inversiones",
+      "sourceName": "Yahoo",
+      "category": "SEGURIDAD & DEFENSA",
+      "urgencyScore": 84,
+      "headline": "FRANCIA INVESTIGA CIBERATAQUE Y EXTORSIÓN A LA GESTORA ARDIAN",
+      "subHeadline": "La Fiscalía de París abrió una investigación tras la exigencia de diez millones de dólares a la gestora Ardian, que administra unos 200.000 millones de dólares en activos globalmente.",
+      "blindSpotAngle": "La oleada de sabotajes contra el sector financiero francés expone la vulnerabilidad del capital privado como vector de espionaje corporativo y desestabilización económica. No se trata solo de cibercrimen común, sino del acceso a información estratégica de empresas participadas en sectores sensibles europeos.",
+      "facebookPost": "El ciberataque a la gestora de activos Ardian con un rescate exigido de 10 millones de dólares revela la fragilidad del corazón financiero europeo. La filtración de cerca de 600 gigabytes de información estratégica no solo expone a inversores institucionales, sino también los datos operativos de decenas de empresas estratégicas participadas.\n\nMientras las autoridades lo tratan como extorsión en banda organizada, la recurrencia de ataques a firmas como Crédit Agricole y BRED Banque Populaire sugiere una campaña coordinada contra la soberanía financiera de Francia. Cuando la inteligencia corporativa cae en manos de atacantes cibernéticos, la seguridad nacional queda en entredicho.\n\n¿Representan estos ciberataques extorsiones económicas aisladas o una estrategia sistemática de desestabilización a la infraestructura financiera europea?\n\nFuente: Yahoo\n\n#Ciberseguridad #Francia #PuntoCiego",
+      "telegramPost": "<b>FRANCIA INVESTIGA CIBERATAQUE Y EXTORSIÓN A LA GESTORA ARDIAN</b>\n\n• <b>Qué ocurrió:</b> La Fiscalía de París investiga la sustracción de 600 gigabytes de datos confidenciales y una exigencia de rescate de 10 millones de dólares a la firma Ardian.\n• <b>Por qué importa:</b> Ardian gestiona 200.000 millones de dólares; el compromiso de sus expedientes expone la información interna de fondos de pensiones y empresas participadas clave.\n• <b>Qué sigue:</b> La Brigada contra la Ciberdelincuencia evalúa si la seguidilla de incidentes en el sector bancario francés responde a un patrón de interferencia coordinada.",
+      "linkedInPost": "El ataque cibernético a Ardian, administradora de 200.000 millones de dólares en activos, marca un punto de inflexión en la gestión del riesgo operacional para la banca de inversión. La sustracción informada de 600 gigabytes de documentación sensible no solo expone pasivos reputacionales y regulatorios frente a las autoridades de mercados, sino que compromete la valoración de empresas participadas y la confidencialidad de fondos de pensiones de primer orden.\n\nLa acumulación de incidentes recientes en la plaza financiera francesa subraya que los activos de información corporativa son hoy el principal blanco estratégico. Las firmas de capital privado deben revisar sus protocolos de gobernanza digital ante amenazas que trascienden el mero cibercrimen financiero para convertirse en vulnerabilidades sistémicas.\n\nFuente: Yahoo\n\n#Ciberseguridad #Finanzas #PuntoCiego",
+      "blueskyPost": "Ardian sufre ciberataque con exigencia de 10 millones de dólares y la filtración de 600 gigabytes. El blanco no es solo el dinero: es la inteligencia sobre 200.000 millones en activos. #Seguridad #PuntoCiego",
+      "copies": {
+        "facebook": "El ciberataque a la gestora de activos Ardian con un rescate exigido de 10 millones de dólares revela la fragilidad del corazón financiero europeo. La filtración de cerca de 600 gigabytes de información estratégica no solo expone a inversores institucionales, sino también los datos operativos de decenas de empresas estratégicas participadas.\n\nMientras las autoridades lo tratan como extorsión en banda organizada, la recurrencia de ataques a firmas como Crédit Agricole y BRED Banque Populaire sugiere una campaña coordinada contra la soberanía financiera de Francia. Cuando la inteligencia corporativa cae en manos de atacantes cibernéticos, la seguridad nacional queda en entredicho.\n\n¿Representan estos ciberataques extorsiones económicas aisladas o una estrategia sistemática de desestabilización a la infraestructura financiera europea?\n\n#Ciberseguridad #Francia #PuntoCiego",
+        "telegram": "<b>FRANCIA INVESTIGA CIBERATAQUE Y EXTORSIÓN A LA GESTORA ARDIAN</b>\n\n• <b>Qué ocurrió:</b> La Fiscalía de París investiga la sustracción de 600 gigabytes de datos confidenciales y una exigencia de rescate de 10 millones de dólares a la firma Ardian.\n• <b>Por qué importa:</b> Ardian gestiona 200.000 millones de dólares; el compromiso de sus expedientes expone la información interna de fondos de pensiones y empresas participadas clave.\n• <b>Qué sigue:</b> La Brigada contra la Ciberdelincuencia evalúa si la seguidilla de incidentes en el sector bancario francés responde a un patrón de interferencia coordinada.",
+        "bluesky": "Ardian sufre ciberataque con exigencia de 10 millones de dólares y la filtración de 600 gigabytes. El blanco no es solo el dinero: es la inteligencia sobre 200.000 millones en activos. #Seguridad #PuntoCiego",
+        "linkedIn": "El ataque cibernético a Ardian, administradora de 200.000 millones de dólares en activos, marca un punto de inflexión en la gestión del riesgo operacional para la banca de inversión. La sustracción informada de 600 gigabytes de documentación sensible no solo expone pasivos reputacionales y regulatorios frente a las autoridades de mercados, sino que compromete la valoración de empresas participadas y la confidencialidad de fondos de pensiones de primer orden.\n\nLa acumulación de incidentes recientes en la plaza financiera francesa subraya que los activos de información corporativa son hoy el principal blanco estratégico. Las firmas de capital privado deben revisar sus protocolos de gobernanza digital ante amenazas que trascienden el mero cibercrimen financiero para convertirse en vulnerabilidades sistémicas.\n\n#Ciberseguridad #Finanzas #PuntoCiego"
+      },
+      "article": {
+        "slug": "francia-investiga-ciberataque-extorsion-contra-gestora-44wf",
+        "title": "Francia investiga el ciberataque y la extorsión contra la gestora de inversiones Ardian",
+        "dek": "La Fiscalía de París indaga la filtración de 600 gigabytes de datos clave en una de las mayores firmas de capital privado. El incidente abre interrogantes sobre la seguridad sistémica de la infraestructura financiera europea.",
+        "keyFacts": [
+          "La Fiscalía de París abrió una investigación tras la exigencia de un rescate de 10 millones de dólares a la gestora Ardian.",
+          "Según el medio especializado FrenchBreaches, los atacantes habrían sustraído cerca de 600 gigabytes de información sensible.",
+          "Ardian administra o asesora activos por valor de 200.000 millones de dólares a nivel global.",
+          "El sector financiero francés registra ataques recientes a Crédit Agricole (afectando a 400.000 usuarios de Linxo), BRED Banque Populaire y Floa."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "La Fiscalía de París confirmó la apertura de una investigación judicial encomendada a la Brigada de Lucha contra la Ciberdelincuencia tras confirmarse un grave incidente de ciberseguridad en la firma de inversiones Ardian. La investigación abarca cargos de acceso ilícito a sistemas informáticos, extorsión en banda organizada y asociación criminal, después de que los atacantes exigieran un rescate de 10 millones de dólares a cambio de no publicar la información sustraída.",
+              "De acuerdo con reportes del medio especializado FrenchBreaches, el volumen del material comprometido alcanza aproximadamente 600 gigabytes. Entre los datos expuestos se encuentran correos electrónicos, identificaciones de inversores institucionales, expedientes de clientes y documentos internos referentes a las empresas en las que la entidad posee participaciones estratégicas."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "Ardian, anteriormente conocida como AXA Private Equity, se sitúa entre las mayores gestoras de inversión privada del mundo, con una cartera administrada o asesorada de 200.000 millones de dólares. Entre sus clientes principales figuran fondos de pensiones y grandes aseguradoras internacionales cuyo capital financia infraestructuras e industrias clave.",
+              "Este ciberataque no representa un hecho aislado en el mapa corporativo galo. En días recientes, Crédit Agricole reportó un incidente que afectó a unos 400.000 usuarios de su plataforma Linxo, mientras que entidades como BRED Banque Populaire y Floa, filial de BNP Paribas, también sufrieron vulneraciones informáticas en sus operaciones."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "La cobertura pública suele encuadrar estos episodios como delitos de extorsión común o ataques de ransomware motivados por beneficios monetarios inmediatos. Sin embargo, el análisis de la información comprometida apunta a un riesgo estratégico superior: el espionaje corporativo dirigido a obtener una radiografía detallada de los activos industriales y financieros europeos.",
+              "Al acceder a expedientes de empresas participadas y comunicaciones directas con inversores de alto nivel, los atacantes obtienen inteligencia estratégica sobre fusiones, valoraciones y vulnerabilidades operativas de sectores clave. La extorsión financiera de 10 millones de dólares opera en este esquema como una pantalla o un beneficio secundario frente al valor geopolítico de los datos sustraídos."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "Los principales damnificados son los inversores institucionales y la reputación de la plaza financiera francesa, amenazada por fallos recurrentes de seguridad. La exposición de información privada impacta directamente en las valoraciones de mercado de las empresas de la cartera de Ardian y genera incertidumbre entre los supervisores regulatorios como la Autoridad de los Mercados Financieros.",
+              "En el extremo opuesto ganan los competidores desleales y actores estatales o cibercriminales capaces de monetizar o utilizar la inteligencia sustraída para presionar en negociaciones comerciales o perturbar la estabilidad del sector bancario en la Eurozona."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "Corresponderá observar las medidas de contención que implemente la Brigada contra la Ciberdelincuencia para identificar el origen y la autoría de la intrusión. Asimismo, la respuesta regulatoria de la Autoridad de los Mercados Financieros determinará si se imponen nuevos estándares obligatorios de ciberdefensa para las entidades de capital privado en Europa."
+            ]
+          }
+        ],
+        "tags": [
+          "Ardian",
+          "Ciberseguridad",
+          "Francia",
+          "Finanzas Globales",
+          "Capital Privado"
+        ],
+        "sources": [
+          {
+            "name": "Yahoo",
+            "title": "Francia abre investigación por ciberataque a empresa de inversiones",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamNZS1VmX3RfNjB4VTg5Um9jVXQxbzNPQ015YThoSlA0RkI5UUdneWtXSWJmX3pWSXFUdlhtTUZTXzl2eGFmT2g4bnE4MlZfcnFsTmxQRVdqRjlmVnptWmVUWTR6am1wRDBXbDluWjdqQ3N1bGNtNWtzb3RBbS1FWDlxTi1xaVhSdGphQmJNa1N5eTdVTVhidlY5eVZZeXJ6?oc=5"
+          }
+        ],
+        "wordCount": 500
+      },
+      "videoScript": {
+        "hook": "¿Sabías que hackearon a una firma que maneja 200.000 millones de dólares?",
+        "beats": [
+          "Los atacantes robaron 600 gigabytes de datos confidenciales a la gestora de inversiones Ardian en París.",
+          "La fiscalía investiga una extorsión en la que piden 10 millones de dólares para no publicar la información.",
+          "Y aquí viene lo interesante: el objetivo real podría ser el espionaje industrial a empresas estratégicas europeas."
+        ],
+        "close": "Lee el análisis completo sobre este ciberataque en el enlace de nuestro perfil."
+      },
+      "rawImageUrl": "https://s.yimg.com/lo/mysterio/api/c2dea986f43d548a6a801ba538b551ff3774419b3e336d2fe8976cbdea0fce70/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fdeutsche_welle_articles_es_448%2Ff2e5395a22ac848d1e693c0bcb0a4361.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-19T02:23:04.712Z",
+      "cardImageUrl": "/news-cards/news-c6cuzmawp-1797646984712.jpg",
+      "reelCoverUrl": "/news-cards/news-c6cuzmawp-1797646985249-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-c6cuzmawp-1797646985798-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/francia-investiga-ciberataque-extorsion-contra-gestora-44wf/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-19T12:55:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-19T02:23:06.985Z"
   }
 ]

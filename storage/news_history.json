@@ -585,9 +585,34 @@
     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV01MYnlKYlVkYm5rZEFFTEh6N0wwbTZOX2l5RWNPWUU5ZUdSY1pvdDc3dVdrUy1vZ2VvMHdnbk1GakhuaWJzNVlqVzZuZWhnVEFqcVhPSklBc3daaG8wa3ZyeXptZUlCN0o2ZzhiczRRNVpSVzg2RVpkWUhmczRMSnp3WnVlOUdBYUxoYmRHdFhGQzBJSm81dEtXN0UzMmhyXzVPM3ZsLTVrc3BTZzExeHNNQjFKcDJwQ3RjbFc4VDFYcU1PYWRfVnFvSEtxUm95YmV4WVJwd3V0YTNJaWc?oc=5",
     "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DQVVEWjBIWDhWaXo4Y2FjSk9mTkIzc2xMQmNrQ01TRkdDLXM2SlFEUjBrdWlXWDN4dXE3RjB6SHh0Nk1NbS1EWXJkdEhYb2l6dDRGUFNheThLV21KWnJURGx0NTBpUF96b0hyR1k5X2JpQVNLQXZneA?oc=5",
-    "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamNZS1VmX3RfNjB4VTg5Um9jVXQxbzNPQ015YThoSlA0RkI5UUdneWtXSWJmX3pWSXFUdlhtTUZTXzl2eGFmT2g4bnE4MlZfcnFsTmxQRVdqRjlmVnptWmVUWTR6am1wRDBXbDluWjdqQ3N1bGNtNWtzb3RBbS1FWDlxTi1xaVhSdGphQmJNa1N5eTdVTVhidlY5eVZZeXJ6?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "FRANCIA INVESTIGA CIBERATAQUE Y EXTORSIÓN A LA GESTORA ARDIAN",
+      "normalizedTokens": [
+        "francia",
+        "investiga",
+        "ciberataque",
+        "extorsion",
+        "gestora",
+        "ardian"
+      ],
+      "date": "2026-12-19T02:23:06.998Z"
+    },
+    {
+      "title": "Francia abre investigación por ciberataque a empresa de inversiones",
+      "normalizedTokens": [
+        "francia",
+        "abre",
+        "investigacion",
+        "ciberataque",
+        "empresa",
+        "inversiones"
+      ],
+      "date": "2026-12-19T02:23:06.996Z"
+    },
     {
       "title": "LUIGI MANGIONE CONDENADO A MÁS DE TREINTA Y CINCO AÑOS DE PRISIÓN",
       "normalizedTokens": [
@@ -7601,35 +7626,6 @@
         "ecuador"
       ],
       "date": "2026-11-28T12:46:25.399Z"
-    },
-    {
-      "title": "BRECHA EN CLOUD ONE COMPROMETE LA LOGÍSTICA DE LA FUERZA AÉREA",
-      "normalizedTokens": [
-        "brecha",
-        "cloud",
-        "one",
-        "compromete",
-        "logistica",
-        "fuerza",
-        "aerea"
-      ],
-      "date": "2026-11-28T11:13:27.176Z"
-    },
-    {
-      "title": "Hackers vulneraron la nube logística de la Fuerza Aérea de EE. UU. Los expertos esperan más incidentes",
-      "normalizedTokens": [
-        "hackers",
-        "vulneraron",
-        "nube",
-        "logistica",
-        "fuerza",
-        "aerea",
-        "expertos",
-        "esperan",
-        "mas",
-        "incidentes"
-      ],
-      "date": "2026-11-28T11:13:27.175Z"
     }
   ]
 }
