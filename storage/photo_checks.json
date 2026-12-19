@@ -1,9 +1,4 @@
 {
-  "c2bffc9b37a29cac:z2bl87l97": {
-    "relevant": true,
-    "reason": "Muestra las labores de rescate y escombros de un colapso estructural en Nueva York.",
-    "at": "2026-11-12T06:31:54.245Z"
-  },
   "69dceb29300986b3:m7ntgfkxd": {
     "relevant": true,
     "reason": "Muestra las instalaciones de un complejo hotelero en Ucrania representativo de la propiedad privada confiscada a la que hace referencia la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a una persona navegando por calles inundadas debido a las fuertes lluvias provocadas por El Niño en Ecuador.",
     "at": "2026-12-19T07:01:37.944Z"
+  },
+  "cd03b58badadd728:mh6nry27b": {
+    "relevant": true,
+    "reason": "Muestra a un funcionario de la Agencia Meteorológica de Japón explicando información oficial sobre el riesgo sísmico en Hokkaido.",
+    "at": "2026-12-19T08:03:28.230Z"
   }
 }

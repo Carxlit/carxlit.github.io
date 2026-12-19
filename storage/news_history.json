@@ -589,9 +589,36 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamNZS1VmX3RfNjB4VTg5Um9jVXQxbzNPQ015YThoSlA0RkI5UUdneWtXSWJmX3pWSXFUdlhtTUZTXzl2eGFmT2g4bnE4MlZfcnFsTmxQRVdqRjlmVnptWmVUWTR6am1wRDBXbDluWjdqQ3N1bGNtNWtzb3RBbS1FWDlxTi1xaVhSdGphQmJNa1N5eTdVTVhidlY5eVZZeXJ6?oc=5",
     "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
     "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
-    "https://www.rfi.fr/es/am%C3%A9ricas/20261219-las-inundaciones-provocadas-por-el-ni%C3%B1o-dejan-11-muertos-y-12-desaparecidos-en-ecuador"
+    "https://www.rfi.fr/es/am%C3%A9ricas/20261219-las-inundaciones-provocadas-por-el-ni%C3%B1o-dejan-11-muertos-y-12-desaparecidos-en-ecuador",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWk02dU1rSl9iVmQ4OVpxcTRJZTZielNEU2hjTjlMQWlaWW5QMVRUTGl4enNXYjBwcmNBSUlVWElWYXhnZUFIWVZQQ09zN1JEQ1diX2pkVm5YazRhZ2NBb1J6eWhMSjNVektXYUFXMzMwREhvVFByaGNlRkVlMG1iM1NVclI2Qk0?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "JAPÓN  SOBRE MEGAINCIERTEZA SÍSMICA TRAS TERREMOTO EN HOKKAIDO",
+      "normalizedTokens": [
+        "japon",
+        "megaincierteza",
+        "sismica",
+        "terremoto",
+        "hokkaido"
+      ],
+      "date": "2026-12-19T08:03:30.661Z"
+    },
+    {
+      "title": "Japón advierte de posible gran terremoto tras sismo de magnitud 7,4 frente a Hokkaido",
+      "normalizedTokens": [
+        "japon",
+        "advierte",
+        "posible",
+        "gran",
+        "terremoto",
+        "sismo",
+        "magnitud",
+        "frente",
+        "hokkaido"
+      ],
+      "date": "2026-12-19T08:03:30.659Z"
+    },
     {
       "title": "EL FENÓMENO DE EL NIÑO GOLPEA LA INFRAESTRUCTURA ECUATORIANA",
       "normalizedTokens": [
@@ -7603,32 +7630,6 @@
         "angeles"
       ],
       "date": "2026-11-29T01:14:26.965Z"
-    },
-    {
-      "title": "EL DEPARTAMENTO DE PENSIONES BRITÁNICO SUFRE CIBERATAQUE MASIVO",
-      "normalizedTokens": [
-        "departamento",
-        "pensiones",
-        "britanico",
-        "sufre",
-        "ciberataque",
-        "masivo"
-      ],
-      "date": "2026-11-29T00:05:20.116Z"
-    },
-    {
-      "title": "UK pensions department says cyberattack hit services, payments unaffected",
-      "normalizedTokens": [
-        "pensions",
-        "department",
-        "says",
-        "cyberattack",
-        "hit",
-        "services",
-        "payments",
-        "unaffected"
-      ],
-      "date": "2026-11-29T00:05:20.108Z"
     }
   ]
 }
