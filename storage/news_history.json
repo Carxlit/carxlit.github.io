@@ -584,9 +584,41 @@
     "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV01MYnlKYlVkYm5rZEFFTEh6N0wwbTZOX2l5RWNPWUU5ZUdSY1pvdDc3dVdrUy1vZ2VvMHdnbk1GakhuaWJzNVlqVzZuZWhnVEFqcVhPSklBc3daaG8wa3ZyeXptZUlCN0o2ZzhiczRRNVpSVzg2RVpkWUhmczRMSnp3WnVlOUdBYUxoYmRHdFhGQzBJSm81dEtXN0UzMmhyXzVPM3ZsLTVrc3BTZzExeHNNQjFKcDJwQ3RjbFc4VDFYcU1PYWRfVnFvSEtxUm95YmV4WVJwd3V0YTNJaWc?oc=5",
     "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DQVVEWjBIWDhWaXo4Y2FjSk9mTkIzc2xMQmNrQ01TRkdDLXM2SlFEUjBrdWlXWDN4dXE3RjB6SHh0Nk1NbS1EWXJkdEhYb2l6dDRGUFNheThLV21KWnJURGx0NTBpUF96b0hyR1k5X2JpQVNLQXZneA?oc=5"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DQVVEWjBIWDhWaXo4Y2FjSk9mTkIzc2xMQmNrQ01TRkdDLXM2SlFEUjBrdWlXWDN4dXE3RjB6SHh0Nk1NbS1EWXJkdEhYb2l6dDRGUFNheThLV21KWnJURGx0NTBpUF96b0hyR1k5X2JpQVNLQXZneA?oc=5",
+    "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "LUIGI MANGIONE CONDENADO A MÁS DE TREINTA Y CINCO AÑOS DE PRISIÓN",
+      "normalizedTokens": [
+        "luigi",
+        "mangione",
+        "condenado",
+        "mas",
+        "treinta",
+        "cinco",
+        "anos",
+        "prision"
+      ],
+      "date": "2026-12-19T01:20:15.530Z"
+    },
+    {
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "normalizedTokens": [
+        "luigi",
+        "mangione",
+        "sentenced",
+        "more",
+        "than",
+        "years",
+        "prison",
+        "for",
+        "killing",
+        "healthcare",
+        "ceo"
+      ],
+      "date": "2026-12-19T01:20:15.527Z"
+    },
     {
       "title": "BANCO CENTRAL DE COLOMBIA SUBE TASA A 12,50 POR CIENTO",
       "normalizedTokens": [
@@ -7598,36 +7630,6 @@
         "incidentes"
       ],
       "date": "2026-11-28T11:13:27.175Z"
-    },
-    {
-      "title": "EXPLOSIÓN EN KUNAR DEJA SEIS ESTUDIANTES MUERTOS Y CASI CIEN HERIDOS",
-      "normalizedTokens": [
-        "explosion",
-        "kunar",
-        "deja",
-        "seis",
-        "estudiantes",
-        "muertos",
-        "casi",
-        "cien",
-        "heridos"
-      ],
-      "date": "2026-11-28T08:47:49.356Z"
-    },
-    {
-      "title": "At least six students killed in blast beside school in Afghanistan’s Kunar",
-      "normalizedTokens": [
-        "least",
-        "six",
-        "students",
-        "killed",
-        "blast",
-        "beside",
-        "school",
-        "afghanistan",
-        "kunar"
-      ],
-      "date": "2026-11-28T08:47:49.354Z"
     }
   ]
 }

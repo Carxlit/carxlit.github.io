@@ -1,14 +1,4 @@
 {
-  "5bf8fe3908e0d5b0:75fjx6e20": {
-    "relevant": true,
-    "reason": "La imagen muestra una interfaz futurista relacionada con la inteligencia artificial, lo cual ilustra adecuadamente el debate sobre su regulación.",
-    "at": "2026-11-11T22:16:45.810Z"
-  },
-  "a318aebdfa997648:s53miasxf": {
-    "relevant": true,
-    "reason": "Muestra a agentes de la policía italiana registrando un colegio tras una amenaza de bomba.",
-    "at": "2026-11-11T23:45:38.533Z"
-  },
   "99f5e8302a07e9cc:zsw24wyl6": {
     "relevant": false,
     "reason": "La imagen muestra a un corresponsal y una escena genérica de un aeropuerto o edificio, no a la protagonista de la noticia (Nadia Beller).",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "La imagen muestra la fachada principal del Banco de la República en Colombia, la institución central mencionada en la noticia.",
     "at": "2026-12-19T00:13:10.124Z"
+  },
+  "42ae1ba006565c11:hopxkgn4h": {
+    "relevant": false,
+    "reason": "La imagen es un dibujo de un juicio (probualmente el de Ghislaine Maxwell u otro caso famoso) y no muestra a Luigi Mangione ni el juicio relacionado con el asesinato de Brian Thomp",
+    "at": "2026-12-19T01:20:05.337Z"
+  },
+  "8d226704d5e94414:hopxkgn4h": {
+    "relevant": true,
+    "reason": "Es un dibujo de la sala judicial que representa al acusado Luigi Mangione en su proceso.",
+    "at": "2026-12-19T01:20:12.906Z"
   }
 }

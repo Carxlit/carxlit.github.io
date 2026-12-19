@@ -25811,5 +25811,151 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-19T00:13:12.340Z"
+  },
+  {
+    "id": "queue-1797643215515-w2cp6",
+    "news": {
+      "id": "hopxkgn4h",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "originalTitle": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "sourceName": "BBC News",
+      "category": "PODER & SOCIEDAD",
+      "urgencyScore": 82,
+      "headline": "LUIGI MANGIONE CONDENADO A MÁS DE TREINTA Y CINCO AÑOS DE PRISIÓN",
+      "subHeadline": "El tribunal federal impuso la pena tras el asesinato del directivo Brian Thompson, mientras avanza el proceso estatal en febrero.",
+      "blindSpotAngle": "La cobertura mediática se limita al drama humano y al debate sobre la sanidad, ignorando cómo este veredicto busca blindar a las corporaciones frente a la radicalización del malestar social. Se silencia el riesgo sistémico de que la violencia privada comience a ser vista como una respuesta válida ante fallas institucionales masivas.",
+      "facebookPost": "La condena a más de 35 años de prisión para Luigi Mangione por el asesinato del CEO de UnitedHealthcare, Brian Thompson, cierra un capítulo judicial pero abre una peligrosa grieta en la percepción pública del sistema de salud estadounidense. Mientras la fiscalía busca frenar el uso de la violencia como herramienta política, el trasfondo de frustración colectiva sigue intacto bajo la superficie.\n\nEl verdadero debate no es la sentencia en sí, sino cómo las instituciones manejan el colapso de la legitimidad corporativa cuando la desesperación ciudadana se cruza con el gatillo.\n\n¿Puede el sistema judicial disuadir la violencia ideológica mientras las fallas estructurales del sector salud continúan generando agravios masivos?\n\nFuente: BBC News\n\n#PuntoCiego #SaludEEUU #JusticiaFederal",
+      "telegramPost": "<b>CONDENA A LUIGI MANGIONE POR EL CASO UNITEDHEALTHCARE</b>\n\n• <b>Qué ocurrió:</b> Luigi Mangione fue condenado a más de 35 años en prisión federal tras declararse culpable del asesinato del ejecutivo Brian Thompson en Nueva York.\n• <b>Por qué importa:</b> El caso expuso la profunda animadversión hacia los costos de la salud en Estados Unidos y puso a prueba la respuesta estatal ante la violencia ideológica contra directivos.\n• <b>Qué sigue:</b> Mangione enfrentará un juicio estatal en febrero donde la fiscalía buscará una condena perpetua por cargos de homicidio.",
+      "linkedInPost": "La sentencia de 35 años contra Luigi Mangione por el homicidio del directivo de UnitedHealthcare trasciende el ámbito penal para instalarse de lleno en la gestión de riesgos corporativos y la estabilidad institucional. Las empresas del sector salud enfrentan un entorno donde la animadversión pública por los costos y la cobertura médica ha dejado de ser un asunto puramente reputacional para convertirse en una variable de seguridad física. El fallo busca restablecer el principio de autoridad, pero el desafío subyacente para el mercado sigue siendo la erosión de la confianza en los servicios esenciales.\n\nFuente: BBC News\n\n#PuntoCiego #RiesgoCorporativo #SaludGlobal",
+      "blueskyPost": "La condena a Luigi Mangione busca frenar la violencia ideológica contra ejecutivos, pero ignora el colapso de confianza en el sistema de salud estadounidense. #PuntoCiego #SaludEEUU",
+      "copies": {
+        "facebook": "La condena a más de 35 años de prisión para Luigi Mangione por el asesinato del CEO de UnitedHealthcare, Brian Thompson, cierra un capítulo judicial pero abre una peligrosa grieta en la percepción pública del sistema de salud estadounidense. Mientras la fiscalía busca frenar el uso de la violencia como herramienta política, el trasfondo de frustración colectiva sigue intacto bajo la superficie.\n\nEl verdadero debate no es la sentencia en sí, sino cómo las instituciones manejan el colapso de la legitimidad corporativa cuando la desesperación ciudadana se cruza con el gatillo.\n\n¿Puede el sistema judicial disuadir la violencia ideológica mientras las fallas estructurales del sector salud continúan generando agravios masivos? #PuntoCiego #SaludEEUU #JusticiaFederal",
+        "telegram": "<b>CONDENA A LUIGI MANGIONE POR EL CASO UNITEDHEALTHCARE</b>\n\n• <b>Qué ocurrió:</b> Luigi Mangione fue condenado a más de 35 años en prisión federal tras declararse culpable del asesinato del ejecutivo Brian Thompson en Nueva York.\n• <b>Por qué importa:</b> El caso expuso la profunda animadversión hacia los costos de la salud en Estados Unidos y puso a prueba la respuesta estatal ante la violencia ideológica contra directivos.\n• <b>Qué sigue:</b> Mangione enfrentará un juicio estatal en febrero donde la fiscalía buscará una condena perpetua por cargos de homicidio.",
+        "bluesky": "La condena a Luigi Mangione busca frenar la violencia ideológica contra ejecutivos, pero ignora el colapso de confianza en el sistema de salud estadounidense. #PuntoCiego #SaludEEUU",
+        "linkedIn": "La sentencia de 35 años contra Luigi Mangione por el homicidio del directivo de UnitedHealthcare trasciende el ámbito penal para instalarse de lleno en la gestión de riesgos corporativos y la estabilidad institucional. Las empresas del sector salud enfrentan un entorno donde la animadversión pública por los costos y la cobertura médica ha dejado de ser un asunto puramente reputacional para convertirse en una variable de seguridad física. El fallo busca restablecer el principio de autoridad, pero el desafío subyacente para el mercado sigue siendo la erosión de la confianza en los servicios esenciales. #PuntoCiego #RiesgoCorporativo #SaludGlobal"
+      },
+      "article": {
+        "slug": "condena-luigi-mangione-dilema-violencia-corporativa-ba6i",
+        "title": "La condena de Luigi Mangione y el dilema de la violencia corporativa en Estados Unidos",
+        "dek": "El tribunal federal dictó más de treinta y cinco años de prisión contra Luigi Mangione por el asesinato del directivo Brian Thompson, un caso que expuso el malestar por los costos de la salud.",
+        "keyFacts": [
+          "Luigi Mangione tiene 28 años y fue condenado a más de 35 años en prisión federal.",
+          "El crimen ocurrió en 2024 en una calle de Manhattan, donde Brian Thompson fue baleado por la espalda.",
+          "La jueza federal Margaret Garnett impuso la sentencia tras una audiencia de 20 minutos y una disculpa del acusado.",
+          "Mangione aún enfrenta un juicio a nivel estatal programado para febrero por cargos de homicidio."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "El tribunal federal dictó una sentencia de más de treinta y cinco años de prisión para Luigi Mangione por el asesinato del ejecutivo de UnitedHealthcare, Brian Thompson. La decisión judicial pone fin a un proceso en el que Mangione se declaró culpable de cargos de acecho en relación con el crimen ocurrido en 2024 en Manhattan.",
+              "Durante la audiencia, la jueza federal Margaret Garnett calificó el caso como una historia de profundo sufrimiento y señaló que el acusado decidió cometer un acto de moralidad reprochable tras experimentar episodios de dolor personal. Además de los 35 años de reclusión, se fijaron cinco años de libertad supervisada y tratamiento de salud mental obligatorio."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "El asesinato de Brian Thompson se convirtió rápidamente en un punto de inflexión dentro del debate sobre los crecientes costos de la asistencia médica en Estados Unidos y la percepción pública hacia las grandes corporaciones del sector. La fiscalía federal, junto con los familiares de la víctima, había solicitado la cadena perpetua, argumentando que el ataque buscaba difundir un mensaje político a través de la violencia.",
+              "Por su parte, la defensa había solicitado una pena de veinticinco años. La sentencia federal se cumplirá de manera concurrente con cualquier otra pena que resulte del proceso judicial pendiente a nivel estatal, donde Mangione afronta cargos adicionales por homicidio que podrían derivar en una cadena perpetua."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "Mientras la cobertura de los medios masivos se ha concentrado en el desgarrador testimonio de la familia de la víctima y en el perfil del acusado, el análisis de fondo suele omitir el impacto de la polarización en torno a los servicios esenciales. La reacción punitiva del Estado busca desactivar cualquier intento de legitimar la violencia como respuesta a las fallas sistémicas del sistema sanitario.",
+              "Sin embargo, el peligro real radica en que las corporaciones y los directivos enfrentan un nuevo panorama de seguridad donde el descontento económico ya no se canaliza únicamente a través de protestas regulatorias, sino mediante amenazas directas a la integridad física de los ejecutivos."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "Con este fallo, el sistema judicial y las agencias de seguridad federales se erigen como los principales garantes del orden institucional, enviando una advertencia severa contra la justicia por mano propia. Las corporaciones de seguros de salud obtienen un blindaje simbólico que reafirma la protección estatal a sus directivos.",
+              "En el extremo opuesto, la familia de Brian Thompson pierde la certeza de una condena perpetua inmediata a nivel federal, a la espera de que el juicio estatal de febrero logre el objetivo de mantener al acusado de por vida tras las rejas."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "El próximo hito en este proceso será el desarrollo del juicio a nivel estatal previsto para febrero, donde la fiscalía buscará los cargos de homicidio que la familia espera devuelvan una sentencia de cadena perpetua.",
+              "Asimismo, será clave observar si las empresas del sector salud incrementan de manera permanente sus protocolos de seguridad ejecutiva y cómo evoluciona la narrativa pública en torno al costo de los servicios médicos en el debate legislativo estadounidense."
+            ]
+          }
+        ],
+        "tags": [
+          "Luigi Mangione",
+          "UnitedHealthcare",
+          "Brian Thompson",
+          "Justicia Federal",
+          "Estados Unidos"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+            "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "Facebook",
+            "title": "ÚLTIMA HORA: Condenan a Luigi Mangione a 35 años de presión por la muerte del director ejecutivo de UnitedHealthCare, Brian Thompson. \n\n¿Qué opinan?",
+            "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQazZpMFNKbDBUOGRHNVRncW1mZkxfMlp0WGpZQ1JMRVBJdWltbG55Y0RfOGNvampzZWMyUG9wa1ItR0sxVGdybnk3UTJFS2hEYnVQd056dG9ubkNQZmRYMkV2LTMtQzNKZktqT3pianpZUzZqRDRUM2FyX0VOQzdSZ1BvV2NMRVBHa0dHdHFCWFhDZkVqYkVpLXNiQ2NpTkZPOFlwbWF6NHlST2pLWUx2c1R4MktjTE95OGllMDRCX2xKcVpoMTFpbHNrc1BrMk9EU2hDRWRteWg1aUI3alF3eXJpUzhpcEpnUVNScE1lMFhQLVVZ?oc=5"
+          },
+          {
+            "name": "ABC7 Los Angeles",
+            "title": "Luigi Mangione, condenado a 35 años de prisión por asesinato del director general ejecutivo de UnitedHealthcare",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSzhlczM2b3FkR3p6UWEyVU1WWGZtbnpzdWN5R0t4UmdEMlpzQmY4NzlBbTVJU1Y1U0gwMzJudm5VQnRueElZUUlzeXRrbnNJSzIyU2Y5UmpUcXRoNzZKa2g5dTZOb0VGaWZQWk03bjFHNlY2SWlWUU1nSF9adUNGN3pic3FuUzExX3RheTlEZVB4MlY4cFZQZUdYUGF1dlRTdW5RVk41NzBNMjAzZGlVOFhuVkJubTEtOWRxS19lb2s4bDljYncyaFJ5aGJHaUhod2lMQ3B30gHbAUFVX3lxTE4yM1RYdkIyeWhoa2RseGhpLWxHdG5aUHRHajB6bW0xa1hDdUZsWGNMMlNLZm50LS1MdHh2Z1JNaldxUEpBNjA1cTdVVndqanF3RndpYmlxNlBTT0JEZ010cW9Oem9NQ0VoOGJ0WTl6RVVOX1c5RW5HcG9qR1JPS3BpYkloNFpnMFdhWEhTRDdYaUR0SWE5UEdOZS1iM1hkY3VvU3BFUzRJN2Njak9XYnlQREJJbUxjdFhWdVpkN0Ixb1Eta0J1YmJzc3k1NU1aTmlRdkJPbjMyWnEyWQ?oc=5"
+          },
+          {
+            "name": "IMDb",
+            "title": "Luigi Mangione Sentenced to 35 Years in Prison for UnitedHealthcare CEO Killing, Gives Apology to Brian Thompson’s Family",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aUEc5NXd4QmM2STRCSG43VURna0hwU0Y5OGlTdF9YZVhTczlfb0tlSUgtMlBDX29QVG1ENXhTcU1TbXBocjYxdTlWR2NfYVZIaFpoY3NzQ2Z0QTdlZ2Nacml5a1B0S1cxQ0E?oc=5"
+          },
+          {
+            "name": "AFP.com",
+            "title": "Mangione faces sentencing over killing of US health care boss",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84YnI5THJRU3U4Ujc1SzBTVmhHWWNzdlB2NVN0SzZibkRjbDNWcFItSTZVV19veFQ1VTBiU1RLR2tpTkRncmptVzVEXzVMMVBtcEdLNWI3dElwM1p0VzJ2OS15eVgxVm1MdUQzSFJGVzdtMVo4RGZxTnpaNUhwd28?oc=5"
+          }
+        ],
+        "wordCount": 532
+      },
+      "videoScript": {
+        "hook": "Condenan a Luigi Mangione a más de treinta y cinco años de prisión.",
+        "beats": [
+          "El tribunal federal dictó sentencia por el asesinato del directivo Brian Thompson ocurrido en Manhattan.",
+          "La fiscalía y la familia exigían cadena perpetua por usar la violencia como mensaje político.",
+          "El punto ciego es que el juicio evita discutir el colapso de confianza en el sistema de salud."
+        ],
+        "close": "Lee el análisis completo en el enlace del perfil."
+      },
+      "rawImageUrl": "https://scontent-sjc3-1.xx.fbcdn.net/v/t15.5256-10/973426668_1089049780867270_1768606120592581681_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=sLLvlDAtdsEQ7kNvwHgtPuT&_nc_oc=AdpwpD7ao64Pj-o0vfYDT_zZba7QXJZ76vZjIZz_XNzX2_M7rLNvj4XXw8gdGvGry3o&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=V71PsS4PUKCLxtTthip4iA&_nc_ss=70389&oh=00_AQVcJD-MWUlRy7NfQwmLaaJYsU6pn68zYJt1fc7iI-_w5w&oe=6B2BC1C8",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "AVvPsw_BXcE",
+        "title": "Luigi Mangione Sentenced To 35 Years In Prison For Killing UnitedHealthcare CEO",
+        "channel": "Mo News",
+        "license": "cc-by"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-19T01:20:12.908Z",
+      "cardImageUrl": "/news-cards/news-hopxkgn4h-1797643212908.jpg",
+      "reelCoverUrl": "/news-cards/news-hopxkgn4h-1797643213552-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-hopxkgn4h-1797643214149-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/condena-luigi-mangione-dilema-violencia-corporativa-ba6i/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-19T11:10:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-19T01:20:15.515Z"
   }
 ]
