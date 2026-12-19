@@ -595,6 +595,30 @@
   ],
   "processedSignatures": [
     {
+      "title": "FRANCIA INVESTIGA CIBERATAQUE Y EXTORSIÓN A LA GESTORA ARDIAN",
+      "normalizedTokens": [
+        "francia",
+        "investiga",
+        "ciberataque",
+        "extorsion",
+        "gestora",
+        "ardian"
+      ],
+      "date": "2026-12-19T12:55:33.245Z"
+    },
+    {
+      "title": "Francia abre investigación por ciberataque a empresa de inversiones",
+      "normalizedTokens": [
+        "francia",
+        "abre",
+        "investigacion",
+        "ciberataque",
+        "empresa",
+        "inversiones"
+      ],
+      "date": "2026-12-19T12:55:33.243Z"
+    },
+    {
       "title": "LUIGI MANGIONE CONDENADO A MÁS DE TREINTA Y CINCO AÑOS DE PRISIÓN",
       "normalizedTokens": [
         "luigi",
@@ -7603,32 +7627,6 @@
         "birmania"
       ],
       "date": "2026-11-29T06:17:14.221Z"
-    },
-    {
-      "title": "TRUMP NORMALIZA LA INTERVENCIÓN ESTATAL EN EL SECTOR PRIVADO",
-      "normalizedTokens": [
-        "trump",
-        "normaliza",
-        "intervencion",
-        "estatal",
-        "sector",
-        "privado"
-      ],
-      "date": "2026-11-29T03:08:10.192Z"
-    },
-    {
-      "title": "Capitalismo de Estado a la estadounidense: cómo Trump normaliza la injerencia en las grandes empresas",
-      "normalizedTokens": [
-        "capitalismo",
-        "estado",
-        "estadounidense",
-        "trump",
-        "normaliza",
-        "injerencia",
-        "grandes",
-        "empresas"
-      ],
-      "date": "2026-11-29T03:08:10.182Z"
     }
   ]
 }
