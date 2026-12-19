@@ -1,9 +1,4 @@
 {
-  "bc5b68ed116fdd19:zsw24wyl6": {
-    "relevant": true,
-    "reason": "La imagen muestra a la ex pareja de Cerimedo en la embajada, vinculada al asilo en México.",
-    "at": "2026-11-12T05:02:00.813Z"
-  },
   "af47ac454c732b26:7govb74so": {
     "relevant": true,
     "reason": "Muestra el edificio derrumbado en Brooklyn y los bomberos trabajando en las labores de rescate.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra un teclado con retroiluminación verde, lo cual ilustra adecuadamente un ciberataque mencionado en el titular.",
     "at": "2026-12-19T02:23:03.498Z"
+  },
+  "26376fb350d7ebf0:o60jv220o": {
+    "relevant": true,
+    "reason": "Muestra una zona residencial afectada por los graves incendios forestales en Chile.",
+    "at": "2026-12-19T03:53:23.329Z"
   }
 }

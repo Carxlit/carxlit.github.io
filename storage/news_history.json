@@ -586,9 +586,39 @@
     "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DQVVEWjBIWDhWaXo4Y2FjSk9mTkIzc2xMQmNrQ01TRkdDLXM2SlFEUjBrdWlXWDN4dXE3RjB6SHh0Nk1NbS1EWXJkdEhYb2l6dDRGUFNheThLV21KWnJURGx0NTBpUF96b0hyR1k5X2JpQVNLQXZneA?oc=5",
     "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamNZS1VmX3RfNjB4VTg5Um9jVXQxbzNPQ015YThoSlA0RkI5UUdneWtXSWJmX3pWSXFUdlhtTUZTXzl2eGFmT2g4bnE4MlZfcnFsTmxQRVdqRjlmVnptWmVUWTR6am1wRDBXbDluWjdqQ3N1bGNtNWtzb3RBbS1FWDlxTi1xaVhSdGphQmJNa1N5eTdVTVhidlY5eVZZeXJ6?oc=5"
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamNZS1VmX3RfNjB4VTg5Um9jVXQxbzNPQ015YThoSlA0RkI5UUdneWtXSWJmX3pWSXFUdlhtTUZTXzl2eGFmT2g4bnE4MlZfcnFsTmxQRVdqRjlmVnptWmVUWTR6am1wRDBXbDluWjdqQ3N1bGNtNWtzb3RBbS1FWDlxTi1xaVhSdGphQmJNa1N5eTdVTVhidlY5eVZZeXJ6?oc=5",
+    "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "CONDENAN A BOMBEROS POR LOS MORTALES INCENDIOS EN CHILE",
+      "normalizedTokens": [
+        "condenan",
+        "bomberos",
+        "mortales",
+        "incendios",
+        "chile"
+      ],
+      "date": "2026-12-19T03:53:27.492Z"
+    },
+    {
+      "title": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
+      "normalizedTokens": [
+        "condenan",
+        "prision",
+        "bomberos",
+        "funcionarios",
+        "forestales",
+        "incendios",
+        "dejaron",
+        "mas",
+        "130",
+        "muertos",
+        "chile",
+        "2024"
+      ],
+      "date": "2026-12-19T03:53:27.480Z"
+    },
     {
       "title": "FRANCIA INVESTIGA CIBERATAQUE Y EXTORSIÓN A LA GESTORA ARDIAN",
       "normalizedTokens": [
@@ -7600,32 +7630,6 @@
         "opep"
       ],
       "date": "2026-11-28T13:48:27.253Z"
-    },
-    {
-      "title": "EL FENÓMENO DE EL NIÑO DEJA 34 MUERTOS EN ECUADOR",
-      "normalizedTokens": [
-        "fenomeno",
-        "nino",
-        "deja",
-        "muertos",
-        "ecuador"
-      ],
-      "date": "2026-11-28T12:46:25.401Z"
-    },
-    {
-      "title": "Inundaciones por el fenómeno del Niño ya dejan 34 muertos y cerca de 47.000 damnificados en Ecuador",
-      "normalizedTokens": [
-        "inundaciones",
-        "fenomeno",
-        "nino",
-        "dejan",
-        "muertos",
-        "cerca",
-        "000",
-        "damnificados",
-        "ecuador"
-      ],
-      "date": "2026-11-28T12:46:25.399Z"
     }
   ]
 }
