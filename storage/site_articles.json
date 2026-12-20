@@ -1,5 +1,101 @@
 [
   {
+    "slug": "terremoto-provincia-van-expone-debilidades-estructurales-muys",
+    "path": "noticias/terremoto-provincia-van-expone-debilidades-estructurales-muys/",
+    "title": "El terremoto en la provincia de Van expone las debilidades estructurales en el este de Turquía",
+    "headline": "TERREMOTO EN TURQUÍA EXPONE LA VULNERABILIDAD ESTRUCTURAL DE VAN",
+    "dek": "Un movimiento telúrico de magnitud 5.7 sacudió la región oriental turca dejando heridos leves y daños materiales, mientras el Estado despliega operativos de control.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "Al Jazeera",
+    "image": "img/terremoto-provincia-van-expone-debilidades-estructurales-muys.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "rfOO3im3Q60",
+      "title": "Xinhua News | Magnitude-5.7 earthquake strikes eastern Türkiye's Van province",
+      "channel": "New China TV"
+    },
+    "publishedAt": "2026-12-20T05:47:12.311Z",
+    "article": {
+      "slug": "terremoto-provincia-van-expone-debilidades-estructurales-muys",
+      "title": "El terremoto en la provincia de Van expone las debilidades estructurales en el este de Turquía",
+      "dek": "Un movimiento telúrico de magnitud 5.7 sacudió la región oriental turca dejando heridos leves y daños materiales, mientras el Estado despliega operativos de control.",
+      "keyFacts": [
+        "Sismo de magnitud 5.7 registrado en la provincia de Van.",
+        "Cinco personas resultaron heridas tras el impacto.",
+        "Dos casas sufrieron daños estructurales en la zona afectada.",
+        "Las autoridades desplegaron equipos de emergencia y rescate el domingo por la mañana."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Un terremoto de magnitud 5.7 sacudió la provincia de Van, en el este de Turquía, durante la mañana del domingo. Cámaras de seguridad de establecimientos comerciales captaron el momento en que clientes y trabajadores buscaban refugio ante la sacudida repentina.",
+            "Según los reportes corroborados por agencias locales e internacionales como Informat.ro y Al Jazeera, el saldo preliminar incluye cinco personas heridas y al menos dos viviendas con daños materiales en la región."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La provincia de Van se encuentra en una zona geológicamente activa y con antecedentes de alta sismicidad. Las autoridades nacionales procedieron de inmediato a desplegar equipos de evaluación y rescate para determinar el alcance total de las afectaciones en zonas urbanas y rurales.",
+            "El gobierno central mantiene bajo supervisión la respuesta operativa para evitar mayores complicaciones en la red de servicios básicos de esta región fronteriza."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La cobertura mediática internacional tiende a concentrarse en la magnitud numérica y en las imágenes de videovigilancia del pánico momentáneo. Sin embargo, el verdadero trasfondo radica en la persistente vulnerabilidad constructiva de las zonas orientales de Turquía.",
+            "Mientras los grandes centros financieros del oeste reciben constantes inversiones en modernización antisísmica, las provincias periféricas continúan absorbiendo el costo estructural de un desarrollo inmobiliario desigual."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "El aparato estatal centralizado consolida su rol de proveedor de seguridad y respuesta rápida ante la crisis, reafirmando su presencia en zonas de compleja demografía y geografía.",
+            "Por otro lado, los habitantes de las zonas rurales y periféricas de Van asumen el costo material y humano de vivir en edificaciones que no siempre resisten los estándares modernos de prevención."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es necesario monitorear los informes posteriores de los equipos de rescate sobre posibles daños ocultos en aldeas alejadas de los centros urbanos de la provincia.",
+            "También se debe observar si el gobierno central destina fondos extraordinarios de reforzamiento estructural para la región oriental o si la respuesta se limita a la contención temporal de la emergencia."
+          ]
+        }
+      ],
+      "tags": [
+        "Turquía",
+        "Terremoto",
+        "Van",
+        "Infraestructura",
+        "Geopolítica"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "5.7 magnitude earthquake hits eastern Turkiye",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss"
+        },
+        {
+          "name": "Informat.ro",
+          "title": "Terremoto en Turquía: cinco heridos y dos casas dañadas en la provincia de Van",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOFV3b0hrenFZckxYQlRNZkpPcjU2d0d5ZWE4T1VTN3dMdUFRdWpFTlF1OGdFdGhqOG4waWV3cnFPX2F2LW5pRWZyc2drQ0pjRnBLRlNvdDBrZmd0c2xMRUM1RnFLcmI4V1NHS0RxNi1lRHk5S09ySkZybWlxQXR5blZoYmpaVFRsdFAzTWR3c05mdk1ERVloVm9ERzIyaVcxMGtTbklVLXE?oc=5"
+        },
+        {
+          "name": "Howl.link",
+          "title": "Un terremoto de magnitud 5,8 sacude el este de Turquía",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE52U0c5S3g3QS1SSTh3bEdybzFUbzMtOFJ2b0cyWEZYSXNHTlJYTTJjN0JLc1VPMkFJSmNv?oc=5"
+        },
+        {
+          "name": "Volcano Discovery",
+          "title": "Light mag. 3.0 earthquake - 22 km east of San Vicente, Departamento de San Vicente, El Salvador, on Friday, Dec 18, 2026, at 07:27 am (GMT -6)",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOFlpY3BGbmR5YldxZVd1a01QanFyRE9RZ0Q0QkxERnA1b2hGeDMyQVhqMGd3SGlBaGFFbmxxaFJyZWJ5cGFoOWUtVGthcXNMYU9kUkJhSTBtSXh3UXlOZzRGUjdKSENBeEx4cWoxSnY5MU9obDBkbVZPNng5eloxTHI3M09JaUhibDdFZ0NpV280cFVwS1hWMVhyQUx5RXo4N3ZaeXNYbFVtWkZJeEprVVZmM21ZbzFPSjlXZUJMQzF0dGdHdHBDWDhyVWhLMU16Y19uMWlNRQ?oc=5"
+        }
+      ],
+      "wordCount": 340
+    },
+    "blindSpot": "Más allá del saldo inicial de heridos, el temblor en una región históricamente castigada y geopolíticamente sensible expone los límites crónicos de la inversión en infraestructura pública fuera de los grandes centros urbanos occidentales del país."
+  },
+  {
     "slug": "nuevo-ataque-comando-sur-caribe-deja-zntd",
     "path": "noticias/nuevo-ataque-comando-sur-caribe-deja-zntd/",
     "title": "Nuevo ataque del Comando Sur en el Caribe deja cuatro muertos en medio de operaciones cinéticas",

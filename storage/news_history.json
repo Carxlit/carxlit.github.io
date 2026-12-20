@@ -598,9 +598,33 @@
     "https://news.google.com/rss/articles/CBMiugJBVV95cUxPTllGbVNDdW8tRmRGZ0JySVd4X1ZORmRHZTJPbUp0RkJRZjRic04zclJ2M0hlcVlHLVVEVVY3RTZpQUtlVzlNT0hTSDJrVGdFM19Db1NvbGcySldCdXFEbTNhWm5sVmpiNF9qOGpmVnFWQ1F1M0c0cGhUWEhuVndkUElBcklWUVl1OGw0MTdpMmdvSEdDRy1oSm5meEZYUVdVZzVKaFdjaDB3M3hYdF8zS2dzUEdSdy1VR216eVlYQ3JiY3NIY2dzOXl5MzFRZ1Y0MW9LZXNWdzFPT1hBZV9jSXFMQmhNeFV3X2N4NjlhOHp3ajRFNEo5WVAwc3hFbWdtWnU2RkliUnU2UnFVVlQxTkVCR19LM3gxaTJjZk1xOHMyVUdvd0luOGFaVVRhVVRMdVFlR1lVQVI5UdIBvwJBVV95cUxQTXdWNGxsU2JaNzBjTXpOUk4wRmRaQTFTNWxLWlRVQzNPZW9WSEcxc1YxdGF1dzBmRWp5Z1hRb0hiM0pKU0FpSkFZYl9oNEFRTmprQ2NaRXMtUklGajFEaFJ4V3E4bnZoem4zTm5YOVVUSmxQY29IaVoyN2F5NHdCMEJjMlZWQk5QXzdibkpESzF4ak43ZDR6QnFZbWRkWElrdmxSOXQwU0U4ZVBJOG5sZ3BwYjFRZFdUVkhNTnR0M1pnanJHY09XWjZaLUZTb2dQV3VnSU1zdktzSlVlU2xZYl8wMXpjbUxYYzZjanRvMHR0Uk1WZ2FaeE9qVW9qc0lEcUJGMTNDV2tPMDZDcmFIVGJwQ08wWUdXa3c4SXRJZjVXUGFKU2FCd3MtNlJxMWxORDNvd3V2bjZoTjdxZTRN?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeXlzTHZ5STgwU19WdG1Gc2x3Yk9MMTFEMmNDd1NlUlRHcjZrRXI5TlVrTU02aXRscG5MbHNwVmtvWFJteGVveDlBbmdQaW8yTmNLVW9jVEpMTDdIM1RNR09CQ2R4UlFtQmh3WjQzT3RVNEZkcEZKOGNNTW40UGlHdU9nWGRCNVhIVF94UXE1SkhwNnQ3NUtTN0pJU1gyR19oUmc?oc=5",
     "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-    "https://www.eltiempo.com/mundo/ataque-de-estados-unidos-contra-una-lancha-en-el-caribe-deja-cuatro-muertos-esto-se-sabe-del-operativo-3610716"
+    "https://www.eltiempo.com/mundo/ataque-de-estados-unidos-contra-una-lancha-en-el-caribe-deja-cuatro-muertos-esto-se-sabe-del-operativo-3610716",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "TERREMOTO EN TURQUÍA EXPONE LA VULNERABILIDAD ESTRUCTURAL DE VAN",
+      "normalizedTokens": [
+        "terremoto",
+        "turquia",
+        "expone",
+        "vulnerabilidad",
+        "estructural",
+        "van"
+      ],
+      "date": "2026-12-20T05:47:12.494Z"
+    },
+    {
+      "title": "5.7 magnitude earthquake hits eastern Turkiye",
+      "normalizedTokens": [
+        "magnitude",
+        "earthquake",
+        "hits",
+        "eastern",
+        "turkiye"
+      ],
+      "date": "2026-12-20T05:47:12.492Z"
+    },
     {
       "title": "ACTUALIZACIÓN: COMANDO SUR EJECUTA NUEVO ATAQUE LETAL EN EL CARIBE",
       "normalizedTokens": [
@@ -7604,34 +7628,6 @@
         "29n"
       ],
       "date": "2026-11-30T00:07:17.208Z"
-    },
-    {
-      "title": "CHILE ALCANZA EL NIVEL 2 DE CATALOGACIÓN OTAN",
-      "normalizedTokens": [
-        "chile",
-        "alcanza",
-        "nivel",
-        "catalogacion",
-        "otan"
-      ],
-      "date": "2026-11-29T23:06:20.375Z"
-    },
-    {
-      "title": "Chile alcanzó el nivel de 2 de catalogación OTAN: un hito que puede proyectar su Industria de Defensa Nacional",
-      "normalizedTokens": [
-        "chile",
-        "alcanzo",
-        "nivel",
-        "catalogacion",
-        "otan",
-        "hito",
-        "puede",
-        "proyectar",
-        "industria",
-        "defensa",
-        "nacional"
-      ],
-      "date": "2026-11-29T23:06:20.372Z"
     }
   ]
 }
