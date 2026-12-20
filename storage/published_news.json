@@ -1,5 +1,125 @@
 [
   {
+    "id": "cajcugmki",
+    "originalUrl": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "originalTitle": "The year AI got better, and the backlash got worse",
+    "sourceName": "The Verge",
+    "category": "TECNOLOGÍA & IA",
+    "urgencyScore": 84,
+    "headline": "LA IA SUPERA LAS EXPECTATIVAS TÉCNICAS Y DISPARA EL RECHAZO",
+    "subHeadline": "En 2026, los modelos tecnológicos evolucionaron hacia agentes autónomos mientras aumentaba la presión pública por el consumo energético y la concentración de poder.",
+    "blindSpotAngle": "Mientras la conversación pública se centra en la ética superficial y la automatización laboral, el verdadero punto ciego radica en la integración silenciosa de los gigantes tecnológicos en las altas esferas estatales, transformando la infraestructura de inteligencia artificial en una cuestión de soberanía y seguridad nacional inalienable.",
+    "facebookPost": "El año 2026 marcó la transición definitiva de la inteligencia artificial: los chatbots pasaron a ser agentes autónomos, las empresas tecnológicas acumularon más capital que nunca y el descontento social por los centros de datos escaló sin freno.\n\nMientras la narrativa oficial celebra la capacidad técnica y la llegada de Anthropic a la esfera pública junto al protagonismo de figuras como Jensen Huang en el Congreso, se ignora el verdadero trasfondo: la colusión entre infraestructura digital y poder político bajo el pretexto de la innovación.\n\n¿Hasta qué punto la nueva regulación legislativa frenará este monopolio o solo servirá para legitimar la influencia corporativa en Washington?\n\nFuente: The Verge\n\n#InteligenciaArtificial #PuntoCiego #Tecnología",
+    "telegramPost": "<b>LA IA SUPERA LAS EXPECTATIVAS TÉCNICAS Y DISPARA EL RECHAZO</b>\n\n• <b>Qué ocurrió:</b> Durante 2026, los modelos de inteligencia artificial evolucionaron drásticamente hacia agentes autónomos, generando simultáneamente un masivo rechazo público por el impacto de los centros de datos, los flujos financieros y la cercanía de los líderes tecnológicos con la Casa Blanca.\n• <b>Por qué importa:</b> El sector dejó atrás la etapa de experimentación para consolidarse como un actor geopolítico de primer orden, con Anthropic cotizando públicamente y Jensen Huang enfrentando un escrutinio congresional sin precedentes.\n• <b>Qué sigue:</b> Un nuevo Congreso demócrata asumirá el control con la promesa de exigir responsabilidades a la industria, abriendo un pulso regulatorio de consecuencias imprevisibles.",
+    "linkedInPost": "La madurez técnica de la inteligencia artificial en 2026 vino acompañada de una aceleración en el riesgo reputacional y regulatorio para el sector. La transición de simples chatbots a agentes autónomos ha intensificado el escrutinio sobre la sostenibilidad de los centros de datos, la asignación de capital y la concentración de influencia corporativa en los centros de decisión política en Washington. La respuesta institucional no se hará esperar con la entrada de un nuevo Congreso enfocado en la rendición de cuentas, lo que alterará sustancialmente el entorno de cumplimiento y las cadenas de suministro de hardware crítico.\n\nFuente: The Verge\n\n#Tecnología #EconomíaGlobal #PuntoCiego",
+    "blueskyPost": "La IA pasó de chatbots a agentes en 2026 y el descontento por los centros de datos estalló. El poder corporativo desafía el control político. #PuntoCiego #Tecnología",
+    "copies": {
+      "facebook": "El año 2026 marcó la transición definitiva de la inteligencia artificial: los chatbots pasaron a ser agentes autónomos, las empresas tecnológicas acumularon más capital que nunca y el descontento social por los centros de datos escaló sin freno.\n\nMientras la narrativa oficial celebra la capacidad técnica y la llegada de Anthropic a la esfera pública junto al protagonismo de figuras como Jensen Huang en el Congreso, se ignora el verdadero trasfondo: la colusión entre infraestructura digital y poder político bajo el pretexto de la innovación.\n\n¿Hasta qué punto la nueva regulación legislativa frenará este monopolio o solo servirá para legitimar la influencia corporativa en Washington? #InteligenciaArtificial #PuntoCiego #Tecnología",
+      "telegram": "<b>LA IA SUPERA LAS EXPECTATIVAS TÉCNICAS Y DISPARA EL RECHAZO</b>\n\n• <b>Qué ocurrió:</b> Durante 2026, los modelos de inteligencia artificial evolucionaron drásticamente hacia agentes autónomos, generando simultáneamente un masivo rechazo público por el impacto de los centros de datos, los flujos financieros y la cercanía de los líderes tecnológicos con la Casa Blanca.\n• <b>Por qué importa:</b> El sector dejó atrás la etapa de experimentación para consolidarse como un actor geopolítico de primer orden, con Anthropic cotizando públicamente y Jensen Huang enfrentando un escrutinio congresional sin precedentes.\n• <b>Qué sigue:</b> Un nuevo Congreso demócrata asumirá el control con la promesa de exigir responsabilidades a la industria, abriendo un pulso regulatorio de consecuencias imprevisibles.",
+      "bluesky": "La IA pasó de chatbots a agentes en 2026 y el descontento por los centros de datos estalló. El poder corporativo desafía el control político. #PuntoCiego #Tecnología",
+      "linkedIn": "La madurez técnica de la inteligencia artificial en 2026 vino acompañada de una aceleración en el riesgo reputacional y regulatorio para el sector. La transición de simples chatbots a agentes autónomos ha intensificado el escrutinio sobre la sostenibilidad de los centros de datos, la asignación de capital y la concentración de influencia corporativa en los centros de decisión política en Washington. La respuesta institucional no se hará esperar con la entrada de un nuevo Congreso enfocado en la rendición de cuentas, lo que alterará sustancialmente el entorno de cumplimiento y las cadenas de suministro de hardware crítico. #Tecnología #EconomíaGlobal #PuntoCiego"
+    },
+    "article": {
+      "slug": "consolidacion-tecnica-inteligencia-artificial-auge-escrutinio-h1ad",
+      "title": "La consolidación técnica de la inteligencia artificial y el auge del escrutinio político",
+      "dek": "El año 2026 consolidó la transición de la inteligencia artificial hacia sistemas de agentes autónomos, desatando una profunda fricción social y regulatoria en torno a su infraestructura y financiación.",
+      "keyFacts": [
+        "Los modelos de inteligencia artificial evolucionaron de chatbots tradicionales a agentes autónomos durante 2026.",
+        "Anthropic completó su transición hacia una empresa pública durante este periodo.",
+        "Jensen Huang, director ejecutivo de Nvidia, protagonizó una audiencia ante el Congreso estadounidense.",
+        "Un nuevo Congreso demócrata asumió la agenda de exigir responsabilidad a la industria tecnológica."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El ecosistema tecnológico atravesó un punto de inflexión profundo durante 2026. Según reportes de The Verge, la industria dejó atrás la era de los chatbots experimentales para adentrarse de lleno en el despliegue de agentes autónomos con capacidades operativas muy superiores. Este salto técnico vino acompañado de una acumulación masiva de capital por parte de las compañías líderes y de un incremento exponencial en el descontento ciudadano.",
+            "El debate público comenzó a focalizarse en los costos tangibles de esta revolución digital: el apetito energético de los centros de datos, los flujos obscenos de inversión y la constante presencia de los principales directores ejecutivos del sector en los círculos de poder de Washington."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El crecimiento de las capacidades computacionales reordenó el tablero corporativo de forma acelerada. Empresas como Anthropic transitaron desde un perfil enfocado estrictamente en el mercado empresarial hacia el ojo público. Paralelamente, figuras clave como Jensen Huang, al frente de Nvidia, pasaron de ser celebrados como los rostros indiscutibles de la innovación a enfrentarse directamente al escrutinio del poder legislativo.",
+            "La confluencia de intereses económicos descomunales y la presión social por el impacto ambiental de la infraestructura de IA crearon un clima de tensión constante, obligando a los actores políticos a posicionarse ante un sector que avanza con o sin supervisión estatal."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la cobertura mediática masiva reduce el fenómeno a una disputa cultural sobre la automatización laboral y la ética superficial de los algoritmos, el verdadero dilema opera en la trastienda de la seguridad nacional y la regulación institucional. La llegada de un nuevo Congreso demócrata con promesas de rendición de cuentas esconde un forcejeo silencioso por el control de la infraestructura digital crítica.",
+            "La cuestión central no radica en la moralidad de los desarrolladores, sino en cómo el Estado absorbe o es subordinado por la arquitectura tecnológica que sostiene el poder económico global contemporáneo."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En esta reconfiguración, los gigantes del hardware y los desarrolladores de modelos fundacionales consolidan su hegemonía financiera, asegurando posiciones de dominio que dificultan cualquier intento real de competencia abierta. Quienes asumen el costo directo son los ciudadanos y las comunidades locales que soportan la presión ambiental de los centros de datos.",
+            "Por su parte, el aparato estatal intenta recuperar la iniciativa a través de comités legislativos, aunque con el riesgo constante de quedar rezagado frente a la velocidad de la innovación tecnológica."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los próximos movimientos del Congreso demócrata frente a los gigantes tecnológicos servirán como termómetro para medir el alcance real de las nuevas políticas de supervisión. Asimismo, el comportamiento financiero de empresas recién salidas al mercado público como Anthropic y la evolución de los mercados de hardware liderados por Nvidia marcarán el ritmo de la economía global en el corto plazo."
+          ]
+        }
+      ],
+      "tags": [
+        "Inteligencia Artificial",
+        "Nvidia",
+        "Anthropic",
+        "Regulación",
+        "Tecnología"
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "title": "The year AI got better, and the backlash got worse",
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+        },
+        {
+          "name": "Gates Notes",
+          "title": "Jared Diamond on the “great man” theory | Bill Gates",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbWVjMEhrWEYtTG5IbDFmVzRKeW53ODBYT0V5eGZwWVNtYWlUNjN6WTlRY3dVTzRXUk1vc21OZjFDSGxJc0VDSEt4MExTVUVCbTNSdDhvSk9iMkJlNkhleWZJZjY0ejVnOTRMVnZ4X1hiXzNCcW1ZR3VnMG5pT2dCcVpzTHN2eVlYeHB1WHpBVDM0ZGRRYXc?oc=5"
+        },
+        {
+          "name": "Formula 1",
+          "title": "Magnussen reflects on ‘worst race we’ve had in a while’ in Belgium as Hulkenberg urges Haas to ‘forget this weekend’",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPNmNUUUNWZU1zaU1lTVd2S29VSEZQbndOeFNUblJEMm9yeVA0emNCOGt2QUVkYWYxeWRlRzRyVUpnVjQtUFA2SXI4MTgzUFgwQ0xLX2FteFdLOUo4cmI1bHN5akdNamVzd2hDbTA0M0R6TVFWdldYTUh6ZlZQaUc5NW9DX0M5dmZvX0dsQ2E3VHpqckt5UVhtRVdUS19pcWduSWpVYm4wTFRWUVpBMkFFRUY4WGt0UThiUkQ4NkNEdHRKZzJHZlZsV3psTUJnVFlWRjh2Y3k2d0dXWXJEWEJPRWNhMkUwVm1adDFZdUJicFNEczlHNWdYRDBtNlR1a0cwVE9Pc0VnUlROUFdFOUlnWmFqaDVZZHdVR01nb1h1UVJKOTZjeU12UFBOWWg?oc=5"
+        },
+        {
+          "name": "Formula 1",
+          "title": "Ferrari drivers coy over chance of taking P3 in Jeddah as McLaren duo exude confidence",
+          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQZWJsSTFSSEt0X01yaEgyTGlwRDctRXgzSk5Da010eWdTQ0ZGZkp1dmhxYWI0QWJKTE9Lc0loREpxVDRKZXV2cHBjcThwNG5pXzMtcWhBQmtCY09uODREYWttbW1aQWZoeEp3a2R1dUNlb1JzUHQ3cVRzWVNGY3Z1bHpwd2MtZWVsNkhNVkVtb0tDVEU4RHNWaWJsU3J2Q2cwbXljY0c5MGl0WUM0VEJDblRPY19BeHdUUXZQc3NBcTR3V3psMUM5b2ZFX1BSOW5VdnJBd1ZsQWdwOFBEc0xMaHNTV05PXzZTM3lUY05TR2hSUV82ZTFibnpZaEQ4cTBwWXh4SHFubkJoQWNxX1UzcGlaemRhQUZKQ2o3Si13MkdHYmdUelI5djhaMXpURUFURWJSUnFaZURycXpOSWhXOUVReVdIYkJ5SEZ1dkpMV19tb3Zn?oc=5"
+        },
+        {
+          "name": "Formula 1",
+          "title": "Norris ‘so proud’ of McLaren as Abu Dhabi win ensures team take first constructors’ title since 1998",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaTAxVWY4U3NieVVWbU5wTW9HMFNBWnA2eTVLaHFtUXdoQU1zQUllc3k2ZTg2NmFaVjFjd1ltS0FnYThzMVRfVEZJemlRUVRrMThXZ2tjUzU0ejZQdl9Yd2c3QUZoRFlTN181YkV2al95RDRtNHpsLUZJZ2tIbERDQ3ZlZlE0UEJjN245NHJIRzhESVNKRFpaWEw1TnZ4Ti1Ma1FZS0FaaGtteXlHci1vQkxabXpqaXJqSHZJbV92YXE2QWVrbWtvWDBvWi1BOXdGSWc?oc=5"
+        }
+      ],
+      "wordCount": 478
+    },
+    "videoScript": {
+      "hook": "La inteligencia artificial se volvió demasiado poderosa este año.",
+      "beats": [
+        "Los modelos pasaron de ser simples chatbots a convertirse en agentes autónomos.",
+        "Las empresas acumularon fortunas mientras la gente se hartó de los centros de datos.",
+        "Jensen Huang terminó citado en el Congreso y la verdadera tensión apenas comienza."
+      ],
+      "close": "Lee el análisis completo en el enlace de nuestro perfil."
+    },
+    "rawImageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "status": "published",
+    "createdAt": "2026-12-20T00:12:12.332Z",
+    "cardImageUrl": "/news-cards/news-cajcugmki-1797725532333.jpg",
+    "reelCoverUrl": "/news-cards/news-cajcugmki-1797725533135-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-cajcugmki-1797725533649-ig.jpg",
+    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/consolidacion-tecnica-inteligencia-artificial-auge-escrutinio-h1ad/",
+    "publishedAt": "2026-12-20T03:11:43.479Z"
+  },
+  {
     "id": "5h91un4lh",
     "originalUrl": "https://www.genbeta.com/actualidad/borja-quiroga-nefrologo-comer-cada-dia-bocadillo-fuet-jamon-no-saludable-especialmente-cantidad-sal-que-contienen-1",
     "originalTitle": "Borja Quiroga, nefrólogo: “Comer cada día un bocadillo de fuet o jamón no es saludable, especialmente por la cantidad de sal que contienen”",
@@ -22912,126 +23032,5 @@
     "instagramCardUrl": "/news-cards/news-j4ua7sn2g-1795907067271-ig.jpg",
     "articleUrl": "https://puntociegoglobal.pages.dev/noticias/mito-frontera-reescritura-western-contemporaneo-admf/",
     "publishedAt": "2026-11-29T02:12:42.143Z"
-  },
-  {
-    "id": "ufgv6ta06",
-    "originalUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KSEFvVm9CcktZcXlaVjNOcVE5Nzc1RjI2c1hoTEh2WEJTODIwLWRyLTd2YW5MX21XTjRqRWg1dms1ekVWeDBuWnplVV9zdVRQX2NmNW52VkxtTWdvRjN0ZjhiQW5ib2hldjd6Ym5sYXppbTZOMkpzUw?oc=5",
-    "originalTitle": "Estados Unidos está presionando a Venezuela e Irak para que abandonen la OPEP.",
-    "sourceName": "Vietnam.vn",
-    "category": "ECONOMÍA GLOBAL",
-    "urgencyScore": 88,
-    "headline": "ESTADOS UNIDOS PRESIONA A VENEZUELA E IRAK PARA DESMANTELAR LA OPEP",
-    "subHeadline": "La administración norteamericana aprovecha el control sobre los activos estatales venezolanos y las cuentas iraquíes en la Reserva Federal de Nueva York para forzar su salida del cartel energético. Arabia Saudita debió intervenir diplomáticamente para frenar la maniobra.",
-    "blindSpotAngle": "El intento de Washington por retirar a dos de los cinco socios fundadores de la OPEP no es un reclamo coyuntural sobre cuotas, sino una maniobra deliberada del principal productor mundial de crudo para neutralizar la capacidad del cartel de fijar precios. Al controlar la arquitectura financiera de Caracas y Bagdad, la Casa Blanca buscaba inundar el mercado con inversión y extracción directa norteamericana.",
-    "facebookPost": "Washington ha instado a Venezuela e Irak a abandonar la OPEP, aprovechando su control directo sobre la arquitectura financiera de ambos países. Tras el arresto de Nicolás Maduro en enero y con los ingresos iraquíes gestionados en el Banco de la Reserva Federal de Nueva York desde 2003, la administración estadounidense bloqueó incluso el pago de la cuota anual venezolana al organismo multilateral.\n\nLa narrativa oficial estadounidense sostiene que las restricciones de cuotas del cartel frenan la inversión de sus corporaciones petroleras en la región. Sin embargo, el punto ciego es estratégico: al ser hoy el mayor productor de crudo del planeta, EE. UU. busca romper la OPEP desde sus cimientos fundacionales para desmantelar la capacidad del bloque de influir en la oferta global, un movimiento que solo la intervención diplomática del príncipe heredero saudí Mohammed bin Salman logró frenar durante el verano.\n\n¿Logrará Washington disolver la efectividad regulatoria de la OPEP mediante la presión financiera sobre sus miembros debilitados?\n\nFuente: Vietnam.vn\n\n#EconomiaGlobal #Petroleo #PuntoCiego",
-    "telegramPost": "<b>ESTADOS UNIDOS PRESIONA A VENEZUELA E IRAK PARA DESMANTELAR LA OPEP</b>\n\n• <b>Qué ocurrió:</b> La administración de Donald Trump instó a Venezuela e Irak a abandonar la OPEP e impidió que Caracas pagara su cuota de membresía anual, según fuentes citadas por Reuters.\n• <b>Por qué importa:</b> EE. UU., hoy principal productor mundial de crudo, utiliza su control sobre los fondos iraquíes en la Fed de Nueva York y los activos estatales venezolanos para invalidar los techos de producción del cartel fundado en 1960.\n• <b>Qué sigue:</b> Pese a que la mediación de Arabia Saudita frenó la presión de Washington en el verano, la salida reciente de cuatro miembros desde 2019 deja a la OPEP en un riesgo creciente de ruptura interna.",
-    "linkedInPost": "La presión ejercida por Washington sobre Venezuela e Irak para desvincularse de la OPEP expone un reordenamiento estructural en los mercados energéticos globales. Al apalancarse en el control de la arquitectura financiera de ambos países —mediante las cuentas del petróleo iraquí en la Reserva Federal de Nueva York y la administración de los activos estatales venezolanos—, la Casa Blanca busca eliminar los límites de producción que obstaculizan el flujo de capital privado estadounidense hacia sus industrias extractivas.\n\nEste movimiento desestabiliza a una OPEP debilitada por la salida de 4 miembros desde 2019 y la pérdida progresiva de cuota de mercado. Aunque la intervención de Arabia Saudita contuvo temporalmente la ofensiva diplomática durante el verano, el riesgo país para las naciones productoras se incrementa a medida que el mayor productor global compite directamente contra la capacidad reguladora del cartel.\n\nFuente: Vietnam.vn\n\n#Energia #Geopolitica #PuntoCiego",
-    "blueskyPost": "EE. UU. presiona a Venezuela e Irak para dejar la OPEP usando su control sobre las cuentas iraquíes en la Fed y los fondos de Caracas. Washington busca desmantelar las cuotas del cartel petrolero. #PuntoCiego #EconomiaGlobal",
-    "copies": {
-      "facebook": "Washington ha instado a Venezuela e Irak a abandonar la OPEP, aprovechando su control directo sobre la arquitectura financiera de ambos países. Tras el arresto de Nicolás Maduro en enero y con los ingresos iraquíes gestionados en el Banco de la Reserva Federal de Nueva York desde 2003, la administración estadounidense bloqueó incluso el pago de la cuota anual venezolana al organismo multilateral.\n\nLa narrativa oficial estadounidense sostiene que las restricciones de cuotas del cartel frenan la inversión de sus corporaciones petroleras en la región. Sin embargo, el punto ciego es estratégico: al ser hoy el mayor productor de crudo del planeta, EE. UU. busca romper la OPEP desde sus cimientos fundacionales para desmantelar la capacidad del bloque de influir en la oferta global, un movimiento que solo la intervención diplomática del príncipe heredero saudí Mohammed bin Salman logró frenar durante el verano.\n\n¿Logrará Washington disolver la efectividad regulatoria de la OPEP mediante la presión financiera sobre sus miembros debilitados?\n\n#EconomiaGlobal #Petroleo #PuntoCiego",
-      "telegram": "<b>ESTADOS UNIDOS PRESIONA A VENEZUELA E IRAK PARA DESMANTELAR LA OPEP</b>\n\n• <b>Qué ocurrió:</b> La administración de Donald Trump instó a Venezuela e Irak a abandonar la OPEP e impidió que Caracas pagara su cuota de membresía anual, según fuentes citadas por Reuters.\n• <b>Por qué importa:</b> EE. UU., hoy principal productor mundial de crudo, utiliza su control sobre los fondos iraquíes en la Fed de Nueva York y los activos estatales venezolanos para invalidar los techos de producción del cartel fundado en 1960.\n• <b>Qué sigue:</b> Pese a que la mediación de Arabia Saudita frenó la presión de Washington en el verano, la salida reciente de cuatro miembros desde 2019 deja a la OPEP en un riesgo creciente de ruptura interna.",
-      "bluesky": "EE. UU. presiona a Venezuela e Irak para dejar la OPEP usando su control sobre las cuentas iraquíes en la Fed y los fondos de Caracas. Washington busca desmantelar las cuotas del cartel petrolero. #PuntoCiego #EconomiaGlobal",
-      "linkedIn": "La presión ejercida por Washington sobre Venezuela e Irak para desvincularse de la OPEP expone un reordenamiento estructural en los mercados energéticos globales. Al apalancarse en el control de la arquitectura financiera de ambos países —mediante las cuentas del petróleo iraquí en la Reserva Federal de Nueva York y la administración de los activos estatales venezolanos—, la Casa Blanca busca eliminar los límites de producción que obstaculizan el flujo de capital privado estadounidense hacia sus industrias extractivas.\n\nEste movimiento desestabiliza a una OPEP debilitada por la salida de 4 miembros desde 2019 y la pérdida progresiva de cuota de mercado. Aunque la intervención de Arabia Saudita contuvo temporalmente la ofensiva diplomática durante el verano, el riesgo país para las naciones productoras se incrementa a medida que el mayor productor global compite directamente contra la capacidad reguladora del cartel.\n\n#Energia #Geopolitica #PuntoCiego"
-    },
-    "article": {
-      "slug": "ofensiva-washington-fracturar-opep-desde-cimientos-9kna",
-      "title": "La ofensiva de Washington para fracturar la OPEP desde sus cimientos fundacionales",
-      "dek": "Estados Unidos ejerció presión sobre Venezuela e Irak para abandonar el cartel petrolero aprovechando su control sobre sus finanzas estatales. La intervención diplomática de Arabia Saudita evitó temporalmente una ruptura que amenaza el mercado energético.",
-      "keyFacts": [
-        "La administración de Donald Trump instó a Venezuela e Irak a abandonar la OPEP e impidió que Caracas pagara su cuota anual.",
-        "Los ingresos petroleros iraquíes se canalizan mediante el Banco de la Reserva Federal de Nueva York desde 2003, mientras EE. UU. controla las finanzas venezolanas tras la detención de Nicolás Maduro en enero.",
-        "La OPEP ha perdido 4 miembros desde 2019: Emiratos Árabes Unidos a inicios de este año, Angola en 2024, Ecuador en 2020 y Qatar en 2019.",
-        "El príncipe heredero saudí Mohammed bin Salman intervino en el verano para persuadir a Washington de detener las presiones."
-      ],
-      "sections": [
-        {
-          "heading": "Qué pasó",
-          "paragraphs": [
-            "Según revelaron fuentes a la agencia Reuters, la administración del presidente estadounidense Donald Trump urgió a los gobiernos de Venezuela e Irak a abandonar la Organización de Países Exportadores de Petróleo (OPEP). En el marco de esta maniobra, las autoridades norteamericanas impidieron que el gobierno de Venezuela realizara el pago correspondiente a su cuota anual de membresía dentro del organismo multilateral.",
-            "La acción diplomática apuntó de manera directa contra dos de los cinco Estados fundadores de la OPEP, creada en Bagdad en septiembre de 1960 junto a Arabia Saudita, Irán y Kuwait. El objetivo central de Washington radicaba en levantar las restricciones de volumen de extracción para facilitar el retorno de la inversión de las grandes corporaciones petroleras estadounidenses a las cuencas de ambos países."
-          ]
-        },
-        {
-          "heading": "El contexto",
-          "paragraphs": [
-            "El margen de maniobra de Estados Unidos sobre Caracas y Bagdad descansa sobre resortes de control financiero de carácter legal y operativo. Desde que el presidente venezolano Nicolás Maduro fue arrestado en una redada en Caracas en enero, Washington asumió el control de los activos estatales del país sudamericano. En el caso iraquí, los ingresos procedentes de la exportación de crudo continúan depositándose en cuentas bajo la tutela del Banco de la Reserva Federal de Nueva York, un mecanismo en vigor desde la guerra de 2003.",
-            "Estas presiones ocurren en un periodo de fragilidad estructural para la OPEP, que actualmente cuenta con 11 miembros. La organización ha sufrido la deserción de cuatro países en los últimos años: Emiratos Árabes Unidos anunció su salida a principios de este año debido a desacuerdos en las cuotas de producción, sumándose a las salidas previas de Angola en 2024, Ecuador en 2020 y Qatar en 2019. En la última década, Estados Unidos ha pasado de ser un cliente dependiente del cartel a convertirse en el mayor productor mundial de petróleo y su competidor directo."
-          ]
-        },
-        {
-          "heading": "El punto ciego",
-          "paragraphs": [
-            "El análisis de Punto Ciego deja al descubierto que los señalamientos de Washington contra la OPEP —a la que el presidente Trump acusa de manipular precios y actuar como un monopolio— no son una simple disputa de declaraciones. La estrategia busca la desactivación del cartel desde su núcleo histórico, obligando a los países bajo tutela financiera estadounidense a romper los compromisos de cuotas impuestos en la alianza OPEP+, en la cual Rusia ejerce una influencia determinante.",
-            "Dan Alamariu, jefe de estrategia geopolítica en Alpine Macro, señaló que el riesgo de una ruptura en el seno de la OPEP está aumentando de forma notable. La pérdida de soberanía de los miembros para fijar sus volúmenes productivos amenaza con diluir definitivamente la cuota de mercado global del bloque, transfiriendo la capacidad de regulación de oferta a las decisiones corporativas de las firmas con sede en Houston y Nueva York."
-          ]
-        },
-        {
-          "heading": "Quién gana y quién pierde",
-          "paragraphs": [
-            "El principal beneficiario de este movimiento es el sector energético de Estados Unidos, que lograría operar en las mayores reservas del hemisferio sin subordinarse a los acuerdos dictados desde Viena o Riad. Washington avanza así en la consolidación de la seguridad energética del hemisferio occidental bajo su propia hegemonía.",
-            "En el lado perdedor se ubica la cohesión geopolítica de la OPEP y la posición de liderazgo de Arabia Saudita. Consciente de la amenaza de colapso institucional, el príncipe heredero Mohammed bin Salman intervino durante el verano para persuadir a la administración Trump de detener la presión. Tras el abordaje saudí, el presidente Trump declaró en agosto que la permanencia en la OPEP es una decisión que corresponde formalmente a Venezuela."
-          ]
-        },
-        {
-          "heading": "Qué vigilar",
-          "paragraphs": [
-            "Corresponde monitorear el flujo de transferencia de dividendos en la Reserva Federal de Nueva York y las condiciones impuestas a las licencias petroleras emitidas por el Departamento del Tesoro de EE. UU. Asimismo, la estabilidad de la OPEP dependerá de las concesiones internas de cuotas que Arabia Saudita esté dispuesta a otorgar a los miembros amenazados por la atracción del capital norteamericano."
-          ]
-        }
-      ],
-      "tags": [
-        "OPEP",
-        "Estados Unidos",
-        "Venezuela",
-        "Irak",
-        "Petróleo",
-        "Arabia Saudita"
-      ],
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "title": "Estados Unidos está presionando a Venezuela e Irak para que abandonen la OPEP.",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KSEFvVm9CcktZcXlaVjNOcVE5Nzc1RjI2c1hoTEh2WEJTODIwLWRyLTd2YW5MX21XTjRqRWg1dms1ekVWeDBuWnplVV9zdVRQX2NmNW52VkxtTWdvRjN0ZjhiQW5ib2hldjd6Ym5sYXppbTZOMkpzUw?oc=5"
-        },
-        {
-          "name": "El Nuevo Herald",
-          "title": "EEUU presionó a Venezuela e Irak para que se plantearan abandonar la OPEP, según fuentes",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYVpodi1wTWxaU1NpbVlpY3pGenluS1V1WVNLYnlPTng5QzltM2VtQldrdjhtTnR1VEtPYUFVZlIwNVF5T3hKQ1R4MXgxdkM2OVhQcTBQNndnVDU4MTFuYzlMZEg4SnNGSDNlV0Z0QUNpblB4d0hWTk5hdTMyaS10Tg?oc=5"
-        },
-        {
-          "name": "IDNFinancials",
-          "title": "EE. UU. presiona a Venezuela e Irak para que salgan de la OPEP, Arabia Saudita interviene",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ2hsWFFyZDNrLVgxSzhobnVYZkl6YVFuR1pRQ1ZyQi1ENEUwb25PWHlycENxQnRuaUZWSWhITVpTdHoxa1A2bDh6VncyWmtFRjBYYXotamYtU1RoWi1MRkVhVVhTT1VjbXp5Z2tIQVhQaFNaZjRITFl2dE8yV1RrTzdPN0JjWEdDNTZjTTJuUERnYVBKV21COTRKeDRWZDBsUHBGa1hGS09nWmJvUUFUZjBsWEtxQ0xMalh3dlVGVF8yTm1MMzlpTVZR?oc=5"
-        },
-        {
-          "name": "AlbertoNews",
-          "title": "Estados Unidos presionó a Venezuela e Irak para que consideraran abandonar la OPEP, según Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeVN6YlFacjR0YXNZREZVN3BfQUJveFc2OVZuUTZhbmZRTWxDT2NSVEFOTEpnOXFYT2lpcktOMUFjWXM1SkpoOW8wcGUzSjU4XzZka0tmajNXdW90bWM2T3l4TUtHLXBNYVJCZk1rZmkxbTN3QzNhNVRsMkl3SmVLcGhlRUdBR0FTNEMxbk1udWpMSGhublBDZmQ5QVdlallBRFhMaWtVSVk2aE93S1E0RXVMb0JRaXJiVnhwTGMxYzFGd1Z2R1I3SGRn?oc=5"
-        },
-        {
-          "name": "Informat.ro",
-          "title": "EE. UU. presiona a Venezuela e Irak para que abandonen la OPEP, aumentando el riesgo de una ruptura en la organización petrolera",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMVhvektPXzM4SnJmWWUxSmkwXzljTlR2dl9TRkhpUG5OWDZsLXczM2xpTER3Q1NJbkQ5UUxZaTNVZlpzRWhGU0xXMktDd3Q4WFI1WHVhcDc1MEtVUXk5ZzFYVWRnbHFsWS1IQUFkQWdYRTNzSElraXFzZkdIZlp3RkJXZ3ZTdWh3UEFtb2p3OWRQWlQtc0ZQa3RnUS1MLUU1VWVkalRhaw?oc=5"
-        }
-      ],
-      "wordCount": 669
-    },
-    "videoScript": {
-      "hook": "¿Sabías que EE. UU. intentó sacar a Venezuela e Irak de la OPEP?",
-      "beats": [
-        "Washington presionó a dos fundadores de la OPEP para que abandonen el cartel petrolero.",
-        "EE. UU. aprovechó que gestiona las finanzas de Caracas y las cuentas iraquíes en la Reserva Federal.",
-        "Ojo, lo que nadie dice es que la OPEP ya perdió 4 miembros desde 2019 y roza la ruptura."
-      ],
-      "close": "Lee el análisis completo sobre este pulso energético en el enlace del perfil."
-    },
-    "rawImageUrl": "https://media-storage.informat.ro/6b0931203b850_shutterstock_2747137295.jpg",
-    "status": "published",
-    "createdAt": "2026-11-28T03:17:54.847Z",
-    "cardImageUrl": "/news-cards/news-ufgv6ta06-1795835874848.jpg",
-    "reelCoverUrl": "/news-cards/news-ufgv6ta06-1795835875390-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-ufgv6ta06-1795835875880-ig.jpg",
-    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/ofensiva-washington-fracturar-opep-desde-cimientos-9kna/",
-    "publishedAt": "2026-11-28T13:48:41.987Z"
   }
 ]
