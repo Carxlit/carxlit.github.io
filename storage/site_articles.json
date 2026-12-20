@@ -1,5 +1,79 @@
 [
   {
+    "slug": "otan-militariza-sector-privado-ante-sombra-esln",
+    "path": "noticias/otan-militariza-sector-privado-ante-sombra-esln/",
+    "title": "La OTAN militariza al sector privado ante la sombra de un conflicto armado",
+    "headline": "OTAN EXIGE AL SECTOR PRIVADO PREPARATIVOS PARA UN CONFLICTO",
+    "dek": "La alianza atlántica presiona a grandes tecnológicas para garantizar su abastecimiento y resistencia operativa. El trasfondo de una estrategia que disuelve la neutralidad civil.",
+    "category": "SEGURIDAD & DEFENSA",
+    "sourceName": "altavoz.pe",
+    "image": "img/otan-militariza-sector-privado-ante-sombra-esln.jpg",
+    "photo": "img/otan-militariza-sector-privado-ante-sombra-esln-foto.jpg",
+    "publishedAt": "2026-12-20T03:14:06.599Z",
+    "article": {
+      "slug": "otan-militariza-sector-privado-ante-sombra-esln",
+      "title": "La OTAN militariza al sector privado ante la sombra de un conflicto armado",
+      "dek": "La alianza atlántica presiona a grandes tecnológicas para garantizar su abastecimiento y resistencia operativa. El trasfondo de una estrategia que disuelve la neutralidad civil.",
+      "keyFacts": [
+        "James Appathurai reveló las conversaciones con Microsoft, Palo Alto y ESET.",
+        "Los contactos iniciales con el sector privado comenzaron hace entre 12 y 18 meses.",
+        "Alemania fijó 2029 como el horizonte para que sus Fuerzas Armadas estén preparadas ante Rusia."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "La Organización del Tratado del Atlántico Norte (OTAN) intensificó su presión sobre el sector privado. James Appathurai, secretario general adjunto para Innovación, Amenazas Híbridas y Ciberseguridad de la alianza, confirmó en una entrevista con Sky News que mantienen reuniones periódicas con corporaciones tecnológicas de primer nivel para exigirles preparación ante una eventual guerra.",
+            "Entre las firmas mencionadas figuran gigantes como Microsoft, Palo Alto y ESET. Según la organización, el objetivo prioritario es garantizar que estas compañías puedan resistir ofensivas y mantener sus operaciones críticas en caso de que estalle un conflicto armado a gran escala."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Estas declaraciones se producen en paralelo al rearme y la revisión de capacidades militares que impulsan varios gobiernos europeos ante el deterioro de las relaciones con Moscú. El ministro de Defensa de Alemania, Boris Pistorius, advirtió recientemente que un enfrentamiento directo con Rusia dejó de ser un escenario impensable, estableciendo el año 2029 como la fecha límite para que la Bundeswehr alcance su apresto operativo óptimo.",
+            "Por su parte, el Kremlin ha negado de manera sistemática cualquier plan de agresión contra los miembros del tratado occidental, al tiempo que Vladímir Putin ha advertido sobre las consecuencias directas que acarrearía una intervención militar europea en sus fronteras."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La lectura dominante en los medios se limita a reportar la necesidad de ciberdefensa preventiva. Sin embargo, el ángulo crítico que la narrativa oficial soslaya es la transformación del sector tecnológico civil en un apéndice de la logística militar de la OTAN.",
+            "Al exigir que las corporaciones estén en condiciones de proveer recursos y servicios directos a la alianza, se borra la distinción entre entidades comerciales privadas y actores beligerantes. Esto expone a las multinacionales a represalias asimétricas y convierte sus centros de datos e infraestructuras en objetivos estratégicos prioritarios en caso de hostilidades."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este tablero, el aparato militar de la OTAN gana un multiplicador de fuerza logístico y de inteligencia sin precedentes, integrando las redes globales a su arquitectura de defensa. Los gobiernos occidentales aseguran la movilización anticipada de recursos críticos sin depender exclusivamente de presupuestos públicos.",
+            "En el extremo opuesto pierden la neutralidad corporativa y los accionistas de las tecnológicas, que asumen riesgos geopolíticos monumentales y vulnerabilidades de seguridad que exceden con creces el ámbito estrictamente comercial."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es imperativo monitorear los acuerdos contractuales específicos que se firmen entre los ministerios de defensa europeos y las filiales de estas multinacionales tecnológicas. También debe seguirse de cerca la reacción regulatoria de potencias neutrales o rivales ante la integración formal del software occidental en los planes de contingencia militar de la OTAN."
+          ]
+        }
+      ],
+      "tags": [
+        "OTAN",
+        "Ciberseguridad",
+        "Tecnología",
+        "Rusia",
+        "Defensa"
+      ],
+      "sources": [
+        {
+          "name": "altavoz.pe",
+          "title": "La OTAN pide a las grandes empresas que se preparen para la guerra",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeXlzTHZ5STgwU19WdG1Gc2x3Yk9MMTFEMmNDd1NlUlRHcjZrRXI5TlVrTU02aXRscG5MbHNwVmtvWFJteGVveDlBbmdQaW8yTmNLVW9jVEpMTDdIM1RNR09CQ2R4UlFtQmh3WjQzT3RVNEZkcEZKOGNNTW40UGlHdU9nWGRCNVhIVF94UXE1SkhwNnQ3NUtTN0pJU1gyR19oUmc?oc=5"
+        }
+      ],
+      "wordCount": 447
+    },
+    "blindSpot": "Mientras la retórica pública se centra en la disuasión defensiva, la integración forzada del sector privado en la cadena de mando militar diluye la frontera entre infraestructura civil y objetivo bélico, exponiendo a las corporaciones tecnológicas a una militarización permanente."
+  },
+  {
     "slug": "renuncia-google-deepmind-expone-punto-ciego-uard",
     "path": "noticias/renuncia-google-deepmind-expone-punto-ciego-uard/",
     "title": "La renuncia en Google DeepMind que expone el punto ciego de la seguridad en inteligencia artificial",
