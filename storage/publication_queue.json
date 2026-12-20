@@ -25775,5 +25775,145 @@
     "maxAttempts": 3,
     "createdAt": "2026-12-20T13:27:25.578Z",
     "igDeferred": true
+  },
+  {
+    "id": "queue-1797807915734-x4kqo",
+    "news": {
+      "id": "1mw5ntbq5",
+      "originalUrl": "https://elpais.com/us/2026-12-20/el-senado-de-ee-uu-aprueba-nuevos-controles-a-la-exportacion-de-chips-tras-el-escandalo-de-nvidia.html",
+      "originalTitle": "El senado de EE UU aprueba nuevos controles a la exportación de chips tras el escándalo de Nvidia",
+      "sourceName": "El País América",
+      "category": "TECNOLOGÍA & IA",
+      "urgencyScore": 88,
+      "headline": "EE UU ENDURECE CONTROL SOBRE CHIPS TRAS ESCÁNDALO DE NVIDIA",
+      "subHeadline": "El Senado estadounidense aprobó de madrugada una regulación de emergencia para restringir la exportación de tecnología de inteligencia artificial hacia China. La medida responde a investigaciones sobre el desvío de procesadores avanzados de Nvidia a través de intermediarios en Asia.",
+      "blindSpotAngle": "El enfoque de Washington en vetar la venta directa de hardware ignora el verdadero mecanismo de evasión: el arrendamiento de potencia de cómputo en la nube a través de terceros países. Firmas intermediarias como Megaspeed alquilaban capacidad en centros de datos ubicados en el sudeste asiático, permitiendo a entidades chinas procesar modelos de inteligencia artificial de vanguardia sin necesidad de importar físicamente los chips.",
+      "facebookPost": "El Senado de Estados Unidos aprobó en una sesión de madrugada nuevos controles a la exportación de microchips y tecnología de inteligencia artificial. La narrativa oficial presenta esta medida como un blindaje indispensable tras revelarse la relación del consejero delegado de Nvidia, Jensen Huang, con una persona vinculada a redes de inteligencia chinas y la presunta filtración de componentes estratégicos.\n\nSin embargo, la regulación aborda con retraso el verdadero problema de fondo. El punto ciego de esta crisis no reside únicamente en la supervisión de ejecutivos corporativos, sino en la elusión estructural mediante el alquiler de infraestructura en la nube. Empresas como Megaspeed operaban en países como Malasia, Singapur, Tailandia y Vietnam, ofreciendo a firmas chinas acceso remoto al cómputo de procesadores avanzados de Nvidia sin violar formalmente las aduanas estadounidenses.\n\n¿Pueden las restricciones de exportación basadas en hardware ser efectivas cuando la potencia tecnológica se comercializa como un servicio en la nube? Los leemos en los comentarios.\n\nFuente: El País América\n\n#Tecnología #Semiconductores #PuntoCiego",
+      "telegramPost": "<b>EE UU ENDURECE CONTROL SOBRE CHIPS TRAS ESCÁNDALO DE NVIDIA</b>\n\n• <b>Qué ocurrió:</b> El Senado de Estados Unidos aprobó por unanimidad una ley bipartidista para restringir las exportaciones de procesadores de inteligencia artificial a China, en el marco de las investigaciones sobre el entorno del consejero delegado de Nvidia, Jensen Huang.\n• <b>Por qué importa:</b> La legislación expone la ineficacia de los controles de exportación tradicionales frente a modelos de elusión indirecta, donde empresas en el sudeste asiático alquilaban capacidad de cómputo en la nube a entidades chinas.\n• <b>Qué sigue:</b> El proyecto pasa a debate en la Cámara de Representantes, mientras el Comité de Banca del Senado exige al Departamento de Comercio revocar las licencias de exportación activas en países intermediarios.",
+      "linkedInPost": "La aprobación de urgencia por parte del Senado estadounidense para endurecer el control de exportaciones de chips marca un punto de inflexión en la gobernanza de las cadenas globales de tecnología. La iniciativa impulsada por los senadores Elizabeth Warren y Tom Cotton reacciona al caso Nvidia para abordar una vulnerabilidad sistémica en el sector de la inteligencia artificial.\n\nEl análisis estratégico evidencia que las restricciones a la venta directa de hardware resultan incompletas si no se regula la prestación de servicios en la nube. La presencia de intermediarios en jurisdicciones como Malasia, Singapur, Vietnam y Tailandia ha permitido eludir las barreras aduaneras mediante el alquiler de procesamiento informático. Para las corporaciones tecnológicas y los fondos de inversión, este escenario implica un incremento severo del riesgo regulatorio y la necesidad de auditar no solo a los compradores directos, sino a toda la red de servicios tercerizados.\n\nFuente: El País América\n\n#EconomíaGlobal #Semiconductores #PuntoCiego",
+      "blueskyPost": "El Senado de EE UU aprobó nuevos controles a la exportación de chips tras las filtraciones en Nvidia. El problema real no es la venta directa, sino el alquiler de potencia en la nube desde Asia.\n\n#Tecnología #PuntoCiego",
+      "copies": {
+        "facebook": "El Senado de Estados Unidos aprobó en una sesión de madrugada nuevos controles a la exportación de microchips y tecnología de inteligencia artificial. La narrativa oficial presenta esta medida como un blindaje indispensable tras revelarse la relación del consejero delegado de Nvidia, Jensen Huang, con una persona vinculada a redes de inteligencia chinas y la presunta filtración de componentes estratégicos.\n\nSin embargo, la regulación aborda con retraso el verdadero problema de fondo. El punto ciego de esta crisis no reside únicamente en la supervisión de ejecutivos corporativos, sino en la elusión estructural mediante el alquiler de infraestructura en la nube. Empresas como Megaspeed operaban en países como Malasia, Singapur, Tailandia y Vietnam, ofreciendo a firmas chinas acceso remoto al cómputo de procesadores avanzados de Nvidia sin violar formalmente las aduanas estadounidenses.\n\n¿Pueden las restricciones de exportación basadas en hardware ser efectivas cuando la potencia tecnológica se comercializa como un servicio en la nube? Los leemos en los comentarios.\n\n#Tecnología #Semiconductores #PuntoCiego",
+        "telegram": "<b>EE UU ENDURECE CONTROL SOBRE CHIPS TRAS ESCÁNDALO DE NVIDIA</b>\n\n• <b>Qué ocurrió:</b> El Senado de Estados Unidos aprobó por unanimidad una ley bipartidista para restringir las exportaciones de procesadores de inteligencia artificial a China, en el marco de las investigaciones sobre el entorno del consejero delegado de Nvidia, Jensen Huang.\n• <b>Por qué importa:</b> La legislación expone la ineficacia de los controles de exportación tradicionales frente a modelos de elusión indirecta, donde empresas en el sudeste asiático alquilaban capacidad de cómputo en la nube a entidades chinas.\n• <b>Qué sigue:</b> El proyecto pasa a debate en la Cámara de Representantes, mientras el Comité de Banca del Senado exige al Departamento de Comercio revocar las licencias de exportación activas en países intermediarios.",
+        "bluesky": "El Senado de EE UU aprobó nuevos controles a la exportación de chips tras las filtraciones en Nvidia. El problema real no es la venta directa, sino el alquiler de potencia en la nube desde Asia.\n\n#Tecnología #PuntoCiego",
+        "linkedIn": "La aprobación de urgencia por parte del Senado estadounidense para endurecer el control de exportaciones de chips marca un punto de inflexión en la gobernanza de las cadenas globales de tecnología. La iniciativa impulsada por los senadores Elizabeth Warren y Tom Cotton reacciona al caso Nvidia para abordar una vulnerabilidad sistémica en el sector de la inteligencia artificial.\n\nEl análisis estratégico evidencia que las restricciones a la venta directa de hardware resultan incompletas si no se regula la prestación de servicios en la nube. La presencia de intermediarios en jurisdicciones como Malasia, Singapur, Vietnam y Tailandia ha permitido eludir las barreras aduaneras mediante el alquiler de procesamiento informático. Para las corporaciones tecnológicas y los fondos de inversión, este escenario implica un incremento severo del riesgo regulatorio y la necesidad de auditar no solo a los compradores directos, sino a toda la red de servicios tercerizados.\n\n#EconomíaGlobal #Semiconductores #PuntoCiego"
+      },
+      "article": {
+        "slug": "senado-estados-unidos-aprueba-controles-estrictos-lda7",
+        "title": "El Senado de Estados Unidos aprueba controles estrictos a la exportación de procesadores de inteligencia artificial",
+        "dek": "La Cámara Alta estadounidense votó de madrugada una ley bipartidista para frenar la transferencia de tecnología crítica a China. El escándalo en torno a Nvidia expone los mecanismos de evasión a través del alquiler de computación en la nube.",
+        "keyFacts": [
+          "El proyecto de ley fue impulsado de forma bipartidista por la senadora demócrata Elizabeth Warren y el republicano Tom Cotton.",
+          "La legislación se aprobó de urgencia tras fracasar la tramitación del proyecto de ley de defensa anual por primera vez en más de 6 décadas.",
+          "Senadores del Comité de Banca exigieron el 14 de diciembre congelar las licencias de exportación de Nvidia a Malasia, Tailandia, Vietnam y Singapur.",
+          "La firma Megaspeed alquilaba capacidad de centros de datos de Nvidia, facilitando el acceso a procesadores avanzados a intermediarios en Asia."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "El Senado de Estados Unidos aprobó en la madrugada de este domingo una regulación bipartidista destinada a endurecer los controles sobre la exportación de semiconductores y equipos para el desarrollo de inteligencia artificial. La votación se produjo en medio del escándalo que salpica al director ejecutivo de Nvidia, Jensen Huang, investigado tras conocerse su relación con una supuesta espía china y el posterior desvío de chips avanzados hacia Pekín.",
+              "La iniciativa contuvo el respaldo directo de la senadora demócrata por Massachusetts Elizabeth Warren y del senador republicano por Arkansas Tom Cotton. Ambos legisladores argumentaron que la medida es indispensable para evitar que la ventaja tecnológica y la seguridad nacional de Estados Unidos se vean comprometidas por intereses comerciales corporativos."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "La tramitación se realizó mediante un procedimiento de urgencia por unanimidad después de que el proyecto de ley de defensa anual no lograra su aprobación por primera vez en más de seis décadas. La parálisis del presupuesto militar obligó al Congreso a extraer y votar de forma independiente las cláusulas de control tecnológico.",
+              "En paralelo, la gestión del Departamento de Comercio bajo la administración de Donald Trump ha recibido severas críticas legislativas. El secretario de Comercio, Howard Lutnick, fue sometido a intensos interrogatorios ante el Comité de Banca del Senado sobre la supervisión de las licencias de exportación vigentes y los fallos de inteligencia corporativa que permitieron la fuga de material sensible."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "El análisis de Punto Ciego revela que las prohibiciones de venta física de hardware han sido neutralizadas por esquemas de alquiler de infraestructura informática. Cartas enviadas por senadores al Departamento de Comercio revelan que empresas como Megaspeed operaban en países como Malasia, Tailandia, Vietnam y Singapur arrendando capacidad de procesadores Nvidia instalados en centros de datos locales.",
+              "Este modelo permitía a entidades chinas entrenar algoritmos de inteligencia artificial de última generación de forma remota. El verdadero ángulo ciego de la política de sanciones radica en que la regulación aduanera tradicional supervisa el movimiento de bienes tangibles, pero carece de herramientas efectivas para fiscalizar la venta de potencia de cálculo como servicio digital transfronterizo."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "En el plano político, los sectores más duros del Congreso estadounidense consolidan su autoridad sobre la política exterior y comercial, desplazando la influencia de los ejecutivos de Silicon Valley en las decisiones de seguridad nacional. El Departamento de Comercio queda sujeto a un escrutinio parlamentario permanente sobre la concesión de licencias.",
+              "Por el contrario, los fabricantes de semiconductores como Nvidia enfrentan un entorno operativo de mayor coste regulatorio y la probable suspensión de contratos en mercados asiáticos clave. Por su parte, la industria tecnológica estatal china recibe un incentivo adicional para acelerar la sustitución de importaciones y el desarrollo de arquitecturas informáticas propias."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "El texto aprobado por el Senado debe ser sometido a debate y votación en la Cámara de Representantes antes de ser promulgado por el presidente Donald Trump. La clave estará en si la versión final incluye restricciones explícitas al arrendamiento de computación en la nube y mecanismos de auditoría para empresas tercerizadas en el sudeste asiático.",
+              "Asimismo, corresponderá observar la respuesta del Departamento de Comercio ante la solicitud formal de suspender las licencias de exportación activas en Malasia, Singapur, Tailandia y Vietnam, una decisión que determinará el alcance real de las sanciones sobre la industria de semiconductores."
+            ]
+          }
+        ],
+        "tags": [
+          "Semiconductores",
+          "Nvidia",
+          "Estados Unidos",
+          "China",
+          "Inteligencia Artificial",
+          "Seguridad Nacional"
+        ],
+        "sources": [
+          {
+            "name": "El País América",
+            "title": "El senado de EE UU aprueba nuevos controles a la exportación de chips tras el escándalo de Nvidia",
+            "url": "https://elpais.com/us/2026-12-20/el-senado-de-ee-uu-aprueba-nuevos-controles-a-la-exportacion-de-chips-tras-el-escandalo-de-nvidia.html"
+          },
+          {
+            "name": "Univision",
+            "title": "El Senado aprueba nuevos controles de exportación de chips tras el escándalo de Nvidia",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZWIxRU1fV0x2OU0zb0htblJaRWRBUW1FYU5KdDN0SVFfNE1pRzVGcXRDVE9YMGc0WFFZX2VfNzhhTUhYbnNBSXpQMXNTZjRNZlphMVQzVXNjbkpIQ2pwaWlQSnNJalQtUDN1a0tpWmxqMXQyQjZtRFZHcmR1SGhIQ3FBUko2SWg0bGlJQzJOTGxxTWl4R3BpZkc2RHNHTEFBdFNLWV9FSGJYM0tRUkVwNnRsX3NsM2EwMU90THBybk9MQVlXZGlJcHp5NnU4bGZJUmc?oc=5"
+          },
+          {
+            "name": "EL PAÍS",
+            "title": "El senado de EE UU aprueba nuevos controles a la exportación de chips tras el escándalo de Nvidia",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUHFreVItMGRta0NBX0ZHaVhhUTBSMmE3b09JeWtSVmVxMEp2ek1uV29Ob1hNNlZaNmRET2dJV0h6MjRSM1g4QXlBQlEzUzgyYXdjZkI0ajFqLVNlUkpCY0Y4dmtzZzVWMXZmRkk1Mi1qbjc2c25tSG5QS1JLbVg5RklkNTVBNS1TN0EtRkxXSDRiS3lEY1dwYVljekd6OU9oS0VvNnBoMXhmSmJNMi1FTk10R3lPMG1Jc2txM1ltT0g3TEZqU3drVUo2OTNEaWFL0gHkAUFVX3lxTE00RU1qNGsxZUk2NmRGaFlnNzRMeGhaa3NVZVZRNU5NdHY1cUJvM2lCdDZoVHd5TnVNUG9JSkdvaTdENDR1ckZfZ2R2YnJqMTBpUGVEa0hYWDBvMUJTY1hLR1FXV2ZnaGR3Y2dpTE04SWY1ZGRzMmg4Vm9seVBGb3NRTGkyRVh4NFZfaXBkTU5HQ2gzS3JHakxIUEN6WUdHZlhrZHRPSHo3VG5nNF9mVFdwOW04XzAtRlltYUxtMDFBbUMzRlp6NFRpUkN6VVZENUFOamtWTjBHX2gwRTZTNEZLcy14ZQ?oc=5"
+          },
+          {
+            "name": "Yahoo Finanzas",
+            "title": "El Senado de EEUU aprueba una ley de control de exportaciones ante preocupaciones sobre Nvidia",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdFlSYlRJcFFSSGw3dE1SVmN6TnVncEl6cm5yc08wX1NaR1Nwbm1YbFo1WDlWb0YtZkp4QnFYaU1pc0VYRGJaLW9vM3ZnVWNCaDVNdEFXVFphcWdIdzlyd1VadDdUb2ZVemJ5R1RKTHI0ZGh2ZFNRMS1yemlkSkw2V3NrMjJ0OUdNX3VoWTVzS0tGUQ?oc=5"
+          },
+          {
+            "name": "Telemundo Miami (51)",
+            "title": "Congreso busca controlar las exportaciones de IA tras controversia de Nvidia",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDF2b1poMHpob1k3bFE0LXVDXzk4QWlXbXhYMlUyQ2tDRGJmUS1zYlVCTXo4Rl94VnBteE02T0xSSURzMnhxTjNIWFJpODAyMThHNEc4TFBNWkxEUzE1TkE3T2t3dGNCZzlrTGVEckw3SU9XaTNaUXNlc1FzNzU0UU5wSDB6MUFXSVZ1TThRd3RKLXdEdnfSAZ4BQVVfeXFMTW05S0p3QW94Sk80Z0dHd01wTjUxdUVsc2VpZGczbHBqaG0wSzVZOHp5ZWlnckJ4dzBHTUFpUVhwRmZ0Rkt6ZWhGLXczbFozVnBPOHpKQ2Nidng1c2NfU2ZsNVEyTGNFbzQyc2R1emkyZ0tvS0NPbUIzcGNBVzIzQU8tVGxGc0dtZmVtQmw4UGtHTEJmb0JlSmp4M18yU0E?oc=5"
+          }
+        ],
+        "wordCount": 583
+      },
+      "videoScript": {
+        "hook": "¿Crees que prohibir la venta de chips frena el espionaje tecnológico?",
+        "beats": [
+          "El Senado estadounidense aprobó controles urgentes a las exportaciones de procesadores tras un escándalo que involucra a Nvidia.",
+          "La norma se aprobó de madrugada tras fracasar el presupuesto militar por primera vez en 6décadas continuas.",
+          "Ojo porque lo que nadie dice es que los chips llegaban a China alquilando potencia de cómputo en la nube."
+        ],
+        "close": "Lee el análisis completo sobre este caso en el enlace de nuestro perfil."
+      },
+      "rawImageUrl": "https://imagenes.elpais.com/resizer/v2/ML66RI7N5FKRBDZGMJB7FDVRHY.jpg?auth=9974172dac69990ddf8d4226dea16aefac33daa390c62defdce93302f1316cb8",
+      "status": "pending",
+      "createdAt": "2026-12-20T23:05:12.187Z",
+      "cardImageUrl": "/news-cards/news-1mw5ntbq5-1797807912187.jpg",
+      "reelCoverUrl": "/news-cards/news-1mw5ntbq5-1797807913768-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-1mw5ntbq5-1797807914326-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/senado-estados-unidos-aprueba-controles-estrictos-lda7/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-21T01:56:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-20T23:05:15.734Z"
   }
 ]

@@ -600,9 +600,35 @@
     "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
     "https://www.eltiempo.com/mundo/ataque-de-estados-unidos-contra-una-lancha-en-el-caribe-deja-cuatro-muertos-esto-se-sabe-del-operativo-3610716",
     "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-    "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
+    "https://elpais.com/us/2026-12-20/el-senado-de-ee-uu-aprueba-nuevos-controles-a-la-exportacion-de-chips-tras-el-escandalo-de-nvidia.html"
   ],
   "processedSignatures": [
+    {
+      "title": "EE UU ENDURECE CONTROL SOBRE CHIPS TRAS ESCÁNDALO DE NVIDIA",
+      "normalizedTokens": [
+        "endurece",
+        "control",
+        "chips",
+        "escandalo",
+        "nvidia"
+      ],
+      "date": "2026-12-20T23:05:15.754Z"
+    },
+    {
+      "title": "El senado de EE UU aprueba nuevos controles a la exportación de chips tras el escándalo de Nvidia",
+      "normalizedTokens": [
+        "senado",
+        "aprueba",
+        "nuevos",
+        "controles",
+        "exportacion",
+        "chips",
+        "escandalo",
+        "nvidia"
+      ],
+      "date": "2026-12-20T23:05:15.748Z"
+    },
     {
       "title": "OTAN EXIGE AL SECTOR PRIVADO PREPARATIVOS PARA UN CONFLICTO",
       "normalizedTokens": [
@@ -7585,32 +7611,6 @@
         "record"
       ],
       "date": "2026-11-30T05:46:51.767Z"
-    },
-    {
-      "title": "TERREMOTO DE MAGNITUD 7.4 SACUDE EL SUROESTE DE ALASKA",
-      "normalizedTokens": [
-        "terremoto",
-        "magnitud",
-        "sacude",
-        "suroeste",
-        "alaska"
-      ],
-      "date": "2026-11-30T05:31:34.275Z"
-    },
-    {
-      "title": "A preliminary magnitude 7.4 earthquake shakes southwestern Alaska, prompting a tsunami warning",
-      "normalizedTokens": [
-        "preliminary",
-        "magnitude",
-        "earthquake",
-        "shakes",
-        "southwestern",
-        "alaska",
-        "prompting",
-        "tsunami",
-        "warning"
-      ],
-      "date": "2026-11-30T05:31:34.266Z"
     }
   ]
 }
