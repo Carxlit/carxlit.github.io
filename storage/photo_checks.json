@@ -1,9 +1,4 @@
 {
-  "997fed2294d8ebc6:sqmxohmvw": {
-    "relevant": true,
-    "reason": "La imagen muestra una acampada de protesta por el derecho a la vivienda en una plaza de España, lo que ilustra el contexto de la crisis habitacional que aborda el decreto.",
-    "at": "2026-11-12T12:37:12.220Z"
-  },
   "c673a0f99bd87bd6:3hlqtkqaf": {
     "relevant": true,
     "reason": "La imagen muestra a Jensen Huang, el protagonista central del titular, en un contexto profesional relacionado con la tecnología de Nvidia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra una representación artística de agentes autónomos de inteligencia artificial.",
     "at": "2026-12-20T00:12:10.945Z"
+  },
+  "edd5c4e15d56ab2c:2lkbgjkz3": {
+    "relevant": true,
+    "reason": "Muestra la fachada del Banco Central de la República Argentina, la institución central mencionada en la noticia.",
+    "at": "2026-12-20T01:08:17.083Z"
   }
 }

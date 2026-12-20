@@ -593,9 +593,38 @@
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWk02dU1rSl9iVmQ4OVpxcTRJZTZielNEU2hjTjlMQWlaWW5QMVRUTGl4enNXYjBwcmNBSUlVWElWYXhnZUFIWVZQQ09zN1JEQ1diX2pkVm5YazRhZ2NBb1J6eWhMSjNVektXYUFXMzMwREhvVFByaGNlRkVlMG1iM1NVclI2Qk0?oc=5",
     "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
     "https://www.genbeta.com/actualidad/borja-quiroga-nefrologo-comer-cada-dia-bocadillo-fuet-jamon-no-saludable-especialmente-cantidad-sal-que-contienen-1",
-    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "https://news.google.com/rss/articles/CBMihAJBVV95cUxNa1ZwX3FQQ2dWZ0pEWF9hdFI3MUI0aFVuT0lZY0xkLWR3bjllenhzTjlZSF9CM2dyaXpUdHNiREl3MHpwXzlKdzhtSEdpeHIxQ0huSHVQcEVwY1FTNTVWUE9ZSHVLZzZyMXV3UVdIZ24tUGRLUjVBUVZOTGlzMVB1Yno2TlhYa2ZDVGFDd0Fpa0FvNlNZd2wyMTlVOENueUxPb3AxMjRjR2dVbE43ZVBUM2wyeWJjckd6MHZrYUdGeGhTdHpPR2kxaWl6alE3VUgtaHpPLXhlREVndDhhaW1jZWliWEJMNGE2RXdyLWFCQlR5QTlQMUI1SmhtcmdDZmllY0s0Tw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "LA DESCONFIANZA BANCARIA PERSISTE EN ARGENTINA TRAS DÉCADAS DEL CORRALITO",
+      "normalizedTokens": [
+        "desconfianza",
+        "bancaria",
+        "persiste",
+        "argentina",
+        "decadas",
+        "corralito"
+      ],
+      "date": "2026-12-20T01:08:20.957Z"
+    },
+    {
+      "title": "Argentina: a 25 años del corralito, la desconfianza bancaria sigue siendo una de las secuelas de la crisis de 2001",
+      "normalizedTokens": [
+        "argentina",
+        "anos",
+        "corralito",
+        "desconfianza",
+        "bancaria",
+        "sigue",
+        "siendo",
+        "secuelas",
+        "crisis",
+        "2001"
+      ],
+      "date": "2026-12-20T01:08:20.954Z"
+    },
     {
       "title": "LA IA SUPERA LAS EXPECTATIVAS TÉCNICAS Y DISPARA EL RECHAZO",
       "normalizedTokens": [
@@ -7603,34 +7632,6 @@
         "clinic"
       ],
       "date": "2026-11-29T12:32:29.595Z"
-    },
-    {
-      "title": "SANITAS CONFIRMA CIBERATAQUE CON EXPOSICIÓN DE DATOS MÉDICOS Y DNI",
-      "normalizedTokens": [
-        "sanitas",
-        "confirma",
-        "ciberataque",
-        "exposicion",
-        "datos",
-        "medicos",
-        "dni"
-      ],
-      "date": "2026-11-29T11:10:21.573Z"
-    },
-    {
-      "title": "Sanitas confirma un ciberataque a su app y advierte de un \"riesgo alto\" de fraude y estafas",
-      "normalizedTokens": [
-        "sanitas",
-        "confirma",
-        "ciberataque",
-        "app",
-        "advierte",
-        "riesgo",
-        "alto",
-        "fraude",
-        "estafas"
-      ],
-      "date": "2026-11-29T11:10:21.571Z"
     }
   ]
 }
