@@ -604,6 +604,30 @@
   ],
   "processedSignatures": [
     {
+      "title": "OTAN EXIGE AL SECTOR PRIVADO PREPARATIVOS PARA UN CONFLICTO",
+      "normalizedTokens": [
+        "otan",
+        "exige",
+        "sector",
+        "privado",
+        "preparativos",
+        "conflicto"
+      ],
+      "date": "2026-12-20T13:27:25.595Z"
+    },
+    {
+      "title": "La OTAN pide a las grandes empresas que se preparen para la guerra",
+      "normalizedTokens": [
+        "otan",
+        "pide",
+        "grandes",
+        "empresas",
+        "preparen",
+        "guerra"
+      ],
+      "date": "2026-12-20T13:27:25.592Z"
+    },
+    {
       "title": "RENUNCIA DE INVESTIGADOR EN GOOGLE DEEPMIND ENCIENDE ALARMAS",
       "normalizedTokens": [
         "renuncia",
@@ -7587,41 +7611,6 @@
         "warning"
       ],
       "date": "2026-11-30T05:31:34.266Z"
-    },
-    {
-      "title": "SANTA CRUZ EXCEPCIONA LEYES AMBIENTALES PARA INVERSIÓN PATAGÓNICA EMIRATÍ",
-      "normalizedTokens": [
-        "santa",
-        "cruz",
-        "excepciona",
-        "leyes",
-        "ambientales",
-        "inversion",
-        "patagonica",
-        "emirati"
-      ],
-      "date": "2026-11-30T03:07:30.658Z"
-    },
-    {
-      "title": "Un millonario emiratí quiere hacer un hotel frente al famoso glaciar Perito Moreno; el gobierno local ya autorizó la venta del terreno",
-      "normalizedTokens": [
-        "millonario",
-        "emirati",
-        "quiere",
-        "hacer",
-        "hotel",
-        "frente",
-        "famoso",
-        "glaciar",
-        "perito",
-        "moreno",
-        "gobierno",
-        "local",
-        "autorizo",
-        "venta",
-        "terreno"
-      ],
-      "date": "2026-11-30T03:07:30.649Z"
     }
   ]
 }
