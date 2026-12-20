@@ -1,9 +1,4 @@
 {
-  "6f44cf317dad9bc1:4g059y8ex": {
-    "relevant": true,
-    "reason": "Muestra la reunión oficial entre la presidenta Claudia Sheinbaum y Greg Brockman, cofundador de OpenAI.",
-    "at": "2026-11-12T20:13:20.147Z"
-  },
   "a736dc6e0dc0da5c:dehiqk5wl": {
     "relevant": false,
     "reason": "La imagen muestra una escena policial en Miami-Dade, Florida, mientras que la noticia trata sobre un tiroteo en Washington D.C.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra un incendio industrial a gran escala con bomberos trabajando, lo cual ilustra adecuadamente una noticia sobre una explosión en una fábrica.",
     "at": "2026-12-20T05:01:50.970Z"
+  },
+  "d4463db3450079ef:gs36h8gg6": {
+    "relevant": true,
+    "reason": "La imagen muestra una toma aérea/térmica de una lancha rápida en el mar, lo que corresponde directamente con el operativo militar del Comando Sur mencionado en el titular.",
+    "at": "2026-12-20T05:16:52.895Z"
   }
 }
