@@ -604,6 +604,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "LA DESCONFIANZA BANCARIA PERSISTE EN ARGENTINA TRAS DÉCADAS DEL CORRALITO",
+      "normalizedTokens": [
+        "desconfianza",
+        "bancaria",
+        "persiste",
+        "argentina",
+        "decadas",
+        "corralito"
+      ],
+      "date": "2026-12-20T11:16:26.548Z"
+    },
+    {
+      "title": "Argentina: a 25 años del corralito, la desconfianza bancaria sigue siendo una de las secuelas de la crisis de 2001",
+      "normalizedTokens": [
+        "argentina",
+        "anos",
+        "corralito",
+        "desconfianza",
+        "bancaria",
+        "sigue",
+        "siendo",
+        "secuelas",
+        "crisis",
+        "2001"
+      ],
+      "date": "2026-12-20T11:16:26.546Z"
+    },
+    {
       "title": "CHOQUES EN BANGLADESH DEJAN SEIS MUERTOS Y TENSIONAN A INDIA",
       "normalizedTokens": [
         "choques",
@@ -7596,38 +7624,6 @@
         "muro"
       ],
       "date": "2026-11-30T02:09:10.373Z"
-    },
-    {
-      "title": "NETFLIX REVALORIZA CATÁLOGOS FINANCIADOS POR TELEVISIÓN TRADICIONAL",
-      "normalizedTokens": [
-        "netflix",
-        "revaloriza",
-        "catalogos",
-        "financiados",
-        "television",
-        "tradicional"
-      ],
-      "date": "2026-11-30T01:01:39.906Z"
-    },
-    {
-      "title": "Cinco temporadas, 52 episodios y un verdadero final: la serie de ciencia ficción postapocalíptica de Steven Spielberg que puedes ver en Netflix",
-      "normalizedTokens": [
-        "cinco",
-        "temporadas",
-        "episodios",
-        "verdadero",
-        "final",
-        "serie",
-        "ciencia",
-        "ficcion",
-        "postapocaliptica",
-        "steven",
-        "spielberg",
-        "puedes",
-        "ver",
-        "netflix"
-      ],
-      "date": "2026-11-30T01:01:39.905Z"
     }
   ]
 }
