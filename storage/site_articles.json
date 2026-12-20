@@ -1,5 +1,85 @@
 [
   {
+    "slug": "serbia-internacionaliza-investigacion-sobre-explosion-fabrica-koxx",
+    "path": "noticias/serbia-internacionaliza-investigacion-sobre-explosion-fabrica-koxx/",
+    "title": "Serbia internacionaliza la investigación sobre la explosión en la fábrica Prva Iskra",
+    "headline": "SERBIA BUSCA AUXILIO INTERNACIONAL TRAS EXPLOSIÓN EN FÁBRICA",
+    "dek": "El gobierno interino busca peritos extranjeros tras el siniestro en Barič que dejó 16 muertos, mientras trascienden vínculos con el suministro de armas a Ucrania.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "BBC News",
+    "image": "img/serbia-internacionaliza-investigacion-sobre-explosion-fabrica-koxx.jpg",
+    "photo": "img/serbia-internacionaliza-investigacion-sobre-explosion-fabrica-koxx-foto.jpg",
+    "publishedAt": "2026-12-20T05:01:54.585Z",
+    "article": {
+      "slug": "serbia-internacionaliza-investigacion-sobre-explosion-fabrica-koxx",
+      "title": "Serbia internacionaliza la investigación sobre la explosión en la fábrica Prva Iskra",
+      "dek": "El gobierno interino busca peritos extranjeros tras el siniestro en Barič que dejó 16 muertos, mientras trascienden vínculos con el suministro de armas a Ucrania.",
+      "keyFacts": [
+        "La explosión ocurrió el 12 de diciembre en la fábrica Prva Iskra, situada en Barič, a 30 km de Belgrado.",
+        "El saldo oficial es de 16 personas fallecidas, más de 1.700 heridos y 6.000 ciudadanos desplazados.",
+        "La inteligencia de Estados Unidos atribuye la autoría del sabotaje a la agencia de espionaje militar rusa GRU.",
+        "Informes apuntan a que fábricas serbias suministraban armamento a intermediarios europeos para el conflicto en Ucrania."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El gobierno interino de Serbia anunció que solicitará asistencia pericial internacional para esclarecer las causas de la masiva explosión registrada el 12 de diciembre en la planta Prva Iskra, ubicada en la localidad de Barič, a unos 30 kilómetros al suroeste de Belgrado. El siniestro devastó gran parte de la zona urbana circundante y dejó un saldo preliminar de 16 personas muertas, además de más de 1.700 heridos.",
+            "Según el Ministerio del Interior, los equipos de rescate lograron apagar los incendios remotos tras varios días de labores y han conseguido rescatar a 48 personas de entre los escombros. La catástrofe obligó al desplazamiento de unas 6.000 personas, cuyos hogares sufrieron daños estructurales graves debido a la onda expansiva."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El presidente interino Aleksandar Čupić declaró, tras una sesión del Consejo de Seguridad Nacional, que la prioridad absoluta es garantizar la credibilidad institucional en el esclarecimiento de los hechos. Los fiscales serbios lograron acceder por primera vez al sitio devastado el jueves pasado, y las autoridades han manifestado que no descartan ninguna hipótesis sobre el origen del desastre.",
+            "Este episodio ocurre en un momento de marcada vulnerabilidad política para el país balcánico, que atraviesa una transición tras la derrota del partido nacionalista del ex presidente Aleksandar Vucic a manos de un movimiento impulsado por estudiantes en las elecciones parlamentarias anticipadas del pasado mes de octubre."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la diplomacia discute la reconstrucción de los hechos, reportes de The New York Times basados en fuentes de inteligencia estadounidense y aliadas señalan directamente a la agencia de espionaje militar rusa, la GRU, como la presunta responsable de coordinar la detonación. Moscú ha negado tajantemente las acusaciones a través de una portavoz oficial.",
+            "El verdadero trasfondo que los comunicados oficiales evitan detallar es la triangulación comercial: fábricas serbias habrían estado exportando armamento de forma silenciosa a través de intermediarios europeos con destino final en el esfuerzo bélico ucraniano. De confirmarse la autoría rusa, el atentado constituiría un ataque directo sobre el territorio de uno de los socios tradicionales de Moscú en el continente europeo."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el tablero geopolítico regional, la filtración de inteligencia erosiona de forma definitiva el margen de maniobra de Belgrado para mantener su tradicional ambivalencia entre la órbita rusa y los mercados occidentales. Rusia ve expuesta su capacidad de sabotaje en suelo europeo, mientras que los actores occidentales ganan argumentos para presionar por una alineación formal de Serbia en el suministro logístico hacia Ucrania.",
+            "Los principales perdedores son los ciudadanos serbios de Barič, que cargan con el coste humanitario y material del desplazamiento, y la propia estabilidad institucional de un Estado obligado a redefinir sus alianzas estratégicas bajo presión externa."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los próximos pasos dependerán del alcance y la independencia de los expertos internacionales que se sumen a la investigación solicitada por la fiscalía serbia. Asimismo, es imperativo observar la respuesta del gobierno interino ante las filtraciones sobre el tráfico de armas y la reacción del Kremlin frente al deterioro irreversible de los vínculos bilaterales."
+          ]
+        }
+      ],
+      "tags": [
+        "Serbia",
+        "Rusia",
+        "Ucrania",
+        "Sabotaje",
+        "Geopolítica"
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "La Nación",
+          "title": "Serbia to seek international help for probe into blasts at an explosives factory",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONXZQR3ZxLXNSZEhFZmRFUExLamxuZFVZN2FkSFNtT0VsTjNyRGZpcE8tWlhiNzVDS1BCZnJyV1VwRGVvbUtXQndPTmdpRzFvRTdmeVNnQWoxRHRPZE5LQ3pjQmEtSjhhWXZKVWJTUERzdnAtUUlGOVhSMW5JOTVyNnNRMGl3RF9TcjdKakNqejdXdE5yNnRCWXdEV011RXdfSEgtbEpRY1NyUWp6U2FsT0l6bTJPX295N2NybzRVNkhmRzg?oc=5"
+        }
+      ],
+      "wordCount": 516
+    },
+    "blindSpot": "La atención mediática se concentra en la pugna diplomática con Moscú y las bajas civiles, omitiendo el trasfondo operativo: el flujo clandestino de municiones serbias hacia intermediarios europeos con destino a Ucrania. Esta triangulación comercial vulnera la tradicional neutralidad de Belgrado y expone la fragilidad de su transición política interna."
+  },
+  {
     "slug": "otan-militariza-sector-privado-ante-sombra-esln",
     "path": "noticias/otan-militariza-sector-privado-ante-sombra-esln/",
     "title": "La OTAN militariza al sector privado ante la sombra de un conflicto armado",
