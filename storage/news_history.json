@@ -599,9 +599,36 @@
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeXlzTHZ5STgwU19WdG1Gc2x3Yk9MMTFEMmNDd1NlUlRHcjZrRXI5TlVrTU02aXRscG5MbHNwVmtvWFJteGVveDlBbmdQaW8yTmNLVW9jVEpMTDdIM1RNR09CQ2R4UlFtQmh3WjQzT3RVNEZkcEZKOGNNTW40UGlHdU9nWGRCNVhIVF94UXE1SkhwNnQ3NUtTN0pJU1gyR19oUmc?oc=5",
     "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
     "https://www.eltiempo.com/mundo/ataque-de-estados-unidos-contra-una-lancha-en-el-caribe-deja-cuatro-muertos-esto-se-sabe-del-operativo-3610716",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss"
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+    "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "CHOQUES EN BANGLADESH DEJAN SEIS MUERTOS Y TENSIONAN A INDIA",
+      "normalizedTokens": [
+        "choques",
+        "bangladesh",
+        "dejan",
+        "seis",
+        "muertos",
+        "tensionan",
+        "india"
+      ],
+      "date": "2026-12-20T05:52:15.020Z"
+    },
+    {
+      "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+      "normalizedTokens": [
+        "bangladesh",
+        "killed",
+        "clashes",
+        "with",
+        "supporters",
+        "ousted",
+        "hasina"
+      ],
+      "date": "2026-12-20T05:52:15.018Z"
+    },
     {
       "title": "TERREMOTO EN TURQUÍA EXPONE LA VULNERABILIDAD ESTRUCTURAL DE VAN",
       "normalizedTokens": [
@@ -7601,33 +7628,6 @@
         "netflix"
       ],
       "date": "2026-11-30T01:01:39.905Z"
-    },
-    {
-      "title": "EL BLOQUE CONSERVADOR REFIGURA EL PODER EN ESPAÑA",
-      "normalizedTokens": [
-        "bloque",
-        "conservador",
-        "refigura",
-        "poder",
-        "espana"
-      ],
-      "date": "2026-11-30T00:07:17.216Z"
-    },
-    {
-      "title": "Pedro Sánchez cae derrotado en España: bloque conservador triunfa en las elecciones del 29N",
-      "normalizedTokens": [
-        "pedro",
-        "sanchez",
-        "cae",
-        "derrotado",
-        "espana",
-        "bloque",
-        "conservador",
-        "triunfa",
-        "elecciones",
-        "29n"
-      ],
-      "date": "2026-11-30T00:07:17.208Z"
     }
   ]
 }

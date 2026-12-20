@@ -1,9 +1,4 @@
 {
-  "c5c64e9c0abfbabb:33ydl1i3y": {
-    "relevant": true,
-    "reason": "Muestra la destrucción interior y los escombros de una estructura colapsada tras un bombardeo, con personal de rescate trabajando en el lugar.",
-    "at": "2026-11-13T05:02:40.746Z"
-  },
   "c58af570fed18258:4w0vtukhf": {
     "relevant": true,
     "reason": "Muestra las consecuencias de la guerra en el bando ruso, relacionado con las bajas.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "La imagen muestra un mapa de un terremoto en El Salvador, mientras que el titular y resumen tratan sobre un sismo en Turquía.",
     "at": "2026-12-20T05:47:10.851Z"
+  },
+  "e0bc7434ece711e7:0hjklsoct": {
+    "relevant": true,
+    "reason": "Muestra protestas callejeras y disturbios en Bangladesh relacionados con la tensión política.",
+    "at": "2026-12-20T05:52:11.888Z"
   }
 }
