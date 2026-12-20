@@ -592,9 +592,36 @@
     "https://www.rfi.fr/es/am%C3%A9ricas/20261219-las-inundaciones-provocadas-por-el-ni%C3%B1o-dejan-11-muertos-y-12-desaparecidos-en-ecuador",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWk02dU1rSl9iVmQ4OVpxcTRJZTZielNEU2hjTjlMQWlaWW5QMVRUTGl4enNXYjBwcmNBSUlVWElWYXhnZUFIWVZQQ09zN1JEQ1diX2pkVm5YazRhZ2NBb1J6eWhMSjNVektXYUFXMzMwREhvVFByaGNlRkVlMG1iM1NVclI2Qk0?oc=5",
     "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
-    "https://www.genbeta.com/actualidad/borja-quiroga-nefrologo-comer-cada-dia-bocadillo-fuet-jamon-no-saludable-especialmente-cantidad-sal-que-contienen-1"
+    "https://www.genbeta.com/actualidad/borja-quiroga-nefrologo-comer-cada-dia-bocadillo-fuet-jamon-no-saludable-especialmente-cantidad-sal-que-contienen-1",
+    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
   ],
   "processedSignatures": [
+    {
+      "title": "LA IA SUPERA LAS EXPECTATIVAS TÉCNICAS Y DISPARA EL RECHAZO",
+      "normalizedTokens": [
+        "supera",
+        "expectativas",
+        "tecnicas",
+        "dispara",
+        "rechazo"
+      ],
+      "date": "2026-12-20T00:12:14.909Z"
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "normalizedTokens": [
+        "the",
+        "year",
+        "got",
+        "better",
+        "and",
+        "the",
+        "backlash",
+        "got",
+        "worse"
+      ],
+      "date": "2026-12-20T00:12:14.907Z"
+    },
     {
       "title": "EL TRIBUNAL SUPREMO REBAJA LA PENA A LOS PROPIETARIOS DE IDENTAL",
       "normalizedTokens": [
@@ -7604,33 +7631,6 @@
         "estafas"
       ],
       "date": "2026-11-29T11:10:21.571Z"
-    },
-    {
-      "title": "MIKE LOVE COFUNDADOR DE BEACH BOYS FALLECE A LOS 85 AÑOS",
-      "normalizedTokens": [
-        "mike",
-        "love",
-        "cofundador",
-        "beach",
-        "boys",
-        "fallece",
-        "anos"
-      ],
-      "date": "2026-11-29T07:31:56.689Z"
-    },
-    {
-      "title": "Beach Boys frontman and co-founder Mike Love dies at 85",
-      "normalizedTokens": [
-        "beach",
-        "boys",
-        "frontman",
-        "and",
-        "founder",
-        "mike",
-        "love",
-        "dies"
-      ],
-      "date": "2026-11-29T07:31:56.681Z"
     }
   ]
 }

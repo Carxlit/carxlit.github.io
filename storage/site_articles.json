@@ -1,5 +1,100 @@
 [
   {
+    "slug": "consolidacion-tecnica-inteligencia-artificial-auge-escrutinio-h1ad",
+    "path": "noticias/consolidacion-tecnica-inteligencia-artificial-auge-escrutinio-h1ad/",
+    "title": "La consolidación técnica de la inteligencia artificial y el auge del escrutinio político",
+    "headline": "LA IA SUPERA LAS EXPECTATIVAS TÉCNICAS Y DISPARA EL RECHAZO",
+    "dek": "El año 2026 consolidó la transición de la inteligencia artificial hacia sistemas de agentes autónomos, desatando una profunda fricción social y regulatoria en torno a su infraestructura y financiación.",
+    "category": "TECNOLOGÍA & IA",
+    "sourceName": "The Verge",
+    "image": "img/consolidacion-tecnica-inteligencia-artificial-auge-escrutinio-h1ad.jpg",
+    "photo": "img/consolidacion-tecnica-inteligencia-artificial-auge-escrutinio-h1ad-foto.jpg",
+    "publishedAt": "2026-12-20T00:12:14.682Z",
+    "article": {
+      "slug": "consolidacion-tecnica-inteligencia-artificial-auge-escrutinio-h1ad",
+      "title": "La consolidación técnica de la inteligencia artificial y el auge del escrutinio político",
+      "dek": "El año 2026 consolidó la transición de la inteligencia artificial hacia sistemas de agentes autónomos, desatando una profunda fricción social y regulatoria en torno a su infraestructura y financiación.",
+      "keyFacts": [
+        "Los modelos de inteligencia artificial evolucionaron de chatbots tradicionales a agentes autónomos durante 2026.",
+        "Anthropic completó su transición hacia una empresa pública durante este periodo.",
+        "Jensen Huang, director ejecutivo de Nvidia, protagonizó una audiencia ante el Congreso estadounidense.",
+        "Un nuevo Congreso demócrata asumió la agenda de exigir responsabilidad a la industria tecnológica."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El ecosistema tecnológico atravesó un punto de inflexión profundo durante 2026. Según reportes de The Verge, la industria dejó atrás la era de los chatbots experimentales para adentrarse de lleno en el despliegue de agentes autónomos con capacidades operativas muy superiores. Este salto técnico vino acompañado de una acumulación masiva de capital por parte de las compañías líderes y de un incremento exponencial en el descontento ciudadano.",
+            "El debate público comenzó a focalizarse en los costos tangibles de esta revolución digital: el apetito energético de los centros de datos, los flujos obscenos de inversión y la constante presencia de los principales directores ejecutivos del sector en los círculos de poder de Washington."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El crecimiento de las capacidades computacionales reordenó el tablero corporativo de forma acelerada. Empresas como Anthropic transitaron desde un perfil enfocado estrictamente en el mercado empresarial hacia el ojo público. Paralelamente, figuras clave como Jensen Huang, al frente de Nvidia, pasaron de ser celebrados como los rostros indiscutibles de la innovación a enfrentarse directamente al escrutinio del poder legislativo.",
+            "La confluencia de intereses económicos descomunales y la presión social por el impacto ambiental de la infraestructura de IA crearon un clima de tensión constante, obligando a los actores políticos a posicionarse ante un sector que avanza con o sin supervisión estatal."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la cobertura mediática masiva reduce el fenómeno a una disputa cultural sobre la automatización laboral y la ética superficial de los algoritmos, el verdadero dilema opera en la trastienda de la seguridad nacional y la regulación institucional. La llegada de un nuevo Congreso demócrata con promesas de rendición de cuentas esconde un forcejeo silencioso por el control de la infraestructura digital crítica.",
+            "La cuestión central no radica en la moralidad de los desarrolladores, sino en cómo el Estado absorbe o es subordinado por la arquitectura tecnológica que sostiene el poder económico global contemporáneo."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En esta reconfiguración, los gigantes del hardware y los desarrolladores de modelos fundacionales consolidan su hegemonía financiera, asegurando posiciones de dominio que dificultan cualquier intento real de competencia abierta. Quienes asumen el costo directo son los ciudadanos y las comunidades locales que soportan la presión ambiental de los centros de datos.",
+            "Por su parte, el aparato estatal intenta recuperar la iniciativa a través de comités legislativos, aunque con el riesgo constante de quedar rezagado frente a la velocidad de la innovación tecnológica."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los próximos movimientos del Congreso demócrata frente a los gigantes tecnológicos servirán como termómetro para medir el alcance real de las nuevas políticas de supervisión. Asimismo, el comportamiento financiero de empresas recién salidas al mercado público como Anthropic y la evolución de los mercados de hardware liderados por Nvidia marcarán el ritmo de la economía global en el corto plazo."
+          ]
+        }
+      ],
+      "tags": [
+        "Inteligencia Artificial",
+        "Nvidia",
+        "Anthropic",
+        "Regulación",
+        "Tecnología"
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "title": "The year AI got better, and the backlash got worse",
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+        },
+        {
+          "name": "Gates Notes",
+          "title": "Jared Diamond on the “great man” theory | Bill Gates",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbWVjMEhrWEYtTG5IbDFmVzRKeW53ODBYT0V5eGZwWVNtYWlUNjN6WTlRY3dVTzRXUk1vc21OZjFDSGxJc0VDSEt4MExTVUVCbTNSdDhvSk9iMkJlNkhleWZJZjY0ejVnOTRMVnZ4X1hiXzNCcW1ZR3VnMG5pT2dCcVpzTHN2eVlYeHB1WHpBVDM0ZGRRYXc?oc=5"
+        },
+        {
+          "name": "Formula 1",
+          "title": "Magnussen reflects on ‘worst race we’ve had in a while’ in Belgium as Hulkenberg urges Haas to ‘forget this weekend’",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPNmNUUUNWZU1zaU1lTVd2S29VSEZQbndOeFNUblJEMm9yeVA0emNCOGt2QUVkYWYxeWRlRzRyVUpnVjQtUFA2SXI4MTgzUFgwQ0xLX2FteFdLOUo4cmI1bHN5akdNamVzd2hDbTA0M0R6TVFWdldYTUh6ZlZQaUc5NW9DX0M5dmZvX0dsQ2E3VHpqckt5UVhtRVdUS19pcWduSWpVYm4wTFRWUVpBMkFFRUY4WGt0UThiUkQ4NkNEdHRKZzJHZlZsV3psTUJnVFlWRjh2Y3k2d0dXWXJEWEJPRWNhMkUwVm1adDFZdUJicFNEczlHNWdYRDBtNlR1a0cwVE9Pc0VnUlROUFdFOUlnWmFqaDVZZHdVR01nb1h1UVJKOTZjeU12UFBOWWg?oc=5"
+        },
+        {
+          "name": "Formula 1",
+          "title": "Ferrari drivers coy over chance of taking P3 in Jeddah as McLaren duo exude confidence",
+          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQZWJsSTFSSEt0X01yaEgyTGlwRDctRXgzSk5Da010eWdTQ0ZGZkp1dmhxYWI0QWJKTE9Lc0loREpxVDRKZXV2cHBjcThwNG5pXzMtcWhBQmtCY09uODREYWttbW1aQWZoeEp3a2R1dUNlb1JzUHQ3cVRzWVNGY3Z1bHpwd2MtZWVsNkhNVkVtb0tDVEU4RHNWaWJsU3J2Q2cwbXljY0c5MGl0WUM0VEJDblRPY19BeHdUUXZQc3NBcTR3V3psMUM5b2ZFX1BSOW5VdnJBd1ZsQWdwOFBEc0xMaHNTV05PXzZTM3lUY05TR2hSUV82ZTFibnpZaEQ4cTBwWXh4SHFubkJoQWNxX1UzcGlaemRhQUZKQ2o3Si13MkdHYmdUelI5djhaMXpURUFURWJSUnFaZURycXpOSWhXOUVReVdIYkJ5SEZ1dkpMV19tb3Zn?oc=5"
+        },
+        {
+          "name": "Formula 1",
+          "title": "Norris ‘so proud’ of McLaren as Abu Dhabi win ensures team take first constructors’ title since 1998",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaTAxVWY4U3NieVVWbU5wTW9HMFNBWnA2eTVLaHFtUXdoQU1zQUllc3k2ZTg2NmFaVjFjd1ltS0FnYThzMVRfVEZJemlRUVRrMThXZ2tjUzU0ejZQdl9Yd2c3QUZoRFlTN181YkV2al95RDRtNHpsLUZJZ2tIbERDQ3ZlZlE0UEJjN245NHJIRzhESVNKRFpaWEw1TnZ4Ti1Ma1FZS0FaaGtteXlHci1vQkxabXpqaXJqSHZJbV92YXE2QWVrbWtvWDBvWi1BOXdGSWc?oc=5"
+        }
+      ],
+      "wordCount": 478
+    },
+    "blindSpot": "Mientras la conversación pública se centra en la ética superficial y la automatización laboral, el verdadero punto ciego radica en la integración silenciosa de los gigantes tecnológicos en las altas esferas estatales, transformando la infraestructura de inteligencia artificial en una cuestión de soberanía y seguridad nacional inalienable."
+  },
+  {
     "slug": "tribunal-supremo-reduce-pena-cupula-idental-t1a5",
     "path": "noticias/tribunal-supremo-reduce-pena-cupula-idental-t1a5/",
     "title": "El Tribunal Supremo reduce la pena a la cúpula de iDental tras el fraude millonario",
