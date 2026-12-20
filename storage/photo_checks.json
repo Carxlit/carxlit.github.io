@@ -1,9 +1,4 @@
 {
-  "c673a0f99bd87bd6:3hlqtkqaf": {
-    "relevant": true,
-    "reason": "La imagen muestra a Jensen Huang, el protagonista central del titular, en un contexto profesional relacionado con la tecnología de Nvidia.",
-    "at": "2026-11-12T13:37:26.278Z"
-  },
   "b57cf9f480e2a271:d5gizw8hx": {
     "relevant": true,
     "reason": "La imagen muestra operaciones militares aeromóviles conjuntas, acordes con la profundización de la doctrina y cooperación militar entre Chile y Colombia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra la fachada del Banco Central de la República Argentina, la institución central mencionada en la noticia.",
     "at": "2026-12-20T01:08:17.083Z"
+  },
+  "c76b6ab19265eec9:8n9sgq9jj": {
+    "relevant": true,
+    "reason": "la imagen muestra a Neel Nanda, el investigador protagonista de la noticia, junto a un portátil que representa su entorno de trabajo en IA.",
+    "at": "2026-12-20T02:11:36.550Z"
   }
 }

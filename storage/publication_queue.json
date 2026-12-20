@@ -25752,5 +25752,143 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-20T01:08:20.939Z"
+  },
+  {
+    "id": "queue-1797732700555-3uhfd",
+    "news": {
+      "id": "8n9sgq9jj",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPTllGbVNDdW8tRmRGZ0JySVd4X1ZORmRHZTJPbUp0RkJRZjRic04zclJ2M0hlcVlHLVVEVVY3RTZpQUtlVzlNT0hTSDJrVGdFM19Db1NvbGcySldCdXFEbTNhWm5sVmpiNF9qOGpmVnFWQ1F1M0c0cGhUWEhuVndkUElBcklWUVl1OGw0MTdpMmdvSEdDRy1oSm5meEZYUVdVZzVKaFdjaDB3M3hYdF8zS2dzUEdSdy1VR216eVlYQ3JiY3NIY2dzOXl5MzFRZ1Y0MW9LZXNWdzFPT1hBZV9jSXFMQmhNeFV3X2N4NjlhOHp3ajRFNEo5WVAwc3hFbWdtWnU2RkliUnU2UnFVVlQxTkVCR19LM3gxaTJjZk1xOHMyVUdvd0luOGFaVVRhVVRMdVFlR1lVQVI5UdIBvwJBVV95cUxQTXdWNGxsU2JaNzBjTXpOUk4wRmRaQTFTNWxLWlRVQzNPZW9WSEcxc1YxdGF1dzBmRWp5Z1hRb0hiM0pKU0FpSkFZYl9oNEFRTmprQ2NaRXMtUklGajFEaFJ4V3E4bnZoem4zTm5YOVVUSmxQY29IaVoyN2F5NHdCMEJjMlZWQk5QXzdibkpESzF4ak43ZDR6QnFZbWRkWElrdmxSOXQwU0U4ZVBJOG5sZ3BwYjFRZFdUVkhNTnR0M1pnanJHY09XWjZaLUZTb2dQV3VnSU1zdktzSlVlU2xZYl8wMXpjbUxYYzZjanRvMHR0Uk1WZ2FaeE9qVW9qc0lEcUJGMTNDV2tPMDZDcmFIVGJwQ08wWUdXa3c4SXRJZjVXUGFKU2FCd3MtNlJxMWxORDNvd3V2bjZoTjdxZTRN?oc=5",
+      "originalTitle": "Neel Nanda, investigador de Google DeepMind, renuncia y advierte sobre un posible 'Chernóbil de la IA' si no se establecen controles a esta tecnología",
+      "sourceName": "El Tiempo",
+      "category": "TECNOLOGÍA & IA",
+      "urgencyScore": 88,
+      "headline": "RENUNCIA DE INVESTIGADOR EN GOOGLE DEEPMIND ENCIENDE ALARMAS",
+      "subHeadline": "Neel Nanda abandonó su cargo tras liderar el equipo de interpretabilidad durante tres años y advirtió sobre un potencial desastre global.",
+      "blindSpotAngle": "La cobertura masiva se centra en el perfil apocalíptico de la renuncia, omitiendo la crisis estructural de interpretabilidad: los ingenieros admiten que ya no comprenden los mecanismos internos de los modelos avanzados que programan.",
+      "facebookPost": "La narrativa oficial celebra la velocidad de la inteligencia artificial como un triunfo inevitable del libre mercado tecnológico. Sin embargo, la renuncia de Neel Nanda en Google DeepMind expone una grieta profunda que los corporativos ocultan bajo eufemismos de innovación.\n\nEl verdadero riesgo no es la malicia de las máquinas, sino nuestra incapacidad técnica para descifrar cómo toman decisiones los algoritmos antes de que alcancen niveles críticos de autonomía.\n\n¿Hasta qué punto los gobiernos seguirán cediendo la soberanía regulatoria ante la urgencia comercial de las grandes tecnológicas?\n\nFuente: El Tiempo\n\n#Tecnología #InteligenciaArtificial #PuntoCiego",
+      "telegramPost": "<b>RENUNCIA EN GOOGLE DEEPMIND ADVIERTE COLAPSO</b>\n\n• <b>Qué ocurrió:</b> Neel Nanda dimitió tras tres años al frente del equipo de interpretabilidad de Google DeepMind y exigió frenar el desarrollo actual.\n• <b>Por qué importa:</b> El investigador confirmó que la industria no cuenta con las herramientas técnicas para garantizar la seguridad antes de que los sistemas escalen sin control.\n• <b>Qué sigue:</b> La presión sobre los reguladores estatales aumentará para imponer pausas obligatorias en el entrenamiento de modelos de frontera.",
+      "linkedInPost": "La dimisión de Neel Nanda en Google DeepMind pone sobre la mesa el mayor riesgo operativo del sector tecnológico: la pérdida de interpretabilidad en los modelos de alta complejidad. Las empresas priorizan el despliegue comercial mientras el mercado asume un riesgo sistémico no cuantificado. La falta de transparencia algorítmica amenaza con desestabilizar la confianza institucional y abrir la puerta a regulaciones de emergencia en los mercados globales.\n\nFuente: El Tiempo\n\n#InteligenciaArtificial #Ciberseguridad #PuntoCiego",
+      "blueskyPost": "Google DeepMind sufre la renuncia de Neel Nanda, quien advierte que la IA avanza sin controles de seguridad reales ni capacidad de interpretabilidad humana. #PuntoCiego #Tecnología",
+      "copies": {
+        "facebook": "La narrativa oficial celebra la velocidad de la inteligencia artificial como un triunfo inevitable del libre mercado tecnológico. Sin embargo, la renuncia de Neel Nanda en Google DeepMind expone una grieta profunda que los corporativos ocultan bajo eufemismos de innovación.\n\nEl verdadero riesgo no es la malicia de las máquinas, sino nuestra incapacidad técnica para descifrar cómo toman decisiones los algoritmos antes de que alcancen niveles críticos de autonomía.\n\n¿Hasta qué punto los gobiernos seguirán cediendo la soberanía regulatoria ante la urgencia comercial de las grandes tecnológicas?\n\n#Tecnología #InteligenciaArtificial #PuntoCiego",
+        "telegram": "<b>RENUNCIA EN GOOGLE DEEPMIND ADVIERTE COLAPSO</b>\n\n• <b>Qué ocurrió:</b> Neel Nanda dimitió tras tres años al frente del equipo de interpretabilidad de Google DeepMind y exigió frenar el desarrollo actual.\n• <b>Por qué importa:</b> El investigador confirmó que la industria no cuenta con las herramientas técnicas para garantizar la seguridad antes de que los sistemas escalen sin control.\n• <b>Qué sigue:</b> La presión sobre los reguladores estatales aumentará para imponer pausas obligatorias en el entrenamiento de modelos de frontera.",
+        "bluesky": "Google DeepMind sufre la renuncia de Neel Nanda, quien advierte que la IA avanza sin controles de seguridad reales ni capacidad de interpretabilidad humana. #PuntoCiego #Tecnología",
+        "linkedIn": "La dimisión de Neel Nanda en Google DeepMind pone sobre la mesa el mayor riesgo operativo del sector tecnológico: la pérdida de interpretabilidad en los modelos de alta complejidad. Las empresas priorizan el despliegue comercial mientras el mercado asume un riesgo sistémico no cuantificado. La falta de transparencia algorítmica amenaza con desestabilizar la confianza institucional y abrir la puerta a regulaciones de emergencia en los mercados globales. #InteligenciaArtificial #Ciberseguridad #PuntoCiego"
+      },
+      "article": {
+        "slug": "renuncia-google-deepmind-expone-punto-ciego-uard",
+        "title": "La renuncia en Google DeepMind que expone el punto ciego de la seguridad en inteligencia artificial",
+        "dek": "La dimisión de Neel Nanda revela que la industria tecnológica avanza hacia modelos complejos sin comprender sus mecanismos internos ni garantizar protocolos de contención.",
+        "keyFacts": [
+          "Neel Nanda lideró el equipo de interpretabilidad de Google DeepMind durante tres años.",
+          "La renuncia fue anunciada públicamente el 19.12.2026.",
+          "El investigador comparó el riesgo potencial con el desastre de Chernóbil.",
+          "Nanda señaló que la carrera tecnológica impide resolver los problemas de seguridad a tiempo."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "El investigador Neel Nanda oficializó su salida de Google DeepMind tras dirigir durante tres años el equipo encargado de la interpretabilidad de los sistemas. A través de un pronunciamiento público, el especialista aseguró que el campo actual no cuenta con la capacidad de resolver los desafíos de seguridad y transparencia antes de que la tecnología alcance estadios de desarrollo irreversibles.",
+              "La dimisión trasciende el ámbito laboral corporativo para convertirse en una advertencia sobre el ritmo de la industria. Según los registros públicos de su salida, la prioridad actual de los desarrolladores debería centrarse en desacelerar la velocidad de despliegue para ganar tiempo en materia de contención y análisis."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "La carrera por dominar el mercado de la inteligencia artificial generativa ha intensificado la competencia entre los gigantes tecnológicos globales. En este ecosistema, los equipos de investigación ética y seguridad operan bajo la presión constante de lanzar productos comerciales al mercado con mayor rapidez.",
+              "Medios internacionales y coberturas especializadas han documentado cómo esta dinámica de competencia descarta frecuentemente las alertas internas sobre la estabilidad y previsibilidad de los algoritmos avanzados, priorizando el rendimiento bruto por encima de la verificación técnica."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "Mientras el debate público se concentra en el impacto laboral o la automatización de tareas, el verdadero dilema radica en la pérdida de interpretabilidad. Los ingenieros y científicos admiten de forma velada que ya no pueden explicar con precisión cómo los modelos complejos llegan a determinadas conclusiones.",
+              "Esta opacidad algorítmica constituye el núcleo de la advertencia de Nanda: un sistema que opera sin supervisión comprensible para sus propios creadores representa una vulnerabilidad estructural de proporciones sistémicas."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "En este escenario, las grandes corporaciones tecnológicas consolidan su control sobre la infraestructura cognitiva global al mantener la iniciativa del desarrollo. Por el contrario, los usuarios y los estados nacionales asumen un riesgo asimétrico, quedando expuestos a fallos imprevistos y a decisiones automatizadas sin capacidad de apelación.",
+              "La falta de marcos regulatorios vinculantes deja a la sociedad civil desprotegida frente a un avance tecnológico que prioriza el dominio comercial sobre la prudencia institucional."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "Es imperativo monitorear las próximas respuestas de los reguladores estatales en Estados Unidos y Europa ante estas advertencias internas. La posible introducción de moratorias obligatorias o auditorías independientes marcará el pulso de una industria que hasta ahora ha operado bajo una autorregulación insuficiente."
+            ]
+          }
+        ],
+        "tags": [
+          "Google DeepMind",
+          "Inteligencia Artificial",
+          "Seguridad",
+          "Tecnología",
+          "Punto Ciego"
+        ],
+        "sources": [
+          {
+            "name": "El Tiempo",
+            "title": "Neel Nanda, investigador de Google DeepMind, renuncia y advierte sobre un posible 'Chernóbil de la IA' si no se establecen controles a esta tecnología",
+            "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPTllGbVNDdW8tRmRGZ0JySVd4X1ZORmRHZTJPbUp0RkJRZjRic04zclJ2M0hlcVlHLVVEVVY3RTZpQUtlVzlNT0hTSDJrVGdFM19Db1NvbGcySldCdXFEbTNhWm5sVmpiNF9qOGpmVnFWQ1F1M0c0cGhUWEhuVndkUElBcklWUVl1OGw0MTdpMmdvSEdDRy1oSm5meEZYUVdVZzVKaFdjaDB3M3hYdF8zS2dzUEdSdy1VR216eVlYQ3JiY3NIY2dzOXl5MzFRZ1Y0MW9LZXNWdzFPT1hBZV9jSXFMQmhNeFV3X2N4NjlhOHp3ajRFNEo5WVAwc3hFbWdtWnU2RkliUnU2UnFVVlQxTkVCR19LM3gxaTJjZk1xOHMyVUdvd0luOGFaVVRhVVRMdVFlR1lVQVI5UdIBvwJBVV95cUxQTXdWNGxsU2JaNzBjTXpOUk4wRmRaQTFTNWxLWlRVQzNPZW9WSEcxc1YxdGF1dzBmRWp5Z1hRb0hiM0pKU0FpSkFZYl9oNEFRTmprQ2NaRXMtUklGajFEaFJ4V3E4bnZoem4zTm5YOVVUSmxQY29IaVoyN2F5NHdCMEJjMlZWQk5QXzdibkpESzF4ak43ZDR6QnFZbWRkWElrdmxSOXQwU0U4ZVBJOG5sZ3BwYjFRZFdUVkhNTnR0M1pnanJHY09XWjZaLUZTb2dQV3VnSU1zdktzSlVlU2xZYl8wMXpjbUxYYzZjanRvMHR0Uk1WZ2FaeE9qVW9qc0lEcUJGMTNDV2tPMDZDcmFIVGJwQ08wWUdXa3c4SXRJZjVXUGFKU2FCd3MtNlJxMWxORDNvd3V2bjZoTjdxZTRN?oc=5"
+          },
+          {
+            "name": "Pasquale Pillitteri",
+            "title": "Neel Nanda deja Google DeepMind y advierte de un Chernóbil de la IA",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPanc0bHpsS1pYeHNNT2RGOXgwSHhWX3lsdUttUVg2T012WnFwOUp2WFNySXFRZUNleHN3UzVuZkRsMGlJcjlQWUxjNGhVallnYXVpanVmOF9odTRBLWFVZl83aTVBVHRyWEhYbllnbnMtb2V5R0JrdTZ3WE80MnlscEtXZExMLUhMZTJiY3JGcVlxdw?oc=5"
+          },
+          {
+            "name": "Infobae",
+            "title": "Por qué un exinvestigador de Google advirtió sobre un posible “Chernóbil de la IA”",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON2hLZDhLcnJlSjZqQmxvN05HeXZVVkhLZGZGYV9VOTloM2FhT3NBRUx5WktJWmlsZWljYXFRalNNZlR4bjNiNnFnOXF3YXhYdkIyOGp2WDZ4UlAyZjJqVVo5ZXZiTEZaQ0ZHelhyVEVPeHk4N1lFU3djUHh5dTl2UXhlb3YzaXB2d3ExR0Q0M0hQSnEzUzExaTh4VUdpbWtUWVlhTDFIcHREdkFMZjdzSW9KZERrUUhra2ZfeFJQQdIB2gFBVV95cUxQcDNvU213cWF4V2lEQkRpaTlENTNIVV9GcGxoS1hIZ2pZRkVNZ3BObEs3YWxMbWpRMDc4aWRpXy12WGNQZlFjYS1oMEl2R253VVpLYzNnRXdpdlMxZmlpM1hpSGNJeHhqNWEzdkhKNnA5RVVvbFo0SHA1dE9fUzh6NW5tTHBwcG9ZUW5obDlkMDlVWUtOSlpOdUpnTDV3NkZBby1jYkd4ekpDSmNJMEk2MDB1WGh5U2NVN0tuRUoxRkEyTXl2ck9zTVlUUEdJZ05YVlNlWkNvS1ZqQQ?oc=5"
+          },
+          {
+            "name": "DiarioBitcoin",
+            "title": "Neel Nanda deja Google DeepMind y advierte sobre los límites de la seguridad de IA",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaFZkR25icS1PeHl0MlRmUWh0X0t3ZUdEM2RjcU9YNGEzeHdTcUhxRnNiZHh3QW9saHUwZFRHNF93RXUtQUtyb0R3R1NJal9VVG5LRzlBcWE3aGNNQ0xBY21FOFUzWkZDVnBLYm9OZEE0WU9kbmNhZmRTTm9nWDQza0hqWmUxQy1DOTE0b0RoSWMzTU5nZndKSkUyd2tKcF95SG5oM2loVnVNVmZaNm00aUJHUHhkR2JTd2w0WF9qT053dw?oc=5"
+          },
+          {
+            "name": "Ovaciones",
+            "title": "¿La IA se está saliendo de control? Investigador de Google renuncia y lanza advertencia",
+            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVEx4MVJTRXl3bGVZMVJ4dGNKVHV6dFFDSjJtY0NoR2wtX29MazRiWXMtcEx2UWVtVU9VcUltX2Z3RlpJdGpReWE4LXBZdjNOMXJZMEZqMkdaZmxZQXNta3FjSWJFVjZtaUJJQ09zQ21Ndzl4U25KeC1udnJpYnE0ZFVGM3lScnpNSUc0LU81Vl9aUkNjRWR0WEhLbG1LY2J6ZzVTS0lwRGM4a09BYklMNnUwdVpmS3NpaGNDc05uRTVTNy1UZGRKTGF3M0ppbXJfb25oWDlYempRUWc?oc=5"
+          }
+        ],
+        "wordCount": 404
+      },
+      "videoScript": {
+        "hook": "Un alto investigador de Google renunció y advierte un desastre.",
+        "beats": [
+          "Neel Nanda dejó su cargo en Google DeepMind tras liderar la interpretabilidad.",
+          "Advirtió que la inteligencia artificial avanza demasiado rápido sin controles reales de seguridad.",
+          "Lo grave es que los ingenieros ya no comprenden cómo deciden estos sistemas."
+        ],
+        "close": "Lee el análisis completo y sin filtros en nuestro perfil."
+      },
+      "rawImageUrl": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/19/6b26893685b12.png",
+      "status": "pending",
+      "createdAt": "2026-12-20T02:11:37.802Z",
+      "cardImageUrl": "/news-cards/news-8n9sgq9jj-1797732697802.jpg",
+      "reelCoverUrl": "/news-cards/news-8n9sgq9jj-1797732698591-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-8n9sgq9jj-1797732699100-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/renuncia-google-deepmind-expone-punto-ciego-uard/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-20T12:01:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-20T02:11:40.555Z"
   }
 ]
