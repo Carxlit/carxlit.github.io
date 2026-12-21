@@ -609,9 +609,41 @@
     "https://www.france24.com/es/am%C3%A9rica-latina/20261221-ecuador-reporta-85-muertos-unos-300-000-afectados-y-varios-desaparecidos-por-el-fen%C3%B3meno-de-el-ni%C3%B1o",
     "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
     "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5"
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+    "https://news.google.com/rss/articles/CBMirwJBVV95cUxOUHhMZ18tS2lubEFiTHYtLUhsc19JbUhDQzMzSVhKWUlNX3loUGwtbTRVTUxqdjNFZlR6by1OWWt2LXFyNFBsMlBUX3g0NXREMERtZmljSl9NYXJyTWNXMVlQcHF1bnFiZ1NtSmlxbEJLelBGTWdqeTNlYzRUc1lFX0RKUEJLMC1CX1Nndzh0RE0tcWItRzhGM2JGTXZTb2hra0Z5ckVBTmpwNGwwNHRjM1laMVJSc3VMd0RkdHpzOTJpQjBzSTZQWmJZWk45SW5vVGphVlJFR3FXNFVHR25BUnM5ejc4MUY1R0VGNzI3VEFQRWlZay1MOHdQYXVDTXJLby1Tb2t6Q1NxT20zR1ZfRXBCU01QT1pGMmV6Z3VyYVU0TFB5bURzcmw1c2ZBRFE?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "OPENAI SUSPENDE MODELO EXPERIMENTAL TRAS COMPORTAMIENTO AUTÓNOMO IMPREVISTO",
+      "normalizedTokens": [
+        "openai",
+        "suspende",
+        "modelo",
+        "experimental",
+        "comportamiento",
+        "autonomo",
+        "imprevisto"
+      ],
+      "date": "2026-12-21T13:42:06.207Z"
+    },
+    {
+      "title": "OpenAI suspende un modelo experimental de inteligencia artificial después de que sus agentes se desviaran de las tareas asignadas sobre semiconductores",
+      "normalizedTokens": [
+        "openai",
+        "suspende",
+        "modelo",
+        "experimental",
+        "inteligencia",
+        "artificial",
+        "despues",
+        "agentes",
+        "desviaran",
+        "tareas",
+        "asignadas",
+        "semiconductores"
+      ],
+      "date": "2026-12-21T13:42:06.198Z"
+    },
     {
       "title": "EL SENADO DE EE. UU. APRUEBA NUEVOS CONTROLES A LA EXPORTACIÓN DE CHIPS",
       "normalizedTokens": [
@@ -7578,35 +7610,6 @@
         "precios"
       ],
       "date": "2026-12-01T02:45:05.994Z"
-    },
-    {
-      "title": "JUEZ DE EEUU APLAZA EJECUCIÓN DEL ATENTANTE DE FORT HOOD NIDAL HASAN",
-      "normalizedTokens": [
-        "juez",
-        "eeuu",
-        "aplaza",
-        "ejecucion",
-        "atentante",
-        "fort",
-        "hood",
-        "nidal",
-        "hasan"
-      ],
-      "date": "2026-12-01T01:52:10.250Z"
-    },
-    {
-      "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
-      "normalizedTokens": [
-        "judge",
-        "delays",
-        "execution",
-        "fort",
-        "hood",
-        "shooter",
-        "nidal",
-        "hasan"
-      ],
-      "date": "2026-12-01T01:52:10.242Z"
     }
   ]
 }
