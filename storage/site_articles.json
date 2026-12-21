@@ -1,5 +1,85 @@
 [
   {
+    "slug": "demostracion-fuerza-hezbola-beirut-reabre-costuras-dk1c",
+    "path": "noticias/demostracion-fuerza-hezbola-beirut-reabre-costuras-dk1c/",
+    "title": "La demostración de fuerza de Hezbolá en Beirut reabre las costuras del frágil Estado libanés",
+    "headline": "HEZBOLÁ CONVOCA LA MAYOR PROTESTA CONTRA EL GOBIERNO EN BEIRUT",
+    "dek": "La mayor protesta antigubernamental organizada por el grupo en la capital dejó un saldo mortal y expuso los límites de la autoridad central.",
+    "category": "SEGURIDAD & DEFENSA",
+    "sourceName": "Reuters",
+    "image": "img/demostracion-fuerza-hezbola-beirut-reabre-costuras-dk1c.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "vLKwvdpufmQ",
+      "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut",
+      "channel": "AL-MONITOR"
+    },
+    "publishedAt": "2026-12-21T07:02:38.704Z",
+    "article": {
+      "slug": "demostracion-fuerza-hezbola-beirut-reabre-costuras-dk1c",
+      "title": "La demostración de fuerza de Hezbolá en Beirut reabre las costuras del frágil Estado libanés",
+      "dek": "La mayor protesta antigubernamental organizada por el grupo en la capital dejó un saldo mortal y expuso los límites de la autoridad central.",
+      "keyFacts": [
+        "Una persona murió durante la manifestación organizada por Hezbolá en Beirut.",
+        "Se trata de la mayor concentración antigubernamental convocada por el grupo en la capital libanesa.",
+        "La cobertura inicial fue reportada por la agencia Reuters."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Una persona resultó muerta en Beirut durante la concentración antigubernamental más numerosa convocada por Hezbolá en la capital libanesa, según los reportes iniciales difundidos por la agencia Reuters. El hecho se produjo en el marco de una movilización que congregó a miles de seguidores y que rápidamente escaló en tensión frente a las instituciones estatales.",
+            "Los detalles sobre las circunstancias exactas de la muerte aún se procesan con cautela mientras las autoridades locales intentan contener los ánimos en distintos puntos de la ciudad."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El Líbano arrastra una crisis económica crónica y un estancamiento político prolongado que ha debilitado sistemáticamente los resortes del poder público. En este escenario, las calles de Beirut se han convertido en el termómetro donde las facciones armadas y políticas miden su influencia.",
+            "La decisión de Hezbolá de canalizar el descontento a través de una movilización masiva altera la dinámica habitual de negociación entre élites y traslada la presión directamente al corazón administrativo del país."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la narrativa de la prensa internacional suele enmarcar estos episodios dentro de la polarización sectaria tradicional, el análisis de Punto Ciego revela que esta marcha funciona como un ejercicio de coerción preventiva.",
+            "El grupo no busca derrocar un gobierno al que ya condiciona, sino fijar nuevos márgenes de impunidad y veto ante cualquier intento de reforma o supervisión externa de sus capacidades."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este tablero, Hezbolá consolida su capacidad de movilizar y disuadir a voluntad, demostrando que ninguna política de Estado puede aplicarse sin su aquiescencia.",
+            "Por el contrario, el gobierno central y las instituciones civiles pierden cualquier margen restante de autonomía, quedando relegados a espectadores de una disputa donde no poseen herramientas de contrapeso."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los próximos movimientos dependerán de la reacción de las fuerzas armadas libanesas y de los actores regionales que observan la erosión definitiva del Estado.",
+            "Cualquier intento del gobierno por endurecer su postura ante futuros conatos será la prueba definitiva para medir el verdadero grado de subordinación institucional."
+          ]
+        }
+      ],
+      "tags": [
+        "Hezbola",
+        "Beirut",
+        "Libano",
+        "Seguridad",
+        "Geopolitica"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5"
+        }
+      ],
+      "wordCount": 344
+    },
+    "blindSpot": "La concentración no es solo una disputa por la política interna, sino una demostración calculada de fuerza armada y control territorial en un Líbano al borde de una nueva fractura institucional."
+  },
+  {
     "slug": "frankie-valli-legado-economico-detras-falsete-ml0e",
     "path": "noticias/frankie-valli-legado-economico-detras-falsete-ml0e/",
     "title": "Frankie Valli y el legado económico detrás del falsete que definió a The Four Seasons",

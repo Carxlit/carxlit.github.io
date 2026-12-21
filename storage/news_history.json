@@ -608,9 +608,39 @@
     "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
     "https://www.france24.com/es/am%C3%A9rica-latina/20261221-ecuador-reporta-85-muertos-unos-300-000-afectados-y-varios-desaparecidos-por-el-fen%C3%B3meno-de-el-ni%C3%B1o",
     "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
-    "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "HEZBOLÁ CONVOCA LA MAYOR PROTESTA CONTRA EL GOBIERNO EN BEIRUT",
+      "normalizedTokens": [
+        "hezbola",
+        "convoca",
+        "mayor",
+        "protesta",
+        "gobierno",
+        "beirut"
+      ],
+      "date": "2026-12-21T07:02:38.916Z"
+    },
+    {
+      "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+      "normalizedTokens": [
+        "one",
+        "killed",
+        "after",
+        "hezbollah",
+        "stages",
+        "largest",
+        "anti",
+        "government",
+        "rally",
+        "yet",
+        "beirut"
+      ],
+      "date": "2026-12-21T07:02:38.914Z"
+    },
     {
       "title": "MUERE FRANKIE VALLI VOCALISTA DE THE FOUR SEASONS",
       "normalizedTokens": [
@@ -7572,31 +7602,6 @@
         "impulsados"
       ],
       "date": "2026-12-01T00:01:50.683Z"
-    },
-    {
-      "title": "CYBER MONDAY ENMASCARA EL ENCARECIMIENTO DE LA TECNOLOGÍA GLOBAL",
-      "normalizedTokens": [
-        "cyber",
-        "monday",
-        "enmascara",
-        "encarecimiento",
-        "tecnologia",
-        "global"
-      ],
-      "date": "2026-11-30T23:03:51.739Z"
-    },
-    {
-      "title": "The best Cyber Monday deals we’ve found so far",
-      "normalizedTokens": [
-        "the",
-        "best",
-        "cyber",
-        "monday",
-        "deals",
-        "found",
-        "far"
-      ],
-      "date": "2026-11-30T23:03:51.737Z"
     }
   ]
 }
