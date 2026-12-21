@@ -1,5 +1,131 @@
 [
   {
+    "id": "600ama8f4",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWFqb3VfdllXeFdQbkU4QmdPN0xVN0MwaGFDOVA2ZkZpLTZxWkhNdG45NURLcjVtZi1JVVB2a1NXbnk0dVBjZkxTclFrWFc5Z3hENjhvV1NYak90UXlrbDFCU1E5ZjNRT0s0SVRwX1hPUTFEN25XR0hWdGRkcTdBb2xHZEhxSk5wbGs4eGVIMnpSQjJQVDJiTUVmOWRpbnoxYS1OLUYwbVAydw?oc=5",
+    "originalTitle": "US Senate passes export-control legislation amid Nvidia concerns",
+    "sourceName": "Nikkei Asia",
+    "category": "ECONOMÍA GLOBAL",
+    "urgencyScore": 88,
+    "headline": "EL SENADO DE EE. UU. APRUEBA NUEVOS CONTROLES A LA EXPORTACIÓN DE CHIPS",
+    "subHeadline": "La legislación busca frenar el acceso de China a semiconductores avanzados tras las revelaciones sobre Nvidia y su consejero delegado.",
+    "blindSpotAngle": "Mientras la retórica oficial se centra en la seguridad nacional y la carrera de la superinteligencia frente a Pekín, el verdadero motor de esta legislación exprés es el control político sobre el sector tecnológico tras el escándalo de Nvidia. La medida traslada además el coste regulatorio y comercial a los aliados de EE. UU., obligando a firmas como la neerlandesa ASML a subordinar sus intereses comerciales a la estrategia de Washington.",
+    "facebookPost": "El Senado estadounidense aprobó un paquete de leyes de control de exportaciones de chips para frenar el flujo de tecnología sensible hacia China, en un movimiento acelerado por el escándalo que envuelve al consejero delegado de Nvidia, Jensen Huang.\n\nLa narrativa oficial sostiene que se trata de blindar la ventaja tecnológica frente a Pekín. Sin embargo, el texto legislativo va mucho más allá: otorga al Congreso un control directo sobre las ventas al exterior y presiona a aliados europeos, como la neerlandesa ASML, a subordinar sus mercados a la geopolítica de Washington.\n\n¿Hasta qué punto la seguridad nacional se ha convertido en la coartada perfecta para intervenir de forma directa en las decisiones de la industria tecnológica privada?\n\nFuente: Nikkei Asia\n\n#EconomiaGlobal #Nvidia #PuntoCiego",
+    "telegramPost": "<b>EL CONGRESO DE EE. UU. ASUME EL CONTROL DE LOS CHIPS</b>\n\n• <b>Qué ocurrió:</b> El Senado estadounidense aprobó un paquete de control de exportaciones impulsado por la presión política tras el escándalo que salpica a Nvidia y a su consejero delegado.\n• <b>Por qué importa:</b> La legislación otorga al poder legislativo supervisión directa sobre el hardware de inteligencia artificial y obliga a los aliados comerciales, incluida ASML, a restringir aún más sus ventas a China.\n• <b>Qué sigue:</b> La Cámara de Representantes votará el paquete normativo para enviarlo de inmediato a la promulgación presidencial, redibujando las cadenas globales de suministro tecnológico.",
+    "linkedInPost": "La aprobación exprés de leyes de control de exportación de chips en el Senado de EE. UU. marca un punto de inflexión en la gobernanza global de la tecnología. Bajo la justificación de proteger la seguridad nacional frente a China, el Congreso interviene de manera directa en las operaciones de Nvidia y traslada los costes de cumplimiento normativo a toda la cadena de suministro internacional. Las multinacionales tecnológicas y los fabricantes europeos de equipos de litografía enfrentan ahora un entorno donde la geopolítica pesa más que los balances financieros.\n\nFuente: Nikkei Asia\n\n#EconomiaGlobal #CadenasDeSuministro #PuntoCiego",
+    "blueskyPost": "El Congreso de EE. UU. usa el escándalo de Nvidia para legislar el control de chips y presionar a aliados como ASML. La seguridad nacional encubre el control político de la IA. #PuntoCiego #EconomiaGlobal",
+    "copies": {
+      "facebook": "El Senado estadounidense aprobó un paquete de leyes de control de exportaciones de chips para frenar el flujo de tecnología sensible hacia China, en un movimiento acelerado por el escándalo que envuelve al consejero delegado de Nvidia, Jensen Huang.\n\nLa narrativa oficial sostiene que se trata de blindar la ventaja tecnológica frente a Pekín. Sin embargo, el texto legislativo va mucho más allá: otorga al Congreso un control directo sobre las ventas al exterior y presiona a aliados europeos, como la neerlandesa ASML, a subordinar sus mercados a la geopolítica de Washington.\n\n¿Hasta qué punto la seguridad nacional se ha convertido en la coartada perfecta para intervenir de forma directa en las decisiones de la industria tecnológica privada? #EconomiaGlobal #Nvidia #PuntoCiego",
+      "telegram": "<b>EL CONGRESO DE EE. UU. ASUME EL CONTROL DE LOS CHIPS</b>\n\n• <b>Qué ocurrió:</b> El Senado estadounidense aprobó un paquete de control de exportaciones impulsado por la presión política tras el escándalo que salpica a Nvidia y a su consejero delegado.\n• <b>Por qué importa:</b> La legislación otorga al poder legislativo supervisión directa sobre el hardware de inteligencia artificial y obliga a los aliados comerciales, incluida ASML, a restringir aún más sus ventas a China.\n• <b>Qué sigue:</b> La Cámara de Representantes votará el paquete normativo para enviarlo de inmediato a la promulgación presidencial, redibujando las cadenas globales de suministro tecnológico.",
+      "bluesky": "El Congreso de EE. UU. usa el escándalo de Nvidia para legislar el control de chips y presionar a aliados como ASML. La seguridad nacional encubre el control político de la IA. #PuntoCiego #EconomiaGlobal",
+      "linkedIn": "La aprobación exprés de leyes de control de exportación de chips en el Senado de EE. UU. marca un punto de inflexión en la gobernanza global de la tecnología. Bajo la justificación de proteger la seguridad nacional frente a China, el Congreso interviene de manera directa en las operaciones de Nvidia y traslada los costes de cumplimiento normativo a toda la cadena de suministro internacional. Las multinacionales tecnológicas y los fabricantes europeos de equipos de litografía enfrentan ahora un entorno donde la geopolítica pesa más que los balances financieros. #EconomiaGlobal #CadenasDeSuministro #PuntoCiego"
+    },
+    "article": {
+      "slug": "senado-estados-unidos-endurece-control-sobre-tyb2",
+      "title": "El Senado de Estados Unidos endurece el control sobre los chips de inteligencia artificial tras el escándalo de Nvidia",
+      "dek": "El Congreso estadounidense aprobó un paquete de restricciones a la exportación de tecnología avanzada, utilizando la polémica en torno al gigante de los semiconductores para redibujar el tablero geopolítico global.",
+      "keyFacts": [
+        "El Senado de EE. UU. aprobó el paquete legislativo de control de exportaciones a primera hora del domingo.",
+        "La legislación incorpora el AI Overwatch Act, el Chip Security Act y el Match Act.",
+        "El texto presiona a los aliados de EE. UU. para restringir la venta y mantenimiento de equipos de la neerlandesa ASML.",
+        "La Cámara de Representantes tiene previsto votar la iniciativa el lunes para su posterior firma presidencial."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El Senado de Estados Unidos aprobó un paquete de leyes de control de exportaciones de chips tras una intensa presión política sobre los legisladores para frenar el acceso de China a la tecnología estadounidense. La medida salió adelante a primera hora del domingo, impulsada por la controversia generada en torno al fabricante Nvidia y a su consejero delegado, Jensen Huang.",
+            "La legislación aprobada transfiere al Congreso competencias directas sobre las exportaciones de semiconductores avanzados, endurece los requisitos para que las empresas rastreen sus productos y eviten el contrabando, y exige a los aliados internacionales que limiten aún más la venta de maquinaria de fabricación de chips, incluyendo los equipos de litografía DUV de la compañía neerlandesa ASML."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El paquete legislativo unifica las versiones de la Ley AI Overwatch, la Ley de Seguridad de Chips y la Ley Match, tres iniciativas que los legisladores mantenían estancadas hasta que el fracaso de la ley anual de defensa aceleró su tramitación conjunta. Los impulsores de la medida defienden que estas restricciones son imprescindibles para preservar la supremacía tecnológica estadounidense frente a Pekín, especialmente tras revelarse indicios de que entidades chinas han adquirido semiconductores de Nvidia.",
+            "Durante las recientes audiencias en el comité bancario del Senado, los legisladores interrogaron al secretario de Comercio, Howard Lutnick, sobre la eficacia de los controles existentes. Paralelamente, el consejero delegado de Nvidia, Jensen Huang, admitió haber mantenido una relación con Alice Huang, exdirectiva de Megaspeed, una empresa que adquirió miles de millones de dólares en chips avanzados de Nvidia y que es investigada por supuestos vínculos con la inteligencia china."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Aunque la narrativa pública sitúa el debate en el terreno de la seguridad nacional y la contención de una potencia rival, el fondo de la cuestión revela una pugna por el control institucional de la política industrial. El liderazgo demócrata en el Senado, representado por Chuck Schumer, calificó abiertamente la ley como un aviso directo a Jensen Huang para anteponer la seguridad nacional a los beneficios corporativos.",
+            "La velocidad de tramitación expone que el escándalo corporativo sirvió como el catalizador político necesario para sortear los debates técnicos habituales. Al mismo tiempo, la exigencia de alinear a los socios extranjeros impone un coste regulatorio que trasciende las fronteras de Estados Unidos, obligando a los aliados comerciales a subordinar su autonomía económica a la estrategia de Washington."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este nuevo equilibrio de poder, los legisladores de ambos partidos que impulsan una política exterior de confrontación tecnológica consolidan su capacidad de supervisión sobre las corporaciones privadas. El bloque favorable a un intervencionismo estricto gana herramientas legales directas para vetar mercados internacionales.",
+            "Por el contrario, los grandes fabricantes de semiconductores como Nvidia ven erosionada su autonomía operativa y su margen de beneficio en mercados clave. Del mismo modo, los fabricantes europeos de maquinaria de precisión, como ASML, asumen el coste de una legislación extraterritorial que limita sus opciones comerciales sin mediar un acuerdo multilateral consensuado."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "El siguiente paso crítico se desarrollará en la Cámara de Representantes, donde se espera una votación rápida este lunes para remitir la ley al presidente Donald Trump y proceder a su promulgación definitiva. Es necesario observar la capacidad real de cumplimiento que exigirá el Departamento de Comercio y la reacción de los gobiernos europeos ante la presión para bloquear el mantenimiento de equipos tecnológicos avanzados en terceros países."
+          ]
+        }
+      ],
+      "tags": [
+        "Semiconductores",
+        "Nvidia",
+        "Estados Unidos",
+        "China",
+        "ASML"
+      ],
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "title": "US Senate passes export-control legislation amid Nvidia concerns",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWFqb3VfdllXeFdQbkU4QmdPN0xVN0MwaGFDOVA2ZkZpLTZxWkhNdG45NURLcjVtZi1JVVB2a1NXbnk0dVBjZkxTclFrWFc5Z3hENjhvV1NYak90UXlrbDFCU1E5ZjNRT0s0SVRwX1hPUTFEN25XR0hWdGRkcTdBb2xHZEhxSk5wbGs4eGVIMnpSQjJQVDJiTUVmOWRpbnoxYS1OLUYwbVAydw?oc=5"
+        },
+        {
+          "name": "AFP.com",
+          "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PaXh3bWYxT252M1o2dmJEZzZNTFhoaEVhalZIbWtrQ1ZGX1Y3OENOX080d1hkVXNLeGNobW1PdHNaQ2x1Z21Bc2pfcw?oc=5"
+        },
+        {
+          "name": "La Nación",
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzZQR3dEaHA2MVdkLURTVFhVSm5mWEUtUDhfcThiQ3VFcmowYjRxUXlCTUdZczZqWFlkaHFKTnh6REQ2UVItU0o0THVfSlQ1TU1xblFQdGo3MVNRUEFNZ2ktMGVFVlM5d2tNS2RSaWlqQ0NyWTFLU1RQZnV5cC1NYVJUcnpPLUUxTHRtUVpXVWdoMm1xOUl2V1ZCOGV0d2JCS1p6Z2Fza2lFMjZSNVQ4TzEyNmppQjFyRDE1N0s3dUtVWVlyM0tv?oc=5"
+        },
+        {
+          "name": "Howl.link",
+          "title": "El Senado de EE. UU. aprueba un paquete de leyes de control de exportaciones de chips",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5uWDY3WU1PdFlSUGU5MlhxSnVSWTdOck5TcWxyenNlZTMxYTNJcDlIeENZbXJzZnduZ1I4?oc=5"
+        },
+        {
+          "name": "El Ecosistema Startup",
+          "title": "Senado de EE.UU. aprueba 3 leyes de control de chips de IA",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzFpZ3o1dnhxWHktSDRFalRUdlZXQTZ5QVExRWxjTFdmT09yZ1BPZW9VaGpsdDlyTVh0Tmx5bkcxT0QtcUNpckpmZTNwRVpCVFZVV182c1EzbHQybnJQUVhJMkN0c0xvZmtMcjNCQnlJMUpYSUI0TVdmMDctd0RabXFBUXM0NlBkYWUySl85Q2Radw?oc=5"
+        }
+      ],
+      "wordCount": 581
+    },
+    "videoScript": {
+      "hook": "El Senado de Estados Unidos aprobó un paquete de leyes para frenar el flujo de chips hacia China.",
+      "beats": [
+        "La medida otorga al Congreso el control sobre la exportación de semiconductores avanzados.",
+        "El movimiento se aceleró tras el escándalo que salpica al consejero delegado de Nvidia y sus ventas.",
+        "La legislación presiona a aliados internacionales y a firmas como ASML para restringir su tecnología."
+      ],
+      "close": "Lee el análisis completo en el enlace de nuestro perfil."
+    },
+    "rawImageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F5%2F2%2F7%2F7%2F13637725-2-eng-GB%2F66cf3bbf46e3-2026-12-17T173234Z_474202338_RC2S9PAJC5KT_RTRMADP_3_NVIDIA-CEO-LUTNICK.JPG?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+    "sourceVideo": {
+      "provider": "youtube",
+      "id": "HgRTy572JU0",
+      "title": "Senate Passes Bill to Tighten AI Chip Export Controls",
+      "channel": "Bloomberg Podcasts"
+    },
+    "status": "published",
+    "createdAt": "2026-12-21T02:09:07.963Z",
+    "cardImageUrl": "/news-cards/news-600ama8f4-1797818947963.jpg",
+    "reelCoverUrl": "/news-cards/news-600ama8f4-1797818948707-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-600ama8f4-1797818949417-ig.jpg",
+    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/senado-estados-unidos-endurece-control-sobre-tyb2/",
+    "publishedAt": "2026-12-21T12:33:39.884Z"
+  },
+  {
     "id": "zl3xfqodt",
     "originalUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNzVmdlFZN0dsaWtGU0pldnFCN0c1Njlzb0U5d0Z1WUI5VEcxOHFLbHRVMmNVWTB1U0dJN1ZrMExhWE45bXNUTzRVTzlUUTFSVmg5ek1INU1CRS1NVm90aFlRSnR3S09lZ1AxcEhKcGhtOXBIY25fSDU4WGZsdjBvR0FmUWY3QmV3NEZnWmRDWUJjX0FWTUNHdHBqX0pkcHNNT2ROOXYxT1U?oc=5",
     "originalTitle": "Australia's Department of Home Affairs hit by cyberattack",
@@ -23002,125 +23128,5 @@
     "instagramCardUrl": "/news-cards/news-fyqqi2awp-1796034839677-ig.jpg",
     "articleUrl": "https://puntociegoglobal.pages.dev/noticias/estados-unidos-levanta-alerta-tsunami-tras-upt8/",
     "publishedAt": "2026-11-30T10:37:56.468Z"
-  },
-  {
-    "id": "pjowrfcpt",
-    "originalUrl": "https://es.euronews.com/2026/11/30/al-menos-24-muertos-al-caer-un-autobus-con-estudiantes-y-profesores-por-un-barranco-en-mya",
-    "originalTitle": "Al menos 24 muertos al caer un autobús con estudiantes y profesores por un barranco en Myanmar",
-    "sourceName": "Euronews en Español",
-    "category": "PODER & SOCIEDAD",
-    "urgencyScore": 72,
-    "headline": "TRAGEDIA EN MYANMAR DEJA 24 MUERTOS TRAS CAÍDA DE AUTOBÚS",
-    "subHeadline": "Un vehículo con 38 ocupantes se precipitó por un barranco en la ruta entre Pyin Oo Lwin y Mandalay. El hecho deja 24 fallecidos y 14 heridos.",
-    "blindSpotAngle": "Detrás del siniestro vial yace el deterioro sistémico de los servicios de protección civil y el abandono de la infraestructura vial en Myanmar. Mientras el presupuesto de la junta militar se concentra en el esfuerzo bélico interno, las rutas clave carecen de mantenimiento técnico y capacidad de respuesta ante emergencias.",
-    "facebookPost": "Un autobús que transportaba a 38 estudiantes y profesores desde Pyin Oo Lwin hacia Mandalay cayó por un barranco montañoso, provocando la muerte de al menos 24 personas y dejando a 14 heridas. La versión oficial atribuye el desastre a un accidente en una curva escarpada durante la noche del domingo.\n\nSin embargo, la causa estructural es la parálisis institucional que sufre Myanmar desde el golpe de Estado de 2021. Con unos 4 millones de desplazados internos y el gasto público volcado al conflicto armado, las carreteras prioritarias y los protocolos de socorro operan sin insumos básicos ni supervisión adecuada.\n\n¿Hasta qué punto el colapso de la infraestructura básica acelerará el desgaste definitivo de la junta militar ante la ciudadanía?\n\nFuente: Euronews en Español\n\n#Myanmar #PuntoCiego #Infraestructura",
-    "telegramPost": "<b>TRAGEDIA EN MYANMAR DEJA 24 MUERTOS TRAS CAÍDA DE AUTOBÚS</b>\n\n• <b>Qué ocurrió:</b> Un transporte escolar con 38 pasajeros cayó por un desfiladero en la vía Pyin Oo Lwin-Mandalay, provocando la muerte de 24 personas e hiriendo a 14.\n• <b>Por qué importa:</b> El siniestro expone la parálisis de la gestión pública e infraestructura bajo el régimen militar instaurado tras el golpe de 2021.\n• <b>Qué sigue:</b> Aumenta la tensión social en Mandalay mientras los recursos estatales continúan priorizando la contención bélica sobre los servicios civiles.",
-    "linkedInPost": "El trágico accidente en el centro de Myanmar, que dejó 24 víctimas mortales en la ruta Pyin Oo Lwin-Mandalay, excede la crónica vial local. Revela la profunda degradación de la infraestructura logística y de los servicios de emergencia en una economía devastada por la guerra civil tras el golpe militar de 2021.\n\nCon más de 4 millones de desplazados internos según la ONU y una reorientación masiva del gasto público hacia operaciones de defensa, el mantenimiento de arterias comerciales secundarias ha quedado paralizado. Esta erosión del perfil de riesgo país impacta de forma directa en las cadenas de transporte regional y acentúa el aislamiento operativo en el interior del territorio.\n\nFuente: Euronews en Español\n\n#PuntoCiego #RiesgoPaís #Myanmar",
-    "blueskyPost": "Caída de autobús en Myanmar deja 24 muertos. Más allá del accidente, el hecho expone la parálisis de infraestructura bajo la junta militar post golpe de 2021. #PuntoCiego #Myanmar",
-    "copies": {
-      "facebook": "Un autobús que transportaba a 38 estudiantes y profesores desde Pyin Oo Lwin hacia Mandalay cayó por un barranco montañoso, provocando la muerte de al menos 24 personas y dejando a 14 heridas. La versión oficial atribuye el desastre a un accidente en una curva escarpada durante la noche del domingo.\n\nSin embargo, la causa estructural es la parálisis institucional que sufre Myanmar desde el golpe de Estado de 2021. Con unos 4 millones de desplazados internos y el gasto público volcado al conflicto armado, las carreteras prioritarias y los protocolos de socorro operan sin insumos básicos ni supervisión adecuada.\n\n¿Hasta qué punto el colapso de la infraestructura básica acelerará el desgaste definitivo de la junta militar ante la ciudadanía?\n\n#Myanmar #PuntoCiego #Infraestructura",
-      "telegram": "<b>TRAGEDIA EN MYANMAR DEJA 24 MUERTOS TRAS CAÍDA DE AUTOBÚS</b>\n\n• <b>Qué ocurrió:</b> Un transporte escolar con 38 pasajeros cayó por un desfiladero en la vía Pyin Oo Lwin-Mandalay, provocando la muerte de 24 personas e hiriendo a 14.\n• <b>Por qué importa:</b> El siniestro expone la parálisis de la gestión pública e infraestructura bajo el régimen militar instaurado tras el golpe de 2021.\n• <b>Qué sigue:</b> Aumenta la tensión social en Mandalay mientras los recursos estatales continúan priorizando la contención bélica sobre los servicios civiles.",
-      "bluesky": "Caída de autobús en Myanmar deja 24 muertos. Más allá del accidente, el hecho expone la parálisis de infraestructura bajo la junta militar post golpe de 2021. #PuntoCiego #Myanmar",
-      "linkedIn": "El trágico accidente en el centro de Myanmar, que dejó 24 víctimas mortales en la ruta Pyin Oo Lwin-Mandalay, excede la crónica vial local. Revela la profunda degradación de la infraestructura logística y de los servicios de emergencia en una economía devastada por la guerra civil tras el golpe militar de 2021.\n\nCon más de 4 millones de desplazados internos según la ONU y una reorientación masiva del gasto público hacia operaciones de defensa, el mantenimiento de arterias comerciales secundarias ha quedado paralizado. Esta erosión del perfil de riesgo país impacta de forma directa en las cadenas de transporte regional y acentúa el aislamiento operativo en el interior del territorio.\n\n#PuntoCiego #RiesgoPaís #Myanmar"
-    },
-    "article": {
-      "slug": "tragedia-vial-myanmar-expone-deterioro-institucional-62pu",
-      "title": "Tragedia vial en Myanmar expone el deterioro institucional del régimen militar",
-      "dek": "El accidente de un autobús escolar en Mandalay deja 24 muertos y 14 heridos. El suceso evidencia el abandono de la infraestructura pública tras años de conflicto armado.",
-      "keyFacts": [
-        "El autobús transportaba a 38 personas, entre estudiantes de secundaria, profesores y personal escolar.",
-        "Al menos 24 personas murieron y 14 resultaron heridas, siete de ellas en estado crítico.",
-        "El accidente ocurrió el domingo a las 19:50 horas en la ruta montañosa Pyin Oo Lwin-Mandalay.",
-        "Naciones Unidas estima en unos 4 millones los desplazados internos en Myanmar tras el golpe de Estado de 2021."
-      ],
-      "sections": [
-        {
-          "heading": "Qué pasó",
-          "paragraphs": [
-            "Un autobús que transportaba a 38 personas, en su mayoría estudiantes de secundaria y docentes de un colegio privado de Mandalay, se precipitó por un barranco en una carretera montañosa del centro de Myanmar. El siniestro se registró el domingo a las 19:50 horas, cuando el grupo retornaba de una ceremonia budista en la localidad turística de Pyin Oo Lwin, ubicada a unos 65 kilómetros de Mandalay.",
-            "De acuerdo con reportes del departamento de bomberos regional y de la Federación de Rescate de Myanmar, al menos 24 ocupantes del vehículo perdieron la vida en el acto. Otras 14 personas sufrieron lesiones de diversa consideración, con siete heridos reportados en estado crítico. Las brigadas de socorro debieron emplear linternas frontales en la oscuridad para extraer a las víctimas del transporte volcado en el desfiladero."
-          ]
-        },
-        {
-          "heading": "El contexto",
-          "paragraphs": [
-            "La tragedia se produce en un país profundamente fracturado por la guerra civil desencadenada a partir del golpe de Estado militar de febrero de 2021. Los enfrentamientos continuados entre las fuerzas armadas gubernamentales y diversos grupos rebeldes han desmantelado la administración civil y la prestación de servicios básicos.",
-            "Según las estimaciones del monitor especializado ACLED, más de 100.000 personas han fallecido en los combates entre los distintos bandos desde la toma del poder por parte de la junta. En paralelo, datos del sistema de Naciones Unidas indican que alrededor de 4 millones de habitantes se han visto forzados a desplazarse internamente dentro del territorio nacional."
-          ]
-        },
-        {
-          "heading": "El punto ciego",
-          "paragraphs": [
-            "Más allá del factor geográfico y las condiciones de la ruta, el aspecto no analizado de esta tragedia se encuentra en el abandono sistemático de las redes de transporte y los cuerpos de protección civil. El gasto estatal del régimen militar se ha volcado íntegramente al esfuerzo de guerra y a la seguridad de los contingentes castrenses.",
-            "Como resultado, los corredores viales entre centros poblados han quedado desprovistos de mantenimiento preventivo, señalización nocturna y patrullaje de tránsito. Los organismos de rescate locales carecen de equipamiento pesado e insumos, dependiendo en gran medida de organizaciones de voluntarios que operan sin los recursos adecuados para intervenir con rapidez."
-          ]
-        },
-        {
-          "heading": "Quién gana y quién pierde",
-          "paragraphs": [
-            "La población civil asume el costo directo de esta fragilidad estructural, viéndose expuesta a peligros constantes en la movilidad cotidiana y a una baja capacidad de atención médica de urgencia. La junta militar sufre un desgaste en su narrativa de control institucional, demostrando ineficiencia para garantizar la seguridad vial incluso en las proximidades de Mandalay, la segunda ciudad del país.",
-            "Por su parte, los grupos de oposición armada utilizan el colapso de las funciones estatales básicas para reforzar sus argumentos sobre la incapacidad de la junta militar para gobernar el país."
-          ]
-        },
-        {
-          "heading": "Qué vigilar",
-          "paragraphs": [
-            "Corresponderá observar la respuesta ciudadana e insatisfacción social en Mandalay ante la falta de equipamiento en las unidades de rescate. Asimismo, será relevante dar seguimiento a la asignación de recursos estatales en materia de infraestructura durante los próximos meses."
-          ]
-        }
-      ],
-      "tags": [
-        "Myanmar",
-        "Mandalay",
-        "Conflicto",
-        "Infraestructura",
-        "Junta Militar"
-      ],
-      "sources": [
-        {
-          "name": "Euronews en Español",
-          "title": "Al menos 24 muertos al caer un autobús con estudiantes y profesores por un barranco en Myanmar",
-          "url": "https://es.euronews.com/2026/11/30/al-menos-24-muertos-al-caer-un-autobus-con-estudiantes-y-profesores-por-un-barranco-en-mya"
-        },
-        {
-          "name": "Euronews.com",
-          "title": "Myanmar: 24 muertos tras caer un bus con estudiantes por un barranco",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeGFKNmZvSHc0Mm9SQ3BGekxSY1B2eTROQzBFSmJjTzlOSDJrSFJNLThxVFRtem5pcGF5ZVZJVXlGRVMwQ3ktSzNnajMzbUdRb3JZemRqT0s0ZkZac0kycXBjT1JEMDZ5Q1FGeFpaUWhyaXBjWEFoNE94MF9sbXdLY2hXZmVBUTV5RHJENzk3b2FrLVVzdXFaWV9Ecmp5Y1FYZjJ3WHpPcjBjUmRzaDFMd21KWlFfb2RhY3k0TmJzTmRiM1E?oc=5"
-        },
-        {
-          "name": "elconurbano.com.ar",
-          "title": "Al menos 24 muertos al caer un autobús escolar por un barranco en Birmania",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ1pBMmVOeWY5bjhNSVJQQndBQnhGSFdRZHJpTEg2ZEhyMDhKUVc2NzRwR2dsTU1sWGZjRy1tUnZ0WkRBRUdLd1ppRFdfQ1RvaDJrY0hodl9Vc2hiajBCOTBEQkNSWlRaQU5xRGhjTDc2SmNBN3BvSUVXSVR5d1kwWXJRd1ZDdzQ4dElvUTNqeXRWemRKT0lRWmNGVXZJWUU?oc=5"
-        },
-        {
-          "name": "Infobae",
-          "title": "Al menos nueve muertos y casi 30 heridos tras caer un autobús en un barranco en el centro del país",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPT2ZrZUFVUk1MX3BYRjd4UzZOQ3ZEWGVIWW9fRUFaaGZUVEZVUFBLNG5uX0pPWVFmRko4TVFkNnh6T3hyMVJHVXBtRWk1eG5reWNvZkh5TldnR29reENKSkpBbldkdXcxTW1fU0NlRFE0MUZSR0J5OTdpNlRyY1ZOdUtGTV9SWkdfVHI4Yms0aWV2WTJTc1ZBUTZXa0x5Mkp5QklGU0VhelNaMmRxX1pKeHZYNVQ5T2xITEFUSXV4LURMWHJ2UDB6YmMyNXl4YUxwU1JwY3RlN3M1eldsTlF1YUp2NkxLd9IBgAJBVV95cUxNcXpCUkYzNEVBMWhCMDVLcGVvT01tamhXTU5QNlNKSnFXUGk2dlpIQjcwMmV5NC1oSEpwN3EyRFlTWEVaeE1CdS14SVMxaFB0SGxvQ1JUeTloR1lUYUcySjZBS2JXMHlXLXNIS0tHckx4cGFiTmQ1Ti0zdGRiRUpxRHZDTlRBbzlXUW5hc2xOLUIySklFaXNkb0JmTWZHZnRodkItbDFDLUFHZjNXTXAyUnU4TjJWckppYkRYY1Bra2Q3cjBvZ2ktNk5wVDE0Z0RyMzV5SE1zcDFIN0JTbHhGNmE1ekU0SV9HSGFKYTJpRk5yaGVJWjdHRzQxaUpkVXEy?oc=5"
-        },
-        {
-          "name": "El Comentario",
-          "title": "Al menos 10 muertos y 110 heridos por explosión cerca de una escuela en Afganistán",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NczZOSGVMVXRKdXNiNXduZFllRWhLNXJmWUZlLWpqRTFNZTBKWVZ0ZG9mdnhHWU1aelliTjJQNTRvV0RURXhVZEJsY2JtTnM?oc=5"
-        }
-      ],
-      "wordCount": 502
-    },
-    "videoScript": {
-      "hook": "¿Es un simple accidente vial o el síntoma de un Estado colapsado?",
-      "beats": [
-        "Un autobús con 38 personas cayó por un barranco en Myanmar dejando 24 personas fallecidas.",
-        "La tragedia ocurrió en la ruta entre Pyin Oo Lwin y Mandalay al regresar de un evento.",
-        "Y aquí viene lo interesante: el abandono de las carreteras refleja el colapso estatal tras el golpe de 2021."
-      ],
-      "close": "Lee el análisis geopolítico completo en el enlace de nuestro perfil."
-    },
-    "rawImageUrl": "https://images.euronews.com/articles/stories/10/01/36/83/1200x675_cmsv2_738f11d0-b377-5008-840b-f728001270b0-10013683.jpg",
-    "status": "published",
-    "createdAt": "2026-11-30T08:58:36.005Z",
-    "cardImageUrl": "/news-cards/news-pjowrfcpt-1796029116006.jpg",
-    "reelCoverUrl": "/news-cards/news-pjowrfcpt-1796029118206-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-pjowrfcpt-1796029118720-ig.jpg",
-    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/tragedia-vial-myanmar-expone-deterioro-institucional-62pu/",
-    "publishedAt": "2026-11-30T09:02:08.202Z"
   }
 ]
