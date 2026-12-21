@@ -1,5 +1,83 @@
 [
   {
+    "slug": "ataque-dron-irak-expone-fragilidad-control-bx2y",
+    "path": "noticias/ataque-dron-irak-expone-fragilidad-control-bx2y/",
+    "title": "Un ataque con dron en Irak expone la fragilidad del control estatal en el sur",
+    "headline": "ATAQUE CON DRON EN IRAK ELIMINA A COMANDANTE DE KATAIB HEZBOLLAH",
+    "dek": "La muerte de un jefe de Kataib Hezbollah y tres asesores iraniés dinamita los intentos de Bagdad por regular a las milicias. La operación militar estadounidense deja al primer ministro al-Zaidi en una encrucijada diplomática.",
+    "category": "SEGURIDAD & DEFENSA",
+    "sourceName": "DW News",
+    "image": "img/ataque-dron-irak-expone-fragilidad-control-bx2y.jpg",
+    "photo": "img/ataque-dron-irak-expone-fragilidad-control-bx2y-foto.jpg",
+    "publishedAt": "2026-12-21T23:04:32.170Z",
+    "article": {
+      "slug": "ataque-dron-irak-expone-fragilidad-control-bx2y",
+      "title": "Un ataque con dron en Irak expone la fragilidad del control estatal en el sur",
+      "dek": "La muerte de un jefe de Kataib Hezbollah y tres asesores iraniés dinamita los intentos de Bagdad por regular a las milicias. La operación militar estadounidense deja al primer ministro al-Zaidi en una encrucijada diplomática.",
+      "keyFacts": [
+        "Cuatro personas resultaron calcinadas tras el impacto de un dron contra un vehículo que viajaba de Karbala a Basora.",
+        "Entre los fallecidos se encuentran un comandante de Kataib Hezbollah y 3 asesores iraniés vinculados a la Guardia Revolucionaria.",
+        "Un alto funcionario estadounidense citado por el portal Axios confirmó que Washington ejecutó el ataque contra elementos iraniés.",
+        "El primer ministro Ali al-Zaidi calificó el hecho como una flagrante violación del derecho internacional y ordenó una investigación oficial.",
+        "La agencia semi-oficial iraní Mehr confirmó que Teherán exigió explicaciones formales al gobierno de Bagdad."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Un ataque perpetrado por un vehículo aéreo no tripulado destruyó un automóvil que transitaba por la provincia de Dhi Qar, en la ruta que conecta Karbala con Basora en el sur de Irak. De acuerdo con informes de agencias internacionales como Reuters y Associated Press, cuatro cuerpos calcinados fueron recuperados del interior del automóvil tras incendiarse por el impacto.",
+            "Fuentes de la milicia proiraní Kataib Hezbollah confirmaron que en el ataque murió uno de sus comandantes militares. Asimismo, funcionarios citados por Associated Press y el consulado de Irán en Basora ratificaron la muerte de tres asesores ciudadanos de Irán vinculados a la Guardia Revolucionaria (IRGC). Por su parte, el portal estadounidense Axios citó a un alto funcionario de Washington que confirmó la responsabilidad de Estados Unidos en la operación dirigida contra objetivos iraniés."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El incidente ocurre en un momento de altísima tensión política en Bagdad. Apenas una semana antes del bombardeo, el primer ministro Ali al-Zaidi había anunciado públicamente que todas las facciones armadas del país debían someterse a la supervisión oficial del Estado a través de la organización gubernamental Hashed al-Shaabi.",
+            "Estados Unidos ha incrementado la presión sobre el gobierno iraquí para recortar los márgenes de maniobra de Teherán y desmantelar a los grupos armados respaldados por el régimen iraní. En respuesta al ataque, la comandancia de las fuerzas armadas de Irak declaró a través de su servicio de información de seguridad que no permitirá que el territorio nacional se convierta en una arena para el ajuste de cuentas entre potencias externas."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El punto ciego de este evento reside en el colapso práctico del decreto de integración militar promulgado por el primer ministro al-Zaidi. Mientras el gobierno iraquí intenta proyectar control institucional sobre las milicias, la acción unilateral de Estados Unidos demuestra que las fuerzas internacionales operan al margen de la estructura legal de Bagdad.",
+            "Al ejecutar a mandos militares en arterias clave de comunicación como la carretera Karbala-Basora, Washington ignora el canal institucional del gobierno iraquí, exponiendo que la soberanía proclamada por las autoridades centrales es inviable frente a la presencia operativa de la Guardia Revolucionaria iraní y la capacidad de fuego estadounidense."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Washington logra asestar un golpe táctico directo al aparato de inteligencia y mando operacional del IRGC y Kataib Hezbollah en el sur de Irak, enviando un mensaje claro de disuasión a las redes de influencia teheránicas.",
+            "El gran perdedor es el gobierno del primer ministro Ali al-Zaidi. Atrapado entre la exigencia de explicaciones diplomáticas enviada por Teherán a través de la agencia Mehr y la presión militar de Estados Unidos, el ejecutivo iraquí pierde credibilidad interna y ve erosionada su capacidad para unificar el mando de las fuerzas armadas."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Corresponde observar la respuesta táctica que las facciones de Kataib Hezbollah puedan desplegar contra posiciones estadounidenses en la región, así como el curso de la investigación oficial ordenada por las autoridades de Bagdad.",
+            "Asimismo, será clave monitorear si el pedido de explicaciones de Teherán deriva en una crisis diplomática formal con el gobierno iraquí o en un incremento de la presencia de la Guardia Revolucionaria en la frontera sur de Irak."
+          ]
+        }
+      ],
+      "tags": [
+        "Irak",
+        "Kataib Hezbollah",
+        "Estados Unidos",
+        "Irán",
+        "Dhi Qar",
+        "Geopolítica"
+      ],
+      "sources": [
+        {
+          "name": "DW News",
+          "title": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
+          "url": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "wordCount": 550
+    },
+    "blindSpot": "El ataque selectivo expone el fracaso de la directiva lanzada por el primer ministro Ali al-Zaidi para integrar a las milicias proiraníes bajo control estatal. Mientras Washington realiza ejecuciones extrajudiciales en suelo iraquí sin coordinar con Bagdad, la soberanía territorial del país queda pulverizada entre los intereses de Teherán y la estrategia de contención estadounidense."
+  },
+  {
     "slug": "deriva-creativa-inteligencia-artificial-cuando-agentes-6wyp",
     "path": "noticias/deriva-creativa-inteligencia-artificial-cuando-agentes-6wyp/",
     "title": "La deriva creativa de la inteligencia artificial: cuando los agentes eligen su propio destino",

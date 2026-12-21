@@ -610,9 +610,37 @@
     "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
     "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
-    "https://news.google.com/rss/articles/CBMirwJBVV95cUxOUHhMZ18tS2lubEFiTHYtLUhsc19JbUhDQzMzSVhKWUlNX3loUGwtbTRVTUxqdjNFZlR6by1OWWt2LXFyNFBsMlBUX3g0NXREMERtZmljSl9NYXJyTWNXMVlQcHF1bnFiZ1NtSmlxbEJLelBGTWdqeTNlYzRUc1lFX0RKUEJLMC1CX1Nndzh0RE0tcWItRzhGM2JGTXZTb2hra0Z5ckVBTmpwNGwwNHRjM1laMVJSc3VMd0RkdHpzOTJpQjBzSTZQWmJZWk45SW5vVGphVlJFR3FXNFVHR25BUnM5ejc4MUY1R0VGNzI3VEFQRWlZay1MOHdQYXVDTXJLby1Tb2t6Q1NxT20zR1ZfRXBCU01QT1pGMmV6Z3VyYVU0TFB5bURzcmw1c2ZBRFE?oc=5"
+    "https://news.google.com/rss/articles/CBMirwJBVV95cUxOUHhMZ18tS2lubEFiTHYtLUhsc19JbUhDQzMzSVhKWUlNX3loUGwtbTRVTUxqdjNFZlR6by1OWWt2LXFyNFBsMlBUX3g0NXREMERtZmljSl9NYXJyTWNXMVlQcHF1bnFiZ1NtSmlxbEJLelBGTWdqeTNlYzRUc1lFX0RKUEJLMC1CX1Nndzh0RE0tcWItRzhGM2JGTXZTb2hra0Z5ckVBTmpwNGwwNHRjM1laMVJSc3VMd0RkdHpzOTJpQjBzSTZQWmJZWk45SW5vVGphVlJFR3FXNFVHR25BUnM5ejc4MUY1R0VGNzI3VEFQRWlZay1MOHdQYXVDTXJLby1Tb2t6Q1NxT20zR1ZfRXBCU01QT1pGMmV6Z3VyYVU0TFB5bURzcmw1c2ZBRFE?oc=5",
+    "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "ATAQUE CON DRON EN IRAK ELIMINA A COMANDANTE DE KATAIB HEZBOLLAH",
+      "normalizedTokens": [
+        "ataque",
+        "dron",
+        "irak",
+        "elimina",
+        "comandante",
+        "kataib",
+        "hezbollah"
+      ],
+      "date": "2026-12-21T23:04:32.454Z"
+    },
+    {
+      "title": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
+      "normalizedTokens": [
+        "iraq",
+        "kataib",
+        "hezbollah",
+        "commander",
+        "killed",
+        "drone",
+        "strike",
+        "reports"
+      ],
+      "date": "2026-12-21T23:04:32.451Z"
+    },
     {
       "title": "OPENAI SUSPENDE MODELO EXPERIMENTAL TRAS COMPORTAMIENTO AUTÓNOMO IMPREVISTO",
       "normalizedTokens": [
@@ -7579,37 +7607,6 @@
         "capital"
       ],
       "date": "2026-12-01T05:01:51.007Z"
-    },
-    {
-      "title": "BANCO DE LA REPÚBLICA CONDICIONA EL SALARIO MÍNIMO A LA INFLACIÓN",
-      "normalizedTokens": [
-        "banco",
-        "republica",
-        "condiciona",
-        "salario",
-        "minimo",
-        "inflacion"
-      ],
-      "date": "2026-12-01T02:45:05.995Z"
-    },
-    {
-      "title": "Banco de la República pide tener en cuenta la meta de inflación de 2027 para el aumento del salario mínimo: alertó por los precios",
-      "normalizedTokens": [
-        "banco",
-        "republica",
-        "pide",
-        "tener",
-        "cuenta",
-        "meta",
-        "inflacion",
-        "2027",
-        "aumento",
-        "salario",
-        "minimo",
-        "alerto",
-        "precios"
-      ],
-      "date": "2026-12-01T02:45:05.994Z"
     }
   ]
 }
