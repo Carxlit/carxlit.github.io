@@ -603,9 +603,36 @@
     "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
     "https://elpais.com/us/2026-12-20/el-senado-de-ee-uu-aprueba-nuevos-controles-a-la-exportacion-de-chips-tras-el-escandalo-de-nvidia.html",
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbjV0RkM0RVQtYXZvdHhaWVNxV3lLU2xjSFQ1a0ZvWXFhTjRYYVYydVRNTU9ZWGF6REZ0bEF0SlpZU2VpNjR2MEpCd29wS0IwR094Ylk4SzBBTmw1S0FnMnNFYkNTcHhWdDZWdkpEQk93TW5DSmw5UWJZNi1XNi1YN1pzOUE1dWhfQy1nYnFjOVUtZGlKSmllVGpwY1otQW9CUjBKdVl3eFRhQXBPakpFb2xkQWI3TlJvYnZvcGkwTGQ3MFdzaUpPbHB5enFuSW5UWXo3QllPbnc2VFdWSXpYYU9qam45eE9GTjlF?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNzVmdlFZN0dsaWtGU0pldnFCN0c1Njlzb0U5d0Z1WUI5VEcxOHFLbHRVMmNVWTB1U0dJN1ZrMExhWE45bXNUTzRVTzlUUTFSVmg5ek1INU1CRS1NVm90aFlRSnR3S09lZ1AxcEhKcGhtOXBIY25fSDU4WGZsdjBvR0FmUWY3QmV3NEZnWmRDWUJjX0FWTUNHdHBqX0pkcHNNT2ROOXYxT1U?oc=5"
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNzVmdlFZN0dsaWtGU0pldnFCN0c1Njlzb0U5d0Z1WUI5VEcxOHFLbHRVMmNVWTB1U0dJN1ZrMExhWE45bXNUTzRVTzlUUTFSVmg5ek1INU1CRS1NVm90aFlRSnR3S09lZ1AxcEhKcGhtOXBIY25fSDU4WGZsdjBvR0FmUWY3QmV3NEZnWmRDWUJjX0FWTUNHdHBqX0pkcHNNT2ROOXYxT1U?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWFqb3VfdllXeFdQbkU4QmdPN0xVN0MwaGFDOVA2ZkZpLTZxWkhNdG45NURLcjVtZi1JVVB2a1NXbnk0dVBjZkxTclFrWFc5Z3hENjhvV1NYak90UXlrbDFCU1E5ZjNRT0s0SVRwX1hPUTFEN25XR0hWdGRkcTdBb2xHZEhxSk5wbGs4eGVIMnpSQjJQVDJiTUVmOWRpbnoxYS1OLUYwbVAydw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "EL SENADO DE EE. UU. APRUEBA NUEVOS CONTROLES A LA EXPORTACIÓN DE CHIPS",
+      "normalizedTokens": [
+        "senado",
+        "aprueba",
+        "nuevos",
+        "controles",
+        "exportacion",
+        "chips"
+      ],
+      "date": "2026-12-21T02:09:10.929Z"
+    },
+    {
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "normalizedTokens": [
+        "senate",
+        "passes",
+        "export",
+        "control",
+        "legislation",
+        "amid",
+        "nvidia",
+        "concerns"
+      ],
+      "date": "2026-12-21T02:09:10.927Z"
+    },
     {
       "title": "CIBERATAQUE GUBERNAMENTAL EN AUSTRALIA EXPONE VULNERABILIDADES DE INFRAESTRUCTURA CRÍTICA",
       "normalizedTokens": [
@@ -7590,33 +7617,6 @@
         "amazon"
       ],
       "date": "2026-11-30T11:16:52.945Z"
-    },
-    {
-      "title": "ESTADOS UNIDOS RETIRA  DE TSUNAMI TRAS SISMO EN ALASKA",
-      "normalizedTokens": [
-        "estados",
-        "unidos",
-        "retira",
-        "tsunami",
-        "sismo",
-        "alaska"
-      ],
-      "date": "2026-11-30T10:34:00.821Z"
-    },
-    {
-      "title": "Alaska tsunami advisory lifted after powerful 7.5 magnitude offshore quake",
-      "normalizedTokens": [
-        "alaska",
-        "tsunami",
-        "advisory",
-        "lifted",
-        "after",
-        "powerful",
-        "magnitude",
-        "offshore",
-        "quake"
-      ],
-      "date": "2026-11-30T10:34:00.819Z"
     }
   ]
 }

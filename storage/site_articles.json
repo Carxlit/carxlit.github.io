@@ -1,5 +1,106 @@
 [
   {
+    "slug": "senado-estados-unidos-endurece-control-sobre-tyb2",
+    "path": "noticias/senado-estados-unidos-endurece-control-sobre-tyb2/",
+    "title": "El Senado de Estados Unidos endurece el control sobre los chips de inteligencia artificial tras el escándalo de Nvidia",
+    "headline": "EL SENADO DE EE. UU. APRUEBA NUEVOS CONTROLES A LA EXPORTACIÓN DE CHIPS",
+    "dek": "El Congreso estadounidense aprobó un paquete de restricciones a la exportación de tecnología avanzada, utilizando la polémica en torno al gigante de los semiconductores para redibujar el tablero geopolítico global.",
+    "category": "ECONOMÍA GLOBAL",
+    "sourceName": "Nikkei Asia",
+    "image": "img/senado-estados-unidos-endurece-control-sobre-tyb2.jpg",
+    "photo": "img/senado-estados-unidos-endurece-control-sobre-tyb2-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "HgRTy572JU0",
+      "title": "Senate Passes Bill to Tighten AI Chip Export Controls",
+      "channel": "Bloomberg Podcasts"
+    },
+    "publishedAt": "2026-12-21T02:09:10.709Z",
+    "article": {
+      "slug": "senado-estados-unidos-endurece-control-sobre-tyb2",
+      "title": "El Senado de Estados Unidos endurece el control sobre los chips de inteligencia artificial tras el escándalo de Nvidia",
+      "dek": "El Congreso estadounidense aprobó un paquete de restricciones a la exportación de tecnología avanzada, utilizando la polémica en torno al gigante de los semiconductores para redibujar el tablero geopolítico global.",
+      "keyFacts": [
+        "El Senado de EE. UU. aprobó el paquete legislativo de control de exportaciones a primera hora del domingo.",
+        "La legislación incorpora el AI Overwatch Act, el Chip Security Act y el Match Act.",
+        "El texto presiona a los aliados de EE. UU. para restringir la venta y mantenimiento de equipos de la neerlandesa ASML.",
+        "La Cámara de Representantes tiene previsto votar la iniciativa el lunes para su posterior firma presidencial."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El Senado de Estados Unidos aprobó un paquete de leyes de control de exportaciones de chips tras una intensa presión política sobre los legisladores para frenar el acceso de China a la tecnología estadounidense. La medida salió adelante a primera hora del domingo, impulsada por la controversia generada en torno al fabricante Nvidia y a su consejero delegado, Jensen Huang.",
+            "La legislación aprobada transfiere al Congreso competencias directas sobre las exportaciones de semiconductores avanzados, endurece los requisitos para que las empresas rastreen sus productos y eviten el contrabando, y exige a los aliados internacionales que limiten aún más la venta de maquinaria de fabricación de chips, incluyendo los equipos de litografía DUV de la compañía neerlandesa ASML."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El paquete legislativo unifica las versiones de la Ley AI Overwatch, la Ley de Seguridad de Chips y la Ley Match, tres iniciativas que los legisladores mantenían estancadas hasta que el fracaso de la ley anual de defensa aceleró su tramitación conjunta. Los impulsores de la medida defienden que estas restricciones son imprescindibles para preservar la supremacía tecnológica estadounidense frente a Pekín, especialmente tras revelarse indicios de que entidades chinas han adquirido semiconductores de Nvidia.",
+            "Durante las recientes audiencias en el comité bancario del Senado, los legisladores interrogaron al secretario de Comercio, Howard Lutnick, sobre la eficacia de los controles existentes. Paralelamente, el consejero delegado de Nvidia, Jensen Huang, admitió haber mantenido una relación con Alice Huang, exdirectiva de Megaspeed, una empresa que adquirió miles de millones de dólares en chips avanzados de Nvidia y que es investigada por supuestos vínculos con la inteligencia china."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Aunque la narrativa pública sitúa el debate en el terreno de la seguridad nacional y la contención de una potencia rival, el fondo de la cuestión revela una pugna por el control institucional de la política industrial. El liderazgo demócrata en el Senado, representado por Chuck Schumer, calificó abiertamente la ley como un aviso directo a Jensen Huang para anteponer la seguridad nacional a los beneficios corporativos.",
+            "La velocidad de tramitación expone que el escándalo corporativo sirvió como el catalizador político necesario para sortear los debates técnicos habituales. Al mismo tiempo, la exigencia de alinear a los socios extranjeros impone un coste regulatorio que trasciende las fronteras de Estados Unidos, obligando a los aliados comerciales a subordinar su autonomía económica a la estrategia de Washington."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este nuevo equilibrio de poder, los legisladores de ambos partidos que impulsan una política exterior de confrontación tecnológica consolidan su capacidad de supervisión sobre las corporaciones privadas. El bloque favorable a un intervencionismo estricto gana herramientas legales directas para vetar mercados internacionales.",
+            "Por el contrario, los grandes fabricantes de semiconductores como Nvidia ven erosionada su autonomía operativa y su margen de beneficio en mercados clave. Del mismo modo, los fabricantes europeos de maquinaria de precisión, como ASML, asumen el coste de una legislación extraterritorial que limita sus opciones comerciales sin mediar un acuerdo multilateral consensuado."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "El siguiente paso crítico se desarrollará en la Cámara de Representantes, donde se espera una votación rápida este lunes para remitir la ley al presidente Donald Trump y proceder a su promulgación definitiva. Es necesario observar la capacidad real de cumplimiento que exigirá el Departamento de Comercio y la reacción de los gobiernos europeos ante la presión para bloquear el mantenimiento de equipos tecnológicos avanzados en terceros países."
+          ]
+        }
+      ],
+      "tags": [
+        "Semiconductores",
+        "Nvidia",
+        "Estados Unidos",
+        "China",
+        "ASML"
+      ],
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "title": "US Senate passes export-control legislation amid Nvidia concerns",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWFqb3VfdllXeFdQbkU4QmdPN0xVN0MwaGFDOVA2ZkZpLTZxWkhNdG45NURLcjVtZi1JVVB2a1NXbnk0dVBjZkxTclFrWFc5Z3hENjhvV1NYak90UXlrbDFCU1E5ZjNRT0s0SVRwX1hPUTFEN25XR0hWdGRkcTdBb2xHZEhxSk5wbGs4eGVIMnpSQjJQVDJiTUVmOWRpbnoxYS1OLUYwbVAydw?oc=5"
+        },
+        {
+          "name": "AFP.com",
+          "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PaXh3bWYxT252M1o2dmJEZzZNTFhoaEVhalZIbWtrQ1ZGX1Y3OENOX080d1hkVXNLeGNobW1PdHNaQ2x1Z21Bc2pfcw?oc=5"
+        },
+        {
+          "name": "La Nación",
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzZQR3dEaHA2MVdkLURTVFhVSm5mWEUtUDhfcThiQ3VFcmowYjRxUXlCTUdZczZqWFlkaHFKTnh6REQ2UVItU0o0THVfSlQ1TU1xblFQdGo3MVNRUEFNZ2ktMGVFVlM5d2tNS2RSaWlqQ0NyWTFLU1RQZnV5cC1NYVJUcnpPLUUxTHRtUVpXVWdoMm1xOUl2V1ZCOGV0d2JCS1p6Z2Fza2lFMjZSNVQ4TzEyNmppQjFyRDE1N0s3dUtVWVlyM0tv?oc=5"
+        },
+        {
+          "name": "Howl.link",
+          "title": "El Senado de EE. UU. aprueba un paquete de leyes de control de exportaciones de chips",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5uWDY3WU1PdFlSUGU5MlhxSnVSWTdOck5TcWxyenNlZTMxYTNJcDlIeENZbXJzZnduZ1I4?oc=5"
+        },
+        {
+          "name": "El Ecosistema Startup",
+          "title": "Senado de EE.UU. aprueba 3 leyes de control de chips de IA",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzFpZ3o1dnhxWHktSDRFalRUdlZXQTZ5QVExRWxjTFdmT09yZ1BPZW9VaGpsdDlyTVh0Tmx5bkcxT0QtcUNpckpmZTNwRVpCVFZVV182c1EzbHQybnJQUVhJMkN0c0xvZmtMcjNCQnlJMUpYSUI0TVdmMDctd0RabXFBUXM0NlBkYWUySl85Q2Radw?oc=5"
+        }
+      ],
+      "wordCount": 581
+    },
+    "blindSpot": "Mientras la retórica oficial se centra en la seguridad nacional y la carrera de la superinteligencia frente a Pekín, el verdadero motor de esta legislación exprés es el control político sobre el sector tecnológico tras el escándalo de Nvidia. La medida traslada además el coste regulatorio y comercial a los aliados de EE. UU., obligando a firmas como la neerlandesa ASML a subordinar sus intereses comerciales a la estrategia de Washington."
+  },
+  {
     "slug": "ciberataques-australia-exponen-vulnerabilidades-entre-seguridad-h7qr",
     "path": "noticias/ciberataques-australia-exponen-vulnerabilidades-entre-seguridad-h7qr/",
     "title": "Ciberataques en Australia exponen las vulnerabilidades entre la seguridad nacional y el comercio",

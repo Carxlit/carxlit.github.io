@@ -1,9 +1,4 @@
 {
-  "52500fb7622c0238:ffntaqwof": {
-    "relevant": true,
-    "reason": "La imagen muestra el logotipo de Microsoft, la compañía protagonista del titular sobre el fallo digital.",
-    "at": "2026-11-13T11:02:46.093Z"
-  },
   "7c74ab30c3e13a7b:tbjysz8bw": {
     "relevant": true,
     "reason": "La imagen muestra la fachada de la sede del Banco Central de Venezuela, institución protagonista del titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a un funcionario del gobierno australiano, adecuado para una noticia sobre un ciberataque gubernamental en Australia.",
     "at": "2026-12-21T01:09:39.323Z"
+  },
+  "f61c8a03f995ec03:600ama8f4": {
+    "relevant": true,
+    "reason": "muestra una sala de comisiones del Senado de EE. UU. durante una comparecencia oficial rodeada de medios de comunicación.",
+    "at": "2026-12-21T02:09:07.961Z"
   }
 }
