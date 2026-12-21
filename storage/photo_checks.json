@@ -1,9 +1,4 @@
 {
-  "83e3c83941df20f4:f9hswdhko": {
-    "relevant": false,
-    "reason": "La imagen muestra un montaje falso de Delcy Rodríguez junto a Donald Trump con banderas de EE. UU. y Venezuela, no un evento de la COP31 ni la Cumbre del Clima en Antalya.",
-    "at": "2026-11-13T15:00:22.255Z"
-  },
   "656981b9f99f5c54:f9hswdhko": {
     "relevant": true,
     "reason": "Muestra a Delcy Rodríguez saludando y firmando en la COP31 de Antalya, reflejando el contexto de la cumbre mencionada en la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra un cementerio inundado y cubierto de lodo, lo cual ilustra visualmente los graves efectos de las inundaciones en la costa ecuatoriana mencionados en el contexto.",
     "at": "2026-12-21T05:31:57.856Z"
+  },
+  "287c4c97462cb478:vis21vixh": {
+    "relevant": true,
+    "reason": "la imagen muestra un retrato de Frankie Valli, el sujeto principal del titular.",
+    "at": "2026-12-21T06:49:02.310Z"
   }
 }

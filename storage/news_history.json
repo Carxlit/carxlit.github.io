@@ -607,9 +607,37 @@
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWFqb3VfdllXeFdQbkU4QmdPN0xVN0MwaGFDOVA2ZkZpLTZxWkhNdG45NURLcjVtZi1JVVB2a1NXbnk0dVBjZkxTclFrWFc5Z3hENjhvV1NYak90UXlrbDFCU1E5ZjNRT0s0SVRwX1hPUTFEN25XR0hWdGRkcTdBb2xHZEhxSk5wbGs4eGVIMnpSQjJQVDJiTUVmOWRpbnoxYS1OLUYwbVAydw?oc=5",
     "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
     "https://www.france24.com/es/am%C3%A9rica-latina/20261221-ecuador-reporta-85-muertos-unos-300-000-afectados-y-varios-desaparecidos-por-el-fen%C3%B3meno-de-el-ni%C3%B1o",
-    "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19"
+    "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
+    "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "MUERE FRANKIE VALLI VOCALISTA DE THE FOUR SEASONS",
+      "normalizedTokens": [
+        "muere",
+        "frankie",
+        "valli",
+        "vocalista",
+        "the",
+        "four",
+        "seasons"
+      ],
+      "date": "2026-12-21T06:49:05.761Z"
+    },
+    {
+      "title": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+      "normalizedTokens": [
+        "frankie",
+        "valli",
+        "lead",
+        "singer",
+        "the",
+        "four",
+        "seasons",
+        "dies"
+      ],
+      "date": "2026-12-21T06:49:05.759Z"
+    },
     {
       "title": "EL FENÓMENO DE EL NIÑO DUPLICA SU LETALIDAD EN ECUADOR",
       "normalizedTokens": [
@@ -7569,31 +7597,6 @@
         "far"
       ],
       "date": "2026-11-30T23:03:51.737Z"
-    },
-    {
-      "title": "SISMO DE 6.8 EN CHIAPAS ACTIVA PROTOCOLOS NACIONALES",
-      "normalizedTokens": [
-        "sismo",
-        "chiapas",
-        "activa",
-        "protocolos",
-        "nacionales"
-      ],
-      "date": "2026-11-30T14:54:34.851Z"
-    },
-    {
-      "title": "Gobierno de México activa protocolos de revisión en todos los estados tras sismo de 6.8 en Chiapas",
-      "normalizedTokens": [
-        "gobierno",
-        "mexico",
-        "activa",
-        "protocolos",
-        "revision",
-        "estados",
-        "sismo",
-        "chiapas"
-      ],
-      "date": "2026-11-30T14:54:34.849Z"
     }
   ]
 }
