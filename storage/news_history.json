@@ -606,9 +606,36 @@
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNzVmdlFZN0dsaWtGU0pldnFCN0c1Njlzb0U5d0Z1WUI5VEcxOHFLbHRVMmNVWTB1U0dJN1ZrMExhWE45bXNUTzRVTzlUUTFSVmg5ek1INU1CRS1NVm90aFlRSnR3S09lZ1AxcEhKcGhtOXBIY25fSDU4WGZsdjBvR0FmUWY3QmV3NEZnWmRDWUJjX0FWTUNHdHBqX0pkcHNNT2ROOXYxT1U?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWFqb3VfdllXeFdQbkU4QmdPN0xVN0MwaGFDOVA2ZkZpLTZxWkhNdG45NURLcjVtZi1JVVB2a1NXbnk0dVBjZkxTclFrWFc5Z3hENjhvV1NYak90UXlrbDFCU1E5ZjNRT0s0SVRwX1hPUTFEN25XR0hWdGRkcTdBb2xHZEhxSk5wbGs4eGVIMnpSQjJQVDJiTUVmOWRpbnoxYS1OLUYwbVAydw?oc=5",
     "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
-    "https://www.france24.com/es/am%C3%A9rica-latina/20261221-ecuador-reporta-85-muertos-unos-300-000-afectados-y-varios-desaparecidos-por-el-fen%C3%B3meno-de-el-ni%C3%B1o"
+    "https://www.france24.com/es/am%C3%A9rica-latina/20261221-ecuador-reporta-85-muertos-unos-300-000-afectados-y-varios-desaparecidos-por-el-fen%C3%B3meno-de-el-ni%C3%B1o",
+    "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19"
   ],
   "processedSignatures": [
+    {
+      "title": "EL FENÓMENO DE EL NIÑO DUPLICA SU LETALIDAD EN ECUADOR",
+      "normalizedTokens": [
+        "fenomeno",
+        "nino",
+        "duplica",
+        "letalidad",
+        "ecuador"
+      ],
+      "date": "2026-12-21T05:32:01.923Z"
+    },
+    {
+      "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
+      "normalizedTokens": [
+        "ecuador",
+        "nino",
+        "related",
+        "flood",
+        "death",
+        "toll",
+        "more",
+        "than",
+        "doubles"
+      ],
+      "date": "2026-12-21T05:32:01.921Z"
+    },
     {
       "title": "EL FENÓMENO DE EL NIÑO DEVASTA LA INFRAESTRUCTURA ECUATORIANA",
       "normalizedTokens": [
@@ -7567,41 +7594,6 @@
         "chiapas"
       ],
       "date": "2026-11-30T14:54:34.849Z"
-    },
-    {
-      "title": "SANTA CRUZ EXCEPCIONA LEYES AMBIENTALES PARA INVERSIÓN PATAGÓNICA EMIRATÍ",
-      "normalizedTokens": [
-        "santa",
-        "cruz",
-        "excepciona",
-        "leyes",
-        "ambientales",
-        "inversion",
-        "patagonica",
-        "emirati"
-      ],
-      "date": "2026-11-30T13:49:28.295Z"
-    },
-    {
-      "title": "Un millonario emiratí quiere hacer un hotel frente al famoso glaciar Perito Moreno; el gobierno local ya autorizó la venta del terreno",
-      "normalizedTokens": [
-        "millonario",
-        "emirati",
-        "quiere",
-        "hacer",
-        "hotel",
-        "frente",
-        "famoso",
-        "glaciar",
-        "perito",
-        "moreno",
-        "gobierno",
-        "local",
-        "autorizo",
-        "venta",
-        "terreno"
-      ],
-      "date": "2026-11-30T13:49:28.292Z"
     }
   ]
 }

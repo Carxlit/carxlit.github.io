@@ -1,9 +1,4 @@
 {
-  "f98d4395447b6a0a:rdek868tj": {
-    "relevant": true,
-    "reason": "La imagen muestra a Dmitry Peskov, portavoz del Kremlin, institución mencionada centralmente en el contexto de la noticia.",
-    "at": "2026-11-13T13:57:06.542Z"
-  },
   "83e3c83941df20f4:f9hswdhko": {
     "relevant": false,
     "reason": "La imagen muestra un montaje falso de Delcy Rodríguez junto a Donald Trump con banderas de EE. UU. y Venezuela, no un evento de la COP31 ni la Cumbre del Clima en Antalya.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a personas siendo rescatadas en bote durante una inundación grave, lo cual ilustra adecuadamente los efectos del fenómeno climático en Ecuador mencionados en la n",
     "at": "2026-12-21T05:02:33.098Z"
+  },
+  "3c045b7cb7f31e85:jqcbnfzin": {
+    "relevant": true,
+    "reason": "La imagen muestra un cementerio inundado y cubierto de lodo, lo cual ilustra visualmente los graves efectos de las inundaciones en la costa ecuatoriana mencionados en el contexto.",
+    "at": "2026-12-21T05:31:57.856Z"
   }
 }

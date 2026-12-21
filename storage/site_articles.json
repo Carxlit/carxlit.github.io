@@ -1,5 +1,100 @@
 [
   {
+    "slug": "crisis-climatica-ecuador-expone-riesgo-estructural-k83m",
+    "path": "noticias/crisis-climatica-ecuador-expone-riesgo-estructural-k83m/",
+    "title": "La crisis climática en Ecuador expone el riesgo estructural de la región andina",
+    "headline": "EL FENÓMENO DE EL NIÑO DUPLICA SU LETALIDAD EN ECUADOR",
+    "dek": "El reciente incremento de víctimas fatales por las lluvias en Ecuador evidencia una vulnerabilidad que trasciende la emergencia humanitaria y amenaza la estabilidad económica transfronteriza.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "France 24",
+    "image": "img/crisis-climatica-ecuador-expone-riesgo-estructural-k83m.jpg",
+    "photo": "img/crisis-climatica-ecuador-expone-riesgo-estructural-k83m-foto.jpg",
+    "publishedAt": "2026-12-21T05:32:01.720Z",
+    "article": {
+      "slug": "crisis-climatica-ecuador-expone-riesgo-estructural-k83m",
+      "title": "La crisis climática en Ecuador expone el riesgo estructural de la región andina",
+      "dek": "El reciente incremento de víctimas fatales por las lluvias en Ecuador evidencia una vulnerabilidad que trasciende la emergencia humanitaria y amenaza la estabilidad económica transfronteriza.",
+      "keyFacts": [
+        "El número de fallecidos por inundaciones recientes ascendió a 19 en una localidad costera de Ecuador.",
+        "El acumulado de muertes relacionadas con el clima desde el mes de agosto llegó a 85.",
+        "Las inundaciones han afectado a ciudades tanto en Ecuador como en Perú, según reportes de AFP.com.",
+        "Periodistas locales en Manabí alertaron que la situación actual en Ecuador sirve como una señal de alerta para las condiciones climáticas en Perú."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Las lluvias torrenciales vinculadas al fenómeno climático de El Niño han devastado zonas de la costa ecuatoriana por segunda vez en un periodo de dos semanas. Según los informes de France 24 y agencias internacionales, el recuento oficial de fallecidos en una localidad costera afectada se elevó a 19, mientras los equipos de rescate continúan con la búsqueda de una persona reportada como desaparecida.",
+            "Este nuevo episodio eleva a 85 el número total de muertes asociadas a eventos meteorológicos extremos en el país sudamericano desde el inicio de la temporada en el mes de agosto. La magnitud de las precipitaciones ha provocado el colapso temporal de zonas urbanas y el aislamiento de comunidades vulnerables."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El fenómeno de El Niño altera periódicamente los patrones de precipitaciones en la región occidental de Sudamérica, generando desbordamientos de ríos e inundaciones masivas. Coberturas corroboradas por medios como La Nación y AFP.com confirman que las precipitaciones no se limitan al territorio ecuatoriano, sino que extienden sus efectos destructivos hacia ciudades de Perú, evidenciando un patrón climático regional que afecta simultáneamente a ambos países.",
+            "Por su parte, plataformas especializadas como IQAir han emitido alertas sobre la calidad del aire y las condiciones ambientales derivadas de la acumulación de agua y lodo en las zonas siniestradas, complicando aún más la recuperación sanitaria de las áreas golpeadas."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la cobertura informativa tradicional se concentra en el recuento de daños y en las labores de rescate inmediato, los aspectos geopolíticos y económicos de fondo pasan desapercibidos. Voces locales, como la del periodista Paul Panta desde la provincia de Manabí en declaraciones recogidas por Exitosa Noticias, advierten que la crisis ecuatoriana constituye una advertencia directa sobre el impacto que enfrentará Perú debido a condiciones climáticas similares.",
+            "La falta de coordinación institucional transfronteriza y la ausencia de planes de adaptación conjunta revelan que los gobiernos de la región tratan estos desastres como emergencias aisladas y no como riesgos sistémicos recurrentes que deterioran la estabilidad fiscal y la seguridad alimentaria."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este escenario, las poblaciones de la franja costera y los sectores agrícolas de pequeña escala asumen el costo humano y financiero más alto, perdiendo medios de subsistencia y enfrentando una lenta recuperación. Los gobiernos locales, con presupuestos limitados, absorben el desgaste político y fiscal de la crisis.",
+            "Por otro lado, los sectores orientados a la gestión de emergencias y la reconstrucción de infraestructura absorben flujos extraordinarios de recursos, mientras que la falta de previsión estructural perpetúa la dependencia de fondos de contingencia en lugar de inversiones preventivas de largo plazo."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es fundamental monitorear la evolución de los indicadores climáticos en la cuenca del Pacífico y la respuesta operativa de los gobiernos de Ecuador y Perú ante la persistencia de las lluvias. Cualquier alteración en las cadenas logísticas agrícolas de la región tendrá repercusiones directas sobre los precios internos y la estabilidad macroeconómica de ambos países."
+          ]
+        }
+      ],
+      "tags": [
+        "Ecuador",
+        "El Nino",
+        "Inundaciones",
+        "Clima",
+        "Peru"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
+          "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19"
+        },
+        {
+          "name": "AFP.com",
+          "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LZEVodWFoSzVGVmxNVUE4TF9WNVUyM2JzR1M3QkRIZloxd3ZZTVl3LVM5aVVMemdKc2hMRUxGbmJMbWlKVEZpemdPTQ?oc=5"
+        },
+        {
+          "name": "La Nación",
+          "title": "The death toll in a coastal town in Ecuador battered by El Niño rains rises to 19",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNExFUkpJT1YxaXdBOEhZRS1iQWtDbXJ6WG9XVXM3RXNSLTJobWlqSEc0ZWZYVWxxM2hINjBTZl83R1ZMLXFUMm9mWk9RbkplYkw3LVNsNzIyY0dNb29GUXBlaWtDNV9pbktHQ1Y2Q2ZzYTc1bDRzbHB4VVdoM09rLTFJOVdKR09kSXNCY1N2RnVwN1phbl9melFZdmpPTTlhRllxc0pKb2E0dUZHQXBHNGx2Sjg5eHVnRHZqNFhJaVNEQ19J?oc=5"
+        },
+        {
+          "name": "IQAir",
+          "title": "Indoor Air Quality Alert: Ecuador Flooding",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmpGdjVNRjVLTUZ5T0ZUM1ZkRTQyM19QSVhzOVNyNlNJZDh1Y3l3NVFtLVlIQ19VWjVLSmNwMXlRMzNDNEpkYy1wcXFuU3ZTNWFkNW1vOV92V0FlVk0tNEp0SDVGYmNEYUFtd1ZFQnB5YmswVnRlRFowZnM5Q0FQU1Byem4?oc=5"
+        },
+        {
+          "name": "Facebook",
+          "title": "Exitosa Noticias. . 🔴🔵 #HablemosClaro💬💬 | En diálogo con Exitosa, Paul Panta, periodista en Manabí, Ecuador, alertó sobre los estragos que provocan las lluvias e inundaciones en su país y advirtió que esta situación podría servir como una señal de lo que podría enfrentar Perú debido a sus condiciones climáticas similares.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQc0NUZlpodzhpcHJYTllCaThEMHR1NjFOWHVWX3N0emdudXJvU3lfLVNTOXk0OU5pYXIyd0VHVWpRUzV2clBGQzBNNDd4TnVLVGZXMWV4YmI4bl9DY0R2eVF6NFVDVzFVcWVPV0xLY2ZhVnh2V3d4c1N0NGV3WWxQZ0J4YV9kOFBibHhzRjZJYWhkY2E3OVQyeWpIV29VZjZkQ3ZtNkFqZ1J0c05QWHRjbXY1V09mSUV4bzBUcFU5emxyZVNtNUZHTHZFQUt4b2FiZy1vdVRreWVMems3UUEzUWZCWnR2RkF0VHpBbQ?oc=5"
+        }
+      ],
+      "wordCount": 499
+    },
+    "blindSpot": "La cobertura mediática se limita al reporte humanitario inmediato, ignorando la vulnerabilidad estructural binacional y el impacto de la crisis climática en la estabilidad económica de la región andina. La experiencia en la provincia de Manabí anticipa un efecto dominó sobre las economías locales de Perú debido a condiciones climáticas compartidas que la diplomacia regional sigue sin gestionar preventivamente."
+  },
+  {
     "slug": "crisis-climatica-ecuador-pone-prueba-estabilidad-4prs",
     "path": "noticias/crisis-climatica-ecuador-pone-prueba-estabilidad-4prs/",
     "title": "La crisis climática en Ecuador pone a prueba la estabilidad fiscal del Estado",
