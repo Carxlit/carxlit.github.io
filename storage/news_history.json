@@ -604,9 +604,30 @@
     "https://elpais.com/us/2026-12-20/el-senado-de-ee-uu-aprueba-nuevos-controles-a-la-exportacion-de-chips-tras-el-escandalo-de-nvidia.html",
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbjV0RkM0RVQtYXZvdHhaWVNxV3lLU2xjSFQ1a0ZvWXFhTjRYYVYydVRNTU9ZWGF6REZ0bEF0SlpZU2VpNjR2MEpCd29wS0IwR094Ylk4SzBBTmw1S0FnMnNFYkNTcHhWdDZWdkpEQk93TW5DSmw5UWJZNi1XNi1YN1pzOUE1dWhfQy1nYnFjOVUtZGlKSmllVGpwY1otQW9CUjBKdVl3eFRhQXBPakpFb2xkQWI3TlJvYnZvcGkwTGQ3MFdzaUpPbHB5enFuSW5UWXo3QllPbnc2VFdWSXpYYU9qam45eE9GTjlF?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNzVmdlFZN0dsaWtGU0pldnFCN0c1Njlzb0U5d0Z1WUI5VEcxOHFLbHRVMmNVWTB1U0dJN1ZrMExhWE45bXNUTzRVTzlUUTFSVmg5ek1INU1CRS1NVm90aFlRSnR3S09lZ1AxcEhKcGhtOXBIY25fSDU4WGZsdjBvR0FmUWY3QmV3NEZnWmRDWUJjX0FWTUNHdHBqX0pkcHNNT2ROOXYxT1U?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWFqb3VfdllXeFdQbkU4QmdPN0xVN0MwaGFDOVA2ZkZpLTZxWkhNdG45NURLcjVtZi1JVVB2a1NXbnk0dVBjZkxTclFrWFc5Z3hENjhvV1NYak90UXlrbDFCU1E5ZjNRT0s0SVRwX1hPUTFEN25XR0hWdGRkcTdBb2xHZEhxSk5wbGs4eGVIMnpSQjJQVDJiTUVmOWRpbnoxYS1OLUYwbVAydw?oc=5"
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWFqb3VfdllXeFdQbkU4QmdPN0xVN0MwaGFDOVA2ZkZpLTZxWkhNdG45NURLcjVtZi1JVVB2a1NXbnk0dVBjZkxTclFrWFc5Z3hENjhvV1NYak90UXlrbDFCU1E5ZjNRT0s0SVRwX1hPUTFEN25XR0hWdGRkcTdBb2xHZEhxSk5wbGs4eGVIMnpSQjJQVDJiTUVmOWRpbnoxYS1OLUYwbVAydw?oc=5",
+    "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
   ],
   "processedSignatures": [
+    {
+      "title": "TERREMOTO DE MAGNITUD 7.1 SACUDE LA REGION DE HOKKAIDO",
+      "normalizedTokens": [
+        "terremoto",
+        "magnitud",
+        "sacude",
+        "region",
+        "hokkaido"
+      ],
+      "date": "2026-12-21T03:05:40.625Z"
+    },
+    {
+      "title": "M 7.1 - East of Hokkaido, Japan",
+      "normalizedTokens": [
+        "east",
+        "hokkaido",
+        "japan"
+      ],
+      "date": "2026-12-21T03:05:40.612Z"
+    },
     {
       "title": "EL SENADO DE EE. UU. APRUEBA NUEVOS CONTROLES A LA EXPORTACIÓN DE CHIPS",
       "normalizedTokens": [
@@ -7584,39 +7605,6 @@
         "muro"
       ],
       "date": "2026-11-30T12:52:27.738Z"
-    },
-    {
-      "title": "EL COSTE REAL DEL HARDWARE GAMING TRAS EL AUGE DE LA IA",
-      "normalizedTokens": [
-        "coste",
-        "real",
-        "hardware",
-        "gaming",
-        "auge"
-      ],
-      "date": "2026-11-30T11:16:52.947Z"
-    },
-    {
-      "title": "Con RTX 5080, Intel Core Ultra 9 y una pantalla brutal: así es el portátil gaming (a precio mínimo) que destaca en el Cyber Monday de Amazon",
-      "normalizedTokens": [
-        "rtx",
-        "5080",
-        "intel",
-        "core",
-        "ultra",
-        "pantalla",
-        "brutal",
-        "asi",
-        "portatil",
-        "gaming",
-        "precio",
-        "minimo",
-        "destaca",
-        "cyber",
-        "monday",
-        "amazon"
-      ],
-      "date": "2026-11-30T11:16:52.945Z"
     }
   ]
 }

@@ -1,5 +1,109 @@
 [
   {
+    "slug": "sismo-magnitud-7-1-hokkaido-expone-7jo5",
+    "path": "noticias/sismo-magnitud-7-1-hokkaido-expone-7jo5/",
+    "title": "Un sismo de magnitud 7,1 en Hokkaido expone los vacíos de la prevención transfronteriza",
+    "headline": "TERREMOTO DE MAGNITUD 7.1 SACUDE LA REGION DE HOKKAIDO",
+    "dek": "El terremoto registrado al este del archipiélago japonés no provocó maremotos destructivos. Sin embargo, el evento expuso la fragilidad de los protocolos de emergencia en una zona de fricción geopolítica con Rusia.",
+    "category": "PODER & SOCIEDAD",
+    "sourceName": "USGS (sismos)",
+    "image": "img/sismo-magnitud-7-1-hokkaido-expone-7jo5.jpg",
+    "photo": "img/sismo-magnitud-7-1-hokkaido-expone-7jo5-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "VCYuSrcX080",
+      "title": "Magnitude 7.1 Quake Off Japan. No Tsunami Danger for U.S. West Coast",
+      "channel": "US Gazette",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-21T03:05:40.339Z",
+    "article": {
+      "slug": "sismo-magnitud-7-1-hokkaido-expone-7jo5",
+      "title": "Un sismo de magnitud 7,1 en Hokkaido expone los vacíos de la prevención transfronteriza",
+      "dek": "El terremoto registrado al este del archipiélago japonés no provocó maremotos destructivos. Sin embargo, el evento expuso la fragilidad de los protocolos de emergencia en una zona de fricción geopolítica con Rusia.",
+      "keyFacts": [
+        "El Servicio Geológico de Estados Unidos (USGS) registró un sismo de magnitud 7,1 al este de Hokkaido, Japón.",
+        "Agencias y medios internacionales como Perú 21, El Imparcial y Por Esto! reportaron estimaciones de intensidad entre 7,1 y 7,2.",
+        "Estados Unidos emitió inicialmente un aviso de amenaza de tsunami que posteriormente fue retirado.",
+        "Las autoridades niponas descartaron la alerta de tsunami tras evaluar la profundidad y dinámica del epicentro."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Un potente movimiento telúrico sacudió las aguas del Pacífico Norte al este de la isla japonesa de Hokkaido. Según los registros oficializados por el Servicio Geológico de Estados Unidos (USGS), el fenómeno alcanzó una magnitud de 7,1. En reportes concurrentes difundidos por medios internacionales como Perú 21, El Imparcial y Por Esto!, la intensidad del evento fue calculada entre 7,1 y 7,2 de magnitud.",
+            "La sacudida activó de inmediato los sistemas de monitoreo internacionales. En un primer momento, agencias de Estados Unidos emitieron un aviso preventivo por amenaza de tsunami para las zonas costeras expuestas. No obstante, tras el análisis de la profundidad del epicentro y la dinámica marina, las autoridades retiraron las alertas y descartaron un impacto destructivo en las costas de Japón y la región insular."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Japón descansa sobre el denominado Cinturón de Fuego del Pacífico, una de las franjas tectónicas de mayor actividad sísmica en el planeta. La isla de Hokkaido, ubicada en el extremo norte del archipiélago, colinda directamente con el arco oceánico de las islas Kuriles y la península de Kamchatka, zonas caracterizadas por la convergencia de placas tectónicas.",
+            "Históricamente, la gestión de eventos de gran escala en este sector exigía una comunicación fluida entre Tokio y Moscú para el intercambio de datos sísmicos en tiempo real y la evaluación de maremotos. Sin embargo, el deterioro severo de las relaciones bilaterales ha congelado los mecanismos formales de cooperación científica y civil en la zona."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La cobertura informativa dominada por las primeras horas tras un sismo suele concentrarse en la medición de daños inmediatos y en la cancelación de alarmas. El análisis de Punto Ciego revela un factor subyacente de mayor calado: la vulnerabilidad institucional provocada por el aislamiento diplomático entre vecinos tectónicos.",
+            "La falta de protocolos conjuntos vigentes entre Japón y Rusia crea un punto ciego en la alerta temprana de maremotos transfronterizos. En caso de una ruptura submarina más severa, la ausencia de redes integradas de sensores oceánicos y de alertas coordinadas incrementa el margen de error para las comunidades insulares de ambos lados de la frontera marítima."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este escenario de desconexión, pierde la seguridad civil de las poblaciones asentadas en el Pacífico Norte, cuya protección depende del acceso instantáneo a información compartida sobre movimientos de gran magnitud. Pierden también los operadores logísticos y comerciales de las rutas pesqueras y de transporte marítimo, expuestos a decisiones unilaterales de evacuar o cerrar puertos.",
+            "Las administraciones centrales en Tokio ganan al reconfirmar la solidez de su infraestructura interna de respuesta a desastres, pero asumen el costo total de mantener la vigilancia sobre un área oceánica contigua a territorio bajo control ruso sin contar con verificación cruzada inmediata."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Hacia adelante, resultará crucial monitorear si este evento sísmico impulsa revisiones técnicas en los sistemas de alerta temprana de Japón o si se reactivan canales de comunicación de baja intensidad entre agencias meteorológicas regionales.",
+            "Asimismo, conviene dar seguimiento al comportamiento de las estructuras industriales y de conectividad en Hokkaido ante eventuales réplicas en la placa tectónica del Pacífico Norte."
+          ]
+        }
+      ],
+      "tags": [
+        "Japón",
+        "Sismos",
+        "Hokkaido",
+        "Gestión de Riesgos",
+        "Rusia",
+        "Prevención"
+      ],
+      "sources": [
+        {
+          "name": "USGS (sismos)",
+          "title": "M 7.1 - East of Hokkaido, Japan",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+        },
+        {
+          "name": "Minuto60",
+          "title": "Videos | Así se vivió el terremoto de 7,1 en Hokkaido, Japón y Rusia",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2xaUWp3elcycmdha0ltbWpNZ3c5QVBmbm9od2hYcVVIaVZvVnU2ZGN2eUw4N3l6UnMzYTNMWnU4RXEtSF9FbHF4VDVSYm5VcmY4YU5GX2hnNGZ2cFpUNGN4TDRxUHE0eG8zamU4Z0JQWFdHVjVmWnF3RW9WR05lRUlmRTVFeHN1NTlKLWRoZDI?oc=5"
+        },
+        {
+          "name": "Por Esto!",
+          "title": "Terremoto de magnitud 7.2 sacude el norte de Japón; autoridades descartan alerta de tsunami",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObTNEZGhmY0xIdGVfemRYZmJoQWdHMjFvT1hVbFhlcjhzaHlxVkc4cW1acVhPZ3BEX09vNTlGbl9lTWpaeGl4cEdpa0Z2SXp3bDRfUVFJWldiYTE2UXlzR29sdWJ3Z05TUXRTdDZ4RkVrRm1iU3pXQVpFN1BLQUpXeWU5NmdOR0hpS1VZWURkTE5XSlVRNWNFQ1c0bzBCSTRzdFhMdURudUlXVkJ6SzdSempJSmZhVGh3eUJlOUFJYm4wenhPVDNB0gHMAUFVX3lxTE5yVGtYUU5GQjZ4ZEJwR0Vkc29ILXg5OXpYT1hUY0hUUkluUlR5ejNTckRKcDdrWGxiTThKTTZHbVVaLWhCYUdReEJJQ2xjdHdmcHRwcndVcWw0R2JfQ1BOeXBaR3BIQjdhVzZaR2drc3IyMVFjWF96THFkN3JHcTk2TU8xWDI0OFVkOUllS2x3ZDNrT3FZcFV4S2RYZ0FFY202dWJIUmh0bUxsN3JWcFhoaUQ4R0VGSFRHbk9paFlEZzJwNnVmSkRuYlNHeA?oc=5"
+        },
+        {
+          "name": "El Imparcial",
+          "title": "Terremoto de magnitud 7.2 sacude la región entre Japón y Rusia; Estados Unidos emitió una amenaza de tsunami que posteriormente fue retirada",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQW9WWGV3WEZUVlZ3WWE1ZF9LZFlLa0lqOXlsR09IWkJWSVhoY0I1RXFmLXIyZEhqQTdULUI5ZzJEaHZtaG5EeEpUekRRUkxuQUwwNDB0WGNKd2xOSTV2VnExMUN0NHNNQlVzb0RycDlTcENGZVl6NmF3ZXg1dHNUU1hEMnBzYm4wSy1lcnBpb1VXUDlmY2VCYldzRTgyeF9TTEstU0FNY3NsMEtYOWlqMDFvRVV2Z1ZxMjRQNExoVlVBdjhMVnJoaGxGTHFfeF9qOEFqcHQzR09WcFBZZDR3RTN1ZklUZTFrRUVqWF9IWGswbHRWZzhUWG56TVo1bEpTdHhtaHZLbEdDMEd0SFFaTW1n0gGsAkFVX3lxTFA5UEk4S1ZUZXRjTGpkRFptQ2dscndrbmFLM250MzctVWRITWpUU3dIbHBlZ3BHeGxBYU5YMld3RDNpQ0JXdmxfLVdTQm1OLVJ0R1hYbWhQN210ZUd2UFNmQkRaaDRaWm12MnZSNUtTSGZNcjVYVDFYd1hwcnJBSDVpLUhyX01qV01IWVF6Q1J2UlJjQWtOTmdQWm1HRWJuQ0d4c3loLVk5cHlUcVB2WkZEUEN5NDZWcVhiS243UDZ6Q3ZQbHN3bFZ4S0o5RXRzZk9VQUFzVnd6SXJLR25KSEdFbzZaRFlCY0w5YnJCa0lBdzBFR0taQ01Sd3pUcjVuZHN3blMybHhZcW5qd2Q4djRySVdMdVh6YzNCdGFaMXQ0d2h6SzRSNzlwNGdMXw?oc=5"
+        },
+        {
+          "name": "Perú 21",
+          "title": "Terremoto de magnitud 7,2 sacudió la costa norte de Japón",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQzJfeldzUTFOay12Nk9wYUF6VklLNkEwMW5RZmVtSnZxRnN6b2tKRXF5VVFJSGxZbE9kNnhNeHVUbEEzRTJYNldFTlNuNXFRV2dDbEhwSDkwWFRKcjlSRklpcmN5WE5LMGVLVkczMURBajU5LWRFaUJQX3RMVkZQcVlzc1h6YTNB?oc=5"
+        }
+      ],
+      "wordCount": 533
+    },
+    "blindSpot": "Más allá de la sacudida sísmica, el evento ocurrió en una franja oceánica contigua a la frontera con Rusia. La parálisis de los canales institucionales de cooperación entre Tokio y Moscú deja expuestas las redes de respuesta transfronteriza ante catástrofes naturales en el Pacífico Norte."
+  },
+  {
     "slug": "senado-estados-unidos-endurece-control-sobre-tyb2",
     "path": "noticias/senado-estados-unidos-endurece-control-sobre-tyb2/",
     "title": "El Senado de Estados Unidos endurece el control sobre los chips de inteligencia artificial tras el escándalo de Nvidia",

@@ -1,14 +1,4 @@
 {
-  "7c74ab30c3e13a7b:tbjysz8bw": {
-    "relevant": true,
-    "reason": "La imagen muestra la fachada de la sede del Banco Central de Venezuela, institución protagonista del titular.",
-    "at": "2026-11-13T11:19:09.546Z"
-  },
-  "f3b85863b6825934:2aiug2fdw": {
-    "relevant": true,
-    "reason": "Muestra a Jensen Huang, el protagonista directo de la noticia sobre su supuesta dimisión como CEO de Nvidia.",
-    "at": "2026-11-13T11:32:15.505Z"
-  },
   "3dbafc066097fac6:xbmdksotv": {
     "relevant": true,
     "reason": "La imagen muestra un anuncio oficial de la Reserva Federal relacionado con los servicios de pago mencionados en el texto.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "muestra una sala de comisiones del Senado de EE. UU. durante una comparecencia oficial rodeada de medios de comunicación.",
     "at": "2026-12-21T02:09:07.961Z"
+  },
+  "539b4b16bbfacfac:6pt6dfxqi": {
+    "relevant": false,
+    "reason": "La arquitectura y la vegetación tropical de la imagen no corresponden a la región de Hokkaido en Japón.",
+    "at": "2026-12-21T03:05:23.212Z"
+  },
+  "c0bf028085b45c4d:6pt6dfxqi": {
+    "relevant": true,
+    "reason": "La imagen muestra un sismógrafo y ondas sísmicas sobre un fondo de tierra agrietada, lo cual representa visualmente un terremoto.",
+    "at": "2026-12-21T03:05:37.840Z"
   }
 }
