@@ -613,6 +613,31 @@
   ],
   "processedSignatures": [
     {
+      "title": "CIBERATAQUE GUBERNAMENTAL EN AUSTRALIA EXPONE VULNERABILIDADES DE INFRAESTRUCTURA CRÍTICA",
+      "normalizedTokens": [
+        "ciberataque",
+        "gubernamental",
+        "australia",
+        "expone",
+        "vulnerabilidades",
+        "infraestructura",
+        "critica"
+      ],
+      "date": "2026-12-21T11:08:24.746Z"
+    },
+    {
+      "title": "Australia's Department of Home Affairs hit by cyberattack",
+      "normalizedTokens": [
+        "australia",
+        "department",
+        "home",
+        "affairs",
+        "hit",
+        "cyberattack"
+      ],
+      "date": "2026-12-21T11:08:24.744Z"
+    },
+    {
       "title": "HEZBOLÁ CONVOCA LA MAYOR PROTESTA CONTRA EL GOBIERNO EN BEIRUT",
       "normalizedTokens": [
         "hezbola",
@@ -7578,30 +7603,6 @@
         "beach"
       ],
       "date": "2026-12-01T01:02:59.264Z"
-    },
-    {
-      "title": "EL BANCO CENTRAL DE AUSTRALIA  SOBRE CIBERATAQUES CON IA",
-      "normalizedTokens": [
-        "banco",
-        "central",
-        "australia",
-        "ciberataques"
-      ],
-      "date": "2026-12-01T00:01:50.686Z"
-    },
-    {
-      "title": "Banco Central de Australia advierte sobre el riesgo de ataques cibernéticos impulsados por IA",
-      "normalizedTokens": [
-        "banco",
-        "central",
-        "australia",
-        "advierte",
-        "riesgo",
-        "ataques",
-        "ciberneticos",
-        "impulsados"
-      ],
-      "date": "2026-12-01T00:01:50.683Z"
     }
   ]
 }

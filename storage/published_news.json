@@ -1,5 +1,118 @@
 [
   {
+    "id": "zl3xfqodt",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNzVmdlFZN0dsaWtGU0pldnFCN0c1Njlzb0U5d0Z1WUI5VEcxOHFLbHRVMmNVWTB1U0dJN1ZrMExhWE45bXNUTzRVTzlUUTFSVmg5ek1INU1CRS1NVm90aFlRSnR3S09lZ1AxcEhKcGhtOXBIY25fSDU4WGZsdjBvR0FmUWY3QmV3NEZnWmRDWUJjX0FWTUNHdHBqX0pkcHNNT2ROOXYxT1U?oc=5",
+    "originalTitle": "Australia's Department of Home Affairs hit by cyberattack",
+    "sourceName": "Nikkei Asia",
+    "category": "SEGURIDAD & DEFENSA",
+    "urgencyScore": 82,
+    "headline": "CIBERATAQUE GUBERNAMENTAL EN AUSTRALIA EXPONE VULNERABILIDADES DE INFRAESTRUCTURA CRÍTICA",
+    "subHeadline": "El Departamento de Asuntos Internos de Australia desactivó servicios digitales tras detectar una intrusión, en el marco de una serie de incidentes que afectaron también a cadenas comerciales como Kmart y Aldi.",
+    "blindSpotAngle": "Mientras las autoridades clasifican los hechos como ciberdelincuencia común, la vulneración simultánea de agencias de seguridad nacional y grandes cadenas minoristas sugiere una prueba de estrés coordinada a la infraestructura crítica. El uso defensivo de desconexiones preventivas evidencia la falta de capacidad para contener vectores de ataque automatizados en tiempo real.",
+    "facebookPost": "El Departamento de Asuntos Internos de Australia confirmó la desconexión de portales y formularios web tras sufrir un ciberataque en sus servicios secundarios. La versión oficial atribuye el incidente a investigaciones sobre redes criminales, intentando proyectar control en medio de una ola de intrusiones en el país.\n\nSin embargo, el hecho coincide con brechas cibernéticas reportadas en cadenas minoristas como Kmart y Aldi. El punto ciego de la crisis radica en que la infraestructura estatal de seguridad nacional comparte vulnerabilidades operativas con el sector comercial, dejando al descubierto una incapacidad sistémica para frenar ataques coordinados.\n\n¿Estamos presenciando meros actos de extorsión financiera o un ensayo de sabotaje digital a la resiliencia de un Estado?\n\nFuente: Nikkei Asia\n\n#Ciberseguridad #Australia #PuntoCiego",
+    "telegramPost": "<b>CIBERATAQUE EN AUSTRALIA AFECTA SEGURIDAD NACIONAL Y COMERCIO</b>\n\n• <b>Qué ocurrió:</b> El Departamento de Asuntos Internos de Australia desactivó portales web tras un ataque cibernético, mientras empresas como Kmart y Aldi sufrieron incidentes paralelos.\n• <b>Por qué importa:</b> La intrusión demuestra que las herramientas defensivas actuales no logran aislar la infraestructura crítica estatal de los ataques a gran escala contra el sector privado.\n• <b>Qué sigue:</b> El ministro Tony Burke y el primer ministro Anthony Albanese supervisarán las investigaciones oficiales para determinar el origen de las vulneraciones.",
+    "linkedInPost": "La reciente ola de ciberataques contra el Departamento de Asuntos Internos de Australia y grandes redes de retail como Kmart y Aldi pone de manifiesto un riesgo sistémico para el entorno corporativo e institucional. La necesidad de desconectar servicios en línea en un ministerio encargado de la seguridad nacional evidencia la fragilidad de las arquitecturas digitales ante intrusiones modernas.\n\nPara los líderes de estrategia y gestión de riesgos, este escenario resalta el impacto de las interrupciones operativas en las cadenas de suministro y el potencial incremento en las primas de seguros cibernéticos. Las organizaciones deben evaluar si sus planes de contingencia resisten ataques automatizados que comprometen la continuidad del negocio.\n\nFuente: Nikkei Asia\n\n#Ciberseguridad #RiesgoCorporativo #PuntoCiego",
+    "blueskyPost": "Ataques al Departamento de Asuntos Internos australiano y a firmas como Aldi exponen la fragilidad de su red. La versión oficial oculta una prueba de estrés a la infraestructura estatal. #PuntoCiego #Ciberseguridad",
+    "copies": {
+      "facebook": "El Departamento de Asuntos Internos de Australia confirmó la desconexión de portales y formularios web tras sufrir un ciberataque en sus servicios secundarios. La versión oficial atribuye el incidente a investigaciones sobre redes criminales, intentando proyectar control en medio de una ola de intrusiones en el país.\n\nSin embargo, el hecho coincide con brechas cibernéticas reportadas en cadenas minoristas como Kmart y Aldi. El punto ciego de la crisis radica en que la infraestructura estatal de seguridad nacional comparte vulnerabilidades operativas con el sector comercial, dejando al descubierto una incapacidad sistémica para frenar ataques coordinados.\n\n¿Estamos presenciando meros actos de extorsión financiera o un ensayo de sabotaje digital a la resiliencia de un Estado? #Ciberseguridad #Australia #PuntoCiego",
+      "telegram": "<b>CIBERATAQUE EN AUSTRALIA AFECTA SEGURIDAD NACIONAL Y COMERCIO</b>\n\n• <b>Qué ocurrió:</b> El Departamento de Asuntos Internos de Australia desactivó portales web tras un ataque cibernético, mientras empresas como Kmart y Aldi sufrieron incidentes paralelos.\n• <b>Por qué importa:</b> La intrusión demuestra que las herramientas defensivas actuales no logran aislar la infraestructura crítica estatal de los ataques a gran escala contra el sector privado.\n• <b>Qué sigue:</b> El ministro Tony Burke y el primer ministro Anthony Albanese supervisarán las investigaciones oficiales para determinar el origen de las vulneraciones.",
+      "bluesky": "Ataques al Departamento de Asuntos Internos australiano y a firmas como Aldi exponen la fragilidad de su red. La versión oficial oculta una prueba de estrés a la infraestructura estatal. #PuntoCiego #Ciberseguridad",
+      "linkedIn": "La reciente ola de ciberataques contra el Departamento de Asuntos Internos de Australia y grandes redes de retail como Kmart y Aldi pone de manifiesto un riesgo sistémico para el entorno corporativo e institucional. La necesidad de desconectar servicios en línea en un ministerio encargado de la seguridad nacional evidencia la fragilidad de las arquitecturas digitales ante intrusiones modernas.\n\nPara los líderes de estrategia y gestión de riesgos, este escenario resalta el impacto de las interrupciones operativas en las cadenas de suministro y el potencial incremento en las primas de seguros cibernéticos. Las organizaciones deben evaluar si sus planes de contingencia resisten ataques automatizados que comprometen la continuidad del negocio.\n\n#Ciberseguridad #RiesgoCorporativo #PuntoCiego"
+    },
+    "article": {
+      "slug": "ciberataques-australia-exponen-vulnerabilidades-entre-seguridad-h7qr",
+      "title": "Ciberataques en Australia exponen las vulnerabilidades entre la seguridad nacional y el comercio",
+      "dek": "La intrusión en el Departamento de Asuntos Internos y cadenas minoristas revela una amenaza sistemática en el país. Canberra intenta contener los daños mientras analiza el alcance de las vulneraciones.",
+      "keyFacts": [
+        "El Departamento de Asuntos Internos de Australia desactivó formularios y portales web secundarios tras sufrir un ciberataque.",
+        "El primer ministro Anthony Albanese confirmó que las autoridades investigan vínculos con grupos criminales en la ola reciente de ataques.",
+        "Las cadenas de retail Kmart y Aldi reportaron incidentes de ciberseguridad independientes el mismo fin de semana.",
+        "El ministro de Ciberseguridad, Tony Burke, ofreció balances sobre las respuestas institucionales tras los hechos en Canberra."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El Departamento de Asuntos Internos de Australia informó la desconexión preventiva de diversos formularios y portales en línea tras detectar un ataque cibernético dirigido a sus servicios no esenciales. El organismo, responsable de la seguridad nacional y la gestión fronteriza, estableció arreglos alternativos para permitir que los usuarios mantengan el acceso a los trámites afectados mientras continúan las investigaciones.",
+            "El incidente no ocurrió de forma aislada. Durante el mismo periodo, las cadenas minoristas Kmart y Aldi notificaron ciberataques independientes en sus plataformas, lo que confirmó que la ola de intrusiones digitales afectó tanto a dependencias clave del gobierno como a grandes corporaciones del sector privado."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El ministro de Ciberseguridad de Australia, Tony Burke, junto al primer ministro Anthony Albanese, señalaron que los organismos especializados investigan la posible participación de redes criminales organizadas en esta serie de eventos. La acumulación de incidentes ha puesto bajo presión la estrategia nacional de ciberdefensa en un momento de alta sofisticación de las amenazas.",
+            "Análisis del sector tecnológico corroboran que la integración de inteligencia artificial por parte de actores hostiles permite ejecutar intrusiones a una velocidad superior a la capacidad de respuesta tradicional, dejando poco margen de contención a los equipos de TI institucionales."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La narrativa gubernamental ha enmarcado estos sucesos como hechos delictivos aislados orientados al beneficio económico. Sin embargo, el punto ciego estratégico radica en la convergencia temporal de los ataques: al golpear simultáneamente portales del Estado e infraestructuras comerciales masivas, los atacantes logran medir la capacidad de resistencia y la velocidad de reacción del país ante un apagón digital parcial.",
+            "Optar por la desconexión de sistemas como medida de precaución revela que las defensas preventivas resultaron insuficientes. Esta vulnerabilidad estructural demuestra que la separación entre la ciberseguridad pública y la privada es ficticia cuando los vectores de ataque explotan fallas comunes."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Los grupos de ciberdelincuencia o eventuales patrocinadores estatales ganan al demostrar que pueden perturbar operaciones gubernamentales y corporativas con un coste operativo mínimo, obteniendo valiosa información sobre los protocolos de contingencia australianos.",
+            "En contraparte, el gobierno australiano pierde reputación institucional al verse forzado a limitar servicios de seguridad nacional. El sector privado asume costes derivados del cese de operaciones y del incremento en las exigencias de auditoría digital."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Corresponderá dar seguimiento a los peritajes del equipo del ministro Tony Burke para verificar si existió exfiltración de datos sensibles en el Departamento de Asuntos Internos. Asimismo, será decisivo observar si el parlamento australiano impulsa nuevas exigencias regulatorias sobre las empresas de consumo masivo para elevar los estándares de protección cibernética."
+          ]
+        }
+      ],
+      "tags": [
+        "Australia",
+        "Ciberseguridad",
+        "Tony Burke",
+        "Anthony Albanese",
+        "Asuntos Internos",
+        "Infraestructura Crítica"
+      ],
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "title": "Australia's Department of Home Affairs hit by cyberattack",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNzVmdlFZN0dsaWtGU0pldnFCN0c1Njlzb0U5d0Z1WUI5VEcxOHFLbHRVMmNVWTB1U0dJN1ZrMExhWE45bXNUTzRVTzlUUTFSVmg5ek1INU1CRS1NVm90aFlRSnR3S09lZ1AxcEhKcGhtOXBIY25fSDU4WGZsdjBvR0FmUWY3QmV3NEZnWmRDWUJjX0FWTUNHdHBqX0pkcHNNT2ROOXYxT1U?oc=5"
+        },
+        {
+          "name": "Howl.link",
+          "title": "Microsoft: la IA hace los ciberataques más rápidos y difíciles de contener",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3VW90RE9yamlnZW5QcWpYSmhyWXNwbDJhS1RuR3JpRUtVTHdJTDIxX0F4ckEzY2hpckZr?oc=5"
+        }
+      ],
+      "wordCount": 448
+    },
+    "videoScript": {
+      "hook": "¿Por qué un país apaga sus portales de seguridad nacional en silencio?",
+      "beats": [
+        "Australia sufrió un ciberataque en su Departamento de Asuntos Internos y desconectó servicios digitales clave.",
+        "La intrusión coincidió con ciberataques paralelos a 2 gigantes del comercio minorista como Kmart y Aldi.",
+        "Y lo que nadie dice es que esto expone la incapacidad del Estado para contener ataques coordinados."
+      ],
+      "close": "Lee el análisis completo sobre este ciberataque en el enlace de nuestro perfil."
+    },
+    "rawImageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F1%2F1%2F0%2F7%2F13637011-1-eng-GB%2F2853dd124d7f-2026-12-17T055713Z_1343676181_RC2H9PAVQADO_RTRMADP_3_AUSTRALIA-CYBER.JPG?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+    "sourceVideo": {
+      "provider": "youtube",
+      "id": "Mm1l1kvMZ_4",
+      "title": "Australia Cyber Attacks: Home Affairs Hit as Woolworths Shelves Go Bare",
+      "channel": "eSIM Hub",
+      "license": "cc-by"
+    },
+    "status": "published",
+    "createdAt": "2026-12-21T01:09:39.325Z",
+    "cardImageUrl": "/news-cards/news-zl3xfqodt-1797815379325.jpg",
+    "reelCoverUrl": "/news-cards/news-zl3xfqodt-1797815380042-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-zl3xfqodt-1797815383339-ig.jpg",
+    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/ciberataques-australia-exponen-vulnerabilidades-entre-seguridad-h7qr/",
+    "publishedAt": "2026-12-21T11:08:43.947Z"
+  },
+  {
     "id": "x3nrq8ggp",
     "originalUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
     "originalTitle": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
@@ -23009,111 +23122,5 @@
     "instagramCardUrl": "/news-cards/news-pjowrfcpt-1796029118720-ig.jpg",
     "articleUrl": "https://puntociegoglobal.pages.dev/noticias/tragedia-vial-myanmar-expone-deterioro-institucional-62pu/",
     "publishedAt": "2026-11-30T09:02:08.202Z"
-  },
-  {
-    "id": "46czp3enn",
-    "originalUrl": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
-    "originalTitle": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
-    "sourceName": "France 24",
-    "category": "GEOPOLÍTICA",
-    "urgencyScore": 88,
-    "headline": "EL EBOLA SUPERA LAS SEIS MIL MUERTES EN EL CONGO",
-    "subHeadline": "La peor epidemia de ébola en la historia de la República Democrática del Congo deja más de 6.000 muertos en seis meses, agravada por el conflicto armado.",
-    "blindSpotAngle": "La cifra oficial oculta un vacío estadístico incalculable debido a la violencia en las zonas de conflicto, donde las autoridades sanitarias no pueden rastrear los contagios reales. La inestabilidad política perpetúa la crisis médica.",
-    "facebookPost": "La epidemia de ébola en la República Democrática del Congo ha cobrado más de 6.000 vidas en apenas seis meses, convirtiéndose en el brote más letal registrado en el país con 12.254 casos confirmados.\n\nMientras los balances oficiales se centran en el impacto médico, el verdadero motor de esta tragedia es el conflicto armado. La violencia impide el rastreo de pacientes, dejando zonas enteras incomunicadas donde el virus avanza sin supervisión estatal ni humanitaria.\n\n¿Hasta qué punto la incapacidad del Estado para controlar su territorio y frenar la violencia convierte las crisis sanitarias en armas silenciosas de control político?\n\nFuente: France 24\n\n#Geopolítica #SaludGlobal #PuntoCiego",
-    "telegramPost": "<b>EL EBOLA SUPERA LAS SEIS MIL MUERTES EN EL CONGO</b>\n\n• <b>Qué ocurrió:</b> La peor epidemia de ébola registrada en la República Democrática del Congo ha dejado 6.025 muertos y 12.254 casos en poco más de seis meses, según cifras oficiales revisadas por la agencia AFP.\n• <b>Por qué importa:</b> El conflicto armado activo en el país impide el seguimiento adecuado de los pacientes, lo que significa que el balance real de víctimas es considerablemente superior al admitido oficialmente.\n• <b>Qué sigue:</b> El colapso del sistema sanitario en las zonas disputadas profundiza la crisis de gobernanza y consolida el vacío de poder institucional frente a los grupos armados.",
-    "linkedInPost": "La crisis sanitaria en la República Democrática del Congo trasciende la emergencia médica. Con más de 6.000 fallecidos por ébola en seis meses y más de 12.000 casos registrados, el verdadero factor de riesgo es la disrupción operativa generada por el conflicto armado.\n\nLa imposibilidad de realizar un rastreo epidemiológico efectivo en las zonas de combate demuestra cómo la inseguridad estructural destruye las cadenas de respuesta logística y sanitaria. Para los mercados y organismos multilaterales, la inestabilidad en el Kivu representa un riesgo endémico permanente que erosiona la estabilidad institucional y el desarrollo económico regional.\n\nFuente: France 24\n\n#Geopolítica #EconomíaGlobal #PuntoCiego",
-    "blueskyPost": "El peor brote de ébola en el Congo supera los 6.000 muertos, pero el conflicto armado impide rastrear los casos reales. La crisis sanitaria oculta un colapso total de soberanía estatal. #Geopolitica #PuntoCiego",
-    "copies": {
-      "facebook": "La epidemia de ébola en la República Democrática del Congo ha cobrado más de 6.000 vidas en apenas seis meses, convirtiéndose en el brote más letal registrado en el país con 12.254 casos confirmados.\n\nMientras los balances oficiales se centran en el impacto médico, el verdadero motor de esta tragedia es el conflicto armado. La violencia impide el rastreo de pacientes, dejando zonas enteras incomunicadas donde el virus avanza sin supervisión estatal ni humanitaria.\n\n¿Hasta qué punto la incapacidad del Estado para controlar su territorio y frenar la violencia convierte las crisis sanitarias en armas silenciosas de control político? #Geopolítica #SaludGlobal #PuntoCiego",
-      "telegram": "<b>EL EBOLA SUPERA LAS SEIS MIL MUERTES EN EL CONGO</b>\n\n• <b>Qué ocurrió:</b> La peor epidemia de ébola registrada en la República Democrática del Congo ha dejado 6.025 muertos y 12.254 casos en poco más de seis meses, según cifras oficiales revisadas por la agencia AFP.\n• <b>Por qué importa:</b> El conflicto armado activo en el país impide el seguimiento adecuado de los pacientes, lo que significa que el balance real de víctimas es considerablemente superior al admitido oficialmente.\n• <b>Qué sigue:</b> El colapso del sistema sanitario en las zonas disputadas profundiza la crisis de gobernanza y consolida el vacío de poder institucional frente a los grupos armados.",
-      "bluesky": "El peor brote de ébola en el Congo supera los 6.000 muertos, pero el conflicto armado impide rastrear los casos reales. La crisis sanitaria oculta un colapso total de soberanía estatal. #Geopolitica #PuntoCiego",
-      "linkedIn": "La crisis sanitaria en la República Democrática del Congo trasciende la emergencia médica. Con más de 6.000 fallecidos por ébola en seis meses y más de 12.000 casos registrados, el verdadero factor de riesgo es la disrupción operativa generada por el conflicto armado.\n\nLa imposibilidad de realizar un rastreo epidemiológico efectivo en las zonas de combate demuestra cómo la inseguridad estructural destruye las cadenas de respuesta logística y sanitaria. Para los mercados y organismos multilaterales, la inestabilidad en el Kivu representa un riesgo endémico permanente que erosiona la estabilidad institucional y el desarrollo económico regional. #Geopolítica #EconomíaGlobal #PuntoCiego"
-    },
-    "article": {
-      "slug": "crisis-invisible-ebola-mas-6-000-0dp8",
-      "title": "La crisis invisible del ébola: más de 6.000 muertos y un vacío estatal en el Congo",
-      "dek": "La peor epidemia de ébola en la historia de la República Democrática del Congo deja más de 6.000 muertos en seis meses. El conflicto armado bloquea el control sanitario y oculta la verdadera dimensión de la tragedia.",
-      "keyFacts": [
-        "6.025 personas han muerto desde el inicio del brote hace poco más de seis meses.",
-        "12.254 casos han sido registrados oficialmente por las autoridades sanitarias.",
-        "Fuentes sanitarias y humanitarias advierten que el balance real es superior debido a la violencia."
-      ],
-      "sections": [
-        {
-          "heading": "Qué pasó",
-          "paragraphs": [
-            "La peor epidemia de ébola registrada en la República Democrática del Congo ha cobrado la vida de 6.025 personas desde que comenzó hace poco más de seis meses, según cifras oficiales revisadas por la agencia AFP. Las autoridades sanitarias han documentado un total de 12.254 casos en el mismo periodo.",
-            "Sin embargo, diversas fuentes sanitarias y humanitarias han señalado que el número de fallecidos y contagios podría ser considerablemente mayor. La razón principal de este desfase estadístico es la persistencia del conflicto armado en las zonas afectadas, lo que dificulta gravemente el trabajo de rastreo de pacientes y la asistencia médica sobre el terreno."
-          ]
-        },
-        {
-          "heading": "El contexto",
-          "paragraphs": [
-            "Este brote se posiciona como el más severo en la historia del país africano, superando en impacto a emergencias sanitarias anteriores. La infraestructura médica de la República Democrática del Congo opera bajo una presión extrema, enfrentándose no solo a la virulencia del patógeno, sino a la hostilidad del entorno geográfico y social.",
-            "La aparición de esta epidemia en un territorio fracturado por la violencia armada pone de manifiesto la vulnerabilidad estructural de los sistemas de salud pública cuando colapsan frente a crisis simultáneas de seguridad y epidemias de alta letalidad."
-          ]
-        },
-        {
-          "heading": "El punto ciego",
-          "paragraphs": [
-            "Más allá de la contabilidad de víctimas, el verdadero punto ciego radica en la incapacidad operativa para medir la magnitud real de la catástrofe. La violencia armada actúa como un filtro que impide el acceso de observadores y equipos médicos a los bastiones del contagio.",
-            "Esto genera un vacío de datos donde la epidemia avanza sin contención ni registro oficial, permitiendo que el impacto real permanezca oculto bajo el ruido de la confrontación armada y la inacción de los protocolos de respuesta internacional."
-          ]
-        },
-        {
-          "heading": "Quién gana y quién pierde",
-          "paragraphs": [
-            "En este escenario de crisis prolongada, las poblaciones civiles de las regiones periféricas asumen el costo humanitario y mortal más alto, desprovistas de protección institucional.",
-            "Por otro lado, la debilidad manifiesta del gobierno central en las zonas afectadas consolida de facto el control territorial de los grupos armados locales, que aprovechan la parálisis estatal para expandir su influencia en medio de la emergencia."
-          ]
-        },
-        {
-          "heading": "Qué vigilar",
-          "paragraphs": [
-            "Es imperativo monitorear la evolución del conflicto armado en las áreas de contagio y la capacidad real de las organizaciones humanitarias para romper el cerco de la violencia.",
-            "Cualquier cambio en la dinámica de seguridad militar determinará si el brote puede ser contenido o si la epidemia continuará expandiéndose en la sombra sin que los registros oficiales reflejen su verdadera dimensión."
-          ]
-        }
-      ],
-      "tags": [
-        "Ebola",
-        "Congo",
-        "Salud Publica",
-        "Conflicto Armado",
-        "Crisis Humanitaria"
-      ],
-      "sources": [
-        {
-          "name": "France 24",
-          "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
-          "url": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak"
-        }
-      ],
-      "wordCount": 438
-    },
-    "videoScript": {
-      "hook": "El peor brote de ébola en el Congo deja más de 6000 muertos.",
-      "beats": [
-        "Las autoridades sanitarias han registrado 12254 casos en los últimos seis meses.",
-        "El conflicto armado en la región impide rastrear los contagios reales.",
-        "La cifra oficial oculta una tragedia mucho mayor que nadie está midiendo."
-      ],
-      "close": "Lee el análisis completo sobre esta crisis en el enlace del perfil."
-    },
-    "rawImageUrl": "https://s.france24.com/media/display/99084ab2-ec4a-11f1-bc2c-81bc2b1dcd65/w:1024/p:16x9/2026-11-25T155306Z-406201475-RC28UOAQ45NY-RTRMADP-3-HEALTH-EBOLA-CONGO-MORGUE.jpg",
-    "sourceVideo": {
-      "provider": "youtube",
-      "id": "XsHED_pVZFI",
-      "title": "EBOLA CASES IN DR CONGO SURPASS 12,000",
-      "channel": "ICU TV "
-    },
-    "status": "published",
-    "createdAt": "2026-11-30T05:46:47.284Z",
-    "cardImageUrl": "/news-cards/news-46czp3enn-1796017607284.jpg",
-    "reelCoverUrl": "/news-cards/news-46czp3enn-1796017610171-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-46czp3enn-1796017610664-ig.jpg",
-    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/crisis-invisible-ebola-mas-6-000-0dp8/",
-    "publishedAt": "2026-11-30T05:49:24.045Z"
   }
 ]
