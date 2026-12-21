@@ -1,5 +1,127 @@
 [
   {
+    "id": "1mw5ntbq5",
+    "originalUrl": "https://elpais.com/us/2026-12-20/el-senado-de-ee-uu-aprueba-nuevos-controles-a-la-exportacion-de-chips-tras-el-escandalo-de-nvidia.html",
+    "originalTitle": "El senado de EE UU aprueba nuevos controles a la exportación de chips tras el escándalo de Nvidia",
+    "sourceName": "El País América",
+    "category": "TECNOLOGÍA & IA",
+    "urgencyScore": 88,
+    "headline": "EE UU ENDURECE CONTROL SOBRE CHIPS TRAS ESCÁNDALO DE NVIDIA",
+    "subHeadline": "El Senado estadounidense aprobó de madrugada una regulación de emergencia para restringir la exportación de tecnología de inteligencia artificial hacia China. La medida responde a investigaciones sobre el desvío de procesadores avanzados de Nvidia a través de intermediarios en Asia.",
+    "blindSpotAngle": "El enfoque de Washington en vetar la venta directa de hardware ignora el verdadero mecanismo de evasión: el arrendamiento de potencia de cómputo en la nube a través de terceros países. Firmas intermediarias como Megaspeed alquilaban capacidad en centros de datos ubicados en el sudeste asiático, permitiendo a entidades chinas procesar modelos de inteligencia artificial de vanguardia sin necesidad de importar físicamente los chips.",
+    "facebookPost": "El Senado de Estados Unidos aprobó en una sesión de madrugada nuevos controles a la exportación de microchips y tecnología de inteligencia artificial. La narrativa oficial presenta esta medida como un blindaje indispensable tras revelarse la relación del consejero delegado de Nvidia, Jensen Huang, con una persona vinculada a redes de inteligencia chinas y la presunta filtración de componentes estratégicos.\n\nSin embargo, la regulación aborda con retraso el verdadero problema de fondo. El punto ciego de esta crisis no reside únicamente en la supervisión de ejecutivos corporativos, sino en la elusión estructural mediante el alquiler de infraestructura en la nube. Empresas como Megaspeed operaban en países como Malasia, Singapur, Tailandia y Vietnam, ofreciendo a firmas chinas acceso remoto al cómputo de procesadores avanzados de Nvidia sin violar formalmente las aduanas estadounidenses.\n\n¿Pueden las restricciones de exportación basadas en hardware ser efectivas cuando la potencia tecnológica se comercializa como un servicio en la nube? Los leemos en los comentarios.\n\nFuente: El País América\n\n#Tecnología #Semiconductores #PuntoCiego",
+    "telegramPost": "<b>EE UU ENDURECE CONTROL SOBRE CHIPS TRAS ESCÁNDALO DE NVIDIA</b>\n\n• <b>Qué ocurrió:</b> El Senado de Estados Unidos aprobó por unanimidad una ley bipartidista para restringir las exportaciones de procesadores de inteligencia artificial a China, en el marco de las investigaciones sobre el entorno del consejero delegado de Nvidia, Jensen Huang.\n• <b>Por qué importa:</b> La legislación expone la ineficacia de los controles de exportación tradicionales frente a modelos de elusión indirecta, donde empresas en el sudeste asiático alquilaban capacidad de cómputo en la nube a entidades chinas.\n• <b>Qué sigue:</b> El proyecto pasa a debate en la Cámara de Representantes, mientras el Comité de Banca del Senado exige al Departamento de Comercio revocar las licencias de exportación activas en países intermediarios.",
+    "linkedInPost": "La aprobación de urgencia por parte del Senado estadounidense para endurecer el control de exportaciones de chips marca un punto de inflexión en la gobernanza de las cadenas globales de tecnología. La iniciativa impulsada por los senadores Elizabeth Warren y Tom Cotton reacciona al caso Nvidia para abordar una vulnerabilidad sistémica en el sector de la inteligencia artificial.\n\nEl análisis estratégico evidencia que las restricciones a la venta directa de hardware resultan incompletas si no se regula la prestación de servicios en la nube. La presencia de intermediarios en jurisdicciones como Malasia, Singapur, Vietnam y Tailandia ha permitido eludir las barreras aduaneras mediante el alquiler de procesamiento informático. Para las corporaciones tecnológicas y los fondos de inversión, este escenario implica un incremento severo del riesgo regulatorio y la necesidad de auditar no solo a los compradores directos, sino a toda la red de servicios tercerizados.\n\nFuente: El País América\n\n#EconomíaGlobal #Semiconductores #PuntoCiego",
+    "blueskyPost": "El Senado de EE UU aprobó nuevos controles a la exportación de chips tras las filtraciones en Nvidia. El problema real no es la venta directa, sino el alquiler de potencia en la nube desde Asia.\n\n#Tecnología #PuntoCiego",
+    "copies": {
+      "facebook": "El Senado de Estados Unidos aprobó en una sesión de madrugada nuevos controles a la exportación de microchips y tecnología de inteligencia artificial. La narrativa oficial presenta esta medida como un blindaje indispensable tras revelarse la relación del consejero delegado de Nvidia, Jensen Huang, con una persona vinculada a redes de inteligencia chinas y la presunta filtración de componentes estratégicos.\n\nSin embargo, la regulación aborda con retraso el verdadero problema de fondo. El punto ciego de esta crisis no reside únicamente en la supervisión de ejecutivos corporativos, sino en la elusión estructural mediante el alquiler de infraestructura en la nube. Empresas como Megaspeed operaban en países como Malasia, Singapur, Tailandia y Vietnam, ofreciendo a firmas chinas acceso remoto al cómputo de procesadores avanzados de Nvidia sin violar formalmente las aduanas estadounidenses.\n\n¿Pueden las restricciones de exportación basadas en hardware ser efectivas cuando la potencia tecnológica se comercializa como un servicio en la nube? Los leemos en los comentarios.\n\n#Tecnología #Semiconductores #PuntoCiego",
+      "telegram": "<b>EE UU ENDURECE CONTROL SOBRE CHIPS TRAS ESCÁNDALO DE NVIDIA</b>\n\n• <b>Qué ocurrió:</b> El Senado de Estados Unidos aprobó por unanimidad una ley bipartidista para restringir las exportaciones de procesadores de inteligencia artificial a China, en el marco de las investigaciones sobre el entorno del consejero delegado de Nvidia, Jensen Huang.\n• <b>Por qué importa:</b> La legislación expone la ineficacia de los controles de exportación tradicionales frente a modelos de elusión indirecta, donde empresas en el sudeste asiático alquilaban capacidad de cómputo en la nube a entidades chinas.\n• <b>Qué sigue:</b> El proyecto pasa a debate en la Cámara de Representantes, mientras el Comité de Banca del Senado exige al Departamento de Comercio revocar las licencias de exportación activas en países intermediarios.",
+      "bluesky": "El Senado de EE UU aprobó nuevos controles a la exportación de chips tras las filtraciones en Nvidia. El problema real no es la venta directa, sino el alquiler de potencia en la nube desde Asia.\n\n#Tecnología #PuntoCiego",
+      "linkedIn": "La aprobación de urgencia por parte del Senado estadounidense para endurecer el control de exportaciones de chips marca un punto de inflexión en la gobernanza de las cadenas globales de tecnología. La iniciativa impulsada por los senadores Elizabeth Warren y Tom Cotton reacciona al caso Nvidia para abordar una vulnerabilidad sistémica en el sector de la inteligencia artificial.\n\nEl análisis estratégico evidencia que las restricciones a la venta directa de hardware resultan incompletas si no se regula la prestación de servicios en la nube. La presencia de intermediarios en jurisdicciones como Malasia, Singapur, Vietnam y Tailandia ha permitido eludir las barreras aduaneras mediante el alquiler de procesamiento informático. Para las corporaciones tecnológicas y los fondos de inversión, este escenario implica un incremento severo del riesgo regulatorio y la necesidad de auditar no solo a los compradores directos, sino a toda la red de servicios tercerizados.\n\n#EconomíaGlobal #Semiconductores #PuntoCiego"
+    },
+    "article": {
+      "slug": "senado-estados-unidos-aprueba-controles-estrictos-lda7",
+      "title": "El Senado de Estados Unidos aprueba controles estrictos a la exportación de procesadores de inteligencia artificial",
+      "dek": "La Cámara Alta estadounidense votó de madrugada una ley bipartidista para frenar la transferencia de tecnología crítica a China. El escándalo en torno a Nvidia expone los mecanismos de evasión a través del alquiler de computación en la nube.",
+      "keyFacts": [
+        "El proyecto de ley fue impulsado de forma bipartidista por la senadora demócrata Elizabeth Warren y el republicano Tom Cotton.",
+        "La legislación se aprobó de urgencia tras fracasar la tramitación del proyecto de ley de defensa anual por primera vez en más de 6 décadas.",
+        "Senadores del Comité de Banca exigieron el 14 de diciembre congelar las licencias de exportación de Nvidia a Malasia, Tailandia, Vietnam y Singapur.",
+        "La firma Megaspeed alquilaba capacidad de centros de datos de Nvidia, facilitando el acceso a procesadores avanzados a intermediarios en Asia."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El Senado de Estados Unidos aprobó en la madrugada de este domingo una regulación bipartidista destinada a endurecer los controles sobre la exportación de semiconductores y equipos para el desarrollo de inteligencia artificial. La votación se produjo en medio del escándalo que salpica al director ejecutivo de Nvidia, Jensen Huang, investigado tras conocerse su relación con una supuesta espía china y el posterior desvío de chips avanzados hacia Pekín.",
+            "La iniciativa contuvo el respaldo directo de la senadora demócrata por Massachusetts Elizabeth Warren y del senador republicano por Arkansas Tom Cotton. Ambos legisladores argumentaron que la medida es indispensable para evitar que la ventaja tecnológica y la seguridad nacional de Estados Unidos se vean comprometidas por intereses comerciales corporativos."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La tramitación se realizó mediante un procedimiento de urgencia por unanimidad después de que el proyecto de ley de defensa anual no lograra su aprobación por primera vez en más de seis décadas. La parálisis del presupuesto militar obligó al Congreso a extraer y votar de forma independiente las cláusulas de control tecnológico.",
+            "En paralelo, la gestión del Departamento de Comercio bajo la administración de Donald Trump ha recibido severas críticas legislativas. El secretario de Comercio, Howard Lutnick, fue sometido a intensos interrogatorios ante el Comité de Banca del Senado sobre la supervisión de las licencias de exportación vigentes y los fallos de inteligencia corporativa que permitieron la fuga de material sensible."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El análisis de Punto Ciego revela que las prohibiciones de venta física de hardware han sido neutralizadas por esquemas de alquiler de infraestructura informática. Cartas enviadas por senadores al Departamento de Comercio revelan que empresas como Megaspeed operaban en países como Malasia, Tailandia, Vietnam y Singapur arrendando capacidad de procesadores Nvidia instalados en centros de datos locales.",
+            "Este modelo permitía a entidades chinas entrenar algoritmos de inteligencia artificial de última generación de forma remota. El verdadero ángulo ciego de la política de sanciones radica en que la regulación aduanera tradicional supervisa el movimiento de bienes tangibles, pero carece de herramientas efectivas para fiscalizar la venta de potencia de cálculo como servicio digital transfronterizo."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el plano político, los sectores más duros del Congreso estadounidense consolidan su autoridad sobre la política exterior y comercial, desplazando la influencia de los ejecutivos de Silicon Valley en las decisiones de seguridad nacional. El Departamento de Comercio queda sujeto a un escrutinio parlamentario permanente sobre la concesión de licencias.",
+            "Por el contrario, los fabricantes de semiconductores como Nvidia enfrentan un entorno operativo de mayor coste regulatorio y la probable suspensión de contratos en mercados asiáticos clave. Por su parte, la industria tecnológica estatal china recibe un incentivo adicional para acelerar la sustitución de importaciones y el desarrollo de arquitecturas informáticas propias."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "El texto aprobado por el Senado debe ser sometido a debate y votación en la Cámara de Representantes antes de ser promulgado por el presidente Donald Trump. La clave estará en si la versión final incluye restricciones explícitas al arrendamiento de computación en la nube y mecanismos de auditoría para empresas tercerizadas en el sudeste asiático.",
+            "Asimismo, corresponderá observar la respuesta del Departamento de Comercio ante la solicitud formal de suspender las licencias de exportación activas en Malasia, Singapur, Tailandia y Vietnam, una decisión que determinará el alcance real de las sanciones sobre la industria de semiconductores."
+          ]
+        }
+      ],
+      "tags": [
+        "Semiconductores",
+        "Nvidia",
+        "Estados Unidos",
+        "China",
+        "Inteligencia Artificial",
+        "Seguridad Nacional"
+      ],
+      "sources": [
+        {
+          "name": "El País América",
+          "title": "El senado de EE UU aprueba nuevos controles a la exportación de chips tras el escándalo de Nvidia",
+          "url": "https://elpais.com/us/2026-12-20/el-senado-de-ee-uu-aprueba-nuevos-controles-a-la-exportacion-de-chips-tras-el-escandalo-de-nvidia.html"
+        },
+        {
+          "name": "Univision",
+          "title": "El Senado aprueba nuevos controles de exportación de chips tras el escándalo de Nvidia",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZWIxRU1fV0x2OU0zb0htblJaRWRBUW1FYU5KdDN0SVFfNE1pRzVGcXRDVE9YMGc0WFFZX2VfNzhhTUhYbnNBSXpQMXNTZjRNZlphMVQzVXNjbkpIQ2pwaWlQSnNJalQtUDN1a0tpWmxqMXQyQjZtRFZHcmR1SGhIQ3FBUko2SWg0bGlJQzJOTGxxTWl4R3BpZkc2RHNHTEFBdFNLWV9FSGJYM0tRUkVwNnRsX3NsM2EwMU90THBybk9MQVlXZGlJcHp5NnU4bGZJUmc?oc=5"
+        },
+        {
+          "name": "EL PAÍS",
+          "title": "El senado de EE UU aprueba nuevos controles a la exportación de chips tras el escándalo de Nvidia",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUHFreVItMGRta0NBX0ZHaVhhUTBSMmE3b09JeWtSVmVxMEp2ek1uV29Ob1hNNlZaNmRET2dJV0h6MjRSM1g4QXlBQlEzUzgyYXdjZkI0ajFqLVNlUkpCY0Y4dmtzZzVWMXZmRkk1Mi1qbjc2c25tSG5QS1JLbVg5RklkNTVBNS1TN0EtRkxXSDRiS3lEY1dwYVljekd6OU9oS0VvNnBoMXhmSmJNMi1FTk10R3lPMG1Jc2txM1ltT0g3TEZqU3drVUo2OTNEaWFL0gHkAUFVX3lxTE00RU1qNGsxZUk2NmRGaFlnNzRMeGhaa3NVZVZRNU5NdHY1cUJvM2lCdDZoVHd5TnVNUG9JSkdvaTdENDR1ckZfZ2R2YnJqMTBpUGVEa0hYWDBvMUJTY1hLR1FXV2ZnaGR3Y2dpTE04SWY1ZGRzMmg4Vm9seVBGb3NRTGkyRVh4NFZfaXBkTU5HQ2gzS3JHakxIUEN6WUdHZlhrZHRPSHo3VG5nNF9mVFdwOW04XzAtRlltYUxtMDFBbUMzRlp6NFRpUkN6VVZENUFOamtWTjBHX2gwRTZTNEZLcy14ZQ?oc=5"
+        },
+        {
+          "name": "Yahoo Finanzas",
+          "title": "El Senado de EEUU aprueba una ley de control de exportaciones ante preocupaciones sobre Nvidia",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdFlSYlRJcFFSSGw3dE1SVmN6TnVncEl6cm5yc08wX1NaR1Nwbm1YbFo1WDlWb0YtZkp4QnFYaU1pc0VYRGJaLW9vM3ZnVWNCaDVNdEFXVFphcWdIdzlyd1VadDdUb2ZVemJ5R1RKTHI0ZGh2ZFNRMS1yemlkSkw2V3NrMjJ0OUdNX3VoWTVzS0tGUQ?oc=5"
+        },
+        {
+          "name": "Telemundo Miami (51)",
+          "title": "Congreso busca controlar las exportaciones de IA tras controversia de Nvidia",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDF2b1poMHpob1k3bFE0LXVDXzk4QWlXbXhYMlUyQ2tDRGJmUS1zYlVCTXo4Rl94VnBteE02T0xSSURzMnhxTjNIWFJpODAyMThHNEc4TFBNWkxEUzE1TkE3T2t3dGNCZzlrTGVEckw3SU9XaTNaUXNlc1FzNzU0UU5wSDB6MUFXSVZ1TThRd3RKLXdEdnfSAZ4BQVVfeXFMTW05S0p3QW94Sk80Z0dHd01wTjUxdUVsc2VpZGczbHBqaG0wSzVZOHp5ZWlnckJ4dzBHTUFpUVhwRmZ0Rkt6ZWhGLXczbFozVnBPOHpKQ2Nidng1c2NfU2ZsNVEyTGNFbzQyc2R1emkyZ0tvS0NPbUIzcGNBVzIzQU8tVGxGc0dtZmVtQmw4UGtHTEJmb0JlSmp4M18yU0E?oc=5"
+        }
+      ],
+      "wordCount": 583
+    },
+    "videoScript": {
+      "hook": "¿Crees que prohibir la venta de chips frena el espionaje tecnológico?",
+      "beats": [
+        "El Senado estadounidense aprobó controles urgentes a las exportaciones de procesadores tras un escándalo que involucra a Nvidia.",
+        "La norma se aprobó de madrugada tras fracasar el presupuesto militar por primera vez en 6décadas continuas.",
+        "Ojo porque lo que nadie dice es que los chips llegaban a China alquilando potencia de cómputo en la nube."
+      ],
+      "close": "Lee el análisis completo sobre este caso en el enlace de nuestro perfil."
+    },
+    "rawImageUrl": "https://imagenes.elpais.com/resizer/v2/ML66RI7N5FKRBDZGMJB7FDVRHY.jpg?auth=9974172dac69990ddf8d4226dea16aefac33daa390c62defdce93302f1316cb8",
+    "status": "published",
+    "createdAt": "2026-12-20T23:05:12.187Z",
+    "cardImageUrl": "/news-cards/news-1mw5ntbq5-1797807912187.jpg",
+    "reelCoverUrl": "/news-cards/news-1mw5ntbq5-1797807913768-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-1mw5ntbq5-1797807914326-ig.jpg",
+    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/senado-estados-unidos-aprueba-controles-estrictos-lda7/",
+    "publishedAt": "2026-12-21T02:06:58.100Z"
+  },
+  {
     "id": "gv7pj0xbi",
     "originalUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeXlzTHZ5STgwU19WdG1Gc2x3Yk9MMTFEMmNDd1NlUlRHcjZrRXI5TlVrTU02aXRscG5MbHNwVmtvWFJteGVveDlBbmdQaW8yTmNLVW9jVEpMTDdIM1RNR09CQ2R4UlFtQmh3WjQzT3RVNEZkcEZKOGNNTW40UGlHdU9nWGRCNVhIVF94UXE1SkhwNnQ3NUtTN0pJU1gyR19oUmc?oc=5",
     "originalTitle": "La OTAN pide a las grandes empresas que se preparen para la guerra",
@@ -22974,112 +23096,5 @@
     "instagramCardUrl": "/news-cards/news-kbsnb6us6-1795921688631-ig.jpg",
     "articleUrl": "https://puntociegoglobal.pages.dev/noticias/capitalismo-estado-estadounidense-impone-sector-privado-rjyd/",
     "publishedAt": "2026-11-29T14:14:42.267Z"
-  },
-  {
-    "id": "pnybwbigt",
-    "originalUrl": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
-    "originalTitle": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
-    "sourceName": "Al Jazeera",
-    "category": "GEOPOLÍTICA",
-    "urgencyScore": 84,
-    "headline": "VIOLENCIA EN BANGLADÉS TRAS EL ANUNCIO DE RETORNO DE HASINA",
-    "subHeadline": "Dos personas murieron en enfrentamientos violentos tras la convocatoria a bloqueos por la Liga Awami. El ministro del Interior confirmó los decesos mientras más de 3.520 activistas opositores han sido arrestados desde noviembre.",
-    "blindSpotAngle": "Detrás de la narrativa de transición y rendición de cuentas tras la caída de Hasina en agosto de 2024, el gobierno interino aplica tácticas de proscripción y castigo colectivo, incluyendo el corte arbitrario de servicios financieros móviles en Gopalganj. La violencia en torno a infraestructuras estratégicas como el puente Padma revela una profunda fractura institucional que amenaza con derivar en un conflicto soterrado de larga duración.",
-    "facebookPost": "El retorno anunciado de la exprimer ministra Sheikh Hasina ha desatado una nueva ola de enfrentamientos mortales en Bangladés. Choques entre partidarios de la suspendida Liga Awami y miembros del oficialista Partido Nacionalista de Bangladés dejaron al menos dos muertos en el distrito de Shariatpur, según confirmó el ministro del Interior Salahuddin Ahmed. La versión gubernamental atribuye la violencia a disputas internas durante la erupción de barricadas en el puente Padma.\n\nSin embargo, el punto ciego de esta crisis es la severidad de la represión estatal. Según la organización Bangladesh Watch, al menos 3.520 líderes y activistas opositores han sido arrestados desde el 1 de noviembre. Además, las autoridades han cortado los servicios financieros móviles en Gopalganj, aplicando un castigo colectivo que busca estrangular económicamente a las bases de la oposición. La transición prometida tras el derrocamiento de Hasina en agosto de 2024 parece deslizarse hacia un autoritarismo de signo contrario.\n\n¿Puede consolidarse una democracia en el sur de Asia sobre la base de la proscripción política y la desconexión financiera de regiones enteras?\n\nFuente: Al Jazeera\n\n#Geopolítica #Bangladés #PuntoCiego",
-    "telegramPost": "<b>VIOLENCIA EN BANGLADÉS TRAS EL ANUNCIO DE RETORNO DE HASINA</b>\n\n• <b>Qué ocurrió:</b> Dos muertos en choques armados entre militantes de la proscrita Liga Awami y el oficialista BNP a 90km de Daca, tras el llamado de la oposición a paralizar el país por el regreso anunciado de Sheikh Hasina.\n• <b>Por qué importa:</b> Mientras el gobierno atribuye las muertes a rencillas internas, datos de Bangladesh Watch confirman 3.520 arrestos de opositores desde el 1 de noviembre y la desconexión represiva de servicios financieros móviles en Gopalganj.\n• <b>Qué sigue:</b> El bloqueo de infraestructuras clave como el puente Padma anticipa una escalada de resistencia civil y mayor rigidez coercitiva por parte del Ejecutivo interino.",
-    "linkedInPost": "El anunciado retorno de la exprimer ministra Sheikh Hasina a Bangladés ha reactivado la violencia política y expuesto crecientes riesgos operacionales en el sur de Asia. Los enfrentamientos mortales en Shariatpur y Gopalganj coinciden con un endurecimiento del aparato coercitivo estatal: más de 3.520 arrestos de opositores desde el 1 de noviembre y la suspensión arbitraria de servicios de banca móvil en distritos clave.\n\nPara los analistas de riesgo país e inversores internacionales, la interrupción del tráfico en arterias estratégicas como el puente Padma y la proscripción de la fuerza política dominante durante los últimos 15 años señalan una severa fragilidad institucional. La incapacidad del gobierno interino para articular una transición incluyente eleva las probabilidades de disrupción en las cadenas de suministro textiles y de logística regional.\n\nFuente: Al Jazeera\n\n#RiesgoGeopolítico #Bangladés #PuntoCiego",
-    "blueskyPost": "Dos muertos en Bangladés tras choques por el retorno de Hasina. El punto ciego: más de 3.520 opositores arrestados desde noviembre y cortes de banca móvil en Gopalganj. #Geopolítica #PuntoCiego",
-    "copies": {
-      "facebook": "El retorno anunciado de la exprimer ministra Sheikh Hasina ha desatado una nueva ola de enfrentamientos mortales en Bangladés. Choques entre partidarios de la suspendida Liga Awami y miembros del oficialista Partido Nacionalista de Bangladés dejaron al menos dos muertos en el distrito de Shariatpur, según confirmó el ministro del Interior Salahuddin Ahmed. La versión gubernamental atribuye la violencia a disputas internas durante la erupción de barricadas en el puente Padma.\n\nSin embargo, el punto ciego de esta crisis es la severidad de la represión estatal. Según la organización Bangladesh Watch, al menos 3.520 líderes y activistas opositores han sido arrestados desde el 1 de noviembre. Además, las autoridades han cortado los servicios financieros móviles en Gopalganj, aplicando un castigo colectivo que busca estrangular económicamente a las bases de la oposición. La transición prometida tras el derrocamiento de Hasina en agosto de 2024 parece deslizarse hacia un autoritarismo de signo contrario.\n\n¿Puede consolidarse una democracia en el sur de Asia sobre la base de la proscripción política y la desconexión financiera de regiones enteras?\n\n#Geopolítica #Bangladés #PuntoCiego",
-      "telegram": "<b>VIOLENCIA EN BANGLADÉS TRAS EL ANUNCIO DE RETORNO DE HASINA</b>\n\n• <b>Qué ocurrió:</b> Dos muertos en choques armados entre militantes de la proscrita Liga Awami y el oficialista BNP a 90km de Daca, tras el llamado de la oposición a paralizar el país por el regreso anunciado de Sheikh Hasina.\n• <b>Por qué importa:</b> Mientras el gobierno atribuye las muertes a rencillas internas, datos de Bangladesh Watch confirman 3.520 arrestos de opositores desde el 1 de noviembre y la desconexión represiva de servicios financieros móviles en Gopalganj.\n• <b>Qué sigue:</b> El bloqueo de infraestructuras clave como el puente Padma anticipa una escalada de resistencia civil y mayor rigidez coercitiva por parte del Ejecutivo interino.",
-      "bluesky": "Dos muertos en Bangladés tras choques por el retorno de Hasina. El punto ciego: más de 3.520 opositores arrestados desde noviembre y cortes de banca móvil en Gopalganj. #Geopolítica #PuntoCiego",
-      "linkedIn": "El anunciado retorno de la exprimer ministra Sheikh Hasina a Bangladés ha reactivado la violencia política y expuesto crecientes riesgos operacionales en el sur de Asia. Los enfrentamientos mortales en Shariatpur y Gopalganj coinciden con un endurecimiento del aparato coercitivo estatal: más de 3.520 arrestos de opositores desde el 1 de noviembre y la suspensión arbitraria de servicios de banca móvil en distritos clave.\n\nPara los analistas de riesgo país e inversores internacionales, la interrupción del tráfico en arterias estratégicas como el puente Padma y la proscripción de la fuerza política dominante durante los últimos 15 años señalan una severa fragilidad institucional. La incapacidad del gobierno interino para articular una transición incluyente eleva las probabilidades de disrupción en las cadenas de suministro textiles y de logística regional.\n\n#RiesgoGeopolítico #Bangladés #PuntoCiego"
-    },
-    "article": {
-      "slug": "violencia-e-hiperrepresion-banglades-ante-posible-kfbe",
-      "title": "Violencia e hiperrepresión en Bangladés ante el posible retorno de Sheikh Hasina",
-      "dek": "Los enfrentamientos mortales entre militantes de la proscrita Liga Awami y el oficialismo exponen el lado más oscuro de la transición. Detenciones masivas y bloqueos financieros marcan la estrategia del gobierno interino.",
-      "keyFacts": [
-        "Dos personas murieron en choques violentos en el distrito de Shariatpur, a 90 kilómetros de la capital, según el ministro del Interior Salahuddin Ahmed.",
-        "Al menos 3.520 líderes, activistas y simpatizantes de la Liga Awami han sido arrestados desde el 1 de noviembre, según denunció Bangladesh Watch.",
-        "Sheikh Hasina permanece en el exilio desde agosto de 2024 tras 15 años de mandato y fue condenada a muerte en ausencia por crímenes contra la humanidad.",
-        "Residentes del distrito de Gopalganj fueron desconectados de los servicios financieros móviles como medida de presión gubernamental."
-      ],
-      "sections": [
-        {
-          "heading": "Qué pasó",
-          "paragraphs": [
-            "La frágil estabilidad política de Bangladés volvió a quebrarse tras el anuncio de la exprimer ministra Sheikh Hasina sobre sus planes de regresar al país. En el distrito de Shariatpur, situado a 90 kilómetros de la capital, Daca, y en la localidad de Gopalganj, se produjeron violentos enfrentamientos entre seguidores de la suspendida Liga Awami y miembros del gobernante Partido Nacionalista de Bangladés (BNP).",
-            "El ministro del Interior, Salahuddin Ahmed, confirmó la muerte de dos personas durante los disturbios. Una de las víctimas fue identificada por la policía como Ibrahim Sepahi, militante de la Liga Awami, quien falleció a causa de las heridas provocadas por el intercambio de cócteles Molotov en las inmediaciones del puente Padma, donde grupos opositores intentaban instalar barricadas y quemar neumáticos."
-          ]
-        },
-        {
-          "heading": "El contexto",
-          "paragraphs": [
-            "Hasina se vio obligada a huir al exilio en agosto de 2024 después de que una insurrección popular encabezada por estudiantes pusiera fin a 15 años de gobierno continuado. Tras su salida, un tribunal la condenó a muerte en ausencia por crímenes contra la humanidad cometidos durante la represión armada de las protestas callejeras.",
-            "Rechazando el fallo judicial, Hasina declaró recientemente su intención de regresar a Bangladés para litigar su caso. En respuesta, sus partidarios convocaron un paro nacional de dos días para exigir la anulación de la proscripción que pesa sobre la Liga Awami, desatando la violenta reacción de las fuerzas de seguridad y de los grupos leales al nuevo gobierno."
-          ]
-        },
-        {
-          "heading": "El punto ciego",
-          "paragraphs": [
-            "Detrás del discurso oficial de pacificación, los reportes sobre el terreno revelan un uso intensivo del aparato punitivo del Estado. La organización de monitoreo Bangladesh Watch, vinculada al International Crimes Strategy Forum (ICSF), ha contabilizado al menos 3.520 arrestos de dirigentes y simpatizantes del partido de Hasina desde el 1 de noviembre.",
-            "Paralelamente, habitantes de la región de Gopalganj sufrieron el bloqueo total de los servicios financieros móviles. Esta medida, calificada por defensores de derechos humanos como un castigo colectivo, busca inhabilitar el flujo de recursos de la oposición, pero golpea directamente la subsistencia económica de la población civil."
-          ]
-        },
-        {
-          "heading": "Quién gana y quién pierde",
-          "paragraphs": [
-            "El gobierno interino y la cúpula del BNP logran neutralizar temporalmente la capacidad de movilización de su principal rival político al cerrarle las vías institucionales y financieras. No obstante, esta táctica debilita la legitimidad internacional del proceso de transición.",
-            "Los grandes perjudicados son la ciudadanía y la economía del país. La interrupción de servicios básicos y el riesgo de paralización en infraestructuras clave como el puente Padma erosionan el clima de negocios y profundizan la polarización social."
-          ]
-        },
-        {
-          "heading": "Qué vigilar",
-          "paragraphs": [
-            "Corresponderá dar seguimiento a la capacidad de la oposición para sostener la resistencia callejera a pesar de las detenciones masivas. Asimismo, será determinante observar si los organismos internacionales imponen condenas diplomáticas ante el uso de sanciones financieras comunitarias como herramienta de control político."
-          ]
-        }
-      ],
-      "tags": [
-        "Bangladés",
-        "Geopolítica",
-        "Sheikh Hasina",
-        "Derechos Humanos",
-        "Liga Awami",
-        "Punto Ciego"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
-          "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss"
-        }
-      ],
-      "wordCount": 488
-    },
-    "videoScript": {
-      "hook": "¿Puede un gobierno cortar la banca celular de toda una ciudad para aplastar protestas?",
-      "beats": [
-        "En Bangladés, choques violentos tras el anuncio de retorno de Sheikh Hasina dejaron dos muertos.",
-        "El gobierno interino ha realizado 3.520 arrestos de opositores desde noviembre.",
-        "Ojo porque tras la transición democrática se aplican castigos financieros colectivos contra la población."
-      ],
-      "close": "Lee el análisis completo sobre este caso en el enlace de nuestro perfil."
-    },
-    "rawImageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261129__D8XP269__v1__HighRes__BangladeshPoliticsUnrest-1795945301.jpg?resize=1920%2C1440",
-    "sourceVideo": {
-      "provider": "youtube",
-      "id": "cghL-kBXgw4",
-      "title": "Bangladesh Vs India's Bengal With Minister Arjun Singh's Roar For Hindu Amid Hasina Drama, Violence?",
-      "channel": "Times Now"
-    },
-    "status": "published",
-    "createdAt": "2026-11-29T13:03:13.145Z",
-    "cardImageUrl": "/news-cards/news-pnybwbigt-1795957393145.jpg",
-    "reelCoverUrl": "/news-cards/news-pnybwbigt-1795957394017-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-pnybwbigt-1795957394552-ig.jpg",
-    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/violencia-e-hiperrepresion-banglades-ante-posible-kfbe/",
-    "publishedAt": "2026-11-29T13:12:33.359Z"
   }
 ]
