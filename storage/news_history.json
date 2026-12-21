@@ -605,9 +605,38 @@
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbjV0RkM0RVQtYXZvdHhaWVNxV3lLU2xjSFQ1a0ZvWXFhTjRYYVYydVRNTU9ZWGF6REZ0bEF0SlpZU2VpNjR2MEpCd29wS0IwR094Ylk4SzBBTmw1S0FnMnNFYkNTcHhWdDZWdkpEQk93TW5DSmw5UWJZNi1XNi1YN1pzOUE1dWhfQy1nYnFjOVUtZGlKSmllVGpwY1otQW9CUjBKdVl3eFRhQXBPakpFb2xkQWI3TlJvYnZvcGkwTGQ3MFdzaUpPbHB5enFuSW5UWXo3QllPbnc2VFdWSXpYYU9qam45eE9GTjlF?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNzVmdlFZN0dsaWtGU0pldnFCN0c1Njlzb0U5d0Z1WUI5VEcxOHFLbHRVMmNVWTB1U0dJN1ZrMExhWE45bXNUTzRVTzlUUTFSVmg5ek1INU1CRS1NVm90aFlRSnR3S09lZ1AxcEhKcGhtOXBIY25fSDU4WGZsdjBvR0FmUWY3QmV3NEZnWmRDWUJjX0FWTUNHdHBqX0pkcHNNT2ROOXYxT1U?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWFqb3VfdllXeFdQbkU4QmdPN0xVN0MwaGFDOVA2ZkZpLTZxWkhNdG45NURLcjVtZi1JVVB2a1NXbnk0dVBjZkxTclFrWFc5Z3hENjhvV1NYak90UXlrbDFCU1E5ZjNRT0s0SVRwX1hPUTFEN25XR0hWdGRkcTdBb2xHZEhxSk5wbGs4eGVIMnpSQjJQVDJiTUVmOWRpbnoxYS1OLUYwbVAydw?oc=5",
-    "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+    "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+    "https://www.france24.com/es/am%C3%A9rica-latina/20261221-ecuador-reporta-85-muertos-unos-300-000-afectados-y-varios-desaparecidos-por-el-fen%C3%B3meno-de-el-ni%C3%B1o"
   ],
   "processedSignatures": [
+    {
+      "title": "EL FENÓMENO DE EL NIÑO DEVASTA LA INFRAESTRUCTURA ECUATORIANA",
+      "normalizedTokens": [
+        "fenomeno",
+        "nino",
+        "devasta",
+        "infraestructura",
+        "ecuatoriana"
+      ],
+      "date": "2026-12-21T05:02:37.406Z"
+    },
+    {
+      "title": "Ecuador reporta 85 muertos, unos 300.000 afectados y varios desaparecidos por el fenómeno de El Niño",
+      "normalizedTokens": [
+        "ecuador",
+        "reporta",
+        "muertos",
+        "unos",
+        "300",
+        "000",
+        "afectados",
+        "varios",
+        "desaparecidos",
+        "fenomeno",
+        "nino"
+      ],
+      "date": "2026-12-21T05:02:37.404Z"
+    },
     {
       "title": "TERREMOTO DE MAGNITUD 7.1 SACUDE LA REGION DE HOKKAIDO",
       "normalizedTokens": [
@@ -7573,38 +7602,6 @@
         "terreno"
       ],
       "date": "2026-11-30T13:49:28.292Z"
-    },
-    {
-      "title": "PP Y VOX LOGRAN MAYORÍA ABSOLUTA EN ESPAÑA CON 186 ESCAÑOS",
-      "normalizedTokens": [
-        "vox",
-        "logran",
-        "mayoria",
-        "absoluta",
-        "espana",
-        "186",
-        "escanos"
-      ],
-      "date": "2026-11-30T12:52:27.740Z"
-    },
-    {
-      "title": "Resultados de las elecciones generales 29N, en directo | Feijóo: “Además de ganar las elecciones, hemos conseguido derribar el muro”",
-      "normalizedTokens": [
-        "resultados",
-        "elecciones",
-        "generales",
-        "29n",
-        "directo",
-        "feijoo",
-        "ademas",
-        "ganar",
-        "elecciones",
-        "hemos",
-        "conseguido",
-        "derribar",
-        "muro"
-      ],
-      "date": "2026-11-30T12:52:27.738Z"
     }
   ]
 }

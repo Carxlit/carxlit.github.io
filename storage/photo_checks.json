@@ -1,9 +1,4 @@
 {
-  "3dbafc066097fac6:xbmdksotv": {
-    "relevant": true,
-    "reason": "La imagen muestra un anuncio oficial de la Reserva Federal relacionado con los servicios de pago mencionados en el texto.",
-    "at": "2026-11-13T12:18:51.731Z"
-  },
   "f98d4395447b6a0a:rdek868tj": {
     "relevant": true,
     "reason": "La imagen muestra a Dmitry Peskov, portavoz del Kremlin, institución mencionada centralmente en el contexto de la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra un sismógrafo y ondas sísmicas sobre un fondo de tierra agrietada, lo cual representa visualmente un terremoto.",
     "at": "2026-12-21T03:05:37.840Z"
+  },
+  "daf9d409dfa3aae1:cw4hff9ym": {
+    "relevant": true,
+    "reason": "La imagen muestra a personas siendo rescatadas en bote durante una inundación grave, lo cual ilustra adecuadamente los efectos del fenómeno climático en Ecuador mencionados en la n",
+    "at": "2026-12-21T05:02:33.098Z"
   }
 }
