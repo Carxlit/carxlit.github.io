@@ -601,9 +601,42 @@
     "https://www.eltiempo.com/mundo/ataque-de-estados-unidos-contra-una-lancha-en-el-caribe-deja-cuatro-muertos-esto-se-sabe-del-operativo-3610716",
     "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
     "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
-    "https://elpais.com/us/2026-12-20/el-senado-de-ee-uu-aprueba-nuevos-controles-a-la-exportacion-de-chips-tras-el-escandalo-de-nvidia.html"
+    "https://elpais.com/us/2026-12-20/el-senado-de-ee-uu-aprueba-nuevos-controles-a-la-exportacion-de-chips-tras-el-escandalo-de-nvidia.html",
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbjV0RkM0RVQtYXZvdHhaWVNxV3lLU2xjSFQ1a0ZvWXFhTjRYYVYydVRNTU9ZWGF6REZ0bEF0SlpZU2VpNjR2MEpCd29wS0IwR094Ylk4SzBBTmw1S0FnMnNFYkNTcHhWdDZWdkpEQk93TW5DSmw5UWJZNi1XNi1YN1pzOUE1dWhfQy1nYnFjOVUtZGlKSmllVGpwY1otQW9CUjBKdVl3eFRhQXBPakpFb2xkQWI3TlJvYnZvcGkwTGQ3MFdzaUpPbHB5enFuSW5UWXo3QllPbnc2VFdWSXpYYU9qam45eE9GTjlF?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ESTADOS UNIDOS APRUEBA VENTA DE ARMAMENTO A ISRAEL POR US$7000 MILLONES",
+      "normalizedTokens": [
+        "estados",
+        "unidos",
+        "aprueba",
+        "venta",
+        "armamento",
+        "israel",
+        "7000",
+        "millones"
+      ],
+      "date": "2026-12-21T00:10:07.658Z"
+    },
+    {
+      "title": "Estados Unidos avanza con una venta de armamento a Israel por casi US$7000 millones y genera críticas demócratas",
+      "normalizedTokens": [
+        "estados",
+        "unidos",
+        "avanza",
+        "venta",
+        "armamento",
+        "israel",
+        "casi",
+        "7000",
+        "millones",
+        "genera",
+        "criticas",
+        "democratas"
+      ],
+      "date": "2026-12-21T00:10:07.655Z"
+    },
     {
       "title": "EE UU ENDURECE CONTROL SOBRE CHIPS TRAS ESCÁNDALO DE NVIDIA",
       "normalizedTokens": [
@@ -7584,33 +7617,6 @@
         "myanmar"
       ],
       "date": "2026-11-30T08:58:39.987Z"
-    },
-    {
-      "title": "EL EBOLA SUPERA LAS SEIS MIL MUERTES EN EL CONGO",
-      "normalizedTokens": [
-        "ebola",
-        "supera",
-        "seis",
-        "mil",
-        "muertes",
-        "congo"
-      ],
-      "date": "2026-11-30T05:46:51.769Z"
-    },
-    {
-      "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
-      "normalizedTokens": [
-        "ebola",
-        "death",
-        "toll",
-        "tops",
-        "000",
-        "congo",
-        "worst",
-        "outbreak",
-        "record"
-      ],
-      "date": "2026-11-30T05:46:51.767Z"
     }
   ]
 }
