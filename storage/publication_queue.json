@@ -25707,5 +25707,136 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-21T00:10:07.642Z"
+  },
+  {
+    "id": "queue-1797815384798-jqp6p",
+    "news": {
+      "id": "zl3xfqodt",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNzVmdlFZN0dsaWtGU0pldnFCN0c1Njlzb0U5d0Z1WUI5VEcxOHFLbHRVMmNVWTB1U0dJN1ZrMExhWE45bXNUTzRVTzlUUTFSVmg5ek1INU1CRS1NVm90aFlRSnR3S09lZ1AxcEhKcGhtOXBIY25fSDU4WGZsdjBvR0FmUWY3QmV3NEZnWmRDWUJjX0FWTUNHdHBqX0pkcHNNT2ROOXYxT1U?oc=5",
+      "originalTitle": "Australia's Department of Home Affairs hit by cyberattack",
+      "sourceName": "Nikkei Asia",
+      "category": "SEGURIDAD & DEFENSA",
+      "urgencyScore": 82,
+      "headline": "CIBERATAQUE GUBERNAMENTAL EN AUSTRALIA EXPONE VULNERABILIDADES DE INFRAESTRUCTURA CRÍTICA",
+      "subHeadline": "El Departamento de Asuntos Internos de Australia desactivó servicios digitales tras detectar una intrusión, en el marco de una serie de incidentes que afectaron también a cadenas comerciales como Kmart y Aldi.",
+      "blindSpotAngle": "Mientras las autoridades clasifican los hechos como ciberdelincuencia común, la vulneración simultánea de agencias de seguridad nacional y grandes cadenas minoristas sugiere una prueba de estrés coordinada a la infraestructura crítica. El uso defensivo de desconexiones preventivas evidencia la falta de capacidad para contener vectores de ataque automatizados en tiempo real.",
+      "facebookPost": "El Departamento de Asuntos Internos de Australia confirmó la desconexión de portales y formularios web tras sufrir un ciberataque en sus servicios secundarios. La versión oficial atribuye el incidente a investigaciones sobre redes criminales, intentando proyectar control en medio de una ola de intrusiones en el país.\n\nSin embargo, el hecho coincide con brechas cibernéticas reportadas en cadenas minoristas como Kmart y Aldi. El punto ciego de la crisis radica en que la infraestructura estatal de seguridad nacional comparte vulnerabilidades operativas con el sector comercial, dejando al descubierto una incapacidad sistémica para frenar ataques coordinados.\n\n¿Estamos presenciando meros actos de extorsión financiera o un ensayo de sabotaje digital a la resiliencia de un Estado?\n\nFuente: Nikkei Asia\n\n#Ciberseguridad #Australia #PuntoCiego",
+      "telegramPost": "<b>CIBERATAQUE EN AUSTRALIA AFECTA SEGURIDAD NACIONAL Y COMERCIO</b>\n\n• <b>Qué ocurrió:</b> El Departamento de Asuntos Internos de Australia desactivó portales web tras un ataque cibernético, mientras empresas como Kmart y Aldi sufrieron incidentes paralelos.\n• <b>Por qué importa:</b> La intrusión demuestra que las herramientas defensivas actuales no logran aislar la infraestructura crítica estatal de los ataques a gran escala contra el sector privado.\n• <b>Qué sigue:</b> El ministro Tony Burke y el primer ministro Anthony Albanese supervisarán las investigaciones oficiales para determinar el origen de las vulneraciones.",
+      "linkedInPost": "La reciente ola de ciberataques contra el Departamento de Asuntos Internos de Australia y grandes redes de retail como Kmart y Aldi pone de manifiesto un riesgo sistémico para el entorno corporativo e institucional. La necesidad de desconectar servicios en línea en un ministerio encargado de la seguridad nacional evidencia la fragilidad de las arquitecturas digitales ante intrusiones modernas.\n\nPara los líderes de estrategia y gestión de riesgos, este escenario resalta el impacto de las interrupciones operativas en las cadenas de suministro y el potencial incremento en las primas de seguros cibernéticos. Las organizaciones deben evaluar si sus planes de contingencia resisten ataques automatizados que comprometen la continuidad del negocio.\n\nFuente: Nikkei Asia\n\n#Ciberseguridad #RiesgoCorporativo #PuntoCiego",
+      "blueskyPost": "Ataques al Departamento de Asuntos Internos australiano y a firmas como Aldi exponen la fragilidad de su red. La versión oficial oculta una prueba de estrés a la infraestructura estatal. #PuntoCiego #Ciberseguridad",
+      "copies": {
+        "facebook": "El Departamento de Asuntos Internos de Australia confirmó la desconexión de portales y formularios web tras sufrir un ciberataque en sus servicios secundarios. La versión oficial atribuye el incidente a investigaciones sobre redes criminales, intentando proyectar control en medio de una ola de intrusiones en el país.\n\nSin embargo, el hecho coincide con brechas cibernéticas reportadas en cadenas minoristas como Kmart y Aldi. El punto ciego de la crisis radica en que la infraestructura estatal de seguridad nacional comparte vulnerabilidades operativas con el sector comercial, dejando al descubierto una incapacidad sistémica para frenar ataques coordinados.\n\n¿Estamos presenciando meros actos de extorsión financiera o un ensayo de sabotaje digital a la resiliencia de un Estado? #Ciberseguridad #Australia #PuntoCiego",
+        "telegram": "<b>CIBERATAQUE EN AUSTRALIA AFECTA SEGURIDAD NACIONAL Y COMERCIO</b>\n\n• <b>Qué ocurrió:</b> El Departamento de Asuntos Internos de Australia desactivó portales web tras un ataque cibernético, mientras empresas como Kmart y Aldi sufrieron incidentes paralelos.\n• <b>Por qué importa:</b> La intrusión demuestra que las herramientas defensivas actuales no logran aislar la infraestructura crítica estatal de los ataques a gran escala contra el sector privado.\n• <b>Qué sigue:</b> El ministro Tony Burke y el primer ministro Anthony Albanese supervisarán las investigaciones oficiales para determinar el origen de las vulneraciones.",
+        "bluesky": "Ataques al Departamento de Asuntos Internos australiano y a firmas como Aldi exponen la fragilidad de su red. La versión oficial oculta una prueba de estrés a la infraestructura estatal. #PuntoCiego #Ciberseguridad",
+        "linkedIn": "La reciente ola de ciberataques contra el Departamento de Asuntos Internos de Australia y grandes redes de retail como Kmart y Aldi pone de manifiesto un riesgo sistémico para el entorno corporativo e institucional. La necesidad de desconectar servicios en línea en un ministerio encargado de la seguridad nacional evidencia la fragilidad de las arquitecturas digitales ante intrusiones modernas.\n\nPara los líderes de estrategia y gestión de riesgos, este escenario resalta el impacto de las interrupciones operativas en las cadenas de suministro y el potencial incremento en las primas de seguros cibernéticos. Las organizaciones deben evaluar si sus planes de contingencia resisten ataques automatizados que comprometen la continuidad del negocio.\n\n#Ciberseguridad #RiesgoCorporativo #PuntoCiego"
+      },
+      "article": {
+        "slug": "ciberataques-australia-exponen-vulnerabilidades-entre-seguridad-h7qr",
+        "title": "Ciberataques en Australia exponen las vulnerabilidades entre la seguridad nacional y el comercio",
+        "dek": "La intrusión en el Departamento de Asuntos Internos y cadenas minoristas revela una amenaza sistemática en el país. Canberra intenta contener los daños mientras analiza el alcance de las vulneraciones.",
+        "keyFacts": [
+          "El Departamento de Asuntos Internos de Australia desactivó formularios y portales web secundarios tras sufrir un ciberataque.",
+          "El primer ministro Anthony Albanese confirmó que las autoridades investigan vínculos con grupos criminales en la ola reciente de ataques.",
+          "Las cadenas de retail Kmart y Aldi reportaron incidentes de ciberseguridad independientes el mismo fin de semana.",
+          "El ministro de Ciberseguridad, Tony Burke, ofreció balances sobre las respuestas institucionales tras los hechos en Canberra."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "El Departamento de Asuntos Internos de Australia informó la desconexión preventiva de diversos formularios y portales en línea tras detectar un ataque cibernético dirigido a sus servicios no esenciales. El organismo, responsable de la seguridad nacional y la gestión fronteriza, estableció arreglos alternativos para permitir que los usuarios mantengan el acceso a los trámites afectados mientras continúan las investigaciones.",
+              "El incidente no ocurrió de forma aislada. Durante el mismo periodo, las cadenas minoristas Kmart y Aldi notificaron ciberataques independientes en sus plataformas, lo que confirmó que la ola de intrusiones digitales afectó tanto a dependencias clave del gobierno como a grandes corporaciones del sector privado."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "El ministro de Ciberseguridad de Australia, Tony Burke, junto al primer ministro Anthony Albanese, señalaron que los organismos especializados investigan la posible participación de redes criminales organizadas en esta serie de eventos. La acumulación de incidentes ha puesto bajo presión la estrategia nacional de ciberdefensa en un momento de alta sofisticación de las amenazas.",
+              "Análisis del sector tecnológico corroboran que la integración de inteligencia artificial por parte de actores hostiles permite ejecutar intrusiones a una velocidad superior a la capacidad de respuesta tradicional, dejando poco margen de contención a los equipos de TI institucionales."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "La narrativa gubernamental ha enmarcado estos sucesos como hechos delictivos aislados orientados al beneficio económico. Sin embargo, el punto ciego estratégico radica en la convergencia temporal de los ataques: al golpear simultáneamente portales del Estado e infraestructuras comerciales masivas, los atacantes logran medir la capacidad de resistencia y la velocidad de reacción del país ante un apagón digital parcial.",
+              "Optar por la desconexión de sistemas como medida de precaución revela que las defensas preventivas resultaron insuficientes. Esta vulnerabilidad estructural demuestra que la separación entre la ciberseguridad pública y la privada es ficticia cuando los vectores de ataque explotan fallas comunes."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "Los grupos de ciberdelincuencia o eventuales patrocinadores estatales ganan al demostrar que pueden perturbar operaciones gubernamentales y corporativas con un coste operativo mínimo, obteniendo valiosa información sobre los protocolos de contingencia australianos.",
+              "En contraparte, el gobierno australiano pierde reputación institucional al verse forzado a limitar servicios de seguridad nacional. El sector privado asume costes derivados del cese de operaciones y del incremento en las exigencias de auditoría digital."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "Corresponderá dar seguimiento a los peritajes del equipo del ministro Tony Burke para verificar si existió exfiltración de datos sensibles en el Departamento de Asuntos Internos. Asimismo, será decisivo observar si el parlamento australiano impulsa nuevas exigencias regulatorias sobre las empresas de consumo masivo para elevar los estándares de protección cibernética."
+            ]
+          }
+        ],
+        "tags": [
+          "Australia",
+          "Ciberseguridad",
+          "Tony Burke",
+          "Anthony Albanese",
+          "Asuntos Internos",
+          "Infraestructura Crítica"
+        ],
+        "sources": [
+          {
+            "name": "Nikkei Asia",
+            "title": "Australia's Department of Home Affairs hit by cyberattack",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNzVmdlFZN0dsaWtGU0pldnFCN0c1Njlzb0U5d0Z1WUI5VEcxOHFLbHRVMmNVWTB1U0dJN1ZrMExhWE45bXNUTzRVTzlUUTFSVmg5ek1INU1CRS1NVm90aFlRSnR3S09lZ1AxcEhKcGhtOXBIY25fSDU4WGZsdjBvR0FmUWY3QmV3NEZnWmRDWUJjX0FWTUNHdHBqX0pkcHNNT2ROOXYxT1U?oc=5"
+          },
+          {
+            "name": "Howl.link",
+            "title": "Microsoft: la IA hace los ciberataques más rápidos y difíciles de contener",
+            "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3VW90RE9yamlnZW5QcWpYSmhyWXNwbDJhS1RuR3JpRUtVTHdJTDIxX0F4ckEzY2hpckZr?oc=5"
+          }
+        ],
+        "wordCount": 448
+      },
+      "videoScript": {
+        "hook": "¿Por qué un país apaga sus portales de seguridad nacional en silencio?",
+        "beats": [
+          "Australia sufrió un ciberataque en su Departamento de Asuntos Internos y desconectó servicios digitales clave.",
+          "La intrusión coincidió con ciberataques paralelos a 2 gigantes del comercio minorista como Kmart y Aldi.",
+          "Y lo que nadie dice es que esto expone la incapacidad del Estado para contener ataques coordinados."
+        ],
+        "close": "Lee el análisis completo sobre este ciberataque en el enlace de nuestro perfil."
+      },
+      "rawImageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F1%2F1%2F0%2F7%2F13637011-1-eng-GB%2F2853dd124d7f-2026-12-17T055713Z_1343676181_RC2H9PAVQADO_RTRMADP_3_AUSTRALIA-CYBER.JPG?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "Mm1l1kvMZ_4",
+        "title": "Australia Cyber Attacks: Home Affairs Hit as Woolworths Shelves Go Bare",
+        "channel": "eSIM Hub",
+        "license": "cc-by"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-21T01:09:39.325Z",
+      "cardImageUrl": "/news-cards/news-zl3xfqodt-1797815379325.jpg",
+      "reelCoverUrl": "/news-cards/news-zl3xfqodt-1797815380042-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-zl3xfqodt-1797815383339-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/ciberataques-australia-exponen-vulnerabilidades-entre-seguridad-h7qr/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-21T11:08:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-21T01:09:44.798Z"
   }
 ]

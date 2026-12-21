@@ -1,5 +1,93 @@
 [
   {
+    "slug": "ciberataques-australia-exponen-vulnerabilidades-entre-seguridad-h7qr",
+    "path": "noticias/ciberataques-australia-exponen-vulnerabilidades-entre-seguridad-h7qr/",
+    "title": "Ciberataques en Australia exponen las vulnerabilidades entre la seguridad nacional y el comercio",
+    "headline": "CIBERATAQUE GUBERNAMENTAL EN AUSTRALIA EXPONE VULNERABILIDADES DE INFRAESTRUCTURA CRÍTICA",
+    "dek": "La intrusión en el Departamento de Asuntos Internos y cadenas minoristas revela una amenaza sistemática en el país. Canberra intenta contener los daños mientras analiza el alcance de las vulneraciones.",
+    "category": "SEGURIDAD & DEFENSA",
+    "sourceName": "Nikkei Asia",
+    "image": "img/ciberataques-australia-exponen-vulnerabilidades-entre-seguridad-h7qr.jpg",
+    "photo": "img/ciberataques-australia-exponen-vulnerabilidades-entre-seguridad-h7qr-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "Mm1l1kvMZ_4",
+      "title": "Australia Cyber Attacks: Home Affairs Hit as Woolworths Shelves Go Bare",
+      "channel": "eSIM Hub",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-21T01:09:44.624Z",
+    "article": {
+      "slug": "ciberataques-australia-exponen-vulnerabilidades-entre-seguridad-h7qr",
+      "title": "Ciberataques en Australia exponen las vulnerabilidades entre la seguridad nacional y el comercio",
+      "dek": "La intrusión en el Departamento de Asuntos Internos y cadenas minoristas revela una amenaza sistemática en el país. Canberra intenta contener los daños mientras analiza el alcance de las vulneraciones.",
+      "keyFacts": [
+        "El Departamento de Asuntos Internos de Australia desactivó formularios y portales web secundarios tras sufrir un ciberataque.",
+        "El primer ministro Anthony Albanese confirmó que las autoridades investigan vínculos con grupos criminales en la ola reciente de ataques.",
+        "Las cadenas de retail Kmart y Aldi reportaron incidentes de ciberseguridad independientes el mismo fin de semana.",
+        "El ministro de Ciberseguridad, Tony Burke, ofreció balances sobre las respuestas institucionales tras los hechos en Canberra."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El Departamento de Asuntos Internos de Australia informó la desconexión preventiva de diversos formularios y portales en línea tras detectar un ataque cibernético dirigido a sus servicios no esenciales. El organismo, responsable de la seguridad nacional y la gestión fronteriza, estableció arreglos alternativos para permitir que los usuarios mantengan el acceso a los trámites afectados mientras continúan las investigaciones.",
+            "El incidente no ocurrió de forma aislada. Durante el mismo periodo, las cadenas minoristas Kmart y Aldi notificaron ciberataques independientes en sus plataformas, lo que confirmó que la ola de intrusiones digitales afectó tanto a dependencias clave del gobierno como a grandes corporaciones del sector privado."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El ministro de Ciberseguridad de Australia, Tony Burke, junto al primer ministro Anthony Albanese, señalaron que los organismos especializados investigan la posible participación de redes criminales organizadas en esta serie de eventos. La acumulación de incidentes ha puesto bajo presión la estrategia nacional de ciberdefensa en un momento de alta sofisticación de las amenazas.",
+            "Análisis del sector tecnológico corroboran que la integración de inteligencia artificial por parte de actores hostiles permite ejecutar intrusiones a una velocidad superior a la capacidad de respuesta tradicional, dejando poco margen de contención a los equipos de TI institucionales."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La narrativa gubernamental ha enmarcado estos sucesos como hechos delictivos aislados orientados al beneficio económico. Sin embargo, el punto ciego estratégico radica en la convergencia temporal de los ataques: al golpear simultáneamente portales del Estado e infraestructuras comerciales masivas, los atacantes logran medir la capacidad de resistencia y la velocidad de reacción del país ante un apagón digital parcial.",
+            "Optar por la desconexión de sistemas como medida de precaución revela que las defensas preventivas resultaron insuficientes. Esta vulnerabilidad estructural demuestra que la separación entre la ciberseguridad pública y la privada es ficticia cuando los vectores de ataque explotan fallas comunes."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Los grupos de ciberdelincuencia o eventuales patrocinadores estatales ganan al demostrar que pueden perturbar operaciones gubernamentales y corporativas con un coste operativo mínimo, obteniendo valiosa información sobre los protocolos de contingencia australianos.",
+            "En contraparte, el gobierno australiano pierde reputación institucional al verse forzado a limitar servicios de seguridad nacional. El sector privado asume costes derivados del cese de operaciones y del incremento en las exigencias de auditoría digital."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Corresponderá dar seguimiento a los peritajes del equipo del ministro Tony Burke para verificar si existió exfiltración de datos sensibles en el Departamento de Asuntos Internos. Asimismo, será decisivo observar si el parlamento australiano impulsa nuevas exigencias regulatorias sobre las empresas de consumo masivo para elevar los estándares de protección cibernética."
+          ]
+        }
+      ],
+      "tags": [
+        "Australia",
+        "Ciberseguridad",
+        "Tony Burke",
+        "Anthony Albanese",
+        "Asuntos Internos",
+        "Infraestructura Crítica"
+      ],
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "title": "Australia's Department of Home Affairs hit by cyberattack",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNzVmdlFZN0dsaWtGU0pldnFCN0c1Njlzb0U5d0Z1WUI5VEcxOHFLbHRVMmNVWTB1U0dJN1ZrMExhWE45bXNUTzRVTzlUUTFSVmg5ek1INU1CRS1NVm90aFlRSnR3S09lZ1AxcEhKcGhtOXBIY25fSDU4WGZsdjBvR0FmUWY3QmV3NEZnWmRDWUJjX0FWTUNHdHBqX0pkcHNNT2ROOXYxT1U?oc=5"
+        },
+        {
+          "name": "Howl.link",
+          "title": "Microsoft: la IA hace los ciberataques más rápidos y difíciles de contener",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3VW90RE9yamlnZW5QcWpYSmhyWXNwbDJhS1RuR3JpRUtVTHdJTDIxX0F4ckEzY2hpckZr?oc=5"
+        }
+      ],
+      "wordCount": 448
+    },
+    "blindSpot": "Mientras las autoridades clasifican los hechos como ciberdelincuencia común, la vulneración simultánea de agencias de seguridad nacional y grandes cadenas minoristas sugiere una prueba de estrés coordinada a la infraestructura crítica. El uso defensivo de desconexiones preventivas evidencia la falta de capacidad para contener vectores de ataque automatizados en tiempo real."
+  },
+  {
     "slug": "estados-unidos-impulsa-venta-us-7000-xxpk",
     "path": "noticias/estados-unidos-impulsa-venta-us-7000-xxpk/",
     "title": "Estados Unidos impulsa la venta de US$7000 millones en armas a Israel",

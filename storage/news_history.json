@@ -602,9 +602,35 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
     "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
     "https://elpais.com/us/2026-12-20/el-senado-de-ee-uu-aprueba-nuevos-controles-a-la-exportacion-de-chips-tras-el-escandalo-de-nvidia.html",
-    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbjV0RkM0RVQtYXZvdHhaWVNxV3lLU2xjSFQ1a0ZvWXFhTjRYYVYydVRNTU9ZWGF6REZ0bEF0SlpZU2VpNjR2MEpCd29wS0IwR094Ylk4SzBBTmw1S0FnMnNFYkNTcHhWdDZWdkpEQk93TW5DSmw5UWJZNi1XNi1YN1pzOUE1dWhfQy1nYnFjOVUtZGlKSmllVGpwY1otQW9CUjBKdVl3eFRhQXBPakpFb2xkQWI3TlJvYnZvcGkwTGQ3MFdzaUpPbHB5enFuSW5UWXo3QllPbnc2VFdWSXpYYU9qam45eE9GTjlF?oc=5"
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbjV0RkM0RVQtYXZvdHhaWVNxV3lLU2xjSFQ1a0ZvWXFhTjRYYVYydVRNTU9ZWGF6REZ0bEF0SlpZU2VpNjR2MEpCd29wS0IwR094Ylk4SzBBTmw1S0FnMnNFYkNTcHhWdDZWdkpEQk93TW5DSmw5UWJZNi1XNi1YN1pzOUE1dWhfQy1nYnFjOVUtZGlKSmllVGpwY1otQW9CUjBKdVl3eFRhQXBPakpFb2xkQWI3TlJvYnZvcGkwTGQ3MFdzaUpPbHB5enFuSW5UWXo3QllPbnc2VFdWSXpYYU9qam45eE9GTjlF?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNzVmdlFZN0dsaWtGU0pldnFCN0c1Njlzb0U5d0Z1WUI5VEcxOHFLbHRVMmNVWTB1U0dJN1ZrMExhWE45bXNUTzRVTzlUUTFSVmg5ek1INU1CRS1NVm90aFlRSnR3S09lZ1AxcEhKcGhtOXBIY25fSDU4WGZsdjBvR0FmUWY3QmV3NEZnWmRDWUJjX0FWTUNHdHBqX0pkcHNNT2ROOXYxT1U?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "CIBERATAQUE GUBERNAMENTAL EN AUSTRALIA EXPONE VULNERABILIDADES DE INFRAESTRUCTURA CRÍTICA",
+      "normalizedTokens": [
+        "ciberataque",
+        "gubernamental",
+        "australia",
+        "expone",
+        "vulnerabilidades",
+        "infraestructura",
+        "critica"
+      ],
+      "date": "2026-12-21T01:09:44.811Z"
+    },
+    {
+      "title": "Australia's Department of Home Affairs hit by cyberattack",
+      "normalizedTokens": [
+        "australia",
+        "department",
+        "home",
+        "affairs",
+        "hit",
+        "cyberattack"
+      ],
+      "date": "2026-12-21T01:09:44.809Z"
+    },
     {
       "title": "ESTADOS UNIDOS APRUEBA VENTA DE ARMAMENTO A ISRAEL POR US$7000 MILLONES",
       "normalizedTokens": [
@@ -7591,32 +7617,6 @@
         "quake"
       ],
       "date": "2026-11-30T10:34:00.819Z"
-    },
-    {
-      "title": "TRAGEDIA EN MYANMAR DEJA 24 MUERTOS TRAS CAÍDA DE AUTOBÚS",
-      "normalizedTokens": [
-        "tragedia",
-        "myanmar",
-        "deja",
-        "muertos",
-        "caida",
-        "autobus"
-      ],
-      "date": "2026-11-30T08:58:39.990Z"
-    },
-    {
-      "title": "Al menos 24 muertos al caer un autobús con estudiantes y profesores por un barranco en Myanmar",
-      "normalizedTokens": [
-        "menos",
-        "muertos",
-        "caer",
-        "autobus",
-        "estudiantes",
-        "profesores",
-        "barranco",
-        "myanmar"
-      ],
-      "date": "2026-11-30T08:58:39.987Z"
     }
   ]
 }

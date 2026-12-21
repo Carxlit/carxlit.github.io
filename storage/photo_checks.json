@@ -1,9 +1,4 @@
 {
-  "9c33eac88850f095:ax906l35l": {
-    "relevant": true,
-    "reason": "Muestra una imagen de un ataque y explosión en una instalación costera, representando directamente la acción militar descrita en el titular.",
-    "at": "2026-11-13T10:19:45.193Z"
-  },
   "52500fb7622c0238:ffntaqwof": {
     "relevant": true,
     "reason": "La imagen muestra el logotipo de Microsoft, la compañía protagonista del titular sobre el fallo digital.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Donald Trump encabeza la administración de Estados Unidos que aprobó la venta de armas.",
     "at": "2026-12-21T00:10:03.916Z"
+  },
+  "7a883145d100bb08:zl3xfqodt": {
+    "relevant": true,
+    "reason": "La imagen muestra a un funcionario del gobierno australiano, adecuado para una noticia sobre un ciberataque gubernamental en Australia.",
+    "at": "2026-12-21T01:09:39.323Z"
   }
 }
