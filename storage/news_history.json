@@ -622,6 +622,31 @@
   ],
   "processedSignatures": [
     {
+      "title": "LA IA DESPLOMA LA BARRERA DE LOS CIBERATAQUES SEGÚN NADELLA",
+      "normalizedTokens": [
+        "desploma",
+        "barrera",
+        "ciberataques",
+        "segun",
+        "nadella"
+      ],
+      "date": "2026-12-22T12:13:30.830Z"
+    },
+    {
+      "title": "Satya Nadella, CEO de Microsoft: \"La barrera para lanzar ciberataques se ha desplomado\"",
+      "normalizedTokens": [
+        "satya",
+        "nadella",
+        "ceo",
+        "microsoft",
+        "barrera",
+        "lanzar",
+        "ciberataques",
+        "desplomado"
+      ],
+      "date": "2026-12-22T12:13:30.827Z"
+    },
+    {
       "title": "ESTADOS UNIDOS RECTIFICA SU ESTRATEGIA Y REABRE LA GUERRA EN LA SOMBRA EN IRAK",
       "normalizedTokens": [
         "estados",
@@ -7572,33 +7597,6 @@
         "zacatecas"
       ],
       "date": "2026-12-01T23:05:23.840Z"
-    },
-    {
-      "title": "CHRISTINE LAGARDE ASUMIRÁ LA PRESIDENCIA DEL FORO ECONÓMICO MUNDIAL",
-      "normalizedTokens": [
-        "christine",
-        "lagarde",
-        "asumira",
-        "presidencia",
-        "foro",
-        "economico",
-        "mundial"
-      ],
-      "date": "2026-12-01T16:20:27.938Z"
-    },
-    {
-      "title": "Christine Lagarde será presidenta del Foro Económico Mundial de Davos",
-      "normalizedTokens": [
-        "christine",
-        "lagarde",
-        "sera",
-        "presidenta",
-        "foro",
-        "economico",
-        "mundial",
-        "davos"
-      ],
-      "date": "2026-12-01T16:20:27.936Z"
     }
   ]
 }
