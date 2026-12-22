@@ -611,9 +611,42 @@
     "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
     "https://news.google.com/rss/articles/CBMirwJBVV95cUxOUHhMZ18tS2lubEFiTHYtLUhsc19JbUhDQzMzSVhKWUlNX3loUGwtbTRVTUxqdjNFZlR6by1OWWt2LXFyNFBsMlBUX3g0NXREMERtZmljSl9NYXJyTWNXMVlQcHF1bnFiZ1NtSmlxbEJLelBGTWdqeTNlYzRUc1lFX0RKUEJLMC1CX1Nndzh0RE0tcWItRzhGM2JGTXZTb2hra0Z5ckVBTmpwNGwwNHRjM1laMVJSc3VMd0RkdHpzOTJpQjBzSTZQWmJZWk45SW5vVGphVlJFR3FXNFVHR25BUnM5ejc4MUY1R0VGNzI3VEFQRWlZay1MOHdQYXVDTXJLby1Tb2t6Q1NxT20zR1ZfRXBCU01QT1pGMmV6Z3VyYVU0TFB5bURzcmw1c2ZBRFE?oc=5",
-    "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tbFJzaFpqM205dDVEcFdwN29SWFA3N0tUdnp2MWp0NFlTeUJRZ2hoWm1OS2J2NkNXbVY0?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "BANCO CENTRAL EUROPEO SUGIERE GUARDAR EFECTIVO ANTE CRECIENTES CIBERATAQUES BANCARIOS",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "europeo",
+        "sugiere",
+        "guardar",
+        "efectivo",
+        "crecientes",
+        "ciberataques",
+        "bancarios"
+      ],
+      "date": "2026-12-22T00:14:42.555Z"
+    },
+    {
+      "title": "Sistema “cochinito”: el Banco Central Europeo sugiere apartar efectivo ante posibles ciberataques a bancos",
+      "normalizedTokens": [
+        "sistema",
+        "cochinito",
+        "banco",
+        "central",
+        "europeo",
+        "sugiere",
+        "apartar",
+        "efectivo",
+        "posibles",
+        "ciberataques",
+        "bancos"
+      ],
+      "date": "2026-12-22T00:14:42.544Z"
+    },
     {
       "title": "ATAQUE CON DRON EN IRAK ELIMINA A COMANDANTE DE KATAIB HEZBOLLAH",
       "normalizedTokens": [
@@ -7581,32 +7614,6 @@
         "caribe"
       ],
       "date": "2026-12-01T05:16:47.022Z"
-    },
-    {
-      "title": "TERREMOTO DE MAGNITUD 6,8 EN CHIAPAS PONDRÁ A PRUEBA LA INFRAESTRUCTURA DEL SUR",
-      "normalizedTokens": [
-        "terremoto",
-        "magnitud",
-        "chiapas",
-        "pondra",
-        "prueba",
-        "infraestructura",
-        "sur"
-      ],
-      "date": "2026-12-01T05:01:51.009Z"
-    },
-    {
-      "title": "Un terremoto de magnitud 6,8 sacude el sur de México y se siente en la capital",
-      "normalizedTokens": [
-        "terremoto",
-        "magnitud",
-        "sacude",
-        "sur",
-        "mexico",
-        "siente",
-        "capital"
-      ],
-      "date": "2026-12-01T05:01:51.007Z"
     }
   ]
 }
