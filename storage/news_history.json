@@ -617,9 +617,41 @@
     "https://www.abc.es/internacional/guerra-putin-destrozando-rusia-20261222011924-nt.html",
     "https://www.france24.com/es/video/20261222-explosi%C3%B3n-en-beirut-nuevos-avances-judiciales-tras-m%C3%A1s-de-seis-a%C3%B1os",
     "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
-    "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html"
+    "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
+    "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "ESTADOS UNIDOS RECTIFICA SU ESTRATEGIA Y REABRE LA GUERRA EN LA SOMBRA EN IRAK",
+      "normalizedTokens": [
+        "estados",
+        "unidos",
+        "rectifica",
+        "estrategia",
+        "reabre",
+        "guerra",
+        "sombra",
+        "irak"
+      ],
+      "date": "2026-12-22T11:32:34.382Z"
+    },
+    {
+      "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+      "normalizedTokens": [
+        "iran",
+        "blames",
+        "for",
+        "iraq",
+        "strike",
+        "that",
+        "killed",
+        "three",
+        "iranians",
+        "and",
+        "iraqi"
+      ],
+      "date": "2026-12-22T11:32:34.380Z"
+    },
     {
       "title": "BANCO CENTRAL EUROPEO SUGIERE GUARDAR EFECTIVO ANTE CRECIENTES CIBERATAQUES BANCARIOS",
       "normalizedTokens": [
@@ -7567,37 +7599,6 @@
         "davos"
       ],
       "date": "2026-12-01T16:20:27.936Z"
-    },
-    {
-      "title": "TRUMP MEDIA AFRONTA CRISIS FINANCIERA Y APUESTA POR FUSIÓN NUCLEAR",
-      "normalizedTokens": [
-        "trump",
-        "media",
-        "afronta",
-        "crisis",
-        "financiera",
-        "apuesta",
-        "fusion",
-        "nuclear"
-      ],
-      "date": "2026-12-01T14:52:25.505Z"
-    },
-    {
-      "title": "Trump Media, la matriz de Truth Social, tiene una crisis financiera y apuesta por la fusión nuclear para salvarse",
-      "normalizedTokens": [
-        "trump",
-        "media",
-        "matriz",
-        "truth",
-        "social",
-        "crisis",
-        "financiera",
-        "apuesta",
-        "fusion",
-        "nuclear",
-        "salvarse"
-      ],
-      "date": "2026-12-01T14:52:25.503Z"
     }
   ]
 }
