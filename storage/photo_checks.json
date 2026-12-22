@@ -1,9 +1,4 @@
 {
-  "f331fb38394add65:40vl41sm4": {
-    "relevant": true,
-    "reason": "Muestra a Jensen Huang (CEO de Nvidia) junto al presidente de EE. UU., representando al protagonista de Nvidia y el ámbito de la política tecnológica estadounidense.",
-    "at": "2026-11-13T23:30:27.396Z"
-  },
   "51b112a1a5ad62e0:vin1w4j09": {
     "relevant": true,
     "reason": "Muestra al mandatario involucrado en la designación central de la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen ilustra gráficamente el éxodo y la sangría demográfica provocados por la guerra.",
     "at": "2026-12-22T02:19:27.355Z"
+  },
+  "2398203e92d27968:88f6n0iok": {
+    "relevant": true,
+    "reason": "La imagen muestra la masiva explosión en el puerto de Beirut, ilustrando directamente el acontecimiento central de la noticia.",
+    "at": "2026-12-22T05:01:42.616Z"
   }
 }

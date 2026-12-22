@@ -614,9 +614,35 @@
     "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
     "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tbFJzaFpqM205dDVEcFdwN29SWFA3N0tUdnp2MWp0NFlTeUJRZ2hoWm1OS2J2NkNXbVY0?oc=5",
     "https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado",
-    "https://www.abc.es/internacional/guerra-putin-destrozando-rusia-20261222011924-nt.html"
+    "https://www.abc.es/internacional/guerra-putin-destrozando-rusia-20261222011924-nt.html",
+    "https://www.france24.com/es/video/20261222-explosi%C3%B3n-en-beirut-nuevos-avances-judiciales-tras-m%C3%A1s-de-seis-a%C3%B1os"
   ],
   "processedSignatures": [
+    {
+      "title": "NUEVOS AVANCES JUDICIALES TRAS LA EXPLOSIÓN EN BEIRUT",
+      "normalizedTokens": [
+        "nuevos",
+        "avances",
+        "judiciales",
+        "explosion",
+        "beirut"
+      ],
+      "date": "2026-12-22T05:01:45.384Z"
+    },
+    {
+      "title": "Explosión en Beirut: nuevos avances judiciales tras más de seis años",
+      "normalizedTokens": [
+        "explosion",
+        "beirut",
+        "nuevos",
+        "avances",
+        "judiciales",
+        "mas",
+        "seis",
+        "anos"
+      ],
+      "date": "2026-12-22T05:01:45.381Z"
+    },
     {
       "title": "EL COSTE OCULTO DE LA GUERRA DE PUTIN",
       "normalizedTokens": [
@@ -7575,37 +7601,6 @@
         "salvarse"
       ],
       "date": "2026-12-01T11:07:01.317Z"
-    },
-    {
-      "title": "CANADÁ ADVIERTE APAGONES DIGITALES TRAS CIBERATAQUE CON INTELIGENCIA ARTIFICIAL",
-      "normalizedTokens": [
-        "canada",
-        "advierte",
-        "apagones",
-        "digitales",
-        "ciberataque",
-        "inteligencia",
-        "artificial"
-      ],
-      "date": "2026-12-01T07:02:01.228Z"
-    },
-    {
-      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
-      "normalizedTokens": [
-        "canada",
-        "warns",
-        "some",
-        "public",
-        "websites",
-        "may",
-        "offline",
-        "after",
-        "detecting",
-        "enabled",
-        "cyber",
-        "attack"
-      ],
-      "date": "2026-12-01T07:02:01.223Z"
     }
   ]
 }
