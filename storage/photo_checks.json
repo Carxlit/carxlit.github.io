@@ -1,9 +1,4 @@
 {
-  "7b5913c4b8934e50:ffmrnigd5": {
-    "relevant": true,
-    "reason": "Muestra al Papa en su papamóvil rodeado por una gran multitud de fieles durante su gira.",
-    "at": "2026-11-14T10:01:50.449Z"
-  },
   "0de0456fda06fb82:en2c0u8vi": {
     "relevant": false,
     "reason": "la imagen muestra un transporte de tanques a través de una localidad de EE. UU. (La Grange, Kentucky), no el despliegue o recepción de los tanques en Polonia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Representa la presencia e influencia de las milicias proiraníes en Irak, escenario clave de la guerra en la sombra.",
     "at": "2026-12-22T11:32:31.649Z"
+  },
+  "f2c7609a4cb5e374:ec75hnsbp": {
+    "relevant": true,
+    "reason": "Muestra el río Mapocho en Santiago de Chile, lugar central mencionado en el contexto de la contaminación.",
+    "at": "2026-12-22T23:04:38.207Z"
   }
 }

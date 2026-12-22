@@ -618,9 +618,42 @@
     "https://www.france24.com/es/video/20261222-explosi%C3%B3n-en-beirut-nuevos-avances-judiciales-tras-m%C3%A1s-de-seis-a%C3%B1os",
     "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
     "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
-    "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+    "https://www.clarin.com/mundo/escala-crisis-chile-derrame-toxico-rio-mapocho-gobierno-denuncia-justicia-ejecutivos-empresa-minera_0_CElpHPrsaQ.html"
   ],
   "processedSignatures": [
+    {
+      "title": "CHILE QUERELLA A EJECUTIVOS DE ANGLO AMERICAN POR VERTIIDO TÓXICO",
+      "normalizedTokens": [
+        "chile",
+        "querella",
+        "ejecutivos",
+        "anglo",
+        "american",
+        "vertiido",
+        "toxico"
+      ],
+      "date": "2026-12-22T23:04:42.367Z"
+    },
+    {
+      "title": "Escala la crisis en Chile por el derrame tóxico en el río Mapocho: el gobierno denuncia ante la justicia a ejecutivos de la empresa minera",
+      "normalizedTokens": [
+        "escala",
+        "crisis",
+        "chile",
+        "derrame",
+        "toxico",
+        "rio",
+        "mapocho",
+        "gobierno",
+        "denuncia",
+        "justicia",
+        "ejecutivos",
+        "empresa",
+        "minera"
+      ],
+      "date": "2026-12-22T23:04:42.363Z"
+    },
     {
       "title": "EL COSTE OCULTO DE LA GUERRA DE PUTIN",
       "normalizedTokens": [
@@ -7564,33 +7597,6 @@
         "reuters"
       ],
       "date": "2026-12-02T01:23:26.207Z"
-    },
-    {
-      "title": "MUERE WARREN BUFFETT Y ABRE RESTRUCTURACIÓN EN BERKSHIRE HATHAWAY",
-      "normalizedTokens": [
-        "muere",
-        "warren",
-        "buffett",
-        "abre",
-        "restructuracion",
-        "berkshire",
-        "hathaway"
-      ],
-      "date": "2026-12-02T00:17:44.733Z"
-    },
-    {
-      "title": "Muere el reconocido inversor y filántropo estadounidense Warren Buffett a los 96 años",
-      "normalizedTokens": [
-        "muere",
-        "reconocido",
-        "inversor",
-        "filantropo",
-        "estadounidense",
-        "warren",
-        "buffett",
-        "anos"
-      ],
-      "date": "2026-12-02T00:17:44.731Z"
     }
   ]
 }
