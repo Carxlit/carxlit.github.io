@@ -1,9 +1,4 @@
 {
-  "c6d2b1213651fbb3:17bclrb8b": {
-    "relevant": true,
-    "reason": "Muestra embarcaciones en el mar, lo que representa adecuadamente el escenario marítimo y el tráfico de naves en el estrecho de Hormuz.",
-    "at": "2026-11-14T08:46:57.289Z"
-  },
   "59cb23ae80f453c8:05fu9qm5y": {
     "relevant": true,
     "reason": "La imagen muestra varios petroleros navegando en el mar, lo que representa claramente el contexto marítimo del Estrecho de Ormuz y los buques mencionados en el titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a un fanático conmemorando a Diego Maradona conmemorativo y artículos relacionados con él, lo cual ilustra el contexto emocional y la relevancia continua del caso",
     "at": "2026-12-22T06:46:37.982Z"
+  },
+  "98f68b257c196340:m8tfs61t7": {
+    "relevant": true,
+    "reason": "La imagen muestra el logotipo oficial de cobertura de la Lotería de Navidad del periódico El País, adecuado para ilustrar la noticia sobre los premios del sorteo.",
+    "at": "2026-12-22T11:01:45.305Z"
   }
 }

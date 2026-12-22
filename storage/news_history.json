@@ -616,9 +616,36 @@
     "https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado",
     "https://www.abc.es/internacional/guerra-putin-destrozando-rusia-20261222011924-nt.html",
     "https://www.france24.com/es/video/20261222-explosi%C3%B3n-en-beirut-nuevos-avances-judiciales-tras-m%C3%A1s-de-seis-a%C3%B1os",
-    "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors"
+    "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
+    "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html"
   ],
   "processedSignatures": [
+    {
+      "title": "EL GORDO DE LA LOTERIA DE NAVIDAD CORRESPONDE AL 11076",
+      "normalizedTokens": [
+        "gordo",
+        "loteria",
+        "navidad",
+        "corresponde",
+        "11076"
+      ],
+      "date": "2026-12-22T11:01:47.721Z"
+    },
+    {
+      "title": "Sorteo de Lotería de Navidad 2026, en directo | 11076, el Gordo de la Lotería de Navidad",
+      "normalizedTokens": [
+        "sorteo",
+        "loteria",
+        "navidad",
+        "2026",
+        "directo",
+        "11076",
+        "gordo",
+        "loteria",
+        "navidad"
+      ],
+      "date": "2026-12-22T11:01:47.719Z"
+    },
     {
       "title": "TRIBUNAL ARGENTINO DEFINE RESPONSABILIDAD MÉDICA EN MUERTE DE MARADONA",
       "normalizedTokens": [
@@ -7570,33 +7597,6 @@
         "precios"
       ],
       "date": "2026-12-01T13:47:29.114Z"
-    },
-    {
-      "title": "CHRISTINE LAGARDE ASUMIRÁ LA PRESIDENCIA DEL FORO ECONÓMICO MUNDIAL",
-      "normalizedTokens": [
-        "christine",
-        "lagarde",
-        "asumira",
-        "presidencia",
-        "foro",
-        "economico",
-        "mundial"
-      ],
-      "date": "2026-12-01T12:52:54.820Z"
-    },
-    {
-      "title": "Christine Lagarde será presidenta del Foro Económico Mundial de Davos",
-      "normalizedTokens": [
-        "christine",
-        "lagarde",
-        "sera",
-        "presidenta",
-        "foro",
-        "economico",
-        "mundial",
-        "davos"
-      ],
-      "date": "2026-12-01T12:52:54.815Z"
     }
   ]
 }
