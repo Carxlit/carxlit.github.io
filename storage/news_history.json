@@ -615,9 +615,36 @@
     "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tbFJzaFpqM205dDVEcFdwN29SWFA3N0tUdnp2MWp0NFlTeUJRZ2hoWm1OS2J2NkNXbVY0?oc=5",
     "https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado",
     "https://www.abc.es/internacional/guerra-putin-destrozando-rusia-20261222011924-nt.html",
-    "https://www.france24.com/es/video/20261222-explosi%C3%B3n-en-beirut-nuevos-avances-judiciales-tras-m%C3%A1s-de-seis-a%C3%B1os"
+    "https://www.france24.com/es/video/20261222-explosi%C3%B3n-en-beirut-nuevos-avances-judiciales-tras-m%C3%A1s-de-seis-a%C3%B1os",
+    "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors"
   ],
   "processedSignatures": [
+    {
+      "title": "TRIBUNAL ARGENTINO DEFINE RESPONSABILIDAD MÉDICA EN MUERTE DE MARADONA",
+      "normalizedTokens": [
+        "tribunal",
+        "argentino",
+        "define",
+        "responsabilidad",
+        "medica",
+        "muerte",
+        "maradona"
+      ],
+      "date": "2026-12-22T06:46:40.419Z"
+    },
+    {
+      "title": "Argentine court to rule if Maradona killed by negligent doctors",
+      "normalizedTokens": [
+        "argentine",
+        "court",
+        "rule",
+        "maradona",
+        "killed",
+        "negligent",
+        "doctors"
+      ],
+      "date": "2026-12-22T06:46:40.418Z"
+    },
     {
       "title": "NUEVOS AVANCES JUDICIALES TRAS LA EXPLOSIÓN EN BEIRUT",
       "normalizedTokens": [
@@ -7570,37 +7597,6 @@
         "davos"
       ],
       "date": "2026-12-01T12:52:54.815Z"
-    },
-    {
-      "title": "TRUMP MEDIA AFRONTA CRISIS FINANCIERA Y APUESTA POR FUSIÓN NUCLEAR",
-      "normalizedTokens": [
-        "trump",
-        "media",
-        "afronta",
-        "crisis",
-        "financiera",
-        "apuesta",
-        "fusion",
-        "nuclear"
-      ],
-      "date": "2026-12-01T11:07:01.319Z"
-    },
-    {
-      "title": "Trump Media, la matriz de Truth Social, tiene una crisis financiera y apuesta por la fusión nuclear para salvarse",
-      "normalizedTokens": [
-        "trump",
-        "media",
-        "matriz",
-        "truth",
-        "social",
-        "crisis",
-        "financiera",
-        "apuesta",
-        "fusion",
-        "nuclear",
-        "salvarse"
-      ],
-      "date": "2026-12-01T11:07:01.317Z"
     }
   ]
 }

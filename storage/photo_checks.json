@@ -1,9 +1,4 @@
 {
-  "51b112a1a5ad62e0:vin1w4j09": {
-    "relevant": true,
-    "reason": "Muestra al mandatario involucrado en la designación central de la noticia.",
-    "at": "2026-11-14T05:02:21.441Z"
-  },
   "c6d2b1213651fbb3:17bclrb8b": {
     "relevant": true,
     "reason": "Muestra embarcaciones en el mar, lo que representa adecuadamente el escenario marítimo y el tráfico de naves en el estrecho de Hormuz.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra la masiva explosión en el puerto de Beirut, ilustrando directamente el acontecimiento central de la noticia.",
     "at": "2026-12-22T05:01:42.616Z"
+  },
+  "96666d7171d4287f:6g035v77m": {
+    "relevant": true,
+    "reason": "La imagen muestra a un fanático conmemorando a Diego Maradona conmemorativo y artículos relacionados con él, lo cual ilustra el contexto emocional y la relevancia continua del caso",
+    "at": "2026-12-22T06:46:37.982Z"
   }
 }
