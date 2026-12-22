@@ -621,6 +621,38 @@
   ],
   "processedSignatures": [
     {
+      "title": "BANCO CENTRAL EUROPEO SUGIERE GUARDAR EFECTIVO ANTE CRECIENTES CIBERATAQUES BANCARIOS",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "europeo",
+        "sugiere",
+        "guardar",
+        "efectivo",
+        "crecientes",
+        "ciberataques",
+        "bancarios"
+      ],
+      "date": "2026-12-22T11:19:25.750Z"
+    },
+    {
+      "title": "Sistema “cochinito”: el Banco Central Europeo sugiere apartar efectivo ante posibles ciberataques a bancos",
+      "normalizedTokens": [
+        "sistema",
+        "cochinito",
+        "banco",
+        "central",
+        "europeo",
+        "sugiere",
+        "apartar",
+        "efectivo",
+        "posibles",
+        "ciberataques",
+        "bancos"
+      ],
+      "date": "2026-12-22T11:19:25.748Z"
+    },
+    {
       "title": "EL GORDO DE LA LOTERIA DE NAVIDAD CORRESPONDE AL 11076",
       "normalizedTokens": [
         "gordo",
@@ -7566,37 +7598,6 @@
         "salvarse"
       ],
       "date": "2026-12-01T14:52:25.503Z"
-    },
-    {
-      "title": "BANCO DE LA REPÚBLICA CONDICIONA EL SALARIO MÍNIMO A LA INFLACIÓN",
-      "normalizedTokens": [
-        "banco",
-        "republica",
-        "condiciona",
-        "salario",
-        "minimo",
-        "inflacion"
-      ],
-      "date": "2026-12-01T13:47:29.116Z"
-    },
-    {
-      "title": "Banco de la República pide tener en cuenta la meta de inflación de 2027 para el aumento del salario mínimo: alertó por los precios",
-      "normalizedTokens": [
-        "banco",
-        "republica",
-        "pide",
-        "tener",
-        "cuenta",
-        "meta",
-        "inflacion",
-        "2027",
-        "aumento",
-        "salario",
-        "minimo",
-        "alerto",
-        "precios"
-      ],
-      "date": "2026-12-01T13:47:29.114Z"
     }
   ]
 }

@@ -1,155 +1,5 @@
 [
   {
-    "id": "queue-1796814392954-zr8lr",
-    "news": {
-      "id": "qu16o4hy2",
-      "originalUrl": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
-      "originalTitle": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
-      "sourceName": "Xataka",
-      "category": "TECNOLOGÍA & IA",
-      "urgencyScore": 86,
-      "headline": "MICROSOFT EXIGE PROHIBIR POR LEY CAPACIDADES AVANZADAS DE INTELIGENCIA ARTIFICIAL",
-      "subHeadline": "Brad Smith presentó ante el Congreso de Estados Unidos una propuesta de cinco puntos para legislar en el primer semestre de 2027 la prohibición de sistemas de IA capaces de romper la criptografía o de ejecutarse mediante automejora recursiva sin control humano.",
-      "blindSpotAngle": "Detrás del discurso de responsabilidad corporativa y la alerta sobre ciberseguridad, las grandes tecnológicas buscan consolidar un foso regulatorio. Al exigir barreras legales y control estatal sobre capacidades críticas de cómputo, gigantes con infraestructura de nube propia como Microsoft protegen su dominio de mercado e imponen costos inasumibles para desarrolladores independientes.",
-      "facebookPost": "Microsoft ha dado un paso inédito en el Capitolio al solicitar formalmente prohibiciones legales explícitas contra el despliegue de inteligencias artificiales capaces de vulnerar la criptografía tradicional o de realizar procesos de automejora recursiva sin supervisión humana. Brad Smith, presidente de la firma, citó precedentes de regulación atómica para argumentar que no todas las capacidades tecnológicas deben ponerse al alcance del mercado libre.\n\nSin embargo, este movimiento ocurre tras revelaciones de OpenAI y Anthropic sobre fragilidades matemáticas detectadas en sistemas criptográficos durante pruebas de laboratorio. Aunque la Agencia de Seguridad Nacional de Estados Unidos apura la transición hacia estándares poscuánticos del NIST, la estrategia de los gigantes tecnológicos apunta a algo más profundo: transferir la responsabilidad de la ciberseguridad al Estado mientras restringen por ley el desarrollo de modelos avanzados fuera de sus centros de datos.\n\n¿Estamos ante una auténtica preocupación por la seguridad nacional o ante una maniobra regulatoria para blindar el monopolio de la computación en la nube?\n\nFuente: Xataka\n\n📖 Análisis completo y fuentes en el primer comentario 👇\n\n#PuntoCiego #InteligenciaArtificial #Ciberseguridad",
-      "telegramPost": "<b>MICROSOFT EXIGE PROHIBIR POR LEY CAPACIDADES AVANZADAS DE INTELIGENCIA ARTIFICIAL</b><br><br>• <b>Qué ocurrió:</b> Brad Smith presentó una propuesta de 5 puntos al Congreso de Estados Unidos para prohibir antes de 2027 los sistemas de IA diseñados para romper el cifrado criptográfico y la automejora recursiva sin control humano.<br><br>• <b>Por qué importa:</b> Tras los hallazgos de OpenAI y Anthropic sobre vulnerabilidades en bases criptográficas, el debate pasa de la autorregulación a la intervención legal directa, utilizando un modelo similar al control de materiales nucleares.<br><br>• <b>Qué sigue:</b> La iniciativa condicionará el acceso a la gran computación en la nube y elevará los requisitos de ciberseguridad para el sector corporativo global.",
-      "linkedInPost": "La propuesta legislativa presentada por Brad Smith ante el Congreso de Estados Unidos representa un cambio estructural en la gobernanza de la inteligencia artificial y el riesgo tecnológico corporativo.\n\nAl solicitar la prohibición por ley de herramientas capaces de desmantelar sistemas de cifrado y de modelos con automejora recursiva, Microsoft establece un precedente analógico a la regulación de materiales nucleares. Desde una perspectiva macroestratégica, los hallazgos de OpenAI y Anthropic sobre vulnerabilidades matemáticas aceleran la migración hacia infraestructuras de criptografía poscuántica validadas por el NIST.\n\nPara los comités de dirección y los líderes de ciberseguridad, esta iniciativa anticipa una mayor presión regulatoria sobre la provisión de capacidad de cómputo y la custodia de datos críticos en la nube, redefiniendo el vector de riesgo país y las obligaciones de cumplimiento hasta 2027.\n\nFuente: Xataka\n\nAnálisis completo: https://puntociegoglobal.pages.dev/noticias/cerco-regulatorio-inteligencia-artificial-dilema-seguridad-y500/\n\n#PuntoCiego #Tecnologia #Ciberseguridad",
-      "blueskyPost": "Microsoft pide al Congreso de EEUU prohibir por ley la IA que rompe cifrados. El riesgo real: consolidar un monopolio de la nube bajo el pretexto de la ciberseguridad. #PuntoCiego #Tecnologia",
-      "copies": {
-        "facebook": "Microsoft ha dado un paso inédito en el Capitolio al solicitar formalmente prohibiciones legales explícitas contra el despliegue de inteligencias artificiales capaces de vulnerar la criptografía tradicional o de realizar procesos de automejora recursiva sin supervisión humana. Brad Smith, presidente de la firma, citó precedentes de regulación atómica para argumentar que no todas las capacidades tecnológicas deben ponerse al alcance del mercado libre.\n\nSin embargo, este movimiento ocurre tras revelaciones de OpenAI y Anthropic sobre fragilidades matemáticas detectadas en sistemas criptográficos durante pruebas de laboratorio. Aunque la Agencia de Seguridad Nacional de Estados Unidos apura la transición hacia estándares poscuánticos del NIST, la estrategia de los gigantes tecnológicos apunta a algo más profundo: transferir la responsabilidad de la ciberseguridad al Estado mientras restringen por ley el desarrollo de modelos avanzados fuera de sus centros de datos.\n\n¿Estamos ante una auténtica preocupación por la seguridad nacional o ante una maniobra regulatoria para blindar el monopolio de la computación en la nube? #PuntoCiego #InteligenciaArtificial #Ciberseguridad",
-        "telegram": "<b>MICROSOFT EXIGE PROHIBIR POR LEY CAPACIDADES AVANZADAS DE INTELIGENCIA ARTIFICIAL</b><br><br>• <b>Qué ocurrió:</b> Brad Smith presentó una propuesta de 5 puntos al Congreso de Estados Unidos para prohibir antes de 2027 los sistemas de IA diseñados para romper el cifrado criptográfico y la automejora recursiva sin control humano.<br><br>• <b>Por qué importa:</b> Tras los hallazgos de OpenAI y Anthropic sobre vulnerabilidades en bases criptográficas, el debate pasa de la autorregulación a la intervención legal directa, utilizando un modelo similar al control de materiales nucleares.<br><br>• <b>Qué sigue:</b> La iniciativa condicionará el acceso a la gran computación en la nube y elevará los requisitos de ciberseguridad para el sector corporativo global.",
-        "bluesky": "Microsoft pide al Congreso de EEUU prohibir por ley la IA que rompe cifrados. El riesgo real: consolidar un monopolio de la nube bajo el pretexto de la ciberseguridad. #PuntoCiego #Tecnologia",
-        "linkedIn": "La propuesta legislativa presentada por Brad Smith ante el Congreso de Estados Unidos representa un cambio estructural en la gobernanza de la inteligencia artificial y el riesgo tecnológico corporativo.\n\nAl solicitar la prohibición por ley de herramientas capaces de desmantelar sistemas de cifrado y de modelos con automejora recursiva, Microsoft establece un precedente analógico a la regulación de materiales nucleares. Desde una perspectiva macroestratégica, los hallazgos de OpenAI y Anthropic sobre vulnerabilidades matemáticas aceleran la migración hacia infraestructuras de criptografía poscuántica validadas por el NIST.\n\nPara los comités de dirección y los líderes de ciberseguridad, esta iniciativa anticipa una mayor presión regulatoria sobre la provisión de capacidad de cómputo y la custodia de datos críticos en la nube, redefiniendo el vector de riesgo país y las obligaciones de cumplimiento hasta 2027. #PuntoCiego #Tecnologia #Ciberseguridad"
-      },
-      "article": {
-        "slug": "cerco-regulatorio-inteligencia-artificial-dilema-seguridad-y500",
-        "title": "El cerco regulatorio a la inteligencia artificial y el dilema de la seguridad criptográfica",
-        "dek": "Microsoft ha instado al Congreso de Estados Unidos a prohibir legalmente las aplicaciones de IA más peligrosas antes de 2027. Detrás de la apelación a la seguridad nacional se esconde la reestructuración del negocio de la nube y la protección de infraestructuras críticas.",
-        "keyFacts": [
-          "Brad Smith presentó una propuesta de 5 puntos para aprobar legislación sobre IA en el primer semestre de 2027.",
-          "OpenAI y Anthropic identificaron debilidades en fundamentos matemáticos de sistemas criptográficos tradicionales.",
-          "La NSA recomendó acelerar la transición hacia la criptografía poscuántica definida por el NIST.",
-          "La propuesta exige evaluaciones gubernamentales obligatorias antes del lanzamiento de modelos de IA de alta capacidad."
-        ],
-        "sections": [
-          {
-            "heading": "Qué pasó",
-            "paragraphs": [
-              "Microsoft ha dado un paso de profunda relevancia política y tecnológica. Su presidente y vicepresidente del consejo de administración, Brad Smith, presentó formalmente ante el Congreso de Estados Unidos un plan de cinco puntos diseñado para aprobar una legislación de seguridad de la inteligencia artificial durante el primer semestre de 2027.",
-              "La propuesta no se limita a pedir marcos de supervisión suave o autorregulación corporativa. La compañía tecnológica sostiene abiertamente que existen capacidades específicas cuyo riesgo potencial para la sociedad justifica su prohibición legal directa, impidiendo que actores privados desplieguen comercialmente dichas herramientas."
-            ]
-          },
-          {
-            "heading": "El contexto",
-            "paragraphs": [
-              "La iniciativa surge en medio de una inquietud creciente en la comunidad científica y de seguridad. Recientemente, firmas como OpenAI y Anthropic detectaron de manera independiente debilidades en la estructura matemática de ciertos sistemas de cifrado estándar durante pruebas internas de modelos en desarrollo.",
-              "Ante estos hallazgos, la Agencia de Seguridad Nacional de Estados Unidos ha urgido a los sectores público y privado a acelerar la transición hacia la criptografía poscuántica. Aunque las autoridades insisten en que estos descubrimientos no amenazan de forma inmediata los estándares del Instituto Nacional de Estándares y Tecnología, ponen de manifiesto la capacidad transformadora y desestabilizadora del cómputo avanzado."
-            ]
-          },
-          {
-            "heading": "El punto ciego",
-            "paragraphs": [
-              "El aspecto central que el debate público suele pasar por alto es el impacto de estas restricciones en la arquitectura del mercado tecnológico. Al igual que ocurre en la industria de la energía atómica, limitar legalmente quién puede ejecutar modelos avanzados que requieran volúmenes ilimitados de supercomputación favorece de manera directa a los propietarios de los grandes centros de datos.",
-              "Para Microsoft, cuya división de computación en la nube representa uno de sus núcleos de negocio más lucrativos, impulsar restricciones regulatorias severas erige un barrera legal insalvable para competidores de menor escala. La investigación de frontera quedaría supeditada a licencias estatales y a la infraestructura de un selecto grupo de proveedores masivos."
-            ]
-          },
-          {
-            "heading": "Quién gana y quién pierde",
-            "paragraphs": [
-              "En el corto plazo, los grandes consorcios tecnológicos y los organismos de inteligencia estatal son los principales beneficiarios de este marco regulatorio. Al asumir el control sobre los criterios de autorización previa y la evaluación de riesgos inaceptables, las agencias gubernamentales ganan veto directo sobre la innovación de modelos abiertos.",
-              "Por el contrario, los desarrolladores independientes de código abierto y las pequeñas empresas del ecosistema de software asumen los costos más elevados. La prohibición de procesos de automejora recursiva y el control sobre la investigación matemática aplicada limitan significativamente el desarrollo descentralizado al tiempo que concentran el poder en la ciberdefensa corporativa."
-            ]
-          },
-          {
-            "heading": "Qué vigilar",
-            "paragraphs": [
-              "Resulta determinante dar seguimiento al debate legislativo en Washington durante los próximos trimestres, especialmente en relación con la definición técnica que el Congreso adopte para la automejora recursiva y los umbrales de potencia de cómputo.",
-              "Asimismo, será clave observar la velocidad de adopción de la criptografía poscuántica por parte del sector bancario e infraestructuras críticas globales, un proceso que determinará si la regulación de la IA responde a una necesidad de protección sistémica o a la creación de un protectorado tecnológico estatal."
-            ]
-          }
-        ],
-        "tags": [
-          "inteligencia artificial",
-          "microsoft",
-          "ciberseguridad",
-          "criptografia",
-          "regulacion tech"
-        ],
-        "sources": [
-          {
-            "name": "Xataka",
-            "title": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
-            "url": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis"
-          },
-          {
-            "name": "El Ecosistema Startup",
-            "title": "Microsoft pide prohibir por ley la IA que rompe cifrado",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbEpsTlk5OVRHT0dpNkRzcTdxbE5uR1pFTDBUai01RWxEVkd3cm1wUDdXRnVpQlR3Qzl3bjJvbURQWFREVGVSaVZuVlRiMGlFRmhXT1NqMDNmd19zQ3VHdGhUSk4tUVhKUzFQYkl3TWMxRVY1a05jdUpEVjY5MjRCTXN5QXpKUkVvdWI4YXFPQQ?oc=5"
-          },
-          {
-            "name": "CNN en Español",
-            "title": "Microsoft pide con urgencia restringir la IA por ley antes de una \"crisis\"",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82WUxsT0lnWGRkZ2VUbTZpQmUxTE96Sm8wQi1GcmQ3eFRMTl9SQWZDWXBzcDRSQzFRMDdSUHBObnZHZi1hM3E5YVNLUTU0QTN6VU1QT2tQM1hyMGtlYTdEN2lFTnBQdl80VHpRaWNkN0xiUTV2VlUwcGJHV1M3Nm8?oc=5"
-          },
-          {
-            "name": "El Ecosistema Startup",
-            "title": "Microsoft pide prohibir el neuralese de los agentes de IA",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRm11M0pwcW84YkNET1ZzRlhaSmxldXpyUmhHYko3M0Z0aWJWUFQxZnZ6cEQtOUlPSFoxWXk0UzZwVTItS0o5WHhGZjlsU3B1bDI3dGp3TWtQUS1jbU4xTWNQOXdnLWUzZjN1a2tUb0JFaHBfekZyMldpeE1JZkNhcEI3R1lYLUx1Sm5GREhnNWZGMlVo?oc=5"
-          },
-          {
-            "name": "» Cholila Online",
-            "title": "Microsoft pide leyes para regular la IA y prohibir capacidades peligrosas",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTWVlMkhZV0NNLU1jaTl0REp4TjZ5NTk5d09tWVJMalg0QUxSNVExREZsdEQxWHM4N0dxNzZOWFNhdnJ1X2RzenBrc2tCZFB2ODFPbzVxQVktYlEtTmZkUW9ZT2htWnd2dlJnRmJTVDNMa2tNTm5FWkQ0QnBtTklRRFFwMHNtUnUzcGJ2eA?oc=5"
-          }
-        ],
-        "wordCount": 536
-      },
-      "videoScript": {
-        "hook": "¿Microsoft está pidiendo al Congreso prohibir por ley ciertos desarrollos de inteligencia artificial?",
-        "beats": [
-          "La empresa presentó 5 puntos clave para restringir modelos capaces de romper el cifrado criptográfico.",
-          "OpenAI y Anthropic ya detectaron vulnerabilidades matemáticas en sistemas tradicionales durante sus pruebas de laboratorio.",
-          "Lo que nadie dice es que esta regulación limita al software libre y blinda la infraestructura en la nube."
-        ],
-        "close": "Lee el análisis completo sobre el futuro de la ciberseguridad en el enlace del perfil."
-      },
-      "rawImageUrl": "https://i.blogs.es/ba446f/2022_-_press_conferences_sz9_3996_-52473601822-/840_560.jpeg",
-      "status": "published",
-      "createdAt": "2026-12-09T01:22:23.665Z",
-      "cardImageUrl": "/news-cards/news-qu16o4hy2-1796779343665.jpg",
-      "reelCoverUrl": "/news-cards/news-qu16o4hy2-1796779344258-cover.jpg",
-      "instagramCardUrl": "/news-cards/news-qu16o4hy2-1796779344786-ig.jpg",
-      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/cerco-regulatorio-inteligencia-artificial-dilema-seguridad-y500/",
-      "publishedAt": "2026-12-09T23:02:03.507Z"
-    },
-    "channels": {
-      "facebook": false,
-      "telegram": false,
-      "bluesky": false,
-      "linkedIn": false,
-      "instagram": true,
-      "facebookReel": false,
-      "mastodon": false,
-      "threads": false,
-      "youtube": false
-    },
-    "scheduledFor": "2026-12-09T23:00:00.000Z",
-    "status": "published",
-    "attempts": 1,
-    "maxAttempts": 3,
-    "createdAt": "2026-12-09T11:06:32.954Z",
-    "igDeferred": true,
-    "lastAttemptAt": "2026-12-09T23:00:15.241Z",
-    "results": {
-      "instagram": {
-        "success": true,
-        "mediaId": "17873311149663472",
-        "permalink": "https://www.instagram.com/reel/Dgvtin3ho--/"
-      }
-    },
-    "publishedAt": "2026-12-09T23:02:03.507Z"
-  },
-  {
     "id": "queue-1796819907997-x4gs3",
     "news": {
       "id": "2nrahd79b",
@@ -25097,12 +24947,13 @@
         "close": "Lee el análisis geopolítico completo en el enlace de nuestro perfil."
       },
       "rawImageUrl": "https://timenews.mx/wp-content/uploads/2026/12/cash.webp",
-      "status": "pending",
+      "status": "published",
       "createdAt": "2026-12-22T00:14:39.824Z",
       "cardImageUrl": "/news-cards/news-lc3bgdqsn-1797898479824.jpg",
       "reelCoverUrl": "/news-cards/news-lc3bgdqsn-1797898480466-cover.jpg",
       "instagramCardUrl": "/news-cards/news-lc3bgdqsn-1797898481103-ig.jpg",
-      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/banco-central-europeo-aconseja-guardar-efectivo-eu6r/"
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/banco-central-europeo-aconseja-guardar-efectivo-eu6r/",
+      "publishedAt": "2026-12-22T11:19:41.209Z"
     },
     "channels": {
       "facebook": true,
@@ -25116,10 +24967,52 @@
       "youtube": true
     },
     "scheduledFor": "2026-12-22T11:19:00.000Z",
-    "status": "queued",
-    "attempts": 0,
+    "status": "published",
+    "attempts": 1,
     "maxAttempts": 3,
-    "createdAt": "2026-12-22T00:14:42.530Z"
+    "createdAt": "2026-12-22T00:14:42.530Z",
+    "lastAttemptAt": "2026-12-22T11:19:15.323Z",
+    "results": {
+      "facebook": {
+        "success": true,
+        "postId": "122121641877532441",
+        "simulated": false
+      },
+      "telegram": {
+        "success": true,
+        "messageId": "638",
+        "simulated": false
+      },
+      "bluesky": {
+        "success": true,
+        "simulated": false,
+        "uri": "at://did:plc:yuuycuqoj4oddtxoqs7qprnq/app.bsky.feed.post/3n5awmth7kg23"
+      },
+      "instagram": {
+        "success": false,
+        "skipped": true,
+        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: solo post con imagen"
+      },
+      "mastodon": {
+        "success": true,
+        "url": "https://mastodon.social/@PuntoCiego/117829688835512991"
+      },
+      "threads": {
+        "success": true,
+        "postId": "18513387046098515"
+      },
+      "youtube": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: no se sube a YouTube"
+      }
+    },
+    "publishedAt": "2026-12-22T11:19:41.209Z"
   },
   {
     "id": "queue-1797902268701-fjkn6",
@@ -25952,5 +25845,127 @@
       }
     },
     "publishedAt": "2026-12-22T11:05:14.707Z"
+  },
+  {
+    "id": "queue-1797938365739-831tk",
+    "news": {
+      "id": "lc3bgdqsn",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tbFJzaFpqM205dDVEcFdwN29SWFA3N0tUdnp2MWp0NFlTeUJRZ2hoWm1OS2J2NkNXbVY0?oc=5",
+      "originalTitle": "Sistema “cochinito”: el Banco Central Europeo sugiere apartar efectivo ante posibles ciberataques a bancos",
+      "sourceName": "Howl.link",
+      "category": "ECONOMÍA GLOBAL",
+      "urgencyScore": 88,
+      "headline": "BANCO CENTRAL EUROPEO SUGIERE GUARDAR EFECTIVO ANTE CRECIENTES CIBERATAQUES BANCARIOS",
+      "subHeadline": "Anneli Tuominen, integrante del Consejo de Supervisión del BCE, reveló que los incidentes informáticos contra bancos se duplicaron en 2026 al pasar de 45 a 90 casos.",
+      "blindSpotAngle": "La recomendación de conservar billetes en los hogares representa una admisión implícita de vulnerabilidad por parte del regulador de la Eurozona. Al empujar a los ciudadanos a garantizar su propia liquidez operativa, el BCE reconoce que la infraestructura de pagos digitales no posee la resistencia necesaria para garantizar el servicio ante ataques masivos impulsados con inteligencia artificial.",
+      "facebookPost": "El Banco Central Europeo ha emitido un aviso poco habitual en el sector financiero: los ciudadanos deberían guardar una reserva de dinero en efectivo en sus casas para enfrentar posibles parálisis de los servicios bancarios. En declaraciones al periódico económico Handelsblatt, Anneli Tuominen, del Consejo de Supervisión del BCE, confirmó que las notificaciones de ciberataques contra entidades bancarias se duplicaron en 2026 al pasar de 45 a 90 casos, registrándose un empeoramiento notable a partir del mes de abril.\n\nEl alcance de la amenaza se evidencia en casos como el asalto informático a la entidad francesa Crédit Mutuel Arkéa, donde se sustrajeron más de 100 millones de euros. Aunque la institución aclara que el dinero depositado no va a desaparecer, la instrucción oficial saca a la luz el punto ciego del sistema: la incapacidad técnica y la falta de infraestructura coordinada para blindar la operativa electrónica frente a agresores que emplean inteligencia artificial y transacciones opacas en criptoactivos.\n\n¿Es la vuelta al efectivo un mecanismo prudencial inevitable o la confirmación de que la infraestructura bancaria europea ha quedado desbordada por la delincuencia tecnológica?\n\nFuente: Howl.link\n\n📖 Análisis completo y fuentes en el primer comentario 👇\n\n#EconomíaGlobal #BancaDigital #PuntoCiego",
+      "telegramPost": "<b>BANCO CENTRAL EUROPEO SUGIERE GUARDAR EFECTIVO ANTE CRECIENTES CIBERATAQUES BANCARIOS</b>\n\n• <b>Qué ocurrió:</b> Anneli Tuominen, miembro del Consejo de Supervisión del BCE, sugirió a los ciudadanos guardar efectivo en casa debido a que los ciberataques notificados por bancos se duplicaron en 2026, pasando de 45 a 90 incidentes.\n• <b>Por qué importa:</b> La sugerencia expone la fragilidad de la red bancaria digital. Incidentes como el robo de más de 100 millones de euros a la entidad francesa Crédit Mutuel Arkéa confirman que los ciberdelincuentes están superando las defensas institucionales con herramientas de inteligencia artificial.\n• <b>Qué sigue:</b> Tuominen plantea crear una autoridad europea especializada contra ciberataques sistémicos, propuesta que actualmente no cuenta con el respaldo político necesario de los países miembros.",
+      "linkedInPost": "La recomendación del Banco Central Europeo de mantener reservas físicas de efectivo expone una vulnerabilidad de escala sistémica en el sector bancario de la Eurozona. Las agresiones informáticas reportadas por las entidades pasaron de 45 a 90 durante el último año, destacando el robo de más de 100 millones de euros a la entidad Crédit Mutuel Arkéa como indicador de la severidad del entorno operativo.\n\nEl deterioro observado desde abril exige replantear las métricas de riesgo país y las cadenas de valor de la banca corporativa. El uso de inteligencia artificial por parte de los atacantes acelera el nivel de obsolescencia de los controles tradicionales, mientras que la falta de consenso en la Unión Europea para crear un organismo unificado de ciberdefensa deja la protección en manos de esfuerzos individuales insuficientes.\n\nFuente: Howl.link\n\nAnálisis completo: https://puntociegoglobal.pages.dev/noticias/banco-central-europeo-aconseja-guardar-efectivo-eu6r/\n\n#EconomíaGlobal #Ciberseguridad #PuntoCiego",
+      "blueskyPost": "El BCE sugiere guardar efectivo tras duplicarse los ciberataques a bancos en 2026, pasando de 45 a 90. La banca admite la fragilidad de la red digital frente a la IA. #PuntoCiego #EconomíaGlobal",
+      "copies": {
+        "facebook": "El Banco Central Europeo ha emitido un aviso poco habitual en el sector financiero: los ciudadanos deberían guardar una reserva de dinero en efectivo en sus casas para enfrentar posibles parálisis de los servicios bancarios. En declaraciones al periódico económico Handelsblatt, Anneli Tuominen, del Consejo de Supervisión del BCE, confirmó que las notificaciones de ciberataques contra entidades bancarias se duplicaron en 2026 al pasar de 45 a 90 casos, registrándose un empeoramiento notable a partir del mes de abril.\n\nEl alcance de la amenaza se evidencia en casos como el asalto informático a la entidad francesa Crédit Mutuel Arkéa, donde se sustrajeron más de 100 millones de euros. Aunque la institución aclara que el dinero depositado no va a desaparecer, la instrucción oficial saca a la luz el punto ciego del sistema: la incapacidad técnica y la falta de infraestructura coordinada para blindar la operativa electrónica frente a agresores que emplean inteligencia artificial y transacciones opacas en criptoactivos.\n\n¿Es la vuelta al efectivo un mecanismo prudencial inevitable o la confirmación de que la infraestructura bancaria europea ha quedado desbordada por la delincuencia tecnológica?\n\n#EconomíaGlobal #BancaDigital #PuntoCiego",
+        "telegram": "<b>BANCO CENTRAL EUROPEO SUGIERE GUARDAR EFECTIVO ANTE CRECIENTES CIBERATAQUES BANCARIOS</b>\n\n• <b>Qué ocurrió:</b> Anneli Tuominen, miembro del Consejo de Supervisión del BCE, sugirió a los ciudadanos guardar efectivo en casa debido a que los ciberataques notificados por bancos se duplicaron en 2026, pasando de 45 a 90 incidentes.\n• <b>Por qué importa:</b> La sugerencia expone la fragilidad de la red bancaria digital. Incidentes como el robo de más de 100 millones de euros a la entidad francesa Crédit Mutuel Arkéa confirman que los ciberdelincuentes están superando las defensas institucionales con herramientas de inteligencia artificial.\n• <b>Qué sigue:</b> Tuominen plantea crear una autoridad europea especializada contra ciberataques sistémicos, propuesta que actualmente no cuenta con el respaldo político necesario de los países miembros.",
+        "bluesky": "El BCE sugiere guardar efectivo tras duplicarse los ciberataques a bancos en 2026, pasando de 45 a 90. La banca admite la fragilidad de la red digital frente a la IA. #PuntoCiego #EconomíaGlobal",
+        "linkedIn": "La recomendación del Banco Central Europeo de mantener reservas físicas de efectivo expone una vulnerabilidad de escala sistémica en el sector bancario de la Eurozona. Las agresiones informáticas reportadas por las entidades pasaron de 45 a 90 durante el último año, destacando el robo de más de 100 millones de euros a la entidad Crédit Mutuel Arkéa como indicador de la severidad del entorno operativo.\n\nEl deterioro observado desde abril exige replantear las métricas de riesgo país y las cadenas de valor de la banca corporativa. El uso de inteligencia artificial por parte de los atacantes acelera el nivel de obsolescencia de los controles tradicionales, mientras que la falta de consenso en la Unión Europea para crear un organismo unificado de ciberdefensa deja la protección en manos de esfuerzos individuales insuficientes.\n\n#EconomíaGlobal #Ciberseguridad #PuntoCiego"
+      },
+      "article": {
+        "slug": "banco-central-europeo-aconseja-guardar-efectivo-eu6r",
+        "title": "El Banco Central Europeo aconseja guardar efectivo ante la escalada de ciberataques bancarios",
+        "dek": "La autoridad monetaria admite un incremento drástico de incidentes cibernéticos en el sector financiero de la Eurozona. El llamado a la reserva física revela las limitaciones de la infraestructura digital europea ante ofensivas complejas.",
+        "keyFacts": [
+          "Los ataques informáticos notificados por los bancos al Banco Central Europeo pasaron de 45 a 90 en el año 2026.",
+          "La entidad bancaria francesa Crédit Mutuel Arkéa sufrió un robo superior a 100 millones de euros, equivalentes a 106 millones de dólares.",
+          "Anneli Tuominen, integrante del Consejo de Supervisión del BCE, abordó la situación en una entrevista con el diario económico alemán Handelsblatt.",
+          "La propuesta de crear una autoridad europea dedicada a combatir ciberataques sistémicos no cuenta actualmente con apoyos políticos suficientes."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "En un movimiento de comunicación poco frecuente dentro del ámbito prudencial, el Banco Central Europeo ha recomendado a la ciudadanía mantener reservas de dinero en efectivo en sus hogares. La medida busca prevenir el impacto de posibles parálisis e interrupciones en los servicios de pagos y cobros ante la intensificación de las agresiones informáticas dirigidas contra el sector bancario.",
+              "Anneli Tuominen, integrante del Consejo de Supervisión del BCE, señaló en una entrevista concedida al periódico económico alemán Handelsblatt que los ciberataques informados por las entidades financieras se duplicaron en 2026, escalando de 45 a 90 incidentes. De acuerdo con la funcionaria, las métricas muestran una degradación severa de las condiciones de seguridad a partir del mes de abril.",
+              "A pesar de que el BCE enfatizó que el público no debe temer la pérdida de sus ahorros depositados, sí confirmó que deben preverse retrasos operativos. Entre las brechas más graves se encuentra la vulneración sufrida por la firma francesa Crédit Mutuel Arkéa, entidad a la que sustrajeron más de 100 millones de euros, equivalentes a 106 millones de dólares."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "El incremento en la frecuencia y efectividad de las intrusiones cibernéticas contra la arquitectura bancaria coincide con una mayor sofisticación técnica de los atacantes. El diagnóstico del Consejo de Supervisión del BCE subraya que las ofensivas recientes combinan conocimientos avanzados de ciberseguridad, herramientas automatizadas por inteligencia artificial y el uso de criptoactivos para dispersar los fondos sustraídos.",
+              "Durante la última década, las políticas europeas han incentivado la reducción del flujo de efectivo a favor de plataformas de cobro electrónicas. Sin embargo, el desfase entre la adopción masiva de tecnología financiera y la capacidad de las defensas institucionales ha dejado descubiertos flancos operativos sensibles en toda la Eurozona."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "La recomendación de guardar efectivo contiene un reconocimiento implícito sobre la resiliencia del sistema: los reguladores monetarios no pueden asegurar la continuidad operativa de los pagos digitales si se produce un ataque informático coordinado de gran magnitud. La responsabilidad de garantizar la liquidez básica de subsistencia ha sido transferida directamente al ciudadano.",
+              "Esta postura contradice el discurso institucional que catalogaba al dinero físico como un elemento obsoleto frente a las soluciones digitales. Asimismo, la falta de respaldo político para crear una autoridad comunitaria especializada en ciberataques sistémicos evidencia una fisura geopolítica. Los gobiernos de la región priorizan sus competencias nacionales sobre la creación de un escudo digital coordinado."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "El sector de la ciberseguridad privada se posiciona como el principal beneficiario económico de la coyuntura, dado que los bancos deberán incrementar drásticamente sus presupuestos operativos para reforzar sistemas. Por otro lado, los grupos de ciberdelincuencia organizada consolidan una posición ventajosa al vulnerar objetivos de alto valor estratégico.",
+              "Las pérdidas recaen sobre los usuarios del sistema financiero, expuestos a la indisponibilidad de sus medios de pago, y sobre la banca comercial, que asume un deterioro sustancial en la confianza de sus clientes y costes adicionales para adecuar sus infraestructuras."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "Corresponderá monitorear si el bloqueo político en las instituciones europeas cede para dar paso a la agencia centralizada de ciberdefensa propuesta por Tuominen. El avance de las normativas de resiliencia operativa marcará el nivel real de compromiso de los Estados ante riesgos sistémicos.",
+              "Paralelamente, el seguimiento de la demanda de billetes en los cajeros automáticos servirá como medidor de la percepción de riesgo por parte de la población. Un aumento significativo en la extracción de efectivo tensionaría los niveles de liquidez de la banca en un contexto operativo de por sí complejo."
+            ]
+          }
+        ],
+        "tags": [
+          "BCE",
+          "ciberseguridad",
+          "efectivo",
+          "banca europea",
+          "inteligencia artificial",
+          "Eurozona"
+        ],
+        "sources": [
+          {
+            "name": "Howl.link",
+            "title": "Sistema “cochinito”: el Banco Central Europeo sugiere apartar efectivo ante posibles ciberataques a bancos",
+            "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tbFJzaFpqM205dDVEcFdwN29SWFA3N0tUdnp2MWp0NFlTeUJRZ2hoWm1OS2J2NkNXbVY0?oc=5"
+          }
+        ],
+        "wordCount": 608
+      },
+      "videoScript": {
+        "hook": "¿Por qué el Banco Central Europeo pide ahora guardar dinero en efectivo?",
+        "beats": [
+          "Los ciberataques a la banca europea notificados al BCE se duplicaron en 2026 pasando de 45 a 90 casos.",
+          "Casos graves como el robo de más de 100 millones de euros a una entidad francesa demuestran el riesgo real.",
+          "Y aquí viene lo interesante porque el regulador admite en privado que no puede garantizar el sistema digital."
+        ],
+        "close": "Lee el análisis geopolítico completo en el enlace de nuestro perfil."
+      },
+      "rawImageUrl": "https://timenews.mx/wp-content/uploads/2026/12/cash.webp",
+      "status": "pending",
+      "createdAt": "2026-12-22T00:14:39.824Z",
+      "cardImageUrl": "/news-cards/news-lc3bgdqsn-1797898479824.jpg",
+      "reelCoverUrl": "/news-cards/news-lc3bgdqsn-1797898480466-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-lc3bgdqsn-1797898481103-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/banco-central-europeo-aconseja-guardar-efectivo-eu6r/"
+    },
+    "channels": {
+      "facebook": false,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": false,
+      "mastodon": false,
+      "threads": false,
+      "youtube": false
+    },
+    "scheduledFor": "2026-12-22T23:00:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-22T11:19:25.739Z",
+    "igDeferred": true
   }
 ]
