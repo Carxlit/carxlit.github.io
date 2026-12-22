@@ -1,9 +1,4 @@
 {
-  "0130ee33dc8ffb8a:bx17jtcx0": {
-    "relevant": true,
-    "reason": "Muestra a un papa saludando a una multitud de fieles durante su gira pastoral.",
-    "at": "2026-11-13T20:34:25.938Z"
-  },
   "6fa87ddc6bfe68c3:06za8gqms": {
     "relevant": true,
     "reason": "Muestra un avión comercial en vuelo, relacionándose directamente con la suspensión de vuelos y el control aéreo en Estados Unidos.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra una hucha con el logotipo del Banco Central Europeo guardando dinero en efectivo y pantallas con datos informáticos de fondo.",
     "at": "2026-12-22T00:14:38.267Z"
+  },
+  "683697ea6ba4570f:j11en8cq9": {
+    "relevant": true,
+    "reason": "Muestra a Satya Nadella gesticulando durante una entrevista, el sujeto central de la noticia.",
+    "at": "2026-12-22T01:17:46.070Z"
   }
 }
