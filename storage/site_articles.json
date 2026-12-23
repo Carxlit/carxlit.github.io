@@ -1,5 +1,107 @@
 [
   {
+    "slug": "tragedia-climatica-peru-colapso-institucional-frente-n6u1",
+    "path": "noticias/tragedia-climatica-peru-colapso-institucional-frente-n6u1/",
+    "title": "La tragedia climática en Perú y el colapso institucional frente a El Niño",
+    "headline": "TRAGEDIA CLIMÁTICA EN PERÚ DESNUDA LA VULNERABILIDAD ESTATAL",
+    "dek": "Dos deslizamientos de tierra consecutivos en los Andes han dejado al menos 48 muertos en cinco días, exponiendo la vulnerabilidad estructural de la red sanitaria y vial del país.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "BBC Mundo",
+    "image": "img/tragedia-climatica-peru-colapso-institucional-frente-n6u1.jpg",
+    "photo": "img/tragedia-climatica-peru-colapso-institucional-frente-n6u1-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "fqFmZ8StBOQ",
+      "title": "Perú: aludes por lluvias dejan al menos 48 muertos en una semana",
+      "channel": "Al Minuto México"
+    },
+    "publishedAt": "2026-12-23T05:02:24.681Z",
+    "article": {
+      "slug": "tragedia-climatica-peru-colapso-institucional-frente-n6u1",
+      "title": "La tragedia climática en Perú y el colapso institucional frente a El Niño",
+      "dek": "Dos deslizamientos de tierra consecutivos en los Andes han dejado al menos 48 muertos en cinco días, exponiendo la vulnerabilidad estructural de la red sanitaria y vial del país.",
+      "keyFacts": [
+        "Al menos 48 personas han muerto en dos deslizamientos de tierra ocurridos en un intervalo de cinco días en Perú.",
+        "El último evento en Puno dejó 23 fallecidos, incluyendo niños y jóvenes, tras ser sepultados dos autobuses urbanos.",
+        "Perú se encuentra bajo estado de emergencia debido al fenómeno de El Niño, catalogado por la ONU como el más intenso desde que existen registros.",
+        "El hospital más cercano a la zona del desastre en Puno colapsó su capacidad, obligando a atender pacientes en los pasillos y con accesos viales bloqueados."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Al menos 23 personas murieron y decenas resultaron heridas después de que un deslizamiento de tierra sepultara varios vehículos en una carretera de la región montañosa de los Andes peruanos, según informó el ministro de Gobierno, Marco Vinelli. Las labores de rescate continúan en la región de Puno, en el sureste del país, ante la presencia de desaparecidos atrapados bajo el lodo y las rocas.",
+            "Este suceso se registra apenas cinco días después de que otro alud similar sepultara decenas de casas y causara la muerte de otras 25 personas en Huancavelica. En total, la cifra de víctimas mortales asciende a 48 en menos de una semana, en el marco de una temporada de precipitaciones extraordinarias asociadas al fenómeno climático."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Según la información corroborada por BBC Mundo y agencias internacionales, Perú atraviesa un estado de emergencia nacional decretado a raíz del incremento de lluvias e inundaciones vinculadas con El Niño. La Organización de las Naciones Unidas ha señalado que este ciclo es el más intenso registrado históricamente, impulsado por aguas superficiales inusualmente cálidas que inyectan mayor energía y humedad a la atmósfera sudamericana.",
+            "Las autoridades locales confirmaron que los deslizamientos no son hechos aislados. En lo que va del año, se han contabilizado más de 100 deslizamientos de tierra en las regiones montañosas del país, un territorio especialmente frágil ante los desprendimientos debido a su accidentada geografía y la falta de obras de contención adecuadas."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la atención mediática se concentra en la contundencia de las precipitaciones y en la crudeza de las imágenes de los autobuses sepultados, la verdadera falla estructural permanece fuera del debate público principal: la nula capacidad de respuesta logística y sanitaria del Estado en las zonas altoandinas.",
+            "El colapso inmediato del centro de salud local, que debió atender heridos en los pasillos debido a la saturación total, sumado al bloqueo de la única vía de acceso al hospital más cercano, demuestra que la vulnerabilidad de Perú no es únicamente climática, sino profundamente institucional y de gestión territorial."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el tablero político, el gobierno central y la Comisión Nacional para la Gestión del Riesgo de El Niño asumen un costo reputacional severo al evidenciarse la precariedad de los protocolos de evacuación y respuesta rápida. Los ciudadanos de las regiones andinas, históricamente marginados de los presupuestos de inversión en infraestructura resiliente, cargan con el costo humano y económico de la crisis.",
+            "Por otro lado, las estructuras de poder centralizadas demuestran una vez más su desconexión con las realidades geográficas periféricas, postergando reformas estructurales que permitan mitigar catástrofes recurrentes."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los indicadores clave a seguir en las próximas semanas incluyen la evolución de la emergencia en otras regiones altoandinas, la asignación real de presupuestos de emergencia por parte del Ejecutivo y la capacidad del sistema de salud para evitar brotes epidemiológicos en las zonas afectadas.",
+            "Asimismo, será fundamental observar si la presión social derivada de estas muertes logra alterar la agenda legislativa en materia de prevención de desastres o si el asunto se diluye hasta el próximo colapso climático."
+          ]
+        }
+      ],
+      "tags": [
+        "Perú",
+        "El Niño",
+        "Geopolítica",
+        "Infraestructura",
+        "Clima"
+      ],
+      "sources": [
+        {
+          "name": "BBC Mundo",
+          "title": "Al menos 48 muertos en Perú por dos deslizamientos de tierra en 5 días tras fuertes lluvias vinculadas con El Niño",
+          "url": "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "El Niño: Al menos 48 muertos por dos deslizamientos de tierra en 5 días tras fuertes lluvias en Perú",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuUXNFcGxON3ZlY0NHemIzTENscHFQLXUxb2lfUW1WdVIwR0pLVzdLZVBvaTBYT3ZOTkpWemxDbFZBVzREMTNLOUtTWHZUdVlwMGFLQXNQcEhvQm960gFiQVVfeXFMTk5kQ05VTVdfRDFtQUdUcldJNlV5Njgwekw1QS1nQm1QbUhhRDRZUmlqZ09mdDdtd3A1eDBocXFnMy1qeDRDVFA2OEpFNjFEVTVHQzZyMDFROGpTcUpuLTV4OWc?oc=5"
+        },
+        {
+          "name": "EL PAÍS",
+          "title": "Una avalancha de lodo causa al menos 23 muertos en Perú, la segunda en menos de una semana",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMlFCcUVUd3VXZENvRVBsbkNNZHFTc1poWklkNVdadnJXVnNuNWtiWjRRNjI4Vi1IN250OXROa1I1Nm00SjFUUGJhN0JsYzFkSnlRNVg4aGJLR0FOeU5wZG54WXZtN2FKRVV5b0RMSDlIUjk2a1dPWVgtUUZNdHdlRzV5RmtaX0FRcFNXSzhVYmxBQVY0OFJwbDRVd0VWOURHY1lBUWRweGZJMDdYeE50TTJ4Mkx5dHdIX3NwbzZJWE5weTJtTDUwOTdqUEbSAeABQVVfeXFMT0NVbVdFbkNhOXhDUklvMzMtb3hDbHBDQ2FJaTFMNG1mZ0tuYkRfQTJKMUxDM0w0V1doMTJMZDYtNUNaSm5scXRJTDFvRWxFNVBYSmhQMldNdlFsYTRONlRRTlY0ak1RTWItOFdFVTR5OXlFdHhnU1h1T0s0ZXhoa2VjVXVCazBGMUVfX1BGVnBaT3Y4VkFOd2k3Z3NMNHdaQ3V6UVdraHZpeE5qRl9OZGJtdUxydUNGOGZfWUpqeE9Hd2FaZjJJNDJpZGxOWHBGWHU1c3Q3a09FeDZXNnJyX3Y?oc=5"
+        },
+        {
+          "name": "Univision",
+          "title": "Al menos 23 muertos, entre ellos cinco niños, y más de 100 heridos tras un deslizamiento en Perú",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVG5jeDc2TnJRUDgyZGx4NGZhSEZrRFdCcWhTeTl3WEVNN2FYdFMydS0tR2ZsOW1JM2dZdTI4bk1wdExNUG56R3MzSHNoVF9aUmdFUjBESlhhZ29fMS1IYXNMd2xaeG41SUR6M3pNWmFnRkc3c3dGUV95MHZDb0tqRldaNlpza1VVUWtLM2FjaTF4Nml6WVRpTk41ZjdLdU9FTUNSVlRIdkVGR2FQTFh2eW9rUnR1Uk5HYlV6MVRIbHVHbWh1cE1paC14UXdSWXU0YjhpRWt2eWs4WWQzaTczMg?oc=5"
+        },
+        {
+          "name": "France 24",
+          "title": "El Niño castiga a Perú: un nuevo alud causa 23 muertos, entre ellos cinco niños",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRzdXSzZiVllmb0pjM0cyWC1jcmlpdFVhVnZzY0FvMm1IdS1uR0FseGRJM2YzdlBodXBvUmFnaldrQS1iQjBRUWdCZjlTUXVUc3QzSmNuUE51T1Vaa0ZISlVyaU00aDlGQUc5N0k0NU54N1BfLTNhM3Q5UTlSUXNFLXYzeVNXYzZLd09ROTBtQ3JOYkpUdUdxbUdQM29aaEw3bWp0Rkh2cUpJRUlVaEh6SDJWOThOSjdESHhOWU05ZEFaLURPc1IyMHZtcm53YUxlQW1Va1lubFZKT0xMa3hueHQzYw?oc=5"
+        }
+      ],
+      "wordCount": 529
+    },
+    "blindSpot": "Mientras la narrativa oficial se concentra en la emergencia meteorológica, la verdadera falla radica en la incapacidad estructural del Estado peruano para gestionar la prevención de desastres y la descentralización de servicios críticos de salud en zonas altoandinas."
+  },
+  {
     "slug": "panico-ciberataques-inteligencia-artificial-resucita-negocio-m1oz",
     "path": "noticias/panico-ciberataques-inteligencia-artificial-resucita-negocio-m1oz/",
     "title": "El pánico a los ciberataques con inteligencia artificial resucita el negocio del papel",

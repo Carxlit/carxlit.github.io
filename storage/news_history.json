@@ -622,9 +622,39 @@
     "https://www.clarin.com/mundo/escala-crisis-chile-derrame-toxico-rio-mapocho-gobierno-denuncia-justicia-ejecutivos-empresa-minera_0_CElpHPrsaQ.html",
     "https://www.infobae.com/politica/2026/12/22/javier-milei-cierra-el-ano-por-cadena-nacional-el-camino-es-dificil-y-queda-mucho-por-hacer/",
     "https://www.infobae.com/colombia/2026/12/23/golpe-a-las-finanzas-de-las-disidencias-en-cauca-ejercito-incauto-mas-de-3-toneladas-de-marihuana-avaluadas-en-6700-millones/",
-    "https://www.xataka.com.mx/robotica-e-ia/panico-ataques-impulsados-ia-hizo-impensable-disparar-acciones-xerox-empresa-fotocopiadoras"
+    "https://www.xataka.com.mx/robotica-e-ia/panico-ataques-impulsados-ia-hizo-impensable-disparar-acciones-xerox-empresa-fotocopiadoras",
+    "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "TRAGEDIA CLIMÁTICA EN PERÚ DESNUDA LA VULNERABILIDAD ESTATAL",
+      "normalizedTokens": [
+        "tragedia",
+        "climatica",
+        "peru",
+        "desnuda",
+        "vulnerabilidad",
+        "estatal"
+      ],
+      "date": "2026-12-23T05:02:24.864Z"
+    },
+    {
+      "title": "Al menos 48 muertos en Perú por dos deslizamientos de tierra en 5 días tras fuertes lluvias vinculadas con El Niño",
+      "normalizedTokens": [
+        "menos",
+        "muertos",
+        "peru",
+        "dos",
+        "deslizamientos",
+        "tierra",
+        "dias",
+        "fuertes",
+        "lluvias",
+        "vinculadas",
+        "nino"
+      ],
+      "date": "2026-12-23T05:02:24.863Z"
+    },
     {
       "title": "EL PÁNICO CIBERNÉTICO DEVUELVE EL VALOR AL PAPEL",
       "normalizedTokens": [
@@ -7575,34 +7605,6 @@
         "barcelona"
       ],
       "date": "2026-12-02T06:16:26.461Z"
-    },
-    {
-      "title": "MASACRE EN NIGERIA EXPONE EL VACÍO ESTATAL",
-      "normalizedTokens": [
-        "masacre",
-        "nigeria",
-        "expone",
-        "vacio",
-        "estatal"
-      ],
-      "date": "2026-12-02T05:01:41.684Z"
-    },
-    {
-      "title": "Más de 50 muertos dejan brutales ataques de bandas armadas en aldeas de la zona centro de Nigeria",
-      "normalizedTokens": [
-        "mas",
-        "muertos",
-        "dejan",
-        "brutales",
-        "ataques",
-        "bandas",
-        "armadas",
-        "aldeas",
-        "zona",
-        "centro",
-        "nigeria"
-      ],
-      "date": "2026-12-02T05:01:41.682Z"
     }
   ]
 }
