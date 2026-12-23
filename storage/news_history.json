@@ -627,6 +627,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "MILEI AMENAZA AL MERCADO FINANCIERO ANTE EL AÑO ELECTORAL",
+      "normalizedTokens": [
+        "milei",
+        "amenaza",
+        "mercado",
+        "financiero",
+        "ano",
+        "electoral"
+      ],
+      "date": "2026-12-23T11:10:25.802Z"
+    },
+    {
+      "title": "Milei descartó un año electoral inestable: “No vamos a perdonar la billetera de quien apueste contra el país”",
+      "normalizedTokens": [
+        "milei",
+        "descarto",
+        "ano",
+        "electoral",
+        "inestable",
+        "vamos",
+        "perdonar",
+        "billetera",
+        "apueste",
+        "pais"
+      ],
+      "date": "2026-12-23T11:10:25.799Z"
+    },
+    {
       "title": "TRAGEDIA CLIMÁTICA EN PERÚ DESNUDA LA VULNERABILIDAD ESTATAL",
       "normalizedTokens": [
         "tragedia",
@@ -7579,32 +7607,6 @@
         "age"
       ],
       "date": "2026-12-02T07:05:05.704Z"
-    },
-    {
-      "title": "TRAGEDIA EN SANT BOI EXPONE VULNERABILIDAD URBANA",
-      "normalizedTokens": [
-        "tragedia",
-        "sant",
-        "boi",
-        "expone",
-        "vulnerabilidad",
-        "urbana"
-      ],
-      "date": "2026-12-02T06:16:26.463Z"
-    },
-    {
-      "title": "Cuatro muertos y 11 heridos en un incendio de un edificio de Sant Boi (Barcelona)",
-      "normalizedTokens": [
-        "cuatro",
-        "muertos",
-        "heridos",
-        "incendio",
-        "edificio",
-        "sant",
-        "boi",
-        "barcelona"
-      ],
-      "date": "2026-12-02T06:16:26.461Z"
     }
   ]
 }
