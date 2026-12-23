@@ -619,9 +619,38 @@
     "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
     "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
     "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
-    "https://www.clarin.com/mundo/escala-crisis-chile-derrame-toxico-rio-mapocho-gobierno-denuncia-justicia-ejecutivos-empresa-minera_0_CElpHPrsaQ.html"
+    "https://www.clarin.com/mundo/escala-crisis-chile-derrame-toxico-rio-mapocho-gobierno-denuncia-justicia-ejecutivos-empresa-minera_0_CElpHPrsaQ.html",
+    "https://www.infobae.com/politica/2026/12/22/javier-milei-cierra-el-ano-por-cadena-nacional-el-camino-es-dificil-y-queda-mucho-por-hacer/"
   ],
   "processedSignatures": [
+    {
+      "title": "MILEI AMENAZA AL MERCADO FINANCIERO ANTE EL AÑO ELECTORAL",
+      "normalizedTokens": [
+        "milei",
+        "amenaza",
+        "mercado",
+        "financiero",
+        "ano",
+        "electoral"
+      ],
+      "date": "2026-12-23T00:14:16.888Z"
+    },
+    {
+      "title": "Milei descartó un año electoral inestable: “No vamos a perdonar la billetera de quien apueste contra el país”",
+      "normalizedTokens": [
+        "milei",
+        "descarto",
+        "ano",
+        "electoral",
+        "inestable",
+        "vamos",
+        "perdonar",
+        "billetera",
+        "apueste",
+        "pais"
+      ],
+      "date": "2026-12-23T00:14:16.886Z"
+    },
     {
       "title": "CHILE QUERELLA A EJECUTIVOS DE ANGLO AMERICAN POR VERTIIDO TÓXICO",
       "normalizedTokens": [
@@ -7569,34 +7598,6 @@
         "semana"
       ],
       "date": "2026-12-02T02:23:54.808Z"
-    },
-    {
-      "title": "CHINA PRUEBA UN ARMA CINÉTICA EN ÓRBITA TERRESTRE BAJA",
-      "normalizedTokens": [
-        "china",
-        "prueba",
-        "arma",
-        "cinetica",
-        "orbita",
-        "terrestre",
-        "baja"
-      ],
-      "date": "2026-12-02T01:23:26.217Z"
-    },
-    {
-      "title": "China ha probado un arma en órbita y ha encendido las alarmas en EEUU, según Reuters",
-      "normalizedTokens": [
-        "china",
-        "probado",
-        "arma",
-        "orbita",
-        "encendido",
-        "alarmas",
-        "eeuu",
-        "segun",
-        "reuters"
-      ],
-      "date": "2026-12-02T01:23:26.207Z"
     }
   ]
 }
