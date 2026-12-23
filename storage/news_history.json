@@ -630,6 +630,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "EL PÁNICO CIBERNÉTICO DEVUELVE EL VALOR AL PAPEL",
+      "normalizedTokens": [
+        "panico",
+        "cibernetico",
+        "devuelve",
+        "valor",
+        "papel"
+      ],
+      "date": "2026-12-23T13:46:27.224Z"
+    },
+    {
+      "title": "El pánico por los ataques impulsados por IA hizo lo impensable: disparar las acciones de Xerox, una empresa de fotocopiadoras",
+      "normalizedTokens": [
+        "panico",
+        "ataques",
+        "impulsados",
+        "hizo",
+        "impensable",
+        "disparar",
+        "acciones",
+        "xerox",
+        "empresa",
+        "fotocopiadoras"
+      ],
+      "date": "2026-12-23T13:46:27.221Z"
+    },
+    {
       "title": "EJÉRCITO INCAUTA TRES TONELADAS DE MARIHUANA A DISIDENCIAS EN CAUCA",
       "normalizedTokens": [
         "ejercito",
@@ -7579,33 +7606,6 @@
         "mauritania"
       ],
       "date": "2026-12-02T23:14:58.247Z"
-    },
-    {
-      "title": "MARCO RUBIO ADVIERTE RIESGO DE EXPANSIÓN BÉLICA EN OTAN",
-      "normalizedTokens": [
-        "marco",
-        "rubio",
-        "advierte",
-        "riesgo",
-        "expansion",
-        "belica",
-        "otan"
-      ],
-      "date": "2026-12-02T13:29:29.273Z"
-    },
-    {
-      "title": "Marco Rubio alerta de la posibilidad de que la guerra en Ucrania se extienda a otros países",
-      "normalizedTokens": [
-        "marco",
-        "rubio",
-        "alerta",
-        "posibilidad",
-        "guerra",
-        "ucrania",
-        "extienda",
-        "paises"
-      ],
-      "date": "2026-12-02T13:29:29.264Z"
     }
   ]
 }
