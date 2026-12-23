@@ -1,9 +1,4 @@
 {
-  "0cca71e3f087fcf4:i58ry1u2a": {
-    "relevant": true,
-    "reason": "La imagen muestra un dispositivo submarino con tecnología láser operando en una jaula de salmones, ilustrando directamente la tecnología descrita en la noticia.",
-    "at": "2026-11-14T15:02:05.909Z"
-  },
   "937f043dab09d377:x6m394rhg": {
     "relevant": true,
     "reason": "Helen Toner, ex miembro de la junta directiva de OpenAI mencionada en el contexto, es la protagonista del retrato de la imagen.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra la destrucción en una zona residencial tras los bombardeos denunciados en el contexto.",
     "at": "2026-12-23T12:03:15.158Z"
+  },
+  "6c6d0f592e8f3292:n2rvghk0j": {
+    "relevant": true,
+    "reason": "La imagen muestra a Dejan Šoškić, el economista mencionado como candidato a primer ministro, sonriendo y aplaudiendo junto a sus simpatizantes tras las elecciones.",
+    "at": "2026-12-23T23:04:23.158Z"
   }
 }

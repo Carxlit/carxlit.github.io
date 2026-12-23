@@ -626,9 +626,39 @@
     "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss"
+    "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdjRROUpqcnFxOVgwYVRQWlZIQU45ZTZjanU1QnJWd0dIdkVmWVZxaGFXU3JJa1pSTHNRVzhUa2xfTmoxQ2E5SGJWUUVyNXBIS25tdUpzQWZMVU1WVFlhNWw1WWtsQU5zYTdZR3A2NTRZeXItdkRZVU9MVmdOVWNTalpPd25jS2dtQVI2Nldxak5iWEdvSGZ3?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "LISTA ESTUDIANTIL NOMBRA A EXGOBERNADOR CENTRAL PARA LIDERAR SERBIA",
+      "normalizedTokens": [
+        "lista",
+        "estudiantil",
+        "nombra",
+        "exgobernador",
+        "central",
+        "liderar",
+        "serbia"
+      ],
+      "date": "2026-12-23T23:04:26.876Z"
+    },
+    {
+      "title": "Lista Estudiantil designa al exgobernador del banco central como candidato a primer ministro serbio",
+      "normalizedTokens": [
+        "lista",
+        "estudiantil",
+        "designa",
+        "exgobernador",
+        "banco",
+        "central",
+        "candidato",
+        "primer",
+        "ministro",
+        "serbio"
+      ],
+      "date": "2026-12-23T23:04:26.865Z"
+    },
     {
       "title": "EL PÁNICO CIBERNÉTICO DEVUELVE EL VALOR AL PAPEL",
       "normalizedTokens": [
@@ -7580,32 +7610,6 @@
         "rusos"
       ],
       "date": "2026-12-03T00:15:24.512Z"
-    },
-    {
-      "title": "NAUFRAGIO FRENTE A MAURITANIA EXPONE EL COSTO MIGRATORIO",
-      "normalizedTokens": [
-        "naufragio",
-        "frente",
-        "mauritania",
-        "expone",
-        "costo",
-        "migratorio"
-      ],
-      "date": "2026-12-02T23:14:58.249Z"
-    },
-    {
-      "title": "Over 100 feared dead on migrant boat off Mauritania",
-      "normalizedTokens": [
-        "over",
-        "100",
-        "feared",
-        "dead",
-        "migrant",
-        "boat",
-        "off",
-        "mauritania"
-      ],
-      "date": "2026-12-02T23:14:58.247Z"
     }
   ]
 }
