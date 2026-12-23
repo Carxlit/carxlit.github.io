@@ -1,5 +1,92 @@
 [
   {
+    "slug": "estrategia-desgaste-ataque-ruso-antes-tregua-w9ia",
+    "path": "noticias/estrategia-desgaste-ataque-ruso-antes-tregua-w9ia/",
+    "title": "La estrategia de desgaste: el ataque ruso antes de la tregua",
+    "headline": "RUSIA LANZA ATAQUE MASIVO CONTRA UCRANIA ANTES DE TREGUA",
+    "dek": "Rusia lanzó una oleada de misiles balísticos y drones contra ciudades clave de Ucrania horas antes del inicio de una tregua acordada. El ataque dejó 10 muertos y un sistema eléctrico al borde del colapso.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "BBC News",
+    "image": "img/estrategia-desgaste-ataque-ruso-antes-tregua-w9ia.jpg",
+    "photo": "img/estrategia-desgaste-ataque-ruso-antes-tregua-w9ia-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "vQYpsxfzWWc",
+      "title": "Zelenskyy slams Russia's 'asinine evil' after strikes kill 10 ahead of Christmas truce",
+      "channel": "euronews"
+    },
+    "publishedAt": "2026-12-23T11:20:02.399Z",
+    "article": {
+      "slug": "estrategia-desgaste-ataque-ruso-antes-tregua-w9ia",
+      "title": "La estrategia de desgaste: el ataque ruso antes de la tregua",
+      "dek": "Rusia lanzó una oleada de misiles balísticos y drones contra ciudades clave de Ucrania horas antes del inicio de una tregua acordada. El ataque dejó 10 muertos y un sistema eléctrico al borde del colapso.",
+      "keyFacts": [
+        "Al menos 10 personas fallecieron y dos docenas resultaron heridas en los ataques.",
+        "360,000 familias quedaron sin suministro eléctrico tras los impactos.",
+        "El ataque incluyó una oleada inicial de drones seguida de al menos una docena de misiles balísticos.",
+        "Los objetivos principales fueron Kiev, Zaporiyia y Dnipro.",
+        "El ataque ocurrió horas antes de un cese al fuego de 48 horas programado para el miércoles por la noche."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "En la víspera de un cese al fuego de 48 horas, Ucrania sufrió una de las oleadas de ataques más sostenidas de las últimas semanas. Según reportes de las autoridades locales, drones y misiles balísticos impactaron infraestructuras críticas y zonas residenciales en Kiev, Zaporiyia y Dnipro.",
+            "El saldo humano asciende a 10 muertos y más de 24 heridos. En Zaporiyia, un dron impactó un bloque de apartamentos, causando la muerte de una mujer y sus dos hijas. En Kiev, el alcalde Vitali Klitschko confirmó daños en escuelas, edificios residenciales y centros de energía."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El ataque se produjo en un momento de alta tensión diplomática, a pocas horas de que entrara en vigor un cese al fuego de 48 horas. El presidente ucraniano, Volodymyr Zelensky, calificó el suceso como un crimen de guerra y una muestra de maldad absoluta. Por su parte, la oficina de la presidencia ucraniana, a través de Kyrylo Budanov, describió la acción como una perversión táctica dada la proximidad de la Navidad.",
+            "Rusia, que mantiene su postura de no atacar objetivos civiles, lanzó la ofensiva utilizando tácticas de saturación: primero drones jet para desgastar las defensas aéreas y posteriormente misiles balísticos para asegurar el impacto en infraestructuras específicas."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La prensa internacional ha puesto el foco en la tragedia humanitaria, pero el punto ciego reside en la lógica militar detrás de la temporalidad. Al ejecutar un ataque masivo justo antes de una tregua, Rusia logra dos objetivos estratégicos: primero, degradar la capacidad de respuesta de Ucrania al obligar a sus defensas antiaéreas a disparar sus reservas antes de una pausa operativa; segundo, neutralizar la ventaja táctica que el cese al fuego podría otorgar a las fuerzas ucranianas para reparar su red eléctrica.",
+            "La falta de energía en 360,000 hogares no es un efecto colateral, sino el objetivo principal de una campaña de invierno diseñada para que la población civil presione por una salida negociada que favorezca los intereses del Kremlin."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Rusia gana terreno en la guerra de desgaste al demostrar que las defensas de Kiev son vulnerables a la saturación balística, incluso ante promesas de tregua. Ucrania, por su parte, pierde capacidad logística inmediata y se ve obligada a desviar recursos de emergencia para restaurar servicios básicos en lugar de fortalecer sus posiciones defensivas.",
+            "La población civil ucraniana es la principal damnificada, enfrentando la Navidad sin luz ni calefacción, mientras la comunidad internacional observa cómo los acuerdos diplomáticos son ignorados en favor de la ventaja militar táctica."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "La atención debe centrarse en la resiliencia de la red DTEK tras los cortes de emergencia y la capacidad de los aliados occidentales para reponer los sistemas de defensa aérea utilizados durante este ataque. Cualquier señal de fatiga en la intercepción de misiles balísticos será el indicador clave de que el colapso energético es una posibilidad real antes de que termine el invierno."
+          ]
+        }
+      ],
+      "tags": [
+        "Ucrania",
+        "Rusia",
+        "Energía",
+        "Guerra",
+        "Defensa"
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AFP.com",
+          "title": "Russia attacks Kyiv with ballistic missiles, strikes Zaporizhzhia",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PTnJhcnJ2djZzT1VtQmxBWXpzRFpmNEhOenBmOVZQM2pxQlNWUE9ENE1wNS1jNEhwXzJPOC15MUVYQzZIeDduTHFrdw?oc=5"
+        }
+      ],
+      "wordCount": 507
+    },
+    "blindSpot": "Más allá de la brutalidad del ataque, el despliegue de misiles balísticos justo antes de una tregua pactada sugiere una estrategia deliberada de desgaste psicológico y degradación de la red energética en pleno invierno. Moscú utiliza el cese al fuego no como un gesto diplomático, sino como una herramienta de propaganda para medir la capacidad de respuesta de las defensas antiaéreas ucranianas bajo condiciones de fatiga extrema."
+  },
+  {
     "slug": "tragedia-climatica-peru-colapso-institucional-frente-n6u1",
     "path": "noticias/tragedia-climatica-peru-colapso-institucional-frente-n6u1/",
     "title": "La tragedia climática en Perú y el colapso institucional frente a El Niño",

@@ -623,9 +623,37 @@
     "https://www.infobae.com/politica/2026/12/22/javier-milei-cierra-el-ano-por-cadena-nacional-el-camino-es-dificil-y-queda-mucho-por-hacer/",
     "https://www.infobae.com/colombia/2026/12/23/golpe-a-las-finanzas-de-las-disidencias-en-cauca-ejercito-incauto-mas-de-3-toneladas-de-marihuana-avaluadas-en-6700-millones/",
     "https://www.xataka.com.mx/robotica-e-ia/panico-ataques-impulsados-ia-hizo-impensable-disparar-acciones-xerox-empresa-fotocopiadoras",
-    "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "RUSIA LANZA ATAQUE MASIVO CONTRA UCRANIA ANTES DE TREGUA",
+      "normalizedTokens": [
+        "rusia",
+        "lanza",
+        "ataque",
+        "masivo",
+        "ucrania",
+        "antes",
+        "tregua"
+      ],
+      "date": "2026-12-23T11:20:02.607Z"
+    },
+    {
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "normalizedTokens": [
+        "russian",
+        "strikes",
+        "kill",
+        "least",
+        "ukraine",
+        "eve",
+        "christmas",
+        "ceasefire"
+      ],
+      "date": "2026-12-23T11:20:02.604Z"
+    },
     {
       "title": "MILEI AMENAZA AL MERCADO FINANCIERO ANTE EL AÑO ELECTORAL",
       "normalizedTokens": [
@@ -7581,32 +7609,6 @@
         "parada"
       ],
       "date": "2026-12-02T07:22:24.098Z"
-    },
-    {
-      "title": "EL LEGADO DE WARREN BUFFETT Y EL FUTURO DE BERKSHIRE HATHAWAY",
-      "normalizedTokens": [
-        "legado",
-        "warren",
-        "buffett",
-        "futuro",
-        "berkshire",
-        "hathaway"
-      ],
-      "date": "2026-12-02T07:05:05.706Z"
-    },
-    {
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "normalizedTokens": [
-        "warren",
-        "buffett",
-        "the",
-        "billionaire",
-        "sage",
-        "investing",
-        "dies",
-        "age"
-      ],
-      "date": "2026-12-02T07:05:05.704Z"
     }
   ]
 }
