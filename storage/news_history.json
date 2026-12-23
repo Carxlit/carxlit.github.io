@@ -621,9 +621,37 @@
     "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
     "https://www.clarin.com/mundo/escala-crisis-chile-derrame-toxico-rio-mapocho-gobierno-denuncia-justicia-ejecutivos-empresa-minera_0_CElpHPrsaQ.html",
     "https://www.infobae.com/politica/2026/12/22/javier-milei-cierra-el-ano-por-cadena-nacional-el-camino-es-dificil-y-queda-mucho-por-hacer/",
-    "https://www.infobae.com/colombia/2026/12/23/golpe-a-las-finanzas-de-las-disidencias-en-cauca-ejercito-incauto-mas-de-3-toneladas-de-marihuana-avaluadas-en-6700-millones/"
+    "https://www.infobae.com/colombia/2026/12/23/golpe-a-las-finanzas-de-las-disidencias-en-cauca-ejercito-incauto-mas-de-3-toneladas-de-marihuana-avaluadas-en-6700-millones/",
+    "https://www.xataka.com.mx/robotica-e-ia/panico-ataques-impulsados-ia-hizo-impensable-disparar-acciones-xerox-empresa-fotocopiadoras"
   ],
   "processedSignatures": [
+    {
+      "title": "EL PÁNICO CIBERNÉTICO DEVUELVE EL VALOR AL PAPEL",
+      "normalizedTokens": [
+        "panico",
+        "cibernetico",
+        "devuelve",
+        "valor",
+        "papel"
+      ],
+      "date": "2026-12-23T02:18:18.755Z"
+    },
+    {
+      "title": "El pánico por los ataques impulsados por IA hizo lo impensable: disparar las acciones de Xerox, una empresa de fotocopiadoras",
+      "normalizedTokens": [
+        "panico",
+        "ataques",
+        "impulsados",
+        "hizo",
+        "impensable",
+        "disparar",
+        "acciones",
+        "xerox",
+        "empresa",
+        "fotocopiadoras"
+      ],
+      "date": "2026-12-23T02:18:18.753Z"
+    },
     {
       "title": "EJÉRCITO INCAUTA TRES TONELADAS DE MARIHUANA A DISIDENCIAS EN CAUCA",
       "normalizedTokens": [
@@ -7575,31 +7603,6 @@
         "nigeria"
       ],
       "date": "2026-12-02T05:01:41.682Z"
-    },
-    {
-      "title": "LA INTELIGENCIA ARTIFICIAL FALLA AL INTERPRETAR EL SPANGLISH",
-      "normalizedTokens": [
-        "inteligencia",
-        "artificial",
-        "falla",
-        "interpretar",
-        "spanglish"
-      ],
-      "date": "2026-12-02T03:49:02.327Z"
-    },
-    {
-      "title": "Inteligencia artificial entiende muchos idiomas pero batalla con nuestro Spanglish",
-      "normalizedTokens": [
-        "inteligencia",
-        "artificial",
-        "entiende",
-        "muchos",
-        "idiomas",
-        "batalla",
-        "nuestro",
-        "spanglish"
-      ],
-      "date": "2026-12-02T03:49:02.316Z"
     }
   ]
 }

@@ -1,5 +1,80 @@
 [
   {
+    "slug": "panico-ciberataques-inteligencia-artificial-resucita-negocio-m1oz",
+    "path": "noticias/panico-ciberataques-inteligencia-artificial-resucita-negocio-m1oz/",
+    "title": "El pánico a los ciberataques con inteligencia artificial resucita el negocio del papel",
+    "headline": "EL PÁNICO CIBERNÉTICO DEVUELVE EL VALOR AL PAPEL",
+    "dek": "El miedo a las intrusiones digitales automatizadas provocó un repunte bursátil en empresas tradicionales como Xerox. Detrás del entusiasmo especulativo se esconde una crisis estructural de seguridad corporativa.",
+    "category": "TECNOLOGÍA & IA",
+    "sourceName": "Xataka México",
+    "image": "img/panico-ciberataques-inteligencia-artificial-resucita-negocio-m1oz.jpg",
+    "photo": "img/panico-ciberataques-inteligencia-artificial-resucita-negocio-m1oz-foto.jpg",
+    "publishedAt": "2026-12-23T02:18:18.514Z",
+    "article": {
+      "slug": "panico-ciberataques-inteligencia-artificial-resucita-negocio-m1oz",
+      "title": "El pánico a los ciberataques con inteligencia artificial resucita el negocio del papel",
+      "dek": "El miedo a las intrusiones digitales automatizadas provocó un repunte bursátil en empresas tradicionales como Xerox. Detrás del entusiasmo especulativo se esconde una crisis estructural de seguridad corporativa.",
+      "keyFacts": [
+        "Las acciones de Xerox registraron un repunte temporal del 42 por ciento.",
+        "CrowdStrike detectó en noviembre un número de intrusiones asistidas por IA 91 veces mayor que en julio.",
+        "Los ingresos posventa de Xerox cayeron un 4,5 por ciento interanual en el tercer trimestre.",
+        "Grandes corporaciones como Visa, Mastercard, JPMorgan, Ryanair, Nestlé y DoorDash han sido blanco reciente de ciberataques."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Las acciones de Xerox experimentaron un repunte bursátil del 42 por ciento impulsadas por informes que señalan un retorno de las empresas a los registros en papel. La razón detrás de este movimiento radica en el aumento de ciberataques asistidos por inteligencia artificial, lo que ha llevado a las organizaciones a buscar alternativas de respaldo fuera de línea.",
+            "El fenómeno también benefició a otras compañías de medios físicos, como Kodak, que anunció planes para reanudar la producción de microfilm. Sin embargo, el repunte bursátil demostró ser efímero y las ganancias iniciales se esfumaron al término de las jornadas siguientes."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Según datos de CrowdStrike citados en el dossier, el número de intrusiones asistidas por inteligencia artificial detectadas en noviembre superó en 91 veces a las registradas en julio. Este incremento exponencial coincide con una serie de ciberataques contra agencias gubernamentales y grandes corporaciones globales, entre las que figuran Visa, Mastercard, JPMorgan, Ryanair, Nestlé y DoorDash.",
+            "Ollie Whitehouse, director de tecnología del Centro Nacional de Ciberseguridad del Reino Unido, declaró a The Guardian que este nivel de ataques debe considerarse la nueva normalidad y advirtió que la ola actual aún no ha alcanzado su punto máximo. Como respuesta inmediata, diversas compañías han solicitado a sus plantillas almacenar información fuera de las redes corporativas, imprimir documentos críticos y mantener listas físicas con contactos de emergencia."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la narrativa del mercado se centra en el renacimiento de la impresión y los equipos de oficina, la realidad financiera de Xerox dista mucho de ser sólida. Analistas financieros apuntan a que el repunte pudo haber sido potenciado por un short squeeze debido a la acumulación previa de apuestas bajistas.",
+            "A pesar del entusiasmo inicial, la compañía no ha reportado un incremento real en la demanda de equipos derivado de estas ciberamenazas. De hecho, los ingresos posventa de Xerox sufrieron una contracción del 4,5 por ciento interanual durante el tercer trimestre, lo que demuestra que la euforia bursátil responde más a la especulación que a un cambio estructural en su modelo de negocio."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Los principales beneficiados de este episodio son los operadores bursátiles que capitalizaron la volatilidad y las especulaciones a corto plazo sobre la infraestructura analógica. Empresas históricas ganan visibilidad temporal ante una opinión pública asustada por la vulnerabilidad digital.",
+            "Por otro lado, pierden los inversores desprevenidos que confunden una operación especulativa con una tendencia de crecimiento consolidado. Las corporaciones que sufren los ataques asumen el verdadero costo de operar en un entorno digital cada vez más hostil, donde la solución provisional pasa por volver al papel mientras el núcleo tecnológico sigue expuesto."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los expertos advierten que la volatilidad en torno a las acciones de Xerox podría persistir hasta 2027, impulsada por la incertidumbre constante en torno a la ciberseguridad corporativa. Será clave observar los próximos reportes trimestrales de la compañía para verificar si la retórica del respaldo físico se traduce efectivamente en ventas de hardware o si todo queda en un destello especulativo."
+          ]
+        }
+      ],
+      "tags": [
+        "Ciberseguridad",
+        "Inteligencia Artificial",
+        "Xerox",
+        "Mercados",
+        "Economía Global"
+      ],
+      "sources": [
+        {
+          "name": "Xataka México",
+          "title": "El pánico por los ataques impulsados por IA hizo lo impensable: disparar las acciones de Xerox, una empresa de fotocopiadoras",
+          "url": "https://www.xataka.com.mx/robotica-e-ia/panico-ataques-impulsados-ia-hizo-impensable-disparar-acciones-xerox-empresa-fotocopiadoras"
+        }
+      ],
+      "wordCount": 516
+    },
+    "blindSpot": "Mientras los mercados celebran de forma especulativa el regreso al papel, el negocio principal de Xerox sigue contrayéndose con una caída del 4,5 por ciento en sus ingresos posventa. La narrativa del refugio físico oculta una crisis estructural que las fotocopiadoras no pueden resolver por sí solas."
+  },
+  {
     "slug": "ruta-transcontinental-marihuana-incautacion-cauca-expone-fbq3",
     "path": "noticias/ruta-transcontinental-marihuana-incautacion-cauca-expone-fbq3/",
     "title": "La ruta transcontinental de la marihuana: incautación en Cauca expone nexos logísticos con Brasil",

@@ -1,19 +1,4 @@
 {
-  "21dafaac71850d7e:g5sknm45d": {
-    "relevant": false,
-    "reason": "Es el retrato de un columnista o locutor.",
-    "at": "2026-11-14T11:16:58.272Z"
-  },
-  "4a31ea55784e3c0c:g5sknm45d": {
-    "relevant": false,
-    "reason": "La imagen muestra a un presentador y colaborador de un programa de televisión, sin relación visual directa con las pensiones o la cotización social.",
-    "at": "2026-11-14T11:17:17.874Z"
-  },
-  "5bed4283495c4b25:g5sknm45d": {
-    "relevant": true,
-    "reason": "Muestra a una pareja de personas mayores caminando por la calle, lo cual representa visualmente a los jubilados o pensionistas que son el sujeto central del titular sobre pensiones",
-    "at": "2026-11-14T11:17:33.119Z"
-  },
   "9e9f41ac71f6c013:7pxybfigd": {
     "relevant": true,
     "reason": "Muestra un monitor gaming curvo de la marca AGON destacando el brillo y contraste de su pantalla en un escritorio de juego.",
@@ -2498,5 +2483,20 @@
     "relevant": true,
     "reason": "La imagen muestra una gran cantidad de paquetes de marihuana incautados por el Ejército, lo cual ilustra directamente la operación descrita en el titular y el resumen.",
     "at": "2026-12-23T01:23:07.145Z"
+  },
+  "8440533f89bf9cf3:zylx4byjw": {
+    "relevant": false,
+    "reason": "La imagen muestra el logotipo de Xerox, pero las reglas de edición fotográfica indican que se debe responder No si es simplemente un logotipo o una foto de otra noticia que no ilus",
+    "at": "2026-12-23T02:17:45.903Z"
+  },
+  "fa73cea00dcf7464:zylx4byjw": {
+    "relevant": false,
+    "reason": "La imagen es una infografía sobre los síntomas de un ataque de pánico médico o psicológico, sin relación con el pánico cibernético, la ciberseguridad ni las acciones de Xerox.",
+    "at": "2026-12-23T02:18:08.613Z"
+  },
+  "bf40f0c2183b927e:zylx4byjw": {
+    "relevant": true,
+    "reason": "La imagen ilustra gráficamente el concepto de ciberataques y vulnerabilidad digital al que hace referencia la noticia.",
+    "at": "2026-12-23T02:18:14.335Z"
   }
 }
