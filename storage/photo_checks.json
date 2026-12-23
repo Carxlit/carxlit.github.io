@@ -1,9 +1,4 @@
 {
-  "3d63d6bf3cd81ec7:en2c0u8vi": {
-    "relevant": true,
-    "reason": "Muestra el mapa estratégico de Polonia y sus puntos clave de defensa (Kaliningrado y el Corredor de Suwalki), donde se contextualiza su rearme militar.",
-    "at": "2026-11-14T11:03:02.742Z"
-  },
   "21dafaac71850d7e:g5sknm45d": {
     "relevant": false,
     "reason": "Es el retrato de un columnista o locutor.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra al presidente Javier Milei dando un discurso en cadena nacional junto a su gabinete.",
     "at": "2026-12-23T00:14:10.264Z"
+  },
+  "cfc91a7958a4763b:iqsv3cgju": {
+    "relevant": true,
+    "reason": "La imagen muestra una gran cantidad de paquetes de marihuana incautados por el Ejército, lo cual ilustra directamente la operación descrita en el titular y el resumen.",
+    "at": "2026-12-23T01:23:07.145Z"
   }
 }

@@ -620,9 +620,41 @@
     "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
     "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
     "https://www.clarin.com/mundo/escala-crisis-chile-derrame-toxico-rio-mapocho-gobierno-denuncia-justicia-ejecutivos-empresa-minera_0_CElpHPrsaQ.html",
-    "https://www.infobae.com/politica/2026/12/22/javier-milei-cierra-el-ano-por-cadena-nacional-el-camino-es-dificil-y-queda-mucho-por-hacer/"
+    "https://www.infobae.com/politica/2026/12/22/javier-milei-cierra-el-ano-por-cadena-nacional-el-camino-es-dificil-y-queda-mucho-por-hacer/",
+    "https://www.infobae.com/colombia/2026/12/23/golpe-a-las-finanzas-de-las-disidencias-en-cauca-ejercito-incauto-mas-de-3-toneladas-de-marihuana-avaluadas-en-6700-millones/"
   ],
   "processedSignatures": [
+    {
+      "title": "EJÉRCITO INCAUTA TRES TONELADAS DE MARIHUANA A DISIDENCIAS EN CAUCA",
+      "normalizedTokens": [
+        "ejercito",
+        "incauta",
+        "tres",
+        "toneladas",
+        "marihuana",
+        "disidencias",
+        "cauca"
+      ],
+      "date": "2026-12-23T01:23:11.118Z"
+    },
+    {
+      "title": "Golpe a las finanzas de las disidencias en Cauca: Ejército incautó más de 3 toneladas de marihuana avaluadas en $6.700 millones",
+      "normalizedTokens": [
+        "golpe",
+        "finanzas",
+        "disidencias",
+        "cauca",
+        "ejercito",
+        "incauto",
+        "mas",
+        "toneladas",
+        "marihuana",
+        "avaluadas",
+        "700",
+        "millones"
+      ],
+      "date": "2026-12-23T01:23:11.116Z"
+    },
     {
       "title": "MILEI AMENAZA AL MERCADO FINANCIERO ANTE EL AÑO ELECTORAL",
       "normalizedTokens": [
@@ -7568,36 +7600,6 @@
         "spanglish"
       ],
       "date": "2026-12-02T03:49:02.316Z"
-    },
-    {
-      "title": "EXPLOSIÓN NUCLEAR EN ÓRBITA INUTILIZARÍA EL 98% DE SATÉLITES",
-      "normalizedTokens": [
-        "explosion",
-        "nuclear",
-        "orbita",
-        "inutilizaria",
-        "satelites"
-      ],
-      "date": "2026-12-02T02:23:54.811Z"
-    },
-    {
-      "title": "Unos científicos han calculado qué pasa si estalla una bomba nuclear en órbita: el 98% de los satélites, fuera de combate en una semana",
-      "normalizedTokens": [
-        "unos",
-        "cientificos",
-        "han",
-        "calculado",
-        "pasa",
-        "estalla",
-        "bomba",
-        "nuclear",
-        "orbita",
-        "satelites",
-        "fuera",
-        "combate",
-        "semana"
-      ],
-      "date": "2026-12-02T02:23:54.808Z"
     }
   ]
 }
