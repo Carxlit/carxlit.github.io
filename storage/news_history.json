@@ -630,6 +630,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "EJÉRCITO INCAUTA TRES TONELADAS DE MARIHUANA A DISIDENCIAS EN CAUCA",
+      "normalizedTokens": [
+        "ejercito",
+        "incauta",
+        "tres",
+        "toneladas",
+        "marihuana",
+        "disidencias",
+        "cauca"
+      ],
+      "date": "2026-12-23T12:52:27.377Z"
+    },
+    {
+      "title": "Golpe a las finanzas de las disidencias en Cauca: Ejército incautó más de 3 toneladas de marihuana avaluadas en $6.700 millones",
+      "normalizedTokens": [
+        "golpe",
+        "finanzas",
+        "disidencias",
+        "cauca",
+        "ejercito",
+        "incauto",
+        "mas",
+        "toneladas",
+        "marihuana",
+        "avaluadas",
+        "700",
+        "millones"
+      ],
+      "date": "2026-12-23T12:52:27.374Z"
+    },
+    {
       "title": "ATAQUES AÉREOS DE PAKISTÁN EN AFGANISTÁN MATAN A DOCE PERSONAS",
       "normalizedTokens": [
         "ataques",
@@ -7575,36 +7606,6 @@
         "paises"
       ],
       "date": "2026-12-02T13:29:29.264Z"
-    },
-    {
-      "title": "EXPLOSIÓN NUCLEAR EN ÓRBITA INUTILIZARÍA EL 98% DE SATÉLITES",
-      "normalizedTokens": [
-        "explosion",
-        "nuclear",
-        "orbita",
-        "inutilizaria",
-        "satelites"
-      ],
-      "date": "2026-12-02T12:26:28.453Z"
-    },
-    {
-      "title": "Unos científicos han calculado qué pasa si estalla una bomba nuclear en órbita: el 98% de los satélites, fuera de combate en una semana",
-      "normalizedTokens": [
-        "unos",
-        "cientificos",
-        "han",
-        "calculado",
-        "pasa",
-        "estalla",
-        "bomba",
-        "nuclear",
-        "orbita",
-        "satelites",
-        "fuera",
-        "combate",
-        "semana"
-      ],
-      "date": "2026-12-02T12:26:28.451Z"
     }
   ]
 }
