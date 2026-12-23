@@ -1,5 +1,96 @@
 [
   {
+    "slug": "ataques-aereos-pakistan-afganistan-profundizan-crisis-r9po",
+    "path": "noticias/ataques-aereos-pakistan-afganistan-profundizan-crisis-r9po/",
+    "title": "Ataques aéreos de Pakistán en Afganistán profundizan la crisis bilateral entre Kabul e Islamabad",
+    "headline": "ATAQUES AÉREOS DE PAKISTÁN EN AFGANISTÁN MATAN A DOCE PERSONAS",
+    "dek": "Nuevos bombardeos en la provincia de Paktika dejan doce muertos, según el gobierno talibán, mientras Pakistán defiende una ofensiva contra combatientes armados en la región fronteriza.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "Al Jazeera",
+    "image": "img/ataques-aereos-pakistan-afganistan-profundizan-crisis-r9po.jpg",
+    "photo": "img/ataques-aereos-pakistan-afganistan-profundizan-crisis-r9po-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "FDchleyO0Nw",
+      "title": "Children killed in Pakistani attack on Afghanistan, says Taliban | AJ #shorts",
+      "channel": "Al Jazeera English"
+    },
+    "publishedAt": "2026-12-23T12:03:17.913Z",
+    "article": {
+      "slug": "ataques-aereos-pakistan-afganistan-profundizan-crisis-r9po",
+      "title": "Ataques aéreos de Pakistán en Afganistán profundizan la crisis bilateral entre Kabul e Islamabad",
+      "dek": "Nuevos bombardeos en la provincia de Paktika dejan doce muertos, según el gobierno talibán, mientras Pakistán defiende una ofensiva contra combatientes armados en la región fronteriza.",
+      "keyFacts": [
+        "Al menos 12 personas murieron en el ataque aéreo paquistaní, según el gobierno talibán.",
+        "Las víctimas incluyen principalmente a mujeres y niños, de acuerdo con los reportes oficiales afganos.",
+        "El ejército de Pakistán afirmó que sus operaciones en la provincia de Paktika abatieron a 19 combatientes."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Una serie de ataques aéreos perpetrados por Pakistán en territorio afgano dejó un saldo de al menos doce personas fallecidas, según denunció el gobierno talibán. De acuerdo con las autoridades de Kabul, la gran mayoría de las víctimas mortales son civiles, específicamente mujeres y niños.",
+            "Por su parte, la postura oficial difundida desde Islamabad sostiene que los bombardeos ejecutados en la provincia fronteriza de Paktika tuvieron como objetivo exclusivo posiciones militares, resultando en la muerte de diecinueve combatientes."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La frontera entre Afganistán y Pakistán, marcada por la disputada Línea Durand, constituye desde hace décadas uno de los puntos más volátiles de Asia Central. Tras el retorno de los talibanes al poder en Kabul, las fricciones por la presencia de grupos insurgentes que operan a ambos lados de la divisoria se han intensificado de manera sostenida.",
+            "Medios internacionales como Al Jazeera y La Nación han documentado cómo estas incursiones aéreas se han convertido en una herramienta recurrente de presión militar por parte de Islamabad, que acusa al liderazgo afgano de dar refugio a facciones armadas contrarias al Estado paquistaní."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La discrepancia numérica entre los doce civiles reportados por Kabul y los diecinueve combatientes reclamados por Islamabad esconde una realidad más compleja. El trasfondo de estos operativos no responde únicamente a una directiva táctica de control fronterizo, sino a la urgente necesidad del establishment militar paquistaní de proyectar firmeza frente a su propia opinión pública.",
+            "Mientras el gobierno central enfrenta desafíos internos de gobernabilidad y seguridad, los bombardeos transfronterizos actúan como un recurso político para desviar la atención de las fallas estructurales en la contención de la violencia doméstica."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este tablero de tensiones bilaterales, los principales perdedores son las poblaciones civiles que habitan las zonas colindantes, expuestas de forma permanente a la artillería y a la aviación militar. Las familias de Paktika asumen el costo humano directo de una confrontación sin resolución a la vista.",
+            "En el plano político, el liderazgo talibán capitaliza el ataque para reforzar su narrativa de soberanía vulnerada ante la comunidad internacional, mientras que los mandos de seguridad en Islamabad intentan blindar su imagen de eficacia militar a costa de incrementar la inestabilidad regional."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Resulta imperativo monitorear la respuesta diplomática que adopte Kabul y si el régimen talibán optará por escalar las represalias a nivel militar en los puestos avanzados de la frontera.",
+            "Asimismo, es necesario observar la evolución de la política interna en Pakistán y si la presión de los grupos insurgentes obligará a Islamabad a intensificar este tipo de operaciones aéreas, consolidando un ciclo de violencia difícil de revertir."
+          ]
+        }
+      ],
+      "tags": [
+        "Pakistán",
+        "Afganistán",
+        "Talibanes",
+        "Geopolítica",
+        "Frontera"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss"
+        },
+        {
+          "name": "La Nación",
+          "title": "Afghan officials say new Pakistani airstrikes have killed 12 people, mostly women and children",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQkxVZnlkN21BbWhPYml6dnVsLWFHUzFQSmx3NHE5M0l1dnNLUzZnY3NMQzdmWXhsMjdCQmlEUks2VUI5VE1hUkNJaXVxNVVVVHFhNk1mZldFTFA3eHFpd3Z5OWFkd3hZLU1PRVd4Slh0VjZGUG1LdkZJZ1Z0aVR6VUwxRi15dVpjSnJfS0loMXFiVzlvbXVzTGt0dURDNkZLQTYzVjhkNU9rWkYyQ2dCWDBpOG1GMFlUODZlOVpsZDhBTXp4WV9EY3EtbzMxOWRra19oSA?oc=5"
+        },
+        {
+          "name": "Demócrata",
+          "title": "The Taliban number the dead from Pakistan bombings in Afghanistan as twelve",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb203N1hSd3BrT1FfdER1NHZic21lWXRGTS02bDJsNVFaODNfTURqdjl6cUN2YUIxdWV0SWJRMnlkNHVMem91T2o4S0NoeG5BeHJXU3V1aGFORWhhblVPNV9oRXBZb3RoNi02VUxKMkE0allCb2ZlY3RaWWhxZzM3TG5aWDJzaGQxX0xTYlZ0VlVTcnhrTlNIQUY2R2Z2WFlFT1RYM25pRFQ4SzNfWFVFajJzLURnQ3laV0HSAb8BQVVfeXFMTTFWSWY0bFh2X2h5aWF3WktNQW15TGJRSXJqeVVEbkNwVDJqZ3MyZ2FlekRBYU5NbGdoeVNER1ZaeWd6ejJUUGk0ejZ2UktfZHlITmRNNUdMMWd5Y1hOM2QxY0VqeTlEVkdjRWpNNVJDMXQtTU5SWkYxbXBBdTRXajFHZFE2MC1DTEQtNmxpaDd6cnhUS1ZBN0xYXy1JRVVIaTdNcDF0MXY5R1dTcTNOTlZ0dFAzSVBtSlIzMGZFRHM?oc=5"
+        }
+      ],
+      "wordCount": 450
+    },
+    "blindSpot": "Mientras la disputa se centra en la cifra de bajas entre civiles y combatientes, el trasfondo real radica en la presión interna de Islamabad ante el fracaso para contener al Tehrik-i-Taliban Pakistan (TTP). Los ataques transfronterizos buscan proyectar fuerza militar hacia el interior antes que una estrategia de contención efectiva."
+  },
+  {
     "slug": "impacto-nino-expone-fallas-infraestructura-sur-qw1o",
     "path": "noticias/impacto-nino-expone-fallas-infraestructura-sur-qw1o/",
     "title": "El impacto de El Niño expone las fallas de infraestructura en el sur de Perú",

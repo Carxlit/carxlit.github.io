@@ -1,9 +1,4 @@
 {
-  "e2505a3620835010:bdzfq99ay": {
-    "relevant": true,
-    "reason": "Muestra una gran instalación de paneles solares fotovoltaicos, representando directamente el tema principal de la energía solar.",
-    "at": "2026-11-14T14:02:08.106Z"
-  },
   "0cca71e3f087fcf4:i58ry1u2a": {
     "relevant": true,
     "reason": "La imagen muestra un dispositivo submarino con tecnología láser operando en una jaula de salmones, ilustrando directamente la tecnología descrita en la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra un deslizamiento de tierra masivo que destruye viviendas e infraestructura en una localidad de Perú.",
     "at": "2026-12-23T11:32:47.468Z"
+  },
+  "0fca2c1754a2a060:n3gbew9o5": {
+    "relevant": true,
+    "reason": "La imagen muestra la destrucción en una zona residencial tras los bombardeos denunciados en el contexto.",
+    "at": "2026-12-23T12:03:15.158Z"
   }
 }

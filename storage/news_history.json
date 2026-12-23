@@ -625,9 +625,36 @@
     "https://www.xataka.com.mx/robotica-e-ia/panico-ataques-impulsados-ia-hizo-impensable-disparar-acciones-xerox-empresa-fotocopiadoras",
     "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "ATAQUES AÉREOS DE PAKISTÁN EN AFGANISTÁN MATAN A DOCE PERSONAS",
+      "normalizedTokens": [
+        "ataques",
+        "aereos",
+        "pakistan",
+        "afganistan",
+        "matan",
+        "doce",
+        "personas"
+      ],
+      "date": "2026-12-23T12:03:18.158Z"
+    },
+    {
+      "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+      "normalizedTokens": [
+        "children",
+        "killed",
+        "pakistani",
+        "attack",
+        "afghanistan",
+        "says",
+        "taliban"
+      ],
+      "date": "2026-12-23T12:03:18.155Z"
+    },
     {
       "title": "DESLIZAMIENTOS EN PERÚ REVELAN COLAPSO INFRAESTRUCTURAL ANTE EL NIÑO",
       "normalizedTokens": [
@@ -7578,34 +7605,6 @@
         "semana"
       ],
       "date": "2026-12-02T12:26:28.451Z"
-    },
-    {
-      "title": "CHINA PRUEBA UN ARMA CINÉTICA EN ÓRBITA TERRESTRE BAJA",
-      "normalizedTokens": [
-        "china",
-        "prueba",
-        "arma",
-        "cinetica",
-        "orbita",
-        "terrestre",
-        "baja"
-      ],
-      "date": "2026-12-02T11:27:26.727Z"
-    },
-    {
-      "title": "China ha probado un arma en órbita y ha encendido las alarmas en EEUU, según Reuters",
-      "normalizedTokens": [
-        "china",
-        "probado",
-        "arma",
-        "orbita",
-        "encendido",
-        "alarmas",
-        "eeuu",
-        "segun",
-        "reuters"
-      ],
-      "date": "2026-12-02T11:27:26.725Z"
     }
   ]
 }
