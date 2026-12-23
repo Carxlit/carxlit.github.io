@@ -624,9 +624,35 @@
     "https://www.infobae.com/colombia/2026/12/23/golpe-a-las-finanzas-de-las-disidencias-en-cauca-ejercito-incauto-mas-de-3-toneladas-de-marihuana-avaluadas-en-6700-millones/",
     "https://www.xataka.com.mx/robotica-e-ia/panico-ataques-impulsados-ia-hizo-impensable-disparar-acciones-xerox-empresa-fotocopiadoras",
     "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "DESLIZAMIENTOS EN PERÚ REVELAN COLAPSO INFRAESTRUCTURAL ANTE EL NIÑO",
+      "normalizedTokens": [
+        "deslizamientos",
+        "peru",
+        "revelan",
+        "colapso",
+        "infraestructural",
+        "nino"
+      ],
+      "date": "2026-12-23T11:32:52.065Z"
+    },
+    {
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "normalizedTokens": [
+        "dozens",
+        "killed",
+        "second",
+        "deadly",
+        "mudslide",
+        "peru",
+        "week"
+      ],
+      "date": "2026-12-23T11:32:52.063Z"
+    },
     {
       "title": "RUSIA LANZA ATAQUE MASIVO CONTRA UCRANIA ANTES DE TREGUA",
       "normalizedTokens": [
@@ -7580,35 +7606,6 @@
         "reuters"
       ],
       "date": "2026-12-02T11:27:26.725Z"
-    },
-    {
-      "title": "ATAQUES CON DRONES EN MELITÓPOL IMPACTAN RUTAS LOGÍSTICAS EN ZAPORIYIA",
-      "normalizedTokens": [
-        "ataques",
-        "drones",
-        "melitopol",
-        "impactan",
-        "rutas",
-        "logisticas",
-        "zaporiyia"
-      ],
-      "date": "2026-12-02T07:22:24.100Z"
-    },
-    {
-      "title": "Autoridades prorrusas de Zaporiyia anuncian varios muertos en ataques con drones contra un autobús y una parada",
-      "normalizedTokens": [
-        "autoridades",
-        "prorrusas",
-        "zaporiyia",
-        "anuncian",
-        "varios",
-        "muertos",
-        "ataques",
-        "drones",
-        "autobus",
-        "parada"
-      ],
-      "date": "2026-12-02T07:22:24.098Z"
     }
   ]
 }
