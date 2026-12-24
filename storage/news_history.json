@@ -639,6 +639,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "MÉXICO RECHAZA LA INTERVENCIÓN DE ESTADOS UNIDOS EN CUBA",
+      "normalizedTokens": [
+        "mexico",
+        "rechaza",
+        "intervencion",
+        "estados",
+        "unidos",
+        "cuba"
+      ],
+      "date": "2026-12-24T11:00:25.726Z"
+    },
+    {
+      "title": "Sheinbaum arremete contra la amenaza de invasión de Estados Unidos a Cuba y condena el cerco: “No se puede castigar a un pueblo así”",
+      "normalizedTokens": [
+        "sheinbaum",
+        "arremete",
+        "amenaza",
+        "invasion",
+        "estados",
+        "unidos",
+        "cuba",
+        "condena",
+        "cerco",
+        "puede",
+        "castigar",
+        "pueblo",
+        "asi"
+      ],
+      "date": "2026-12-24T11:00:25.723Z"
+    },
+    {
       "title": "NEPAL ELEVA A 4.568 LOS MUERTOS POR INUNDACIONES TRANSFRONTERIZAS",
       "normalizedTokens": [
         "nepal",
@@ -7557,35 +7588,6 @@
         "sucesion"
       ],
       "date": "2026-12-03T12:26:26.473Z"
-    },
-    {
-      "title": "MOSCÚ GOLPEA KIEV Y JÁRKOV DEJANDO DIEZ Y SEIS MUERTOS",
-      "normalizedTokens": [
-        "moscu",
-        "golpea",
-        "kiev",
-        "jarkov",
-        "dejando",
-        "diez",
-        "seis",
-        "muertos"
-      ],
-      "date": "2026-12-03T11:04:02.465Z"
-    },
-    {
-      "title": "Rusia causa al menos 16 muertos en bombardeos contra Kiev y la estación de autobuses de Járkov",
-      "normalizedTokens": [
-        "rusia",
-        "causa",
-        "menos",
-        "muertos",
-        "bombardeos",
-        "kiev",
-        "estacion",
-        "autobuses",
-        "jarkov"
-      ],
-      "date": "2026-12-03T11:04:02.463Z"
     }
   ]
 }
