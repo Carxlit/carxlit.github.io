@@ -1,19 +1,4 @@
 {
-  "a386b044d29e9419:eyjoc6pk2": {
-    "relevant": true,
-    "reason": "La imagen muestra a un grupo de personas llevando un féretro frente a una iglesia, lo que representa el contexto del funeral cristiano aludido en la noticia.",
-    "at": "2026-11-15T09:01:32.286Z"
-  },
-  "9de5ca54432beda2:4al6t5btm": {
-    "relevant": true,
-    "reason": "Muestra explícitamente la marca Zoomlion, su lema sobre IA y representaciones de su maquinaria industrial junto a un robot humanoide.",
-    "at": "2026-11-15T11:02:05.925Z"
-  },
-  "902adc31337ff9d6:0wannvdl9": {
-    "relevant": true,
-    "reason": "Muestra a bomberos combatiendo un incendio forestal, representando directamente la emergencia descrita en el titular.",
-    "at": "2026-11-15T11:25:16.236Z"
-  },
   "68a2cdacf6e1e519:pflhfjtrk": {
     "relevant": true,
     "reason": "Muestra el nombre y logotipo de Megaspeed en sus oficinas, la empresa protagonista del titular.",
@@ -2498,5 +2483,20 @@
     "relevant": true,
     "reason": "La imagen muestra un edificio dañado e incendiado en Kiev tras un ataque, lo cual ilustra directamente el titular sobre un bombardeo a la Cruz Roja.",
     "at": "2026-12-24T05:02:10.261Z"
+  },
+  "0f0753264fd3d2e6:24guv8zmi": {
+    "relevant": false,
+    "reason": "La imagen muestra a un hombre reparando un techo dañado, lo cual no representa visualmente una explosión en una fábrica de TNT ni el saldo de muertos.",
+    "at": "2026-12-24T05:17:27.750Z"
+  },
+  "cf2afee5420ad25a:24guv8zmi": {
+    "relevant": false,
+    "reason": "La imagen muestra a un hombre reparando un tejado dañado y no ilustra una explosión en una fábrica de TNT ni a sus víctimas.",
+    "at": "2026-12-24T05:17:31.561Z"
+  },
+  "ee575ccda8b4d0de:24guv8zmi": {
+    "relevant": true,
+    "reason": "Muestra bomberos y una fábrica destruida tras una explosión en Serbia.",
+    "at": "2026-12-24T05:18:13.065Z"
   }
 }
