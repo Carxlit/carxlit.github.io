@@ -1,9 +1,4 @@
 {
-  "937f043dab09d377:x6m394rhg": {
-    "relevant": true,
-    "reason": "Helen Toner, ex miembro de la junta directiva de OpenAI mencionada en el contexto, es la protagonista del retrato de la imagen.",
-    "at": "2026-11-14T17:46:35.956Z"
-  },
   "ccb903e2638789af:mquv6f6h0": {
     "relevant": true,
     "reason": "La imagen muestra a los tres líderes mundiales mencionados en el titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a Dejan Šoškić, el economista mencionado como candidato a primer ministro, sonriendo y aplaudiendo junto a sus simpatizantes tras las elecciones.",
     "at": "2026-12-23T23:04:23.158Z"
+  },
+  "4c2192e26b6cba40:m8d8qwia5": {
+    "relevant": true,
+    "reason": "Muestra cartas de tarot y elementos esotéricos, ilustrando de forma directa la práctica del misticismo mencionada en el titular.",
+    "at": "2026-12-24T00:05:32.029Z"
   }
 }

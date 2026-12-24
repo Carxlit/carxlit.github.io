@@ -627,9 +627,35 @@
     "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdjRROUpqcnFxOVgwYVRQWlZIQU45ZTZjanU1QnJWd0dIdkVmWVZxaGFXU3JJa1pSTHNRVzhUa2xfTmoxQ2E5SGJWUUVyNXBIS25tdUpzQWZMVU1WVFlhNWw1WWtsQU5zYTdZR3A2NTRZeXItdkRZVU9MVmdOVWNTalpPd25jS2dtQVI2Nldxak5iWEdvSGZ3?oc=5"
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdjRROUpqcnFxOVgwYVRQWlZIQU45ZTZjanU1QnJWd0dIdkVmWVZxaGFXU3JJa1pSTHNRVzhUa2xfTmoxQ2E5SGJWUUVyNXBIS25tdUpzQWZMVU1WVFlhNWw1WWtsQU5zYTdZR3A2NTRZeXItdkRZVU9MVmdOVWNTalpPd25jS2dtQVI2Nldxak5iWEdvSGZ3?oc=5",
+    "https://www.xataka.com.mx/robotica-e-ia/que-dicen-cartas-reportaje-revela-rol-misticismo-era-inteligencia-artificial"
   ],
   "processedSignatures": [
+    {
+      "title": "EL MISTICISMO DE SILICON VALLEY EN LA ERA DE LA IA",
+      "normalizedTokens": [
+        "misticismo",
+        "silicon",
+        "valley",
+        "era"
+      ],
+      "date": "2026-12-24T00:05:36.249Z"
+    },
+    {
+      "title": "¿Qué dicen las cartas? Reportaje revela el rol del misticismo en la era de la inteligencia artificial",
+      "normalizedTokens": [
+        "dicen",
+        "cartas",
+        "reportaje",
+        "revela",
+        "rol",
+        "misticismo",
+        "era",
+        "inteligencia",
+        "artificial"
+      ],
+      "date": "2026-12-24T00:05:36.247Z"
+    },
     {
       "title": "LISTA ESTUDIANTIL NOMBRA A EXGOBERNADOR CENTRAL PARA LIDERAR SERBIA",
       "normalizedTokens": [
@@ -7580,36 +7606,6 @@
         "elac2028"
       ],
       "date": "2026-12-03T01:08:31.947Z"
-    },
-    {
-      "title": "UCRANIA PREPARA NUEVA RONDA DE PAZ CON EUROPA",
-      "normalizedTokens": [
-        "ucrania",
-        "prepara",
-        "nueva",
-        "ronda",
-        "paz",
-        "europa"
-      ],
-      "date": "2026-12-03T00:15:24.514Z"
-    },
-    {
-      "title": "Ucrania prepara nueva ronda de paz con europeos; pero la OTÁN sigue dividida sobre derribar misiles rusos",
-      "normalizedTokens": [
-        "ucrania",
-        "prepara",
-        "nueva",
-        "ronda",
-        "paz",
-        "europeos",
-        "otan",
-        "sigue",
-        "dividida",
-        "derribar",
-        "misiles",
-        "rusos"
-      ],
-      "date": "2026-12-03T00:15:24.512Z"
     }
   ]
 }
