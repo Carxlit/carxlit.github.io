@@ -630,9 +630,37 @@
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdjRROUpqcnFxOVgwYVRQWlZIQU45ZTZjanU1QnJWd0dIdkVmWVZxaGFXU3JJa1pSTHNRVzhUa2xfTmoxQ2E5SGJWUUVyNXBIS25tdUpzQWZMVU1WVFlhNWw1WWtsQU5zYTdZR3A2NTRZeXItdkRZVU9MVmdOVWNTalpPd25jS2dtQVI2Nldxak5iWEdvSGZ3?oc=5",
     "https://www.xataka.com.mx/robotica-e-ia/que-dicen-cartas-reportaje-revela-rol-misticismo-era-inteligencia-artificial",
     "https://elpais.com/mexico/2026-12-23/sheinbaum-reitera-su-rechazo-a-que-estados-unidos-entre-en-cuba-defendemos-la-no-intervencion-porque-asi-debe-ser.html",
-    "https://news.un.org/feed/view/en/story/2026/12/1169065"
+    "https://news.un.org/feed/view/en/story/2026/12/1169065",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRWJGSTBvTHBWTGNQX2FtQjFoWkhMWnFnanpzYUtXQ2R0WGF0TVdCODNDUkJxaTN3U01NR01Ud3JPRHpzNmVhWjdvSWkxMlZPVEluVFhINjVOeUplbmd3bGVROFdLcnpGaVgwUy1rX2JNdll6TEpSR3VVXzhCZTJ3N1RPam9naUZVc3FhdDhhZkZKRUJYeC1GTUkyZVhJRVJTdGRwdm1ucXQ5ZU53bFlUR3VTN2FUb29KN2c?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ESTADOS UNIDOS EVALÚA ESCENARIOS MILITARES Y DIPLOMÁTICOS EN CUBA",
+      "normalizedTokens": [
+        "estados",
+        "unidos",
+        "evalua",
+        "escenarios",
+        "militares",
+        "diplomaticos",
+        "cuba"
+      ],
+      "date": "2026-12-24T02:59:13.655Z"
+    },
+    {
+      "title": "Trump no descarta operación militar contra Cuba si se confirma que posee armamento",
+      "normalizedTokens": [
+        "trump",
+        "descarta",
+        "operacion",
+        "militar",
+        "cuba",
+        "confirma",
+        "posee",
+        "armamento"
+      ],
+      "date": "2026-12-24T02:59:13.652Z"
+    },
     {
       "title": "CATHERINE POLLARD ASUME LA SECRETARÍA GENERAL INTERINA DE LA ONU",
       "normalizedTokens": [
@@ -7576,37 +7604,6 @@
         "region"
       ],
       "date": "2026-12-03T06:31:42.585Z"
-    },
-    {
-      "title": "ATAQUE RUSO EN UCRANIA DAÑA EMBAJADA ALEMANA Y DEJA 25 MUERTOS",
-      "normalizedTokens": [
-        "ataque",
-        "ruso",
-        "ucrania",
-        "dana",
-        "embajada",
-        "alemana",
-        "deja",
-        "muertos"
-      ],
-      "date": "2026-12-03T02:56:16.070Z"
-    },
-    {
-      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-      "normalizedTokens": [
-        "german",
-        "embassy",
-        "kyiv",
-        "damaged",
-        "killed",
-        "russian",
-        "attacks",
-        "across",
-        "ukraine",
-        "officials",
-        "say"
-      ],
-      "date": "2026-12-03T02:56:16.063Z"
     }
   ]
 }

@@ -1,9 +1,4 @@
 {
-  "555ba172cb4e26f9:3ugicpc5u": {
-    "relevant": true,
-    "reason": "Muestra la figura del comandante de Hamas y una toma aérea del ataque en Gaza, representando directamente el tema del titular.",
-    "at": "2026-11-15T05:46:31.289Z"
-  },
   "42e095777e389f7c:ms25nj1uj": {
     "relevant": true,
     "reason": "Muestra el interior de una iglesia con cristales rotos, representando el escenario del atentado mencionado en el titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a Catherine Pollard, la protagonista nombrada secretaria general interina en el titular.",
     "at": "2026-12-24T02:02:16.841Z"
+  },
+  "238420f73a9bfe16:gg2f2tnaf": {
+    "relevant": true,
+    "reason": "La imagen muestra a Donald Trump, la figura clave de la administración estadounidense mencionada en el titular.",
+    "at": "2026-12-24T02:59:10.884Z"
   }
 }
