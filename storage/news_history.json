@@ -628,9 +628,41 @@
     "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdjRROUpqcnFxOVgwYVRQWlZIQU45ZTZjanU1QnJWd0dIdkVmWVZxaGFXU3JJa1pSTHNRVzhUa2xfTmoxQ2E5SGJWUUVyNXBIS25tdUpzQWZMVU1WVFlhNWw1WWtsQU5zYTdZR3A2NTRZeXItdkRZVU9MVmdOVWNTalpPd25jS2dtQVI2Nldxak5iWEdvSGZ3?oc=5",
-    "https://www.xataka.com.mx/robotica-e-ia/que-dicen-cartas-reportaje-revela-rol-misticismo-era-inteligencia-artificial"
+    "https://www.xataka.com.mx/robotica-e-ia/que-dicen-cartas-reportaje-revela-rol-misticismo-era-inteligencia-artificial",
+    "https://elpais.com/mexico/2026-12-23/sheinbaum-reitera-su-rechazo-a-que-estados-unidos-entre-en-cuba-defendemos-la-no-intervencion-porque-asi-debe-ser.html"
   ],
   "processedSignatures": [
+    {
+      "title": "MÉXICO RECHAZA LA INTERVENCIÓN DE ESTADOS UNIDOS EN CUBA",
+      "normalizedTokens": [
+        "mexico",
+        "rechaza",
+        "intervencion",
+        "estados",
+        "unidos",
+        "cuba"
+      ],
+      "date": "2026-12-24T01:02:41.668Z"
+    },
+    {
+      "title": "Sheinbaum arremete contra la amenaza de invasión de Estados Unidos a Cuba y condena el cerco: “No se puede castigar a un pueblo así”",
+      "normalizedTokens": [
+        "sheinbaum",
+        "arremete",
+        "amenaza",
+        "invasion",
+        "estados",
+        "unidos",
+        "cuba",
+        "condena",
+        "cerco",
+        "puede",
+        "castigar",
+        "pueblo",
+        "asi"
+      ],
+      "date": "2026-12-24T01:02:41.666Z"
+    },
     {
       "title": "EL MISTICISMO DE SILICON VALLEY EN LA ERA DE LA IA",
       "normalizedTokens": [
@@ -7574,38 +7606,6 @@
         "sucesion"
       ],
       "date": "2026-12-03T02:02:59.720Z"
-    },
-    {
-      "title": "AMÉRICA LATINA APRUEBA NUEVA AGENDA DIGITAL Y DE INTELIGENCIA ARTIFICIAL",
-      "normalizedTokens": [
-        "america",
-        "latina",
-        "aprueba",
-        "nueva",
-        "agenda",
-        "digital",
-        "inteligencia",
-        "artificial"
-      ],
-      "date": "2026-12-03T01:08:31.949Z"
-    },
-    {
-      "title": "Países de la región aprobaron en Brasil la Agenda Digital y de Inteligencia Artificial para América Latina y el Caribe (eLAC2028)",
-      "normalizedTokens": [
-        "paises",
-        "region",
-        "aprobaron",
-        "brasil",
-        "agenda",
-        "digital",
-        "inteligencia",
-        "artificial",
-        "america",
-        "latina",
-        "caribe",
-        "elac2028"
-      ],
-      "date": "2026-12-03T01:08:31.947Z"
     }
   ]
 }
