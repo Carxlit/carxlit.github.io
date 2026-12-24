@@ -640,6 +640,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "ESTADOS UNIDOS EVALÚA ESCENARIOS MILITARES Y DIPLOMÁTICOS EN CUBA",
+      "normalizedTokens": [
+        "estados",
+        "unidos",
+        "evalua",
+        "escenarios",
+        "militares",
+        "diplomaticos",
+        "cuba"
+      ],
+      "date": "2026-12-24T13:57:28.156Z"
+    },
+    {
+      "title": "Trump no descarta operación militar contra Cuba si se confirma que posee armamento",
+      "normalizedTokens": [
+        "trump",
+        "descarta",
+        "operacion",
+        "militar",
+        "cuba",
+        "confirma",
+        "posee",
+        "armamento"
+      ],
+      "date": "2026-12-24T13:57:28.152Z"
+    },
+    {
       "title": "TECNOLOGÍA DE VIGILANCIA FRONTERIZA IGNORA MUERTES BAJO SU COBERTURA",
       "normalizedTokens": [
         "tecnologia",
@@ -7559,37 +7586,6 @@
         "jarkov"
       ],
       "date": "2026-12-03T14:32:30.034Z"
-    },
-    {
-      "title": "ATAQUE RUSO EN UCRANIA DAÑA EMBAJADA ALEMANA Y DEJA 25 MUERTOS",
-      "normalizedTokens": [
-        "ataque",
-        "ruso",
-        "ucrania",
-        "dana",
-        "embajada",
-        "alemana",
-        "deja",
-        "muertos"
-      ],
-      "date": "2026-12-03T13:34:26.550Z"
-    },
-    {
-      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-      "normalizedTokens": [
-        "german",
-        "embassy",
-        "kyiv",
-        "damaged",
-        "killed",
-        "russian",
-        "attacks",
-        "across",
-        "ukraine",
-        "officials",
-        "say"
-      ],
-      "date": "2026-12-03T13:34:26.548Z"
     }
   ]
 }
