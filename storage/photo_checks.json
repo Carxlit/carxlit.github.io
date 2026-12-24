@@ -1,9 +1,4 @@
 {
-  "2cb6a2176ff0fc07:n02t6e3fe": {
-    "relevant": false,
-    "reason": "La imagen muestra al papa Francisco saludando a niños y no representa el tema del reconocimiento de la esclavitud africana ni al papa León XIV.",
-    "at": "2026-11-15T12:31:56.753Z"
-  },
   "2ca8ecfb6e3be864:n02t6e3fe": {
     "relevant": false,
     "reason": "La imagen muestra al presidente de Camerún, Paul Biya, recibiendo a un supuesto Papa en Yaoundé, lo cual no tiene relación con el contexto de Perú ni con el tema de la esclavitud.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a personas buscando a desaparecidos en carteles tras las inundaciones en Nepal.",
     "at": "2026-12-24T10:18:26.673Z"
+  },
+  "c1749bc45be04c37:i2qvn9a15": {
+    "relevant": true,
+    "reason": "Muestra el contexto geográfico de la frontera entre Estados Unidos y México, lugar central de la noticia sobre muertes y vigilancia.",
+    "at": "2026-12-24T12:53:03.377Z"
   }
 }

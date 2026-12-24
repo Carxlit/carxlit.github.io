@@ -635,9 +635,38 @@
     "https://www.dw.com/es/un-bombardeo-ruso-incendia-sede-de-la-cruz-roja-en-kiev/a-80290170?maca=spa-rss-sp-all-1122-rdf",
     "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html",
     "https://www.dw.com/es/ataque-suicida-en-funeral-deja-al-menos-17-muertos-en-pakistán/a-80291564?maca=spa-rss-sp-all-1122-rdf",
-    "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+    "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
   ],
   "processedSignatures": [
+    {
+      "title": "TECNOLOGÍA DE VIGILANCIA FRONTERIZA IGNORA MUERTES BAJO SU COBERTURA",
+      "normalizedTokens": [
+        "tecnologia",
+        "vigilancia",
+        "fronteriza",
+        "ignora",
+        "muertes",
+        "bajo",
+        "cobertura"
+      ],
+      "date": "2026-12-24T12:53:07.826Z"
+    },
+    {
+      "title": "See the data behind our investigation of deaths at the border",
+      "normalizedTokens": [
+        "see",
+        "the",
+        "data",
+        "behind",
+        "our",
+        "investigation",
+        "deaths",
+        "the",
+        "border"
+      ],
+      "date": "2026-12-24T12:53:07.815Z"
+    },
     {
       "title": "MÉXICO RECHAZA LA INTERVENCIÓN DE ESTADOS UNIDOS EN CUBA",
       "normalizedTokens": [
@@ -7561,33 +7590,6 @@
         "say"
       ],
       "date": "2026-12-03T13:34:26.548Z"
-    },
-    {
-      "title": "LA SALIDA DE ROSANNA COSTA DESATA PUJA POR LA SUCESIÓN DEL BANCO CENTRAL",
-      "normalizedTokens": [
-        "salida",
-        "rosanna",
-        "costa",
-        "desata",
-        "puja",
-        "sucesion",
-        "banco",
-        "central"
-      ],
-      "date": "2026-12-03T12:26:26.475Z"
-    },
-    {
-      "title": "Banco Central: renuncia de Costa abre debate por sucesión",
-      "normalizedTokens": [
-        "banco",
-        "central",
-        "renuncia",
-        "costa",
-        "abre",
-        "debate",
-        "sucesion"
-      ],
-      "date": "2026-12-03T12:26:26.473Z"
     }
   ]
 }
