@@ -1,9 +1,4 @@
 {
-  "2ca8ecfb6e3be864:n02t6e3fe": {
-    "relevant": false,
-    "reason": "La imagen muestra al presidente de Camerún, Paul Biya, recibiendo a un supuesto Papa en Yaoundé, lo cual no tiene relación con el contexto de Perú ni con el tema de la esclavitud.",
-    "at": "2026-11-15T12:32:31.495Z"
-  },
   "9614702bf4fb017d:im4zwjtuw": {
     "relevant": true,
     "reason": "muestra a un usuario utilizando su teléfono móvil junto a una tarjeta bancaria para realizar operaciones digitales.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra el contexto geográfico de la frontera entre Estados Unidos y México, lugar central de la noticia sobre muertes y vigilancia.",
     "at": "2026-12-24T12:53:03.377Z"
+  },
+  "6e471310b553c196:vzvvyu5qf": {
+    "relevant": true,
+    "reason": "La imagen muestra la fachada del Banco Central de la República Argentina, la institución central mencionada en el titular.",
+    "at": "2026-12-24T23:07:38.636Z"
   }
 }

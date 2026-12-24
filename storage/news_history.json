@@ -636,9 +636,38 @@
     "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html",
     "https://www.dw.com/es/ataque-suicida-en-funeral-deja-al-menos-17-muertos-en-pakistán/a-80291564?maca=spa-rss-sp-all-1122-rdf",
     "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
-    "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+    "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSHduRWFGeHJ2cDJZcUpzdFg4WmU3RGpIaF9zVXhLTVFkWm0yUlFzNGkyaFhVZGE3dGxQazcyWURqWllMX0dsTzZLVmpnZ2pucnphQkotRWdZNTloV2lNRWlNZGlSNG5TRDVhR2I3TjE1VTF3NW41bG1zczR5emEyYkNtY2M5TVg5ZFo3QzExQWdzT1JpRDJIaTVuNFRNMzRZX2VoRmp4LUY0XzZtcHhrSS0wYUFhV0s0aGhmZ3prUURPM2p5YWlTSUhEUHc?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "BANCO CENTRAL DECRETA ASUETO BANCARIO NACIONAL EL 31 DE DICIEMBRE",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "decreta",
+        "asueto",
+        "bancario",
+        "nacional",
+        "diciembre"
+      ],
+      "date": "2026-12-24T23:07:42.842Z"
+    },
+    {
+      "title": "El Banco Central decretó asueto para el 31 de diciembre y no habrá actividad bancaria en todo el país",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "decreto",
+        "asueto",
+        "diciembre",
+        "habra",
+        "actividad",
+        "bancaria",
+        "pais"
+      ],
+      "date": "2026-12-24T23:07:42.840Z"
+    },
     {
       "title": "ESTADOS UNIDOS EVALÚA ESCENARIOS MILITARES Y DIPLOMÁTICOS EN CUBA",
       "normalizedTokens": [
@@ -7557,35 +7586,6 @@
         "chuecos"
       ],
       "date": "2026-12-03T23:05:06.886Z"
-    },
-    {
-      "title": "MOSCÚ GOLPEA KIEV Y JÁRKOV DEJANDO DIEZ Y SEIS MUERTOS",
-      "normalizedTokens": [
-        "moscu",
-        "golpea",
-        "kiev",
-        "jarkov",
-        "dejando",
-        "diez",
-        "seis",
-        "muertos"
-      ],
-      "date": "2026-12-03T14:32:30.035Z"
-    },
-    {
-      "title": "Rusia causa al menos 16 muertos en bombardeos contra Kiev y la estación de autobuses de Járkov",
-      "normalizedTokens": [
-        "rusia",
-        "causa",
-        "menos",
-        "muertos",
-        "bombardeos",
-        "kiev",
-        "estacion",
-        "autobuses",
-        "jarkov"
-      ],
-      "date": "2026-12-03T14:32:30.034Z"
     }
   ]
 }

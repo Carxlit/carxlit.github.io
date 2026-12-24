@@ -1,5 +1,103 @@
 [
   {
+    "slug": "banco-central-frena-actividad-bancaria-31-4csy",
+    "path": "noticias/banco-central-frena-actividad-bancaria-31-4csy/",
+    "title": "El Banco Central frena la actividad bancaria del 31 de diciembre tras un acuerdo gremial",
+    "headline": "BANCO CENTRAL DECRETA ASUETO BANCARIO NACIONAL EL 31 DE DICIEMBRE",
+    "dek": "La autoridad monetaria determinó que las entidades financieras no abrirán sus puertas en la víspera de Año Nuevo. La decisión traslada la exigencia de liquidez y compensación al sistema de pagos electrónicos.",
+    "category": "ECONOMÍA GLOBAL",
+    "sourceName": "somosciclico.com",
+    "image": "img/banco-central-frena-actividad-bancaria-31-4csy.jpg",
+    "photo": "img/banco-central-frena-actividad-bancaria-31-4csy-foto.jpg",
+    "publishedAt": "2026-12-24T23:07:42.655Z",
+    "article": {
+      "slug": "banco-central-frena-actividad-bancaria-31-4csy",
+      "title": "El Banco Central frena la actividad bancaria del 31 de diciembre tras un acuerdo gremial",
+      "dek": "La autoridad monetaria determinó que las entidades financieras no abrirán sus puertas en la víspera de Año Nuevo. La decisión traslada la exigencia de liquidez y compensación al sistema de pagos electrónicos.",
+      "keyFacts": [
+        "El Banco Central de la República Argentina decretó asueto bancario para el próximo 31 de diciembre.",
+        "La medida alcanza a todas las sucursales bancarias y entidades financieras del territorio nacional.",
+        "Las operaciones presenciales en ventanilla quedarán suspendidas durante toda la jornada.",
+        "La Bancaria impulsó el reclamo tras negociaciones sectoriales antes del cierre de año.",
+        "Los canales digitales, banca móvil y la red de cajeros automáticos mantendrán su operatividad."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El Banco Central decretó la suspensión de la actividad bancaria presencial para el día 31 de diciembre en todo el país. La medida fue ratificada de manera oficial luego de intensas conversaciones con el sindicato La Bancaria, estableciendo que las entidades financieras no presten atención al público durante el último día del ejercicio anual.",
+            "Como consecuencia directa de esta disposición, la totalidad de las sucursales bancarias distribuidas en las provincias argentinas permanecerán cerradas. No obstante, las autoridades confirmaron que las plataformas de home banking, aplicaciones de banca móvil y la red de cajeros automáticos operarán con regularidad para responder a la demanda de los usuarios."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El anuncio se produce en el marco de la habitual polémica que rodea a la operatividad de los servicios esenciales durante las festividades de fin de año. La representación sindical del sector había exigido la oficialización del asueto para asegurar la jornada de descanso de los trabajadores de la actividad, argumentando la necesidad de previsibilidad para el personal de las entidades.",
+            "La ratificación de la medida por parte del organismo emisor pone fin a las especulaciones sobre el esquema de atención para la víspera de Año Nuevo. Diversos medios de comunicación nacionales, entre ellos Página|12 e Infobae, confirmaron la resolución tras la comunicación enviada por la autoridad de contralor a las cámaras del sector."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Más allá de la perspectiva laboral y el descanso de las plantillas de personal, la paralización bancaria del 31 de diciembre entraña un fenómeno analítico relevante: la interrupción del clearing presencial y los esquemas de compensación tradicional en un momento crítico para las finanzas corporativas. Al coincidir con el último día hábil del año, el asueto impide ejecutar trámites de tesorería presencial que requieren la verificación física de documentación o firma en ventanilla.",
+            "Esta situación genera un adelantamiento forzado en las operaciones de cierre contable para las corporaciones y pequeñas empresas. Aquellas firmas que requerían consolidar giros o depósitos en efectivo en esa fecha deberán postergar los registros o recurrir íntegramente a mecanismos digitales, los cuales suelen presentar límites operacionales preestablecidos para transferencias de elevado volumen."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el plano distributivo del poder sectorial, el gremio La Bancaria obtiene una victoria táctica al consolidar la exención de tareas presenciales para sus afiliados en una fecha clave del calendario. Esta resolución refuerza su capacidad de negociación institucional frente al Banco Central y las cámaras bancarias.",
+            "Por el contrario, los perdedores relativos son las áreas de logística financiera de los bancos y el sector comercial de alta rotación de efectivo. Las entidades bancarias deberán desplegar operativos especiales para garantizar que los cajeros automáticos cuenten con el caudal de billetes suficiente durante un fin de semana prolongado, sumando costos de transporte de valores y monitoreo de red."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "De cara al desarrollo de la jornada, la variable crítica a monitorear será el nivel de respuesta de la infraestructura tecnológica bancaria ante la concentración del tráfico en la banca digital. La saturación de los servidores o eventuales interrupciones en los sistemas de pago electrónicos representarían una falla grave en la cadena de servicios.",
+            "Asimismo, resulta determinante observar el ritmo de reposición de dinero en la red de cajeros de los principales centros urbanos y turísticos. Un desabastecimiento de circulante durante las celebraciones marcaría el límite del esquema operativo implementado por las autoridades financieras."
+          ]
+        }
+      ],
+      "tags": [
+        "banco central",
+        "asueto bancario",
+        "la bancaria",
+        "finanzas",
+        "clearing",
+        "sistema financiero"
+      ],
+      "sources": [
+        {
+          "name": "somosciclico.com",
+          "title": "El Banco Central decretó asueto para el 31 de diciembre y no habrá actividad bancaria en todo el país",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSHduRWFGeHJ2cDJZcUpzdFg4WmU3RGpIaF9zVXhLTVFkWm0yUlFzNGkyaFhVZGE3dGxQazcyWURqWllMX0dsTzZLVmpnZ2pucnphQkotRWdZNTloV2lNRWlNZGlSNG5TRDVhR2I3TjE1VTF3NW41bG1zczR5emEyYkNtY2M5TVg5ZFo3QzExQWdzT1JpRDJIaTVuNFRNMzRZX2VoRmp4LUY0XzZtcHhrSS0wYUFhV0s0aGhmZ3prUURPM2p5YWlTSUhEUHc?oc=5"
+        },
+        {
+          "name": "Página|12",
+          "title": "El Banco Central decretó asueto bancario para el 31 de diciembre",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGZjcVcwM0lJZGdmOEI4Rm1VV2g4RVRKVGxWTTAxUi1sakRSR2w3bjdHNmtzQ1R2ZXl2MHVYSFdfTGQ1TWItbVktNTJUb2lqRU1aX3pWZnd4OEdVbXRjTmxYZi00d3E4STFpbFpSS1N2bEZwN3pwWjdEZVRHNUJWdUVjbEw4MlBsaVJkLTctWk85N0N6eUpwNHlQdmhkay1FYkEyTERXQQ?oc=5"
+        },
+        {
+          "name": "Infobae",
+          "title": "¿Atienden los bancos en las fiestas?: después de la polémica con el gremio, qué resolvió el BCRA para el jueves 31",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOGt2M3FwUFVaNlBMZWRQeC1IdzVBRHpBZXdhQmZXRnhGVUVhMlZfaUdPT3Y3LXdfdndaLUl6Y29iUlpqMFJaSVp1eEtOckRyLXhOUlE5ZVBhWFdZc1k2ZlNfZm5ob3dYV2J0NG4zVElFcUJJQjQzRkZSeFV4cENKemJOdW1ITTRNSF9HOG1lX2xGb2M5alhUVlJrZWVSUnZfZ2V6Qk5UMm5VV1RBeGdyS3VXOWxadFBaSU94XzNmVV9XMERWYl9idWFJc1BDZTBSYkkwamlzQTVjamxLdWtxUWkwMDB3ZjlQWnNF0gGGAkFVX3lxTE9sVFRuWktSd2haeVZkd0dkZ25mQ2FqeGgxbThzcUN4VGt4UzE1eU1jTThwelZidkdqS2QtRTBGU05MLW40SUtKSnQ0N3Rid1pQZHJoZzVwcTBpWEgtZHNqTXVRUjg0TVk5cC1lZUhYWlNQcEZvaktyM3pmeHk4ek42OUswVUFFTDZCRTZ4Y1pmMWoxb3RyZi0wZTg2anNKTGM4bzJ5YjlmT0NDcUd2QVZBVmdJSDFXdTVndXZJcTJ4OEZ6SXNIRDBuV1VnWm1LZ2tMVGltdUFBdnRMaUdBVDhXMFpXektBdE9EV0hmY0NoanVMZ1U2WExnNFJVbDBGUE9nMzRWaEE?oc=5"
+        },
+        {
+          "name": "La Bancaria",
+          "title": "ASUETO EL 31",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5oOTFwWWhveHl6ZUZ6R0hGSThnUjNqbTI4SGRLbTA1NUhLbHpNeExnTlByeE1MR05abFpVTUhoZnpyNFo0XzhJVzF4N1o?oc=5"
+        },
+        {
+          "name": "Filo News",
+          "title": "El Banco Central decretó asueto para el jueves 31 y no abrirán los bancos",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMmFJYUp1MVptNGJYaXJxNmRqWV9WZTM4V2xHR3ZzdkpZVi1nVDVVWmZ2LWx1NUZmMFJ1M1hpc0d4NVptZEtoNENsOFQyb1VBSGY1Q3lmZ3RlMDNMZ0h0bEdBNmpnVXVOaXlsOHIyNXowLWVhYlNLcERxcUxXeGpkenN0NjNQMmtEcGU0MGVyejlaM2YtcVNCbS16Q0tBcS02enk4S2ZqclhsQ2Y3QmRiQTlpck0?oc=5"
+        }
+      ],
+      "wordCount": 578
+    },
+    "blindSpot": "Detrás de la fachada de un beneficio festivo para el sector, el asueto bancario congela el clearing tradicional en una fecha neurálgica para los cierres de balances contables. La paralización presencial fuerza un cuello de botella logístico en la recarga de cajeros y traslada toda la tensión operativa de las empresas a la infraestructura digital."
+  },
+  {
     "slug": "falla-deliberada-vigilancia-tecnologica-frontera-sur-02oj",
     "path": "noticias/falla-deliberada-vigilancia-tecnologica-frontera-sur-02oj/",
     "title": "La falla deliberada de la vigilancia tecnológica en la frontera sur estadounidense",
