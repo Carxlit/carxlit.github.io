@@ -634,9 +634,36 @@
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRWJGSTBvTHBWTGNQX2FtQjFoWkhMWnFnanpzYUtXQ2R0WGF0TVdCODNDUkJxaTN3U01NR01Ud3JPRHpzNmVhWjdvSWkxMlZPVEluVFhINjVOeUplbmd3bGVROFdLcnpGaVgwUy1rX2JNdll6TEpSR3VVXzhCZTJ3N1RPam9naUZVc3FhdDhhZkZKRUJYeC1GTUkyZVhJRVJTdGRwdm1ucXQ5ZU53bFlUR3VTN2FUb29KN2c?oc=5",
     "https://www.dw.com/es/un-bombardeo-ruso-incendia-sede-de-la-cruz-roja-en-kiev/a-80290170?maca=spa-rss-sp-all-1122-rdf",
     "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html",
-    "https://www.dw.com/es/ataque-suicida-en-funeral-deja-al-menos-17-muertos-en-pakistán/a-80291564?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/ataque-suicida-en-funeral-deja-al-menos-17-muertos-en-pakistán/a-80291564?maca=spa-rss-sp-all-1122-rdf",
+    "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "NEPAL ELEVA A 4.568 LOS MUERTOS POR INUNDACIONES TRANSFRONTERIZAS",
+      "normalizedTokens": [
+        "nepal",
+        "eleva",
+        "568",
+        "muertos",
+        "inundaciones",
+        "transfronterizas"
+      ],
+      "date": "2026-12-24T10:18:29.739Z"
+    },
+    {
+      "title": "Death toll from Nepal flood disaster rises to 4,568",
+      "normalizedTokens": [
+        "death",
+        "toll",
+        "from",
+        "nepal",
+        "flood",
+        "disaster",
+        "rises",
+        "568"
+      ],
+      "date": "2026-12-24T10:18:29.736Z"
+    },
     {
       "title": "ATENTADO SUICIDA EN PAKISTÁN ELEVA TENSIONES FRONTERIZAS CON AFGANISTÁN",
       "normalizedTokens": [
@@ -7559,34 +7586,6 @@
         "jarkov"
       ],
       "date": "2026-12-03T11:04:02.463Z"
-    },
-    {
-      "title": "EJÉRCITO DE EEUU EJECUTARÁ A NIDAL HASAN ESTE SÁBADO",
-      "normalizedTokens": [
-        "ejercito",
-        "eeuu",
-        "ejecutara",
-        "nidal",
-        "hasan",
-        "sabado"
-      ],
-      "date": "2026-12-03T09:17:30.046Z"
-    },
-    {
-      "title": "El Ejército de EEUU fija para este sábado la ejecución por fusilamiento del autor de la masacre de Fort Hood",
-      "normalizedTokens": [
-        "ejercito",
-        "eeuu",
-        "fija",
-        "sabado",
-        "ejecucion",
-        "fusilamiento",
-        "autor",
-        "masacre",
-        "fort",
-        "hood"
-      ],
-      "date": "2026-12-03T09:17:30.043Z"
     }
   ]
 }

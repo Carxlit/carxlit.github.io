@@ -1,9 +1,4 @@
 {
-  "471b23f7af34e902:8kgja3c72": {
-    "relevant": true,
-    "reason": "Muestra equipos avanzados de fabricación de semiconductores (fotolitografía), relevantes para la producción de chips y memorias por parte de TSMC.",
-    "at": "2026-11-15T11:46:53.602Z"
-  },
   "2cb6a2176ff0fc07:n02t6e3fe": {
     "relevant": false,
     "reason": "La imagen muestra al papa Francisco saludando a niños y no representa el tema del reconocimiento de la esclavitud africana ni al papa León XIV.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a fuerzas de seguridad y militares en Pakistán con perros rastreadores tras un atentado.",
     "at": "2026-12-24T09:48:15.104Z"
+  },
+  "39d03daf8a2c7059:ivnkidlzy": {
+    "relevant": true,
+    "reason": "Muestra a personas buscando a desaparecidos en carteles tras las inundaciones en Nepal.",
+    "at": "2026-12-24T10:18:26.673Z"
   }
 }
