@@ -1,9 +1,4 @@
 {
-  "42e095777e389f7c:ms25nj1uj": {
-    "relevant": true,
-    "reason": "Muestra el interior de una iglesia con cristales rotos, representando el escenario del atentado mencionado en el titular.",
-    "at": "2026-11-15T08:31:51.628Z"
-  },
   "a386b044d29e9419:eyjoc6pk2": {
     "relevant": true,
     "reason": "La imagen muestra a un grupo de personas llevando un féretro frente a una iglesia, lo que representa el contexto del funeral cristiano aludido en la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a Donald Trump, la figura clave de la administración estadounidense mencionada en el titular.",
     "at": "2026-12-24T02:59:10.884Z"
+  },
+  "095cda40f1cd6b34:1qq5je6tc": {
+    "relevant": true,
+    "reason": "La imagen muestra un edificio dañado e incendiado en Kiev tras un ataque, lo cual ilustra directamente el titular sobre un bombardeo a la Cruz Roja.",
+    "at": "2026-12-24T05:02:10.261Z"
   }
 }

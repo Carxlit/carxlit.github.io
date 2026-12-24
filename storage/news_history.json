@@ -631,9 +631,36 @@
     "https://www.xataka.com.mx/robotica-e-ia/que-dicen-cartas-reportaje-revela-rol-misticismo-era-inteligencia-artificial",
     "https://elpais.com/mexico/2026-12-23/sheinbaum-reitera-su-rechazo-a-que-estados-unidos-entre-en-cuba-defendemos-la-no-intervencion-porque-asi-debe-ser.html",
     "https://news.un.org/feed/view/en/story/2026/12/1169065",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRWJGSTBvTHBWTGNQX2FtQjFoWkhMWnFnanpzYUtXQ2R0WGF0TVdCODNDUkJxaTN3U01NR01Ud3JPRHpzNmVhWjdvSWkxMlZPVEluVFhINjVOeUplbmd3bGVROFdLcnpGaVgwUy1rX2JNdll6TEpSR3VVXzhCZTJ3N1RPam9naUZVc3FhdDhhZkZKRUJYeC1GTUkyZVhJRVJTdGRwdm1ucXQ5ZU53bFlUR3VTN2FUb29KN2c?oc=5"
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRWJGSTBvTHBWTGNQX2FtQjFoWkhMWnFnanpzYUtXQ2R0WGF0TVdCODNDUkJxaTN3U01NR01Ud3JPRHpzNmVhWjdvSWkxMlZPVEluVFhINjVOeUplbmd3bGVROFdLcnpGaVgwUy1rX2JNdll6TEpSR3VVXzhCZTJ3N1RPam9naUZVc3FhdDhhZkZKRUJYeC1GTUkyZVhJRVJTdGRwdm1ucXQ5ZU53bFlUR3VTN2FUb29KN2c?oc=5",
+    "https://www.dw.com/es/un-bombardeo-ruso-incendia-sede-de-la-cruz-roja-en-kiev/a-80290170?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "BOMBARDEO RUSO INCENDIA SEDE DE LA CRUZ ROJA EN KIEV",
+      "normalizedTokens": [
+        "bombardeo",
+        "ruso",
+        "incendia",
+        "sede",
+        "cruz",
+        "roja",
+        "kiev"
+      ],
+      "date": "2026-12-24T05:02:14.367Z"
+    },
+    {
+      "title": "Un bombardeo ruso incendia sede de la Cruz Roja en Kiev",
+      "normalizedTokens": [
+        "bombardeo",
+        "ruso",
+        "incendia",
+        "sede",
+        "cruz",
+        "roja",
+        "kiev"
+      ],
+      "date": "2026-12-24T05:02:14.365Z"
+    },
     {
       "title": "ESTADOS UNIDOS EVALÚA ESCENARIOS MILITARES Y DIPLOMÁTICOS EN CUBA",
       "normalizedTokens": [
@@ -7567,43 +7594,6 @@
         "kiev"
       ],
       "date": "2026-12-03T07:31:51.205Z"
-    },
-    {
-      "title": "NEPAL DECLARA TRES MIL NOVECIENTOS MUERTOS TRAS CRECIDA EN EL HIMALAYA",
-      "normalizedTokens": [
-        "nepal",
-        "declara",
-        "tres",
-        "mil",
-        "novecientos",
-        "muertos",
-        "crecida",
-        "himalaya"
-      ],
-      "date": "2026-12-03T06:31:42.596Z"
-    },
-    {
-      "title": "Nepal declares 3,915 people dead more than three months after a flash flood devastated its Himalayan border region",
-      "normalizedTokens": [
-        "nepal",
-        "declares",
-        "915",
-        "people",
-        "dead",
-        "more",
-        "than",
-        "three",
-        "months",
-        "after",
-        "flash",
-        "flood",
-        "devastated",
-        "its",
-        "himalayan",
-        "border",
-        "region"
-      ],
-      "date": "2026-12-03T06:31:42.585Z"
     }
   ]
 }
