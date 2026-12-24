@@ -629,9 +629,37 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdjRROUpqcnFxOVgwYVRQWlZIQU45ZTZjanU1QnJWd0dIdkVmWVZxaGFXU3JJa1pSTHNRVzhUa2xfTmoxQ2E5SGJWUUVyNXBIS25tdUpzQWZMVU1WVFlhNWw1WWtsQU5zYTdZR3A2NTRZeXItdkRZVU9MVmdOVWNTalpPd25jS2dtQVI2Nldxak5iWEdvSGZ3?oc=5",
     "https://www.xataka.com.mx/robotica-e-ia/que-dicen-cartas-reportaje-revela-rol-misticismo-era-inteligencia-artificial",
-    "https://elpais.com/mexico/2026-12-23/sheinbaum-reitera-su-rechazo-a-que-estados-unidos-entre-en-cuba-defendemos-la-no-intervencion-porque-asi-debe-ser.html"
+    "https://elpais.com/mexico/2026-12-23/sheinbaum-reitera-su-rechazo-a-que-estados-unidos-entre-en-cuba-defendemos-la-no-intervencion-porque-asi-debe-ser.html",
+    "https://news.un.org/feed/view/en/story/2026/12/1169065"
   ],
   "processedSignatures": [
+    {
+      "title": "CATHERINE POLLARD ASUME LA SECRETARÍA GENERAL INTERINA DE LA ONU",
+      "normalizedTokens": [
+        "catherine",
+        "pollard",
+        "asume",
+        "secretaria",
+        "general",
+        "interina",
+        "onu"
+      ],
+      "date": "2026-12-24T02:02:19.304Z"
+    },
+    {
+      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+      "normalizedTokens": [
+        "general",
+        "assembly",
+        "appoints",
+        "catherine",
+        "pollard",
+        "caretaker",
+        "secretary",
+        "general"
+      ],
+      "date": "2026-12-24T02:02:19.292Z"
+    },
     {
       "title": "MÉXICO RECHAZA LA INTERVENCIÓN DE ESTADOS UNIDOS EN CUBA",
       "normalizedTokens": [
@@ -7579,33 +7607,6 @@
         "say"
       ],
       "date": "2026-12-03T02:56:16.063Z"
-    },
-    {
-      "title": "LA SALIDA DE ROSANNA COSTA DESATA PUJA POR LA SUCESIÓN DEL BANCO CENTRAL",
-      "normalizedTokens": [
-        "salida",
-        "rosanna",
-        "costa",
-        "desata",
-        "puja",
-        "sucesion",
-        "banco",
-        "central"
-      ],
-      "date": "2026-12-03T02:02:59.723Z"
-    },
-    {
-      "title": "Banco Central: renuncia de Costa abre debate por sucesión",
-      "normalizedTokens": [
-        "banco",
-        "central",
-        "renuncia",
-        "costa",
-        "abre",
-        "debate",
-        "sucesion"
-      ],
-      "date": "2026-12-03T02:02:59.720Z"
     }
   ]
 }

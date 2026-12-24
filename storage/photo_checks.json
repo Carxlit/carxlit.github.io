@@ -1,9 +1,4 @@
 {
-  "93eb9e7d1faddcaf:npwttcuwd": {
-    "relevant": true,
-    "reason": "Muestra el incendio de los tanques de almacenamiento de gas durante la tragedia de San Juanico en 1984.",
-    "at": "2026-11-14T22:09:38.394Z"
-  },
   "555ba172cb4e26f9:3ugicpc5u": {
     "relevant": true,
     "reason": "Muestra la figura del comandante de Hamas y una toma aérea del ataque en Gaza, representando directamente el tema del titular.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "La imagen muestra una protesta enfocada principalmente en la defensa de Venezuela y no en Cuba.",
     "at": "2026-12-24T01:02:39.866Z"
+  },
+  "fe794825e1072bb3:d9bmw0a19": {
+    "relevant": true,
+    "reason": "La imagen muestra a Catherine Pollard, la protagonista nombrada secretaria general interina en el titular.",
+    "at": "2026-12-24T02:02:16.841Z"
   }
 }
