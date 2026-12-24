@@ -1,9 +1,4 @@
 {
-  "68a2cdacf6e1e519:pflhfjtrk": {
-    "relevant": true,
-    "reason": "Muestra el nombre y logotipo de Megaspeed en sus oficinas, la empresa protagonista del titular.",
-    "at": "2026-11-15T11:31:48.077Z"
-  },
   "471b23f7af34e902:8kgja3c72": {
     "relevant": true,
     "reason": "Muestra equipos avanzados de fabricación de semiconductores (fotolitografía), relevantes para la producción de chips y memorias por parte de TSMC.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra bomberos y una fábrica destruida tras una explosión en Serbia.",
     "at": "2026-12-24T05:18:13.065Z"
+  },
+  "3e6150cb5007b00d:ubndmgynd": {
+    "relevant": true,
+    "reason": "La imagen muestra a fuerzas de seguridad y militares en Pakistán con perros rastreadores tras un atentado.",
+    "at": "2026-12-24T09:48:15.104Z"
   }
 }

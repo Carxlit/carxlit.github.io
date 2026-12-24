@@ -633,9 +633,36 @@
     "https://news.un.org/feed/view/en/story/2026/12/1169065",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRWJGSTBvTHBWTGNQX2FtQjFoWkhMWnFnanpzYUtXQ2R0WGF0TVdCODNDUkJxaTN3U01NR01Ud3JPRHpzNmVhWjdvSWkxMlZPVEluVFhINjVOeUplbmd3bGVROFdLcnpGaVgwUy1rX2JNdll6TEpSR3VVXzhCZTJ3N1RPam9naUZVc3FhdDhhZkZKRUJYeC1GTUkyZVhJRVJTdGRwdm1ucXQ5ZU53bFlUR3VTN2FUb29KN2c?oc=5",
     "https://www.dw.com/es/un-bombardeo-ruso-incendia-sede-de-la-cruz-roja-en-kiev/a-80290170?maca=spa-rss-sp-all-1122-rdf",
-    "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html"
+    "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html",
+    "https://www.dw.com/es/ataque-suicida-en-funeral-deja-al-menos-17-muertos-en-pakistán/a-80291564?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "ATENTADO SUICIDA EN PAKISTÁN ELEVA TENSIONES FRONTERIZAS CON AFGANISTÁN",
+      "normalizedTokens": [
+        "atentado",
+        "suicida",
+        "pakistan",
+        "eleva",
+        "tensiones",
+        "fronterizas",
+        "afganistan"
+      ],
+      "date": "2026-12-24T09:48:19.071Z"
+    },
+    {
+      "title": "Ataque suicida en funeral deja al menos 17 muertos en Pakistán",
+      "normalizedTokens": [
+        "ataque",
+        "suicida",
+        "funeral",
+        "deja",
+        "menos",
+        "muertos",
+        "pakistan"
+      ],
+      "date": "2026-12-24T09:48:19.069Z"
+    },
     {
       "title": "EXPLOSIÓN EN FÁBRICA DE TNT EN SERBIA DEJA 20 MUERTOS",
       "normalizedTokens": [
@@ -7560,33 +7587,6 @@
         "hood"
       ],
       "date": "2026-12-03T09:17:30.043Z"
-    },
-    {
-      "title": "ESCALADA DE ATAQUES TRANSFRONTERIZOS ENTRE RUSIA Y UCRANIA",
-      "normalizedTokens": [
-        "escalada",
-        "ataques",
-        "transfronterizos",
-        "rusia",
-        "ucrania"
-      ],
-      "date": "2026-12-03T09:01:59.432Z"
-    },
-    {
-      "title": "Russian strike kills four in Kyiv as Ukraine launches massive drone attack",
-      "normalizedTokens": [
-        "russian",
-        "strike",
-        "kills",
-        "four",
-        "kyiv",
-        "ukraine",
-        "launches",
-        "massive",
-        "drone",
-        "attack"
-      ],
-      "date": "2026-12-03T09:01:59.430Z"
     }
   ]
 }
