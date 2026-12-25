@@ -1,19 +1,4 @@
 {
-  "de2e07dc0efd2db7:gi1ak6gbm": {
-    "relevant": true,
-    "reason": "la imagen muestra un montaje con el político mencionado y escenas de crisis que corresponden al resumen.",
-    "at": "2026-11-15T21:47:12.433Z"
-  },
-  "660ee1170178bdac:l58r7ku17": {
-    "relevant": true,
-    "reason": "La imagen muestra a Miguel Ángel Félix Gallardo bajo custodia policial, relacionándose directamente con la noticia de su fallecimiento y su historial criminal.",
-    "at": "2026-11-16T05:01:31.232Z"
-  },
-  "b2b431f49f207374:clxt1rynq": {
-    "relevant": true,
-    "reason": "La imagen muestra a Helen Haines, la diputada independiente mencionada en el titular y el contexto.",
-    "at": "2026-11-16T05:16:18.059Z"
-  },
   "69422ce2cda9e4c0:ebhz6h9ln": {
     "relevant": false,
     "reason": "La imagen muestra las consecuencias de un incendio en África Occidental (evidenciado por la vestimenta tradicional de la persona) y no en Phuket, Tailandia.",
@@ -2498,5 +2483,20 @@
     "relevant": true,
     "reason": "La imagen muestra personas de luto ante un memorial improvisado con globos frente a un edificio destruido, lo cual ilustra visualmente el impacto y las víctimas de un sismo de gran",
     "at": "2026-12-25T11:33:33.188Z"
+  },
+  "b7d1cf1f3d4e0be3:1f7xsvnfi": {
+    "relevant": false,
+    "reason": "Es un gráfico abstracto de líneas y formas azules que no ilustra IA, empresas o personas involucradas.",
+    "at": "2026-12-25T23:04:36.785Z"
+  },
+  "0f3d5450e8b73326:1f7xsvnfi": {
+    "relevant": false,
+    "reason": "La imagen muestra billetes de dólares estadounidenses en lugar de los líderes de IA o los sistemas mencionados en la noticia.",
+    "at": "2026-12-25T23:04:47.415Z"
+  },
+  "9b21d0d24f4c96bc:1f7xsvnfi": {
+    "relevant": false,
+    "reason": "La imagen muestra una calle y un vehículo estacionado detrás de una reja, lo cual no tiene relación con el desarrollo de inteligencia artificial ni con Dario Amodei, Sam Altman o E",
+    "at": "2026-12-25T23:05:25.270Z"
   }
 }

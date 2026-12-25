@@ -645,9 +645,40 @@
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
     "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
     "https://www.europapress.es/internacional/noticia-cuatro-provincias-rdc-cumplen-42-dias-nuevos-casos-ebola-mientras-brote-roza-7000-muertos-20261225113744.html",
-    "https://es.euronews.com/2026/12/25/una-navidad-en-las-ruinas-de-doble-terremoto-en-venezuela-el-silencio-se-corta-con-el-llan"
+    "https://es.euronews.com/2026/12/25/una-navidad-en-las-ruinas-de-doble-terremoto-en-venezuela-el-silencio-se-corta-con-el-llan",
+    "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas"
   ],
   "processedSignatures": [
+    {
+      "title": "LÍDERES DE IA PIDEN PAUSA TRAS FALLOS EN PRUEBAS DE SEGURIDAD",
+      "normalizedTokens": [
+        "lideres",
+        "piden",
+        "pausa",
+        "fallos",
+        "pruebas",
+        "seguridad"
+      ],
+      "date": "2026-12-25T23:05:26.991Z"
+    },
+    {
+      "title": "Antonio Diéguez, filósofo de la ciencia: \"Decisiones fundamentales para el futuro de la humanidad están en manos de ocho personas\"",
+      "normalizedTokens": [
+        "antonio",
+        "dieguez",
+        "filosofo",
+        "ciencia",
+        "decisiones",
+        "fundamentales",
+        "futuro",
+        "humanidad",
+        "estan",
+        "manos",
+        "ocho",
+        "personas"
+      ],
+      "date": "2026-12-25T23:05:26.989Z"
+    },
     {
       "title": "ACTUALIZACIÓN: ATENTADO EN FUNERAL ELEVA A 19 LOS MUERTOS EN PAKISTÁN",
       "normalizedTokens": [
@@ -7540,39 +7571,6 @@
         "central"
       ],
       "date": "2026-12-04T23:04:40.759Z"
-    },
-    {
-      "title": "EL REGRESO DE EDMUNDO GONZÁLEZ REDISEÑA EL TABLERO VENEZOLANO",
-      "normalizedTokens": [
-        "regreso",
-        "edmundo",
-        "gonzalez",
-        "redisena",
-        "tablero",
-        "venezolano"
-      ],
-      "date": "2026-12-04T13:34:30.016Z"
-    },
-    {
-      "title": "\"Finalmente vuelvo a casa\": el excandidato opositor Edmundo González regresa a Venezuela tras exiliarse en España luego de las elecciones presidenciales de 2024",
-      "normalizedTokens": [
-        "finalmente",
-        "vuelvo",
-        "casa",
-        "excandidato",
-        "opositor",
-        "edmundo",
-        "gonzalez",
-        "regresa",
-        "venezuela",
-        "exiliarse",
-        "espana",
-        "luego",
-        "elecciones",
-        "presidenciales",
-        "2024"
-      ],
-      "date": "2026-12-04T13:34:30.013Z"
     }
   ]
 }
