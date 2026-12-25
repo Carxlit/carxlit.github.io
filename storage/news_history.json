@@ -642,9 +642,39 @@
     "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html",
     "https://elpais.com/economia/2026-12-24/una-mesa-de-navidad-mas-cara-y-con-menos-platos-los-sueldos-no-alcanzan.html",
     "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5"
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
+    "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "INVESTIGACIÓN MILITAR CONFIRMA MUERTE DE REHÉN ISRAELÍ POR BOMBARDERO PROPIO",
+      "normalizedTokens": [
+        "investigacion",
+        "militar",
+        "confirma",
+        "muerte",
+        "rehen",
+        "israeli",
+        "bombardero",
+        "propio"
+      ],
+      "date": "2026-12-25T10:17:24.208Z"
+    },
+    {
+      "title": "Israeli army probe finds it killed its own soldier in Gaza",
+      "normalizedTokens": [
+        "israeli",
+        "army",
+        "probe",
+        "finds",
+        "killed",
+        "its",
+        "own",
+        "soldier",
+        "gaza"
+      ],
+      "date": "2026-12-25T10:17:24.205Z"
+    },
     {
       "title": "COLAPSO URBANO EN KINSHASA DEJA CIENTOS DE MUERTOS",
       "normalizedTokens": [
@@ -7544,32 +7574,6 @@
         "agosto"
       ],
       "date": "2026-12-04T08:31:59.341Z"
-    },
-    {
-      "title": "ATAQUE CON INTELIGENCIA ARTIFICIAL VULNERA DATOS DE DOORDASH",
-      "normalizedTokens": [
-        "ataque",
-        "inteligencia",
-        "artificial",
-        "vulnera",
-        "datos",
-        "doordash"
-      ],
-      "date": "2026-12-04T06:00:37.711Z"
-    },
-    {
-      "title": "DoorDash says AI-powered attack exposed user contact information",
-      "normalizedTokens": [
-        "doordash",
-        "says",
-        "powered",
-        "attack",
-        "exposed",
-        "user",
-        "contact",
-        "information"
-      ],
-      "date": "2026-12-04T06:00:37.708Z"
     }
   ]
 }

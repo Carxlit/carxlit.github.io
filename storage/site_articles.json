@@ -1,5 +1,81 @@
 [
   {
+    "slug": "ejercito-israeli-admite-bombardeo-propio-mato-1x3k",
+    "path": "noticias/ejercito-israeli-admite-bombardeo-propio-mato-1x3k/",
+    "title": "El ejército israelí admite que un bombardeo propio mató a uno de sus rehenes en Gaza",
+    "headline": "INVESTIGACIÓN MILITAR CONFIRMA MUERTE DE REHÉN ISRAELÍ POR BOMBARDERO PROPIO",
+    "dek": "Una investigación oficial confirmó que el sargento Tamir Nimrodi falleció en 2023 tras un ataque aéreo de la aviación israelí. El hallazgo expone las fallas de inteligencia y los riesgos de las operaciones masivas en zonas urbanas densas.",
+    "category": "SEGURIDAD & DEFENSA",
+    "sourceName": "Al Jazeera",
+    "image": "img/ejercito-israeli-admite-bombardeo-propio-mato-1x3k.jpg",
+    "photo": "img/ejercito-israeli-admite-bombardeo-propio-mato-1x3k-foto.jpg",
+    "publishedAt": "2026-12-25T10:17:23.940Z",
+    "article": {
+      "slug": "ejercito-israeli-admite-bombardeo-propio-mato-1x3k",
+      "title": "El ejército israelí admite que un bombardeo propio mató a uno de sus rehenes en Gaza",
+      "dek": "Una investigación oficial confirmó que el sargento Tamir Nimrodi falleció en 2023 tras un ataque aéreo de la aviación israelí. El hallazgo expone las fallas de inteligencia y los riesgos de las operaciones masivas en zonas urbanas densas.",
+      "keyFacts": [
+        "El sargento Tamir Nimrodi tenía 18 años cuando fue capturado en la base militar del paso de Erez el 7 de octubre de 2023.",
+        "La investigación concluyó con alta probabilidad que Nimrodi murió el 9 de octubre de 2023 por un ataque aéreo de la aviación israelí.",
+        "Su cuerpo fue devuelto a Israel el 14 de octubre de 2025 bajo los términos del acuerdo de alto el fuego y liberación de cautivos.",
+        "Las autoridades locales de salud señalan que el conflicto ha dejado más de 74.968 palestinos muertos y 176.750 heridos desde octubre de 2023."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Según reportó la cadena Al Jazeera, el ejército israelí concluyó una investigación interna que confirma que el sargento de primera clase Tamir Nimrodi murió a causa de un ataque aéreo lanzado por su propia aviación el 9 de octubre de 2023. El militar, de 18 años de edad, había sido capturado dos días antes por milicianos de Hamas en una base cercana al paso fronterizo de Erez.",
+            "Las conclusiones de la investigación, presentadas a la familia de Nimrodi y aceptadas formalmente por el jefe del Estado Mayor israelí, Eyal Zamir, determinan que existe una alta probabilidad de que el ataque destruyera el edificio en el sector norte de Gaza donde se encontraba retenido. El cuerpo del soldado fue repatriado para su sepultura el 14 de octubre de 2025 en el marco de un acuerdo de cese al fuego."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El ataque ocurrió en las primeras jornadas del conflicto, período en el cual las Fuerzas de Defensa de Israel desplegaron intensos oleadas de bombardeos sobre la Franja de Gaza. El mando militar reconoció que en ese momento trabajaba para construir un panorama claro de inteligencia sobre las identidades y ubicaciones exactas de los rehenes en el terreno.",
+            "Analistas militares como Zoran Kusovac han advertido previamente que los peligros inherentes al combate urbano, sumados a la tensión de las tropas y las dificultades para distinguir objetivos en áreas densas, afectan gravemente el desempeño operacional. Mientras tanto, cifras de las autoridades locales indican que el conflicto bélico ha provocado la muerte de más de 74.968 palestinos y 176.750 heridos desde su inicio en octubre de 2023."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El aspecto fundamental que la narrativa oficial omite es la abierta incompatibilidad táctica entre la estrategia de bombardeo masivo e indiscriminado y la preservación de la vida de los prisioneros. Durante la fase inicial de la ofensiva, el mando estratégico priorizó la intensidad destructiva para degradar capacidades enemigas, asumiendo un margen de error letal sobre sus propios efectivos cautivos.",
+            "La divulgación de estos resultados dos años después demuestra la lentitud en la rendición de cuentas sobre daños colaterales propios. La doctrina de fuego abrumador terminó sofocando la recolección de inteligencia táctica, poniendo en evidencia que la urgencia por atacar anuló los protocolos de protección a los rehenes."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el plano político e institucional, la cúpula militar sufre un desgaste directo en su credibilidad pública. Las familias de los prisioneros y las organizaciones civiles ven confirmadas sus sospechas de que las operaciones de bombardeo intensivo pusieron en peligro constante a las personas retenidas desde el primer día.",
+            "Por su parte, el estamento de defensa enfrenta crecientes cuestionamientos sobre la efectividad de sus sistemas de selección de blancos. El costo reputacional para la cadena de mando se incrementa al quedar demostrado que las acciones bélicas propias causaron la muerte de personal bajo custodia en el teatro de operaciones."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Hacia adelante, será determinante observar si la confirmación de este caso impulsa la apertura de auditorías adicionales sobre otros incidentes de fuego amigo ocurridos durante la campaña militar. La presión pública podría forzar la creación de comisiones independientes que evalúen la toma de decisiones aéreas.",
+            "Asimismo, resulta clave seguir el impacto de estos informes en la estabilidad de la estructura de mando y en el debate político interno de Israel, en un contexto de fragilidad social tras prolongados meses de operaciones de combate e incertidumbre operacional."
+          ]
+        }
+      ],
+      "tags": [
+        "Israel",
+        "Gaza",
+        "Defensa",
+        "FuegoAmigo",
+        "MedioOriente"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "Israeli army probe finds it killed its own soldier in Gaza",
+          "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss"
+        }
+      ],
+      "wordCount": 592
+    },
+    "blindSpot": "El reconocimiento tardío expone la contradicción estructural entre la doctrina de bombardeo masivo y la protección de los cautivos. Revela cómo las presiones operativas y la falta de inteligencia precisa al inicio del conflicto priorizaron la destrucción de infraestructura sobre el rescate táctico."
+  },
+  {
     "slug": "colapso-kinshasa-negligencia-estatal-detras-inundaciones-c8v1",
     "path": "noticias/colapso-kinshasa-negligencia-estatal-detras-inundaciones-c8v1/",
     "title": "Colapso en Kinshasa: la negligencia estatal detrás de las inundaciones mortales",

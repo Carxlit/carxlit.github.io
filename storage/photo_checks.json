@@ -1,9 +1,4 @@
 {
-  "169685a81a109ad8:12rwhe3o5": {
-    "relevant": false,
-    "reason": "La imagen muestra destrucción en la Franja de Gaza, lo cual no corresponde al lugar ni al evento del titular (Irán, Bahréin y el Estrecho de Ormuz).",
-    "at": "2026-11-15T18:47:21.920Z"
-  },
   "bcf0006d03f5631f:12rwhe3o5": {
     "relevant": true,
     "reason": "Muestra una patrullera de la guardia costera operando en las aguas de Bahréin, representando las tensiones militares y marítimas descritas en la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra claramente la devastación, el lodo y los daños materiales causados por las graves inundaciones en una zona urbana.",
     "at": "2026-12-25T05:16:59.348Z"
+  },
+  "80a6703db056c1fa:d8s0nz9kr": {
+    "relevant": true,
+    "reason": "Muestra el funeral y el féretro de un soldado israelí con la bandera de Israel, acorde al contexto de la muerte del rehén.",
+    "at": "2026-12-25T10:17:18.986Z"
   }
 }
