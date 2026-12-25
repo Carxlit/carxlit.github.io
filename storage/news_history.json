@@ -640,9 +640,35 @@
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSHduRWFGeHJ2cDJZcUpzdFg4WmU3RGpIaF9zVXhLTVFkWm0yUlFzNGkyaFhVZGE3dGxQazcyWURqWllMX0dsTzZLVmpnZ2pucnphQkotRWdZNTloV2lNRWlNZGlSNG5TRDVhR2I3TjE1VTF3NW41bG1zczR5emEyYkNtY2M5TVg5ZFo3QzExQWdzT1JpRDJIaTVuNFRNMzRZX2VoRmp4LUY0XzZtcHhrSS0wYUFhV0s0aGhmZ3prUURPM2p5YWlTSUhEUHc?oc=5",
     "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
     "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html",
-    "https://elpais.com/economia/2026-12-24/una-mesa-de-navidad-mas-cara-y-con-menos-platos-los-sueldos-no-alcanzan.html"
+    "https://elpais.com/economia/2026-12-24/una-mesa-de-navidad-mas-cara-y-con-menos-platos-los-sueldos-no-alcanzan.html",
+    "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "ACTUALIZACIÓN: ATENTADO EN FUNERAL ELEVA A 19 LOS MUERTOS EN PAKISTÁN",
+      "normalizedTokens": [
+        "actualizacion",
+        "atentado",
+        "funeral",
+        "eleva",
+        "muertos",
+        "pakistan"
+      ],
+      "date": "2026-12-25T03:20:22.203Z"
+    },
+    {
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "normalizedTokens": [
+        "least",
+        "people",
+        "killed",
+        "suicide",
+        "bombing",
+        "pakistan",
+        "funeral"
+      ],
+      "date": "2026-12-25T03:20:22.201Z"
+    },
     {
       "title": "LA INFLACIÓN NAVIDEÑA Y LA EROSIÓN SALARIAL EN ESPAÑA",
       "normalizedTokens": [
@@ -7547,32 +7573,6 @@
         "2024"
       ],
       "date": "2026-12-04T03:12:53.452Z"
-    },
-    {
-      "title": "LA FRENADA DE LA INFLACIÓN OCULTA EL IMPACTO ACUMULADO EN HOGARES",
-      "normalizedTokens": [
-        "frenada",
-        "inflacion",
-        "oculta",
-        "impacto",
-        "acumulado",
-        "hogares"
-      ],
-      "date": "2026-12-04T02:04:41.440Z"
-    },
-    {
-      "title": "En noviembre, la inflación se contiene pero no borra el efecto de las subidas de los meses anteriores",
-      "normalizedTokens": [
-        "noviembre",
-        "inflacion",
-        "contiene",
-        "borra",
-        "efecto",
-        "subidas",
-        "meses",
-        "anteriores"
-      ],
-      "date": "2026-12-04T02:04:41.437Z"
     }
   ]
 }

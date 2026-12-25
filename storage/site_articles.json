@@ -1,5 +1,108 @@
 [
   {
+    "slug": "ascienden-19-muertos-atentado-suicida-noroeste-hbls",
+    "path": "noticias/ascienden-19-muertos-atentado-suicida-noroeste-hbls/",
+    "title": "Ascienden a 19 los muertos por atentado suicida en el noroeste de Pakistán",
+    "headline": "ACTUALIZACIÓN: ATENTADO EN FUNERAL ELEVA A 19 LOS MUERTOS EN PAKISTÁN",
+    "dek": "El balance mortal del ataque perpetrado durante un funeral en Khyber Pakhtunkhwa se incrementa a 19 fallecidos y más de 50 heridos, mientras crecen las incógnitas sobre la verdadera autoría y el control de la frontera.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "BBC News",
+    "image": "img/ascienden-19-muertos-atentado-suicida-noroeste-hbls.jpg",
+    "photo": "img/ascienden-19-muertos-atentado-suicida-noroeste-hbls-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "RseQedZQSQw",
+      "title": "Suicide Bomber Kills 27 at Funeral in Pakistan",
+      "channel": "Daily News Explained",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-25T03:20:21.990Z",
+    "article": {
+      "slug": "ascienden-19-muertos-atentado-suicida-noroeste-hbls",
+      "title": "Ascienden a 19 los muertos por atentado suicida en el noroeste de Pakistán",
+      "dek": "El balance mortal del ataque perpetrado durante un funeral en Khyber Pakhtunkhwa se incrementa a 19 fallecidos y más de 50 heridos, mientras crecen las incógnitas sobre la verdadera autoría y el control de la frontera.",
+      "keyFacts": [
+        "Al menos 19 personas murieron y más de 50 resultaron heridas en el atentado suicida.",
+        "El ataque ocurrió en el área de Bara, en la provincia de Khyber Pakhtunkhwa.",
+        "El funeral se realizaba por dos personas que habían sido asesinadas a tiros el día anterior.",
+        "La policía local culpó a Fitna al grupo Fitna al Khawarij, término oficial para los talibanes paquistaníes, que negaron su participación.",
+        "El presidente Asif Ali Zardari y el primer ministro Shehbaz Sharif condenaron los hechos y ordenaron una investigación."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El saldo mortal del atentado suicida perpetrado durante un funeral en el noroeste de Pakistán aumentó a 19 fallecidos, según confirmaron las autoridades locales. El ataque, ocurrido en la provincia de Khyber Pakhtunkhwa, dejó además a más de 50 personas heridas de diversa consideración.",
+            "El servicio de emergencia desplegó operativos de rastreo en el lugar de los hechos mientras un equipo de desactivación de explosivos analiza los restos del material utilizado. Los centros médicos de la región declararon el estado de emergencia para atender la masiva llegada de víctimas."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La ceremonia funeraria en el área de Bara se llevaba a cabo para despedir a dos personas que habían sido asesinadas a tiros el día previo. De acuerdo con los testimonios recogidos por la agencia AFP, la explosión sobrevino de forma repentina justo al concluir la oración fúnebre, sembrando el caos entre los asistentes.",
+            "El presidente paquistaní Asif Ali Zardari condenó públicamente el ataque al señalar que quienes atentan contra civiles en funerales no merecen clemencia. Por su parte, el primer ministro Shehbaz Sharif exigió la mejor atención posible para los heridos y ordenó una investigación detallada."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Ningún grupo ha asumido la responsabilidad de la masacre de forma directa. La policía local señaló de inmediato al movimiento conocido como Fitna al Khawarij, denominación empleada por el Estado para referirse a los talibanes paquistaníes, los cuales rechazaron cualquier implicación en el suceso.",
+            "Esta discrepancia deja al descubierto la incapacidad de las agencias de seguridad para trazar con precisión la red de mandos de los grupos armados en la zona. Islamabad mantiene su acusación de que los talibanes afganos albergan a estas milicias, mientras Kabul insiste en que la insurgencia constituye un problema interno de Pakistán."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el tablero político interior, los sectores de la línea dura dentro del aparato de seguridad paquistaní aprovechan el atentado para justificar un endurecimiento de la represión militar en la frontera. Quienes pierden de forma irremediable son las comunidades locales de Khyber Pakhtunkhwa, atrapadas entre la violencia insurgente y la ineficacia de las respuestas estatales."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es imperativo monitorear los resultados de la investigación oficial ordenada por Islamabad y cualquier movimiento de represalia militar en la línea fronteriza con Afganistán que pueda alterar de forma definitiva el frágil equilibrio geopolítico regional."
+          ]
+        }
+      ],
+      "tags": [
+        "Pakistán",
+        "Khyber Pakhtunkhwa",
+        "Terrorismo",
+        "Geopolítica",
+        "Afganistán"
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Yahoo",
+          "title": "Suicide bomber kills at least 14 in northwest Pakistan: govt",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZDdSREYtV0ZpaDY0c21OZFV5VVFZZTItTm1hWFVlN3dQNjFLNF9EV0hfZHNNdUxkZmRqdXhUQ0VTbmlMN0VSamVjUklHdEwxV1BDaXhmaU92MkJCSEN0YXpRdDgzVHNPMl9mYk1LalJRTFJWNlVjbENPcmY5MmJIUHFn?oc=5"
+        },
+        {
+          "name": "La Nación",
+          "title": "Suicide bomber kills 14 people, wounds 32 at a funeral in northwestern Pakistan",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR0pIX0ZQNGlzSFZ4OXIwVjJMSW1TOENuWnF5QW1JT0VtNVZROVRDNENFS3B0bXdHOUtvQ0dwVm1KTWROQjMxNmhEeVhmRjZaOGROeV8wUlNKU1EwLWZUTFZRYmc0R2x3MTQtLTRKQ05GUldLdl9mY2FnNWQ2ckVoN3hpcFVHQ00xZVBXTllobUxRNVQ2b1RvZ1A0VUs1MDhaV1loZ0lBZ0xTeTJfUWI4QTJ1dFhjSHdJSTdmdURlR3k?oc=5"
+        },
+        {
+          "name": "Demócrata",
+          "title": "A suicide attack at a funeral leaves at least 15 dead in the north of Pakistan",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDgwcXlZTUhDaDBDNWNNTVUxazg5LVlZMWYxeEJiVzdGeVNfSlQ0U19mUnI5UTI5LWxCYVpGM1ZhcnozM2hRM0VMWTdYSl9fQmo5bHRUYWFIQl92YnRGNDk1RHdETXNEcFlCclJ4MTk4SWhqcW9Dc3RQcFVfdGlBNFQ1dnQ1RTlNOEViTHQ3UmxVaEFxM2FfVzIwSGl5bHh2bTJ5TkFKd0VDSjgtX1lCRWswZzR0RG04SnB4ZkpB0gHDAUFVX3lxTFBrMFEyYzBJYzFCMkFOTEhJRURvUFFPX0NIUHVzOEhFRi1CcEF2QWhMWnFfTHNfUHRkbW9Vc1Rpb0tpaWdrcEdIQ3I2WXo1MWRucjhJMlY5WFJPTjBEb2tyNzg5elJkcFlRTU5aUkYzWkFBdndFRWFfdHpSa3BaRjFSb0lPVzYyUWFWb2xWZUQ0ZjhWMUFTeVhwekhOU3l6ZGhGMTJIcEJIYTFLSXJkbFBhS09kdEhIZnROb2l6YkFMWmZaRQ?oc=5"
+        },
+        {
+          "name": "El Litoral",
+          "title": "Pakistán: un atentado suicida durante un funeral dejó al menos 27 muertos",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNNlZOVUVGakd2Mzcyd1N6MzJhOUdYSy1CTTRqaFFNazZBWjNnRzhwQTRwNkowUWsxb1VfbWxGdERoVHFOZVV0b0NYVUZnYzV6OUt0U29SR0pHZzBEUUt6VEoya0J2UHZxSmV2TnR4Z0RLWmhIMjQ0VFBXSXlOYjZnQjhweXF3ZDR5RVY0REM2ZU1BdFdCb19Eb05GV3k4WWpxVXdpWjRGQjRsemwxWExKQUVkcVdVb20zb20xZnFpSXpWLUtodVpGa0h4Y0xkYWNsdjJ0Z3Rzc05tdjlBQjhDZjU3SXFMdjk4TE9KX0o0OFZRdDFzUXl5SFRvQmk1RmtKTVVULUQweWtJT2RYR0I5b0Z0UUg0bUE?oc=5"
+        }
+      ],
+      "wordCount": 409
+    },
+    "blindSpot": "Mientras Islamabad insiste en culpar al Tehreek-e-Taliban Pakistan bajo la denominación Fitna al Khawarij y presiona a Kabul por supuesto refugio terrorista, el rechazo rotundo de los insurgentes a asumir el atentado sugiere fracturas internas o la intervención de facciones descentralizadas no controladas por la cúpula talibán afgana.",
+    "updateOf": "escalada-militar-frontera-afgano-paquistani-tras-letal-ptfx"
+  },
+  {
     "slug": "inflacion-navidena-expone-fragilidad-sector-primario-zop6",
     "path": "noticias/inflacion-navidena-expone-fragilidad-sector-primario-zop6/",
     "title": "La inflación navideña expone la fragilidad del sector primario y la caída salarial",
@@ -669,7 +772,8 @@
       "wordCount": 828
     },
     "blindSpot": "Más allá del luto local, el atentado representa una aceleración en la guerra no declarada entre el gobierno de Pakistán y el régimen talibán afgano. La atribución del ataque a facciones radicales como los talibanes paquistaníes responde a la escalada iniciada tras el ataque a la mina Reko Diq y los recientes bombardeos aéreos en Paktika. La desestabilización de Khyber Pakhtunkhwa amenaza directamente los corredores estratégicos y de inversión minera en la región.",
-    "reelUrl": "https://www.instagram.com/reel/DhU7A3mO2Bx/"
+    "reelUrl": "https://www.instagram.com/reel/DhU7A3mO2Bx/",
+    "updatedBy": "ascienden-19-muertos-atentado-suicida-noroeste-hbls"
   },
   {
     "slug": "explosion-planta-tnt-serbia-expone-vulnerabilidades-xehk",

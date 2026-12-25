@@ -1,9 +1,4 @@
 {
-  "8cfd7c7c1c21a33f:sqq3osnfd": {
-    "relevant": true,
-    "reason": "La imagen muestra a militares y policías en Colombia con armas incautadas, alineándose perfectamente con el titular sobre la militarización y la estrategia de mano dura.",
-    "at": "2026-11-15T16:05:04.118Z"
-  },
   "6f16258628fe14e2:cnk621qvo": {
     "relevant": true,
     "reason": "Muestra una frontera vigilada con vallas y personas cruzando, lo cual ilustra adecuadamente el cierre de pasos fronterizos con Rusia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Ilustra un mercado de alimentación en España con productos tradicionales, acorde con la noticia sobre el encarecimiento de los alimentos.",
     "at": "2026-12-25T02:10:10.717Z"
+  },
+  "d3ba7380f13f3892:91nwprd5d": {
+    "relevant": true,
+    "reason": "Muestra fuerzas de seguridad y personal en el lugar del atentado en Pakistán.",
+    "at": "2026-12-25T03:20:19.269Z"
   }
 }
