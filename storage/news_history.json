@@ -649,6 +649,31 @@
   ],
   "processedSignatures": [
     {
+      "title": "LA INFLACIÓN NAVIDEÑA Y LA EROSIÓN SALARIAL EN ESPAÑA",
+      "normalizedTokens": [
+        "inflacion",
+        "navidena",
+        "erosion",
+        "salarial",
+        "espana"
+      ],
+      "date": "2026-12-25T12:57:25.662Z"
+    },
+    {
+      "title": "Una mesa de Navidad más cara y con menos platos: “Los sueldos no alcanzan”",
+      "normalizedTokens": [
+        "mesa",
+        "navidad",
+        "mas",
+        "cara",
+        "menos",
+        "platos",
+        "sueldos",
+        "alcanzan"
+      ],
+      "date": "2026-12-25T12:57:25.660Z"
+    },
+    {
       "title": "VENEZUELA OCULTA CIFRAS DE VÍCTIMAS DEL SISMO TRAS SEIS MESES",
       "normalizedTokens": [
         "venezuela",
@@ -7549,40 +7574,6 @@
         "anteriores"
       ],
       "date": "2026-12-04T12:40:28.548Z"
-    },
-    {
-      "title": "MOSCÚ ACUSA A LONDRES Y PARÍS DE TRAMAR GUERRA NUCLEAR",
-      "normalizedTokens": [
-        "moscu",
-        "acusa",
-        "londres",
-        "paris",
-        "tramar",
-        "guerra",
-        "nuclear"
-      ],
-      "date": "2026-12-04T11:08:25.593Z"
-    },
-    {
-      "title": "Rusia acusa a los aliados de la OTAN de planear una guerra nuclear a raíz de una llamada telefónica que, según ellos, nunca tuvo lugar",
-      "normalizedTokens": [
-        "rusia",
-        "acusa",
-        "aliados",
-        "otan",
-        "planear",
-        "guerra",
-        "nuclear",
-        "raiz",
-        "llamada",
-        "telefonica",
-        "segun",
-        "ellos",
-        "nunca",
-        "tuvo",
-        "lugar"
-      ],
-      "date": "2026-12-04T11:08:25.589Z"
     }
   ]
 }
