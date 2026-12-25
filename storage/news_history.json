@@ -649,6 +649,31 @@
   ],
   "processedSignatures": [
     {
+      "title": "ACTUALIZACIÓN: ATENTADO EN FUNERAL ELEVA A 19 LOS MUERTOS EN PAKISTÁN",
+      "normalizedTokens": [
+        "actualizacion",
+        "atentado",
+        "funeral",
+        "eleva",
+        "muertos",
+        "pakistan"
+      ],
+      "date": "2026-12-25T13:53:33.523Z"
+    },
+    {
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "normalizedTokens": [
+        "least",
+        "people",
+        "killed",
+        "suicide",
+        "bombing",
+        "pakistan",
+        "funeral"
+      ],
+      "date": "2026-12-25T13:53:33.520Z"
+    },
+    {
       "title": "LA INFLACIÓN NAVIDEÑA Y LA EROSIÓN SALARIAL EN ESPAÑA",
       "normalizedTokens": [
         "inflacion",
@@ -7548,32 +7573,6 @@
         "2024"
       ],
       "date": "2026-12-04T13:34:30.013Z"
-    },
-    {
-      "title": "LA FRENADA DE LA INFLACIÓN OCULTA EL IMPACTO ACUMULADO EN HOGARES",
-      "normalizedTokens": [
-        "frenada",
-        "inflacion",
-        "oculta",
-        "impacto",
-        "acumulado",
-        "hogares"
-      ],
-      "date": "2026-12-04T12:40:28.550Z"
-    },
-    {
-      "title": "En noviembre, la inflación se contiene pero no borra el efecto de las subidas de los meses anteriores",
-      "normalizedTokens": [
-        "noviembre",
-        "inflacion",
-        "contiene",
-        "borra",
-        "efecto",
-        "subidas",
-        "meses",
-        "anteriores"
-      ],
-      "date": "2026-12-04T12:40:28.548Z"
     }
   ]
 }
