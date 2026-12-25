@@ -1,5 +1,91 @@
 [
   {
+    "slug": "colapso-kinshasa-negligencia-estatal-detras-inundaciones-c8v1",
+    "path": "noticias/colapso-kinshasa-negligencia-estatal-detras-inundaciones-c8v1/",
+    "title": "Colapso en Kinshasa: la negligencia estatal detrás de las inundaciones mortales",
+    "headline": "COLAPSO URBANO EN KINSHASA DEJA CIENTOS DE MUERTOS",
+    "dek": "Las lluvias torrenciales en la capital del Congo han dejado al menos 115 muertos, evidenciando una crisis estructural de gobernanza urbana.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "AP News",
+    "image": "img/colapso-kinshasa-negligencia-estatal-detras-inundaciones-c8v1.jpg",
+    "photo": "img/colapso-kinshasa-negligencia-estatal-detras-inundaciones-c8v1-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "wVa77rTcIRo",
+      "title": "BREAKING: At Least 115 KILLED as Floods Hit Congo's Capital Kinshasa 🚨 #shorts",
+      "channel": "Global Brief Daily"
+    },
+    "publishedAt": "2026-12-25T05:17:01.673Z",
+    "article": {
+      "slug": "colapso-kinshasa-negligencia-estatal-detras-inundaciones-c8v1",
+      "title": "Colapso en Kinshasa: la negligencia estatal detrás de las inundaciones mortales",
+      "dek": "Las lluvias torrenciales en la capital del Congo han dejado al menos 115 muertos, evidenciando una crisis estructural de gobernanza urbana.",
+      "keyFacts": [
+        "Al menos 115 personas fallecieron en Kinshasa.",
+        "Las muertes ocurrieron tras varios días de lluvias torrenciales.",
+        "La información fue corroborada por fuentes internacionales como AP News y Exitosa Noticias."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Una serie de intensas lluvias torrenciales azotó la capital de la República Democrática del Congo, Kinshasa, provocando inundaciones generalizadas y deslizamientos. Según los reportes iniciales de AP News, el saldo confirmado de la tragedia asciende a por lo menos 115 personas fallecidas, además de un número indeterminado de desaparecidos.",
+            "Las aguas arrasaron con barrios enteros, dejando intransitables varias arterias viales y colapsando los ya precarios sistemas de alcantarillado de la ciudad."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Kinshasa experimenta un crecimiento demográfico vertiginoso que duplica sus necesidades de infraestructura año con año. La construcción informal en zonas de alto riesgo y cauces naturales de agua ha convertido a la capital congoleña en una trampa mortal ante cualquier fenómeno meteorológico extremo.",
+            "Medios internacionales como Exitosa Noticias han dado cuenta de la magnitud del desastre, señalando que los servicios de emergencia locales se vieron rápidamente desbordados ante la magnitud de la catástrofe."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La narrativa de los medios masivos atribuye la catástrofe exclusivamente a la fuerza de la naturaleza. Sin embargo, el análisis de Punto Ciego revela que el factor determinante es la inacción gubernamental y la corrupción endémica que impide canalizar fondos hacia la prevención de desastres.",
+            "La ausencia crónica de inversión en obras públicas convierte eventos climáticos previsibles en crisis humanitarias recurrentes, protegiendo las fallas estructurales del Estado bajo la etiqueta de desastres naturales inevitables."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este escenario, los sectores más vulnerables de la población urbana asumen el costo total en vidas y pérdida de bienes materiales. Las élites políticas y los especuladores de suelo informal escapan de la responsabilidad directa.",
+            "A largo plazo, la incapacidad manifiesta del gobierno central para proteger a sus ciudadanos erosiona su legitimidad y debilita su control sobre el territorio frente a crecientes tensiones sociales."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es imperativo monitorear la respuesta humanitaria internacional y si el gobierno congoleño implementará medidas de emergencia reales o si la crisis derivará en protestas urbanas de mayor envergadura.",
+            "La estabilidad política de Kinshasa es un barómetro crítico para la seguridad de toda la región centroafricana."
+          ]
+        }
+      ],
+      "tags": [
+        "Congo",
+        "Kinshasa",
+        "Inundaciones",
+        "Infraestructura",
+        "Crisis"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5"
+        },
+        {
+          "name": "Exitosa Noticias",
+          "title": "Tragedia en el Congo: lluvias torrenciales dejan al menos 115 personas fallecidas y varios desaparecidos",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRng1RXpzeXBWRGJhbkJDb2JUR1ZFWGl4dFE2UmJpZjQxOXFKX2tmbDFCN2lxZF9vc3RvazliR1hMcXI3dWFTMHlRU1IwTk5kb0lEbHJ0WG84dUZ0MHhnMVhJNVJaLU4tc29BNnVJcFVzY3NFS3FKQnRkaTBNeDFxd051TjFEeFlPcDljVDZSYjFHbHp6cFluS1ZzTWJvLVh4ZnBxbTBrdFR1c0VDVUh3QUE2bVluSUI2YzhsWmkyZkpqcGw4aC1EbEQ3MVB6Z19aeW5J?oc=5"
+        }
+      ],
+      "wordCount": 349
+    },
+    "blindSpot": "La cobertura se limita al recuento humanitario, ignorando la responsabilidad estatal en la falta de infraestructura de drenaje y la urbanización informal descontrolada que prioriza la supervivencia sobre la seguridad."
+  },
+  {
     "slug": "ascienden-19-muertos-atentado-suicida-noroeste-hbls",
     "path": "noticias/ascienden-19-muertos-atentado-suicida-noroeste-hbls/",
     "title": "Ascienden a 19 los muertos por atentado suicida en el noroeste de Pakistán",

@@ -641,9 +641,39 @@
     "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
     "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html",
     "https://elpais.com/economia/2026-12-24/una-mesa-de-navidad-mas-cara-y-con-menos-platos-los-sueldos-no-alcanzan.html",
-    "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "COLAPSO URBANO EN KINSHASA DEJA CIENTOS DE MUERTOS",
+      "normalizedTokens": [
+        "colapso",
+        "urbano",
+        "kinshasa",
+        "deja",
+        "cientos",
+        "muertos"
+      ],
+      "date": "2026-12-25T05:17:01.993Z"
+    },
+    {
+      "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+      "normalizedTokens": [
+        "least",
+        "115",
+        "people",
+        "killed",
+        "congo",
+        "during",
+        "days",
+        "flooding",
+        "the",
+        "capital",
+        "kinshasa"
+      ],
+      "date": "2026-12-25T05:17:01.982Z"
+    },
     {
       "title": "ACTUALIZACIÓN: ATENTADO EN FUNERAL ELEVA A 19 LOS MUERTOS EN PAKISTÁN",
       "normalizedTokens": [
@@ -7540,39 +7570,6 @@
         "information"
       ],
       "date": "2026-12-04T06:00:37.708Z"
-    },
-    {
-      "title": "EL REGRESO DE EDMUNDO GONZÁLEZ REDISEÑA EL TABLERO VENEZOLANO",
-      "normalizedTokens": [
-        "regreso",
-        "edmundo",
-        "gonzalez",
-        "redisena",
-        "tablero",
-        "venezolano"
-      ],
-      "date": "2026-12-04T03:12:53.455Z"
-    },
-    {
-      "title": "\"Finalmente vuelvo a casa\": el excandidato opositor Edmundo González regresa a Venezuela tras exiliarse en España luego de las elecciones presidenciales de 2024",
-      "normalizedTokens": [
-        "finalmente",
-        "vuelvo",
-        "casa",
-        "excandidato",
-        "opositor",
-        "edmundo",
-        "gonzalez",
-        "regresa",
-        "venezuela",
-        "exiliarse",
-        "espana",
-        "luego",
-        "elecciones",
-        "presidenciales",
-        "2024"
-      ],
-      "date": "2026-12-04T03:12:53.452Z"
     }
   ]
 }

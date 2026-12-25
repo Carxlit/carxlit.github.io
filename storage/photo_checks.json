@@ -1,9 +1,4 @@
 {
-  "6f16258628fe14e2:cnk621qvo": {
-    "relevant": true,
-    "reason": "Muestra una frontera vigilada con vallas y personas cruzando, lo cual ilustra adecuadamente el cierre de pasos fronterizos con Rusia.",
-    "at": "2026-11-15T17:39:10.406Z"
-  },
   "169685a81a109ad8:12rwhe3o5": {
     "relevant": false,
     "reason": "La imagen muestra destrucción en la Franja de Gaza, lo cual no corresponde al lugar ni al evento del titular (Irán, Bahréin y el Estrecho de Ormuz).",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra fuerzas de seguridad y personal en el lugar del atentado en Pakistán.",
     "at": "2026-12-25T03:20:19.269Z"
+  },
+  "5798a5dc091d874a:vp6a0s5sp": {
+    "relevant": true,
+    "reason": "La imagen muestra claramente la devastación, el lodo y los daños materiales causados por las graves inundaciones en una zona urbana.",
+    "at": "2026-12-25T05:16:59.348Z"
   }
 }
