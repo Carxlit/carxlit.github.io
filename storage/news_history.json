@@ -644,9 +644,38 @@
     "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
     "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-    "https://www.europapress.es/internacional/noticia-cuatro-provincias-rdc-cumplen-42-dias-nuevos-casos-ebola-mientras-brote-roza-7000-muertos-20261225113744.html"
+    "https://www.europapress.es/internacional/noticia-cuatro-provincias-rdc-cumplen-42-dias-nuevos-casos-ebola-mientras-brote-roza-7000-muertos-20261225113744.html",
+    "https://es.euronews.com/2026/12/25/una-navidad-en-las-ruinas-de-doble-terremoto-en-venezuela-el-silencio-se-corta-con-el-llan"
   ],
   "processedSignatures": [
+    {
+      "title": "VENEZUELA OCULTA CIFRAS DE VÍCTIMAS DEL SISMO TRAS SEIS MESES",
+      "normalizedTokens": [
+        "venezuela",
+        "oculta",
+        "cifras",
+        "victimas",
+        "sismo",
+        "seis",
+        "meses"
+      ],
+      "date": "2026-12-25T11:33:35.842Z"
+    },
+    {
+      "title": "Una Navidad en las ruinas de doble terremoto en Venezuela: el silencio se corta con el llanto de las familias",
+      "normalizedTokens": [
+        "navidad",
+        "ruinas",
+        "doble",
+        "terremoto",
+        "venezuela",
+        "silencio",
+        "corta",
+        "llanto",
+        "familias"
+      ],
+      "date": "2026-12-25T11:33:35.839Z"
+    },
     {
       "title": "CONFLICTO Y ÉBOLA EN RDC CONSOLIDAN FRAGMENTACIÓN TERRITORIAL Y SANITARIA",
       "normalizedTokens": [
@@ -7554,32 +7583,6 @@
         "lugar"
       ],
       "date": "2026-12-04T11:08:25.589Z"
-    },
-    {
-      "title": "VIOLENCIA EN PAPUA DEJA MÁS DE 60 MUERTOS TRAS PROTESTAS INDEPENDENTISTAS",
-      "normalizedTokens": [
-        "violencia",
-        "papua",
-        "deja",
-        "mas",
-        "muertos",
-        "protestas",
-        "independentistas"
-      ],
-      "date": "2026-12-04T10:32:10.480Z"
-    },
-    {
-      "title": "Indonesia: Over 60 killed in riots over Papua independence",
-      "normalizedTokens": [
-        "indonesia",
-        "over",
-        "killed",
-        "riots",
-        "over",
-        "papua",
-        "independence"
-      ],
-      "date": "2026-12-04T10:32:10.478Z"
     }
   ]
 }

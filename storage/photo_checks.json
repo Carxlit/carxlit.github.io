@@ -1,9 +1,4 @@
 {
-  "16224dd19bedbc00:euelnhx0r": {
-    "relevant": true,
-    "reason": "Muestra a personas observando un escaparate navideño decorado, lo que ilustra el comercio y las campañas navideñas mencionadas en la noticia.",
-    "at": "2026-11-15T20:31:48.749Z"
-  },
   "de2e07dc0efd2db7:gi1ak6gbm": {
     "relevant": true,
     "reason": "la imagen muestra un montaje con el político mencionado y escenas de crisis que corresponden al resumen.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a personal sanitario con trajes de protección realizando labores de desinfección contra el ébola.",
     "at": "2026-12-25T11:17:22.224Z"
+  },
+  "13a814d8057a05cd:gyp7vkgf8": {
+    "relevant": true,
+    "reason": "La imagen muestra personas de luto ante un memorial improvisado con globos frente a un edificio destruido, lo cual ilustra visualmente el impacto y las víctimas de un sismo de gran",
+    "at": "2026-12-25T11:33:33.188Z"
   }
 }
