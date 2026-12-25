@@ -639,9 +639,35 @@
     "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSHduRWFGeHJ2cDJZcUpzdFg4WmU3RGpIaF9zVXhLTVFkWm0yUlFzNGkyaFhVZGE3dGxQazcyWURqWllMX0dsTzZLVmpnZ2pucnphQkotRWdZNTloV2lNRWlNZGlSNG5TRDVhR2I3TjE1VTF3NW41bG1zczR5emEyYkNtY2M5TVg5ZFo3QzExQWdzT1JpRDJIaTVuNFRNMzRZX2VoRmp4LUY0XzZtcHhrSS0wYUFhV0s0aGhmZ3prUURPM2p5YWlTSUhEUHc?oc=5",
     "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
-    "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html"
+    "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html",
+    "https://elpais.com/economia/2026-12-24/una-mesa-de-navidad-mas-cara-y-con-menos-platos-los-sueldos-no-alcanzan.html"
   ],
   "processedSignatures": [
+    {
+      "title": "LA INFLACIÓN NAVIDEÑA Y LA EROSIÓN SALARIAL EN ESPAÑA",
+      "normalizedTokens": [
+        "inflacion",
+        "navidena",
+        "erosion",
+        "salarial",
+        "espana"
+      ],
+      "date": "2026-12-25T02:10:17.744Z"
+    },
+    {
+      "title": "Una mesa de Navidad más cara y con menos platos: “Los sueldos no alcanzan”",
+      "normalizedTokens": [
+        "mesa",
+        "navidad",
+        "mas",
+        "cara",
+        "menos",
+        "platos",
+        "sueldos",
+        "alcanzan"
+      ],
+      "date": "2026-12-25T02:10:17.742Z"
+    },
     {
       "title": "ESTUDIO INDEPENDIENTE MULTIPLICA POR CINCO CIFRA DE VICTIMAS EN VENEZUELA",
       "normalizedTokens": [
@@ -7547,40 +7573,6 @@
         "anteriores"
       ],
       "date": "2026-12-04T02:04:41.437Z"
-    },
-    {
-      "title": "MOSCÚ ACUSA A LONDRES Y PARÍS DE TRAMAR GUERRA NUCLEAR",
-      "normalizedTokens": [
-        "moscu",
-        "acusa",
-        "londres",
-        "paris",
-        "tramar",
-        "guerra",
-        "nuclear"
-      ],
-      "date": "2026-12-04T01:12:38.286Z"
-    },
-    {
-      "title": "Rusia acusa a los aliados de la OTAN de planear una guerra nuclear a raíz de una llamada telefónica que, según ellos, nunca tuvo lugar",
-      "normalizedTokens": [
-        "rusia",
-        "acusa",
-        "aliados",
-        "otan",
-        "planear",
-        "guerra",
-        "nuclear",
-        "raiz",
-        "llamada",
-        "telefonica",
-        "segun",
-        "ellos",
-        "nunca",
-        "tuvo",
-        "lugar"
-      ],
-      "date": "2026-12-04T01:12:38.284Z"
     }
   ]
 }
