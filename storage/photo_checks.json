@@ -1,14 +1,4 @@
 {
-  "ae4cb72b181c7d3e:uk6xbtnit": {
-    "relevant": false,
-    "reason": "La imagen muestra un monumento conmemorativo con ofrendas florales, lo cual no representa protestas juveniles ni tensiones sociales actuales.",
-    "at": "2026-11-15T14:27:22.862Z"
-  },
-  "f8163d49ea02b171:uk6xbtnit": {
-    "relevant": false,
-    "reason": "La imagen muestra a Jürgen Klopp sonriendo con una gorra, lo cual no tiene relación con protestas juveniles, antisemitismo ni el estado alemán.",
-    "at": "2026-11-15T14:27:29.532Z"
-  },
   "b61033039c72178d:uk6xbtnit": {
     "relevant": false,
     "reason": "La imagen muestra un partido de fútbol y no tiene relación con las protestas juveniles ni las tensiones sociales descritas.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "Muestra directamente las gafas inteligentes de Meta objeto de la prohibición.",
     "at": "2026-12-25T00:12:48.580Z"
+  },
+  "806aa434c2081bee:h01ffjfbi": {
+    "relevant": false,
+    "reason": "La imagen muestra una zona devastada por un terremoto que no corresponde a La Guaira ni al contexto de la noticia.",
+    "at": "2026-12-25T01:11:48.978Z"
+  },
+  "120dcd748f089b10:h01ffjfbi": {
+    "relevant": true,
+    "reason": "Muestra los graves daños y la devastación causados por el sismo en la zona costera de La Guaira, Venezuela.",
+    "at": "2026-12-25T01:12:06.176Z"
   }
 }

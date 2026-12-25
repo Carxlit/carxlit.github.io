@@ -1,5 +1,97 @@
 [
   {
+    "slug": "subregistro-desastre-brecha-entre-muertos-oficiales-uqd9",
+    "path": "noticias/subregistro-desastre-brecha-entre-muertos-oficiales-uqd9/",
+    "title": "El subregistro del desastre: la brecha entre los muertos oficiales y la realidad en Venezuela",
+    "headline": "ESTUDIO INDEPENDIENTE MULTIPLICA POR CINCO CIFRA DE VICTIMAS EN VENEZUELA",
+    "dek": "Un estudio probabilístico de la consultora Anova eleva a 34.800 los fallecidos por el doble sismo de junio. La diferencia con los reportes estatales destapa las grietas estructurales e institucionales del país.",
+    "category": "PODER & SOCIEDAD",
+    "sourceName": "Clarín",
+    "image": "img/subregistro-desastre-brecha-entre-muertos-oficiales-uqd9.jpg",
+    "photo": "img/subregistro-desastre-brecha-entre-muertos-oficiales-uqd9-foto.jpg",
+    "publishedAt": "2026-12-25T01:12:09.672Z",
+    "article": {
+      "slug": "subregistro-desastre-brecha-entre-muertos-oficiales-uqd9",
+      "title": "El subregistro del desastre: la brecha entre los muertos oficiales y la realidad en Venezuela",
+      "dek": "Un estudio probabilístico de la consultora Anova eleva a 34.800 los fallecidos por el doble sismo de junio. La diferencia con los reportes estatales destapa las grietas estructurales e institucionales del país.",
+      "keyFacts": [
+        "El sismo del 24 de junio estuvo compuesto por dos eventos consecutivos de magnitud 7,2 y 7,5.",
+        "El gobierno interino de Delcy Rodríguez fijó el balance oficial en 6.509 muertos el 24 de agosto.",
+        "La consultora Anova realizó 5.000 simulaciones e inspeccionó 1.000 edificios para estimar 34.800 fallecidos.",
+        "Sumando estimaciones de autoridades locales sobre desaparecidos, las cifras oficiales alcanzarían 10.000 víctimas."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El pasado 24 de junio, dos terremotos consecutivos de magnitud 7,2 y 7,5 sacudieron la franja norte de Venezuela, registrando su mayor nivel de destrucción en La Guaira, ciudad costera cercana a Caracas. En cuestión de segundos, múltiples estructuras residenciales se desplomaron por completo, atrapando a miles de personas bajo las toneladas de concreto. Dos meses después de la emergencia, el 24 de agosto, el gobierno interino de Delcy Rodríguez presentó un reporte oficial que ubicó la cifra final de fallecidos en 6.509 personas.",
+            "Sin embargo, un estudio publicado por la consultora venezolana Anova demuestra que la magnitud de la tragedia fue marcadamente mayor. A través de un modelo probabilístico alimentado por análisis de campo, la firma calculó un total aproximado de 34.800 fallecidos. Esta cifra quintuplica el cómputo reconocido por el poder central y expone una discrepancia drástica en la evaluación de la catástrofe."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La opacidad estatal generó datos contradictorios desde los primeros días posteriores al evento telúrico. El reporte gubernamental presentado por la administración de Rodríguez omitió contabilizar de forma sistemática el número de personas desaparecidas en las áreas de mayor colapso. Si se incorporan las estimaciones recabadas por las autoridades locales y los servicios municipales de rescate, el total oficial aproximado apenas alcanzaría los 10.000 muertos, manteniéndose muy distante del cálculo independiente.",
+            "Para fundamentar su estimación, la consultora Anova evaluó en terreno al menos 1.000 edificaciones destruidas o gravemente dañadas en La Guaira. El análisis cruzó la densidad de ocupación con huellas satelitales que registraban la presencia de habitantes al momento de los sismos, determinando la tasa de letalidad según el volumen, el deterioro previo y el tipo de colapso de cada inmueble."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Desde la perspectiva analítica de Punto Ciego, la disparidad de casi 28.000 víctimas entre el cómputo oficial y las proyecciones independientes no responde a una simple dificultad logística de conteo. Constituye una estrategia de minimización de daños políticos orientada a ocultar la degradación del parque inmobiliario y la inoperancia de los mecanismos estatales de protección civil.",
+            "El estudio de Anova ejecutó 5.000 simulaciones computarizadas sobre el comportamiento de las estructuras durante los terremotos. Los resultados evidencian que la alta mortalidad no fue únicamente consecuencia de la magnitud sísmica, sino del estado precario de las construcciones, la falta de controles de ingeniería durante años y la ausencia de censos poblacionales actualizados que permitiesen coordinar labores de salvamento efectivas."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el plano de la narrativa institucional, el gobierno interino busca amortiguar la percepción de colapso total de sus servicios públicos frente a la opinión pública y los observadores internacionales. No obstante, al desestimar el impacto real, destruye la confianza necesaria para la recepción de ayuda humanitaria a gran escala y la cooperación técnica multilateral.",
+            "Las principales víctimas de esta divergencia de datos son los habitantes golpeados en La Guaira. El subregistro masivo deja fuera de los padrones oficiales a decenas de miles de fallecidos, complicando los trámites sucesorios, las indemnizaciones y el acceso a programas de asistencia económica para las familias sobrevivientes."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "En los próximos meses será determinante observar si el ejecutivo de Delcy Rodríguez ajusta los datos ante las evidencias aportadas por la consultora Anova o si mantiene la cifra oficial sin revisiones.",
+            "Asimismo, corresponderá monitorear si los organismos de auxilio internacional adoptan la estimación de 34.800 fallecidos como el parámetro base para canalizar recursos de reconstrucción en la costa venezolana."
+          ]
+        }
+      ],
+      "tags": [
+        "Venezuela",
+        "La Guaira",
+        "Sismos",
+        "Anova",
+        "Delcy Rodríguez",
+        "Transparencia"
+      ],
+      "sources": [
+        {
+          "name": "Clarín",
+          "title": "Un estudio estimó el estremecedor número de muertos que dejó el doble terremoto de junio en Venezuela",
+          "url": "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html"
+        },
+        {
+          "name": "Clarin.com",
+          "title": "Un estudio estimó el estremecedor número de muertos que dejó el doble terremoto de junio en Venezuela",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTnJaZWd0SDVVaTRyLTJPVjdEX1Q4YS1LNlZTc19ES0VRQWgtQ201ZUM2VVhUNkFyc0FGZHdXSEo4UUoxXzlwc2NRSGhmSmFHckQ4ek55aW9fa0FiYnJPajVlNDRNVXBBdzVmNkZtRnZpelp2WnNSSzdsckx3aUtWZkdONE4tOWlnVWQ3cW1kT0hMclotUjZYY1RyanVQVGhWeEw4WkEybmxMUFdlVDByN1dVX3JQWnpvZmNOb1V2eTEyd2Vu?oc=5"
+        },
+        {
+          "name": "FM Alpina",
+          "title": "Un estudio estimó el estremecedor número de muertos que dejó el doble terremoto de junio en Venezuela",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQckZRSHJBSlRCMGswUXNneVlNQlBxTy1wLU9WMFVLMS1QcUd6ZjZlT0JYbzFaZlVYa00tQWRQUTFZeWsxOTBDU2h6a2VjY1lzTENPdUF2bTRJX3I4UTFrWTZOTmJEYXgyOG1WQVJiWlNOaTY0TnB4eWdPU2FBVGJSdU43OThHVVdMcVBwaDBtNElTYVozZ1gxSG9BTnFCQl9VSTY4Z21tU01TcUlaMWFISFB5OXVVU0xRbFhJcFZGS0Rqbm9pMlc3QmdsenotVS05b1ZIdjVGOGcxQQ?oc=5"
+        },
+        {
+          "name": "Volcano Discovery",
+          "title": "Informe de terremotos en todo el mundo por martes, 22 de diciembre de 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYksyOGEwaW1hMURld0liRk1BR3FUcUsxUWpBZGpwYzlPbVE2enUyVzVmdUw0Yi1wa3Z0VGs2Rnl4VThoaFVpZFo0c0M4eE9GdlFzRzVVWEtUdldpVjJzYnhOU1dUOXE0Mk85a0dTR2k4cmsydWUxR0hKSmpZaFI5S3p0MklQNGUwQkxWSlJpOHgxQW4wV1R4b1RBTXpNYWJobG94ODZBd3BXdw?oc=5"
+        }
+      ],
+      "wordCount": 588
+    },
+    "blindSpot": "La brecha de casi 28.000 víctimas oculta el colapso de las estructuras edilicias por falta de mantenimiento y el uso deliberado del subregistro para aminorar el costo político del desastre. El empleo de simulación probabilística y huellas satelitales expone la incapacidad del Estado para realizar censos reales en situaciones de desastre."
+  },
+  {
     "slug": "fallo-paises-bajos-contra-gafas-inteligentes-hd4m",
     "path": "noticias/fallo-paises-bajos-contra-gafas-inteligentes-hd4m/",
     "title": "El fallo de Países Bajos contra las gafas inteligentes de Meta frena el despliegue del hardware biométrico en Europa",
