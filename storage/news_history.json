@@ -637,9 +637,37 @@
     "https://www.dw.com/es/ataque-suicida-en-funeral-deja-al-menos-17-muertos-en-pakistán/a-80291564?maca=spa-rss-sp-all-1122-rdf",
     "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
     "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSHduRWFGeHJ2cDJZcUpzdFg4WmU3RGpIaF9zVXhLTVFkWm0yUlFzNGkyaFhVZGE3dGxQazcyWURqWllMX0dsTzZLVmpnZ2pucnphQkotRWdZNTloV2lNRWlNZGlSNG5TRDVhR2I3TjE1VTF3NW41bG1zczR5emEyYkNtY2M5TVg5ZFo3QzExQWdzT1JpRDJIaTVuNFRNMzRZX2VoRmp4LUY0XzZtcHhrSS0wYUFhV0s0aGhmZ3prUURPM2p5YWlTSUhEUHc?oc=5"
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSHduRWFGeHJ2cDJZcUpzdFg4WmU3RGpIaF9zVXhLTVFkWm0yUlFzNGkyaFhVZGE3dGxQazcyWURqWllMX0dsTzZLVmpnZ2pucnphQkotRWdZNTloV2lNRWlNZGlSNG5TRDVhR2I3TjE1VTF3NW41bG1zczR5emEyYkNtY2M5TVg5ZFo3QzExQWdzT1JpRDJIaTVuNFRNMzRZX2VoRmp4LUY0XzZtcHhrSS0wYUFhV0s0aGhmZ3prUURPM2p5YWlTSUhEUHc?oc=5",
+    "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html"
   ],
   "processedSignatures": [
+    {
+      "title": "PAÍSES BAJOS PROHÍBE LA VENTA DE GAFAS INTELIGENTES DE META",
+      "normalizedTokens": [
+        "paises",
+        "bajos",
+        "prohibe",
+        "venta",
+        "gafas",
+        "inteligentes",
+        "meta"
+      ],
+      "date": "2026-12-25T00:12:50.991Z"
+    },
+    {
+      "title": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
+      "normalizedTokens": [
+        "paises",
+        "bajos",
+        "prohibe",
+        "venta",
+        "gafas",
+        "meta",
+        "vulnerar",
+        "privacidad"
+      ],
+      "date": "2026-12-25T00:12:50.989Z"
+    },
     {
       "title": "BANCO CENTRAL DECRETA ASUETO BANCARIO NACIONAL EL 31 DE DICIEMBRE",
       "normalizedTokens": [
@@ -7555,37 +7583,6 @@
         "juntos"
       ],
       "date": "2026-12-03T23:54:53.583Z"
-    },
-    {
-      "title": "MEXICO EXTIENDE DECRETO DE IMPORTACION DE AUTOS HASTA 2027",
-      "normalizedTokens": [
-        "mexico",
-        "extiende",
-        "decreto",
-        "importacion",
-        "autos",
-        "2027"
-      ],
-      "date": "2026-12-03T23:05:06.889Z"
-    },
-    {
-      "title": "México extiende hasta 2027 el decreto para importar autos usados de Estados Unidos, pero deja fuera a los autos chuecos",
-      "normalizedTokens": [
-        "mexico",
-        "extiende",
-        "2027",
-        "decreto",
-        "importar",
-        "autos",
-        "usados",
-        "estados",
-        "unidos",
-        "deja",
-        "fuera",
-        "autos",
-        "chuecos"
-      ],
-      "date": "2026-12-03T23:05:06.886Z"
     }
   ]
 }

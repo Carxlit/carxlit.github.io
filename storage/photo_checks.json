@@ -1,9 +1,4 @@
 {
-  "9614702bf4fb017d:im4zwjtuw": {
-    "relevant": true,
-    "reason": "muestra a un usuario utilizando su teléfono móvil junto a una tarjeta bancaria para realizar operaciones digitales.",
-    "at": "2026-11-15T13:27:10.493Z"
-  },
   "ae4cb72b181c7d3e:uk6xbtnit": {
     "relevant": false,
     "reason": "La imagen muestra un monumento conmemorativo con ofrendas florales, lo cual no representa protestas juveniles ni tensiones sociales actuales.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra la fachada del Banco Central de la República Argentina, la institución central mencionada en el titular.",
     "at": "2026-12-24T23:07:38.636Z"
+  },
+  "54938c90732bb67c:6efhgaqhl": {
+    "relevant": true,
+    "reason": "Muestra directamente las gafas inteligentes de Meta objeto de la prohibición.",
+    "at": "2026-12-25T00:12:48.580Z"
   }
 }

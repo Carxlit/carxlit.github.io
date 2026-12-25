@@ -25759,5 +25759,151 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-24T23:07:42.829Z"
+  },
+  {
+    "id": "queue-1798157570975-pv7a7",
+    "news": {
+      "id": "6efhgaqhl",
+      "originalUrl": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
+      "originalTitle": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
+      "sourceName": "El País Tecnología",
+      "category": "TECNOLOGÍA & IA",
+      "urgencyScore": 84,
+      "headline": "PAÍSES BAJOS PROHÍBE LA VENTA DE GAFAS INTELIGENTES DE META",
+      "subHeadline": "Un tribunal holandés ordenó el cese de ventas al dictaminar que el indicador LED de aviso es ineficaz para prevenir grabaciones encubiertas en el espacio público.",
+      "blindSpotAngle": "La sentencia no es una mera disputa sobre protección de datos personales, sino el primer freno judicial en Europa a la recopilación pasiva de imágenes mediante wearables. Al establecer que el diseño discreto del dispositivo obliga a la ciudadanía a sospechar de cualquier lente convencional, el tribunal holandés sienta un precedente legal que podría fundamentar la prohibición de este tipo de hardware en toda la Unión Europea bajo el marco del RGPD.",
+      "facebookPost": "Un tribunal de Países Bajos ha prohibido la venta de las gafas inteligentes de Meta tras concluir que vulneran la privacidad de los ciudadanos. La resolución judicial sostiene que el diseño discreto del dispositivo y la escasa efectividad de su luz LED de notificación no impiden que se realicen grabaciones ocultas, lo que genera un clima de desconfianza generalizada en el espacio público.\n\nMás allá del impacto directo en las ventas de la compañía, el dictamen pone de relieve la colisión entre el desarrollo de hardware biométrico de Silicon Valley y la estricta regulación de privacidad en Europa. El caso sienta un precedente de enorme gravedad para la industria tecnológica, pues habilita a otros tribunales comunitarios a frenar dispositivos de captura pasiva que no garanticen la imposibilidad de grabar de forma encubierta.\n\n¿Debería la regulación prohibir la venta de wearables con cámara si su diseño no imposibilita por completo las grabaciones clandestinas?\n\nFuente: El País Tecnología\n\n#Tecnología #Meta #PuntoCiego",
+      "telegramPost": "<b>PAÍSES BAJOS PROHÍBE LA VENTA DE GAFAS DE META</b>\n\n• <b>Qué ocurrió:</b> Un tribunal holandés prohibió la comercialización de las gafas inteligentes de Meta por considerar que su indicador LED de aviso es ineficaz contra grabaciones ocultas.\n• <b>Por qué importa:</b> La justicia determinó que el diseño del dispositivo vulnera la privacidad pública y fuerza una sospecha sistemática hacia el uso de lentes convencionales.\n• <b>Qué sigue:</b> El fallo sienta jurisprudencia en la Unión Europea y abre la puerta a prohibiciones similares contra wearables de captura pasiva en otros países del bloque.",
+      "linkedInPost": "La prohibición de comercialización impuesta por la justicia de Países Bajos a las gafas inteligentes de Meta representa un hito crítico en el escrutinio regulatorio del hardware tecnológico. El tribunal determinó que la baja visibilidad del LED de señalización resulta insuficiente para proteger la privacidad en entornos públicos.\n\nEsta decisión trasciende el ámbito comercial directo de Meta e introduce un factor de riesgo regulatorio prioritario para los fabricantes de wearables con captura de datos en tiempo real. La exigencia implícita de rediseñar componentes físicos plantea barreras de entrada operativas y costes sustanciales de adecuación normativa dentro del mercado europeo.\n\nFuente: El País Tecnología\n\n#RegulaciónTech #PrivacidadDigital #PuntoCiego",
+      "blueskyPost": "Países Bajos prohíbe las gafas inteligentes de Meta: su indicador LED no frena las grabaciones ocultas en público y sienta un duro precedente en la UE. #PuntoCiego #Tecnología",
+      "copies": {
+        "facebook": "Un tribunal de Países Bajos ha prohibido la venta de las gafas inteligentes de Meta tras concluir que vulneran la privacidad de los ciudadanos. La resolución judicial sostiene que el diseño discreto del dispositivo y la escasa efectividad de su luz LED de notificación no impiden que se realicen grabaciones ocultas, lo que genera un clima de desconfianza generalizada en el espacio público.\n\nMás allá del impacto directo en las ventas de la compañía, el dictamen pone de relieve la colisión entre el desarrollo de hardware biométrico de Silicon Valley y la estricta regulación de privacidad en Europa. El caso sienta un precedente de enorme gravedad para la industria tecnológica, pues habilita a otros tribunales comunitarios a frenar dispositivos de captura pasiva que no garanticen la imposibilidad de grabar de forma encubierta.\n\n¿Debería la regulación prohibir la venta de wearables con cámara si su diseño no imposibilita por completo las grabaciones clandestinas?\n\n#Tecnología #Meta #PuntoCiego",
+        "telegram": "<b>PAÍSES BAJOS PROHÍBE LA VENTA DE GAFAS DE META</b>\n\n• <b>Qué ocurrió:</b> Un tribunal holandés prohibió la comercialización de las gafas inteligentes de Meta por considerar que su indicador LED de aviso es ineficaz contra grabaciones ocultas.\n• <b>Por qué importa:</b> La justicia determinó que el diseño del dispositivo vulnera la privacidad pública y fuerza una sospecha sistemática hacia el uso de lentes convencionales.\n• <b>Qué sigue:</b> El fallo sienta jurisprudencia en la Unión Europea y abre la puerta a prohibiciones similares contra wearables de captura pasiva en otros países del bloque.",
+        "bluesky": "Países Bajos prohíbe las gafas inteligentes de Meta: su indicador LED no frena las grabaciones ocultas en público y sienta un duro precedente en la UE. #PuntoCiego #Tecnología",
+        "linkedIn": "La prohibición de comercialización impuesta por la justicia de Países Bajos a las gafas inteligentes de Meta representa un hito crítico en el escrutinio regulatorio del hardware tecnológico. El tribunal determinó que la baja visibilidad del LED de señalización resulta insuficiente para proteger la privacidad en entornos públicos.\n\nEsta decisión trasciende el ámbito comercial directo de Meta e introduce un factor de riesgo regulatorio prioritario para los fabricantes de wearables con captura de datos en tiempo real. La exigencia implícita de rediseñar componentes físicos plantea barreras de entrada operativas y costes sustanciales de adecuación normativa dentro del mercado europeo.\n\n#RegulaciónTech #PrivacidadDigital #PuntoCiego"
+      },
+      "article": {
+        "slug": "fallo-paises-bajos-contra-gafas-inteligentes-hd4m",
+        "title": "El fallo de Países Bajos contra las gafas inteligentes de Meta frena el despliegue del hardware biométrico en Europa",
+        "dek": "Un tribunal holandés prohíbe la comercialización del dispositivo tras determinar que su diseño facilita grabaciones encubiertas. La resolución sienta un precedente que cuestiona la presencia de tecnología de captura continua en el espacio público.",
+        "keyFacts": [
+          "Un tribunal de Países Bajos ordenó la prohibición de venta de las gafas inteligentes desarrolladas por Meta.",
+          "La justicia holandesa concluyó que el indicador LED de aviso posee una eficacia escasa para advertir a terceros sobre grabaciones activas.",
+          "El fallo establece que el diseño discreto del dispositivo obliga a las personas a desconfiar de cualquier gafa aparentemente convencional.",
+          "La noticia fue confirmada por múltiples coberturas internacionales, entre ellas El País Tecnología y Bloomberg."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "La justicia de Países Bajos prohibió la venta y comercialización de las gafas inteligentes desarrolladas por la tecnológica estadounidense Meta, según reportaron fuentes internacionales como El País Tecnología y Bloomberg. La resolución judicial responde a severas objeciones en materia de derechos de privacidad de los ciudadanos en espacios públicos.",
+              "El tribunal holandés concluyó que el diseño del dispositivo no proporciona salvaguardas suficientes para prevenir la captura inadvertida de imagen y video. En particular, la sentencia destaca que el pequeño indicador luminoso LED incorporado en la montura carece de la efectividad requerida para notificar de forma clara a los transeúntes que están siendo grabados."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "El avance de los dispositivos portátiles equipados con sensores visuales y capacidades de procesamiento de datos ha intensificado los choques regulatorios dentro de la Unión Europea. Mientras las grandes compañías de Silicon Valley buscan integrar cámaras en accesorios cotidianos, los organismos de protección de datos exigen el estricto cumplimiento del consentimiento y la transparencia.",
+              "La resolución judicial en suelo neerlandés se alinea con advertencias previas de diversos reguladores continentales sobre los peligros de la vigilancia masiva no consentida. La visibilidad de las señales de advertencia en hardware portátil se ha transformado en el foco de disputa central entre las ambiciones comerciales del sector tecnológico y los derechos fundamentales vigentes en el bloque."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "El elemento más relevante de este dictamen no reside únicamente en la restricción comercial dentro del mercado neerlandés, sino en la fundamentación jurídica empleada por los jueces. Al sostener que la existencia de este tipo de dispositivos obliga a la población civil a desconfiar de cualquier individuo que lleve gafas convencionales, la corte atribuye a la tecnología un efecto distorsivo sobre la convivencia y la presunción de privacidad.",
+              "Este argumento desplaza la discusión del plano meramente informático al terreno del diseño industrial y el comportamiento social. La justicia no se limita a sancionar la gestión de las imágenes recopiladas, sino que cuestiona la propia arquitectura del objeto por dificultar que el entorno detecte la actividad de grabación."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "Los principales favorecidos por la medida son las agencias de protección de datos y las organizaciones dedicadas a los derechos digitales en la Unión Europea, las cuales adquieren un antecedente jurisprudencial relevante para combatir la proliferación de tecnologías de captación pasiva.",
+              "En el extremo opuesto figura Meta, que ve interrumpida la distribución de una línea estratégica de producto en Países Bajos y se enfrenta a la posibilidad de que otros países miembros adopten decisiones idénticas invocando los mismos criterios normativos."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "En el corto plazo, resulta clave dar seguimiento a las acciones de las autoridades de privacidad de economías europeas como Alemania, Francia o España para comprobar si inician procedimientos basados en la sentencia de La Haya.",
+              "Asimismo, será indispensable evaluar la respuesta técnica y jurídica de Meta, determinando si la empresa apelará la decisión o si modificará el hardware de sus dispositivos mediante luces de aviso de mayor intensidad o bloqueos por software para adecuar su oferta a la normativa continental."
+            ]
+          }
+        ],
+        "tags": [
+          "Meta",
+          "Países Bajos",
+          "Privacidad Digital",
+          "Tecnología",
+          "Regulación UE",
+          "Wearables"
+        ],
+        "sources": [
+          {
+            "name": "El País Tecnología",
+            "title": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
+            "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html"
+          },
+          {
+            "name": "Jacksonville Journal-Courier",
+            "title": "Tribunal holandés prohíbe la venta de las gafas de Meta por temas de privacidad",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSWZSTEZkZF9GZGhQdkRnYVlvbTBxQWxoQjRzYW5rbmxMU3VBQ2NtT1Jla01HbVdvczhIQ0VQMUxZWHdzTlRCRXRxOUdnT1BJbVFCdjdQNlp5YTVSdGl0Z3R4TGNMU3p3NUYwdjJVcGZVc21xU0FBT095N3ZDQmpmbnpJU2dlVjFJMG00XzZQT3paNklMMXJfS0xnUDRKQmkxcGtSZExBV0JKaVJL?oc=5"
+          },
+          {
+            "name": "Ottumwa Courier",
+            "title": "Tribunal prohíbe la venta de las gafas de Meta en Países Bajos por preocupaciones sobre privacidad",
+            "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRnVtZWlTS1pWZk9QQXJ4UWs3M2lfdU43cUplUDdvdmN3c2FNcGFfWWNNcHpIOW14OXJoSHlBTUZuTVpWNXpWS3otdDkyZXRoYjVDLUtldGxNX01tZzc1MlplZkt4T2VvdnVuWmtTQTc1bnMwX3BzQkRQcjE0OU5lWHRXS1BqcmVvNEN3bVp4M1c3R2dyQ2NGUmg0bGtlT2VZZUcyUnZMcDJQeEVKUHFSWnVGSFpvMFFjaVZENTAySTNicmJ0b1BSMWh6b0YxUGhHMnRjVjZPek1vOVJRWFdNekNzRVluN1VseTF4UkY0N3ZjYmlzNUpGOUlB?oc=5"
+          },
+          {
+            "name": "Bloomberg.com",
+            "title": "Países Bajos prohíbe la venta de lentes inteligentes de Meta por violar la privacidad",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOEI5MzNIVVBXVnVqNEtTTnFIOHFMMGxCOW5uUzVQZkxWb2ZwWnZMdmN6VW9ldUk2VTk5dWhLWGY4bnpJU2FjX2Jvdm93X3B4X3dkdXFsVEZJbzB3U2VkeWFucm5YZl82akVrRGFPa1loWm1RNmRBc3BPSVF6WktPT29VRGtCQV80QWdXTlJIZm1FMUtPM1BjYThaT1d1em1uRk40NWpDSlFwUkJDdHdVXy13NA?oc=5"
+          },
+          {
+            "name": "Diario Las Américas",
+            "title": "Meta: Prohíben venta de lentes inteligentes en Países Bajos",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2hTNE9uYVVFN1VMTjk5NVJyaTdITk1pOFluQ0hVMzFrd1BYYndtWkJ5SjlVbTJ4Q0pESEFJV0RvVUJzeXBiM0lrS3Q0X1Nub2NRdzRYaTJoMHpob3pMTTV5U2N4WjlwNmhfdzVGS0pteFFfQ2tyRHVMX1dOcnN0a0k5bTZjTmstZG5RWmRYRERxUXd4LTBFM21UVzgyQldIUFJn0gGoAUFVX3lxTE1TWExBRk8yVm5HXzBJZnJtcUVxNTZHSnRteU1GQnpCdVRLY2dkUnFEaXU5QjNJMWQ0Z2tjNzdUWEk5UFJwUTlyUXVwbURmQW40SGROeFJDZ19iNVFEbzB1TTJwYm9ZWWNYd0dBeFBVV1RpOVpnMDduWnlFaFRadEo2dHpyRlBEUlUtakZMS05VVHR4clNuTDU5Q3FaeGw0a0dzVnUwQTFlWg?oc=5"
+          }
+        ],
+        "wordCount": 527
+      },
+      "videoScript": {
+        "hook": "¿Las gafas inteligentes de Meta atentan contra tu privacidad sin que te des cuenta?",
+        "beats": [
+          "Un tribunal de Países Bajos prohibió la venta de las gafas inteligentes de Meta por vulnerar la privacidad.",
+          "Ojo, los jueces determinaron que la luz LED de aviso es ineficaz para evitar grabaciones ocultas a transeúntes.",
+          "Y aquí viene lo interesante, el fallo concluye que el diseño obliga a desconfiar de cualquier gafa convencional."
+        ],
+        "close": "Lee el análisis completo sobre esta prohibición en el enlace de nuestro perfil."
+      },
+      "rawImageUrl": "https://imagenes.elpais.com/resizer/v2/HTYXCTKP4BGXBOADYJLZWBCXNE.png?auth=a890a6007719b0b8b0ea17fbe831127ef9b5b2c45dc205885316b88fa9d64aa2",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "iE821KbmFBY",
+        "title": "Gafas de Meta: un juez prohíbe venderlas en Países Bajos",
+        "channel": "Que Nube"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-25T00:12:48.582Z",
+      "cardImageUrl": "/news-cards/news-6efhgaqhl-1798157568582.jpg",
+      "reelCoverUrl": "/news-cards/news-6efhgaqhl-1798157569140-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-6efhgaqhl-1798157569638-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/fallo-paises-bajos-contra-gafas-inteligentes-hd4m/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-25T02:54:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-25T00:12:50.975Z"
   }
 ]
