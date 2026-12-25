@@ -1,9 +1,4 @@
 {
-  "bcf0006d03f5631f:12rwhe3o5": {
-    "relevant": true,
-    "reason": "Muestra una patrullera de la guardia costera operando en las aguas de Bahréin, representando las tensiones militares y marítimas descritas en la noticia.",
-    "at": "2026-11-15T18:47:50.623Z"
-  },
   "16224dd19bedbc00:euelnhx0r": {
     "relevant": true,
     "reason": "Muestra a personas observando un escaparate navideño decorado, lo que ilustra el comercio y las campañas navideñas mencionadas en la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra el funeral y el féretro de un soldado israelí con la bandera de Israel, acorde al contexto de la muerte del rehén.",
     "at": "2026-12-25T10:17:18.986Z"
+  },
+  "c5e2ca7de2010232:cciwedymg": {
+    "relevant": true,
+    "reason": "Muestra a personal sanitario con trajes de protección realizando labores de desinfección contra el ébola.",
+    "at": "2026-12-25T11:17:22.224Z"
   }
 }

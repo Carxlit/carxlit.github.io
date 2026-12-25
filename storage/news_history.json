@@ -643,9 +643,42 @@
     "https://elpais.com/economia/2026-12-24/una-mesa-de-navidad-mas-cara-y-con-menos-platos-los-sueldos-no-alcanzan.html",
     "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
-    "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+    "https://www.europapress.es/internacional/noticia-cuatro-provincias-rdc-cumplen-42-dias-nuevos-casos-ebola-mientras-brote-roza-7000-muertos-20261225113744.html"
   ],
   "processedSignatures": [
+    {
+      "title": "CONFLICTO Y ÉBOLA EN RDC CONSOLIDAN FRAGMENTACIÓN TERRITORIAL Y SANITARIA",
+      "normalizedTokens": [
+        "conflicto",
+        "ebola",
+        "rdc",
+        "consolidan",
+        "fragmentacion",
+        "territorial",
+        "sanitaria"
+      ],
+      "date": "2026-12-25T11:17:25.592Z"
+    },
+    {
+      "title": "Cuatro provincias de RDC cumplen 42 días sin nuevos casos de ébola mientras el brote roza los 7.000 muertos",
+      "normalizedTokens": [
+        "cuatro",
+        "provincias",
+        "rdc",
+        "cumplen",
+        "dias",
+        "nuevos",
+        "casos",
+        "ebola",
+        "mientras",
+        "brote",
+        "roza",
+        "000",
+        "muertos"
+      ],
+      "date": "2026-12-25T11:17:25.590Z"
+    },
     {
       "title": "ESTUDIO INDEPENDIENTE MULTIPLICA POR CINCO CIFRA DE VICTIMAS EN VENEZUELA",
       "normalizedTokens": [
@@ -7547,33 +7580,6 @@
         "independence"
       ],
       "date": "2026-12-04T10:32:10.478Z"
-    },
-    {
-      "title": "CINCO MUERTOS EN ACCIDENTE EN CENTRO NUCLEAR RUSO DE SAROV",
-      "normalizedTokens": [
-        "cinco",
-        "muertos",
-        "accidente",
-        "centro",
-        "nuclear",
-        "ruso",
-        "sarov"
-      ],
-      "date": "2026-12-04T09:02:44.570Z"
-    },
-    {
-      "title": "Five reported dead in serious incident at Russian nuclear centre",
-      "normalizedTokens": [
-        "five",
-        "reported",
-        "dead",
-        "serious",
-        "incident",
-        "russian",
-        "nuclear",
-        "centre"
-      ],
-      "date": "2026-12-04T09:02:44.567Z"
     }
   ]
 }

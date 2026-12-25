@@ -1,5 +1,85 @@
 [
   {
+    "slug": "contencion-parcial-ebola-congo-evidencia-quiebra-gugh",
+    "path": "noticias/contencion-parcial-ebola-congo-evidencia-quiebra-gugh/",
+    "title": "La contención parcial del ébola en Congo evidencia la quiebra estatal en el este rebelde",
+    "headline": "CONFLICTO Y ÉBOLA EN RDC CONSOLIDAN FRAGMENTACIÓN TERRITORIAL Y SANITARIA",
+    "dek": "Cuatro provincias logran frenar la transmisión del virus tras semanas sin nuevos contagios, pero la guerra abierta en Kivu Norte e Ituri empuja el cómputo global hacia las 7.000 víctimas.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "Europa Press",
+    "image": "img/contencion-parcial-ebola-congo-evidencia-quiebra-gugh.jpg",
+    "photo": "img/contencion-parcial-ebola-congo-evidencia-quiebra-gugh-foto.jpg",
+    "publishedAt": "2026-12-25T11:17:25.355Z",
+    "article": {
+      "slug": "contencion-parcial-ebola-congo-evidencia-quiebra-gugh",
+      "title": "La contención parcial del ébola en Congo evidencia la quiebra estatal en el este rebelde",
+      "dek": "Cuatro provincias logran frenar la transmisión del virus tras semanas sin nuevos contagios, pero la guerra abierta en Kivu Norte e Ituri empuja el cómputo global hacia las 7.000 víctimas.",
+      "keyFacts": [
+        "El Instituto Nacional para la Salud Pública del Congo registra 6.974 muertos y 13.875 casos confirmados desde mayo.",
+        "Ubangi del Norte alcanzó los 42 días sin contagios, sumándose a Bajo Uelé (75 días), Ubangi del Sur (92 días) y Kivu Sur (20 semanas).",
+        "La OMS atribuye el descontrol del brote en el este a las ofensivas del M23 y las incursiones terroristas de las Fuerzas Democráticas Aliadas."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "La Organización Mundial de la Salud confirmó que cuatro provincias de la República Democrática del Congo han superado el umbral de 42 días sin registrar nuevos contagios de ébola, el periodo de incubación doble exigido para certificar la contención local del brote. La provincia de Ubangi del Norte ha sido la última en incorporarse a este grupo, en el que ya figuraban Bajo Uelé con 75 días sin casos, Ubangi del Sur con 92 días y Kivu Sur con 20 semanas consecutivas sin contagios documentados.",
+            "Sin embargo, los balances consolidados por el Instituto Nacional para la Salud Pública revelan la gravedad de la epidemia declarada en mayo. Las cifras oficiales contabilizan 6.974 muertos y 13.875 casos confirmados en todo el territorio congoleño, reflejando una crisis sanitaria lejos de quedar resuelta."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La barrera principal para erradicar la transmisión reside en el deterioro de la seguridad en el oriente del país, concretamente en las provincias de Kivu Norte e Ituri. En esta franja territorial, las operaciones del Ejército de RDC se desarrollan en medio de violentos combates contra el Movimiento 23 de Marzo y de los ataques de las Fuerzas Democráticas Aliadas, grupo insurgente adscrito a la red internacional de Estado Islámico.",
+            "La violencia sistemática y los desplazamientos forzados impiden que los equipos médicos rastreen cadenas de contacto o administren vacunas a la población. El propio secretario general de la Organización Mundial de la Salud, Tedros Adhanom Gebreyesus, advirtió que el conflicto armado provoca que la propagación del virus avance a un ritmo superior al de las capacidades de la respuesta médica."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Detrás del éxito técnico obtenido en las provincias pacificadas se oculta una fractura estructural del poder estatal congoleño. La contención epidemiológica funciona únicamente allí donde existe un marco mínimo de administración central y estabilidad civil. Por el contrario, en las regiones disputadas por actores no estatales, el brote no persiste por deficiencias farmacológicas, sino por la inexistencia del monopolio estatal de la fuerza.",
+            "Esta asimetría transforma a las epidemias biológicas en síntomas directos del vacío geopolítico. La crisis médica deja de ser una emergencia insular para convertirse en una consecuencia de segundo orden derivada de la incapacidad institucional de Kinshasa para proyectar soberanía en sus fronteras orientales."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "La población civil del este congoleño asume el coste directo del colapso sanitario y la violencia armada, atrapada entre el riesgo letal del virus y el fuego cruzado. Asimismo, el gobierno central sufre una pérdida continua de legitimidad territorial y reputación internacional.",
+            "En contraste, las milicias insurgentes como el M23 y las Fuerzas Democráticas Aliadas consolidan su dominio de facto sobre corredores estratégicos. El desorden sanitario dificulta la intervención de organismos internacionales y desvía la atención de las dinámicas de extracción y control territorial que sostienen económicamente a estos grupos rebeldes."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Resulta indispensable monitorear la posible propagación del virus hacia las fronteras de Uganda y Ruanda, países colindantes con Kivu Norte e Ituri donde los flujos de refugiados y milicianos incrementan el riesgo epidemiológico regional. Asimismo, se debe observar si la comunidad internacional decide vincular el envío de ayuda sanitaria con intervenciones de pacificación de mayor calado en la cuenca del Gran Lago."
+          ]
+        }
+      ],
+      "tags": [
+        "Congo",
+        "Ébola",
+        "Geopolítica",
+        "Seguridad",
+        "OMS",
+        "PuntoCiego"
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "title": "Cuatro provincias de RDC cumplen 42 días sin nuevos casos de ébola mientras el brote roza los 7.000 muertos",
+          "url": "https://www.europapress.es/internacional/noticia-cuatro-provincias-rdc-cumplen-42-dias-nuevos-casos-ebola-mientras-brote-roza-7000-muertos-20261225113744.html"
+        },
+        {
+          "name": "Torrijos Today",
+          "title": "Cuatro provincias de RDC cumplen 42 días sin nuevos casos de ébola mientras el brote roza los 7.000 muertos",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZmdROXFEOHd4VU00akJMY1VwVnN3WHA1MTROLXZFclhQMkxrcllTeDFfWU11YVplckVhOHNNUGFyM1BabGpkSDZPNzQ2bUFYc0F1dF81WndxQ1k1NmpIT3pSbExtS1dQYVNVM0VYZzRBc2k1X3JHMHhxVV9nLTdRMjQ4TEdBMm9wUmlBX0tpN0dGN0ZNdUsydWkzR05iR3pIb0RnRnliMzJCdnA4T0N3amxrclhqSUYzVE1ldUJsY2Z2aG1VSnJPeDR1aHBVUWRDY0NRbC1XZDNjRF82UUtmYmFR?oc=5"
+        }
+      ],
+      "wordCount": 550
+    },
+    "blindSpot": "La narrativa internacional celebra los avances médicos en zonas pacificadas, pero ignora la balcanización sanitaria y política del territorio congoleño. La imposibilidad de erradicar el ébola en las provincias orientales responde al vacío de soberanía estatal frente al control de grupos armados, transformando la emergencia epidemiológica en una crisis de contención geoestratégica."
+  },
+  {
     "slug": "ejercito-israeli-admite-bombardeo-propio-mato-1x3k",
     "path": "noticias/ejercito-israeli-admite-bombardeo-propio-mato-1x3k/",
     "title": "El ejército israelí admite que un bombardeo propio mató a uno de sus rehenes en Gaza",
