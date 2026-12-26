@@ -1,5 +1,91 @@
 [
   {
+    "slug": "advertencia-rey-carlos-sobre-inteligencia-artificial-bgg5",
+    "path": "noticias/advertencia-rey-carlos-sobre-inteligencia-artificial-bgg5/",
+    "title": "La advertencia del rey Carlos sobre la inteligencia artificial oculta una estrategia de poder blando",
+    "headline": "EL REY CARLOS ADVIERTE CONTRA LA SOMBRA DE LA INTELIGENCIA ARTIFICIAL",
+    "dek": "El monarca británico utilizó su mensaje de Navidad para alertar sobre los riesgos de los algoritmos. Más allá de la retórica, la intervención busca posicionar a la Corona en el debate regulatorio global.",
+    "category": "TECNOLOGÍA & IA",
+    "sourceName": "Reuters",
+    "image": "img/advertencia-rey-carlos-sobre-inteligencia-artificial-bgg5.jpg",
+    "photo": "img/advertencia-rey-carlos-sobre-inteligencia-artificial-bgg5-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "ZFSkMqmCPt0",
+      "title": "King Charles' 2026 Christmas Message: His Warning About AI",
+      "channel": "Trend Digest - Canada"
+    },
+    "publishedAt": "2026-12-26T02:07:48.845Z",
+    "article": {
+      "slug": "advertencia-rey-carlos-sobre-inteligencia-artificial-bgg5",
+      "title": "La advertencia del rey Carlos sobre la inteligencia artificial oculta una estrategia de poder blando",
+      "dek": "El monarca británico utilizó su mensaje de Navidad para alertar sobre los riesgos de los algoritmos. Más allá de la retórica, la intervención busca posicionar a la Corona en el debate regulatorio global.",
+      "keyFacts": [
+        "El rey Carlos III emitió su advertencia durante su discurso tradicional de Navidad.",
+        "La fuente principal de la cobertura fue la agencia Reuters.",
+        "El medio Informat.ro corroboró la cita textual del monarca sobre la luz de la humanidad."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Durante su mensaje navideño, el rey Carlos III centró parte de su discurso en los riesgos asociados al desarrollo de la inteligencia artificial. Según la cobertura de Reuters, el monarca enfatizó que los avances tecnológicos no deben desplazar los valores esenciales de las personas.",
+            "El portal Informat.ro corroboró las palabras exactas del jefe de Estado británico, quien señaló que nunca se debe permitir que la tecnología eclipse \"la más brillante de todas las llamas: la luz de la humanidad que llevamos dentro\"."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Los mensajes navideños de la monarquía británica son tradicionalmente espacios medidos al milímetro para trazar preocupaciones de carácter moral y social que afectan al Reino Unido y a la comunidad internacional. En un momento de expansión acelerada de los modelos de lenguaje y la automatización, la elección del tema no responde a la improvisación.",
+            "La discusión sobre los límites éticos de la inteligencia artificial ocupa hoy el centro de las agendas legislativas en Estados Unidos, la Unión Europea y el propio Reino Unido, convirtiéndose en un terreno de disputa geopolítica y económica de primer orden."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la prensa generalista ha interpretado el discurso como una reflexión humanista propia de la época festiva, el análisis de Punto Ciego revela un propósito más ambicioso. La Corona británica utiliza esta plataforma para proyectar influencia en un sector donde carece de capacidad técnica o industrial, pero donde puede ejercer un poder blando decisivo.",
+            "Al instalarse como un referente ético frente a la deshumanización digital, la monarquía busca tutelar de algún modo la conversación sobre la gobernanza tecnológica, compitiendo directamente con los centros de poder de Silicon Valley y los organismos multilaterales."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este tablero, la institución monárquica gana relevancia geopolítica al asociar su imagen a los dilemas más apremiantes del siglo XXI, recuperando una pátina de modernidad y pertinencia institucional.",
+            "Por otro lado, los gigantes tecnológicos y los defensores de una desregulación acelerada ven cómo se consolida una narrativa de fricción moral que dificulta la aceptación pública ciega de sus innovaciones y presiona a los gobiernos hacia marcos de control más estrictos."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Conviene observar si las futuras intervenciones de la casa real británica profundizan en alianzas con reguladores internacionales o si se limitan a pronunciamientos simbólicos.",
+            "El verdadero impacto se medirá en la capacidad de estas advertencias para influir en las futuras cumbres globales sobre seguridad de la inteligencia artificial."
+          ]
+        }
+      ],
+      "tags": [
+        "Inteligencia Artificial",
+        "Monarquía Británica",
+        "Ética Tecnológica",
+        "Geopolítica",
+        "Poder Blando"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5"
+        },
+        {
+          "name": "Informat.ro",
+          "title": "El rey Carlos advierte sobre los peligros de la inteligencia artificial en su discurso de Navidad: «Nunca debemos permitir que eclipse la más brillante de todas las llamas: la luz de la humanidad que llevamos dentro»",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMW1LTzJQMUhodEdyaXpJc2dDZG9JcG14MVQ5Zi02MVJCOWFiWFpsanVxTWJmb3hxZ2Z4WV9NbDIydUozdGNDQU03UjFKX195OFV4b0g3M3dsVlJ2RXFsek5zbWtjUmhkUmZNTC11c2hBNTcxSXlIcUNGNFpwZkZvNmY4aVgxYVUtTE1GLUltWTg0dFI2aENyQmtGTUMxNGFFVDdfME5oNWFHVGpoZ1YzaGsydXY?oc=5"
+        }
+      ],
+      "wordCount": 421
+    },
+    "blindSpot": "La intervención real no es un simple ejercicio de retórica humanista navideña, sino una maniobra calculada de la Corona para posicionarse en el debate ético global sobre la regulación tecnológica, buscando cooptar la narrativa que hasta ahora dominan las grandes corporaciones de Silicon Valley y los reguladores estatales."
+  },
+  {
     "slug": "tragedia-nigeria-cuando-asistencia-alimentaria-partidaria-pn2c",
     "path": "noticias/tragedia-nigeria-cuando-asistencia-alimentaria-partidaria-pn2c/",
     "title": "Tragedia en Nigeria: cuando la asistencia alimentaria partidaria se convierte en trampa mortal",

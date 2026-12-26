@@ -25735,5 +25735,134 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-26T01:13:15.704Z"
+  },
+  {
+    "id": "queue-1798250869003-v3m7m",
+    "news": {
+      "id": "bj96k3ku2",
+      "originalUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
+      "originalTitle": "King Charles warns AI must not eclipse humanity in Christmas message",
+      "sourceName": "Reuters",
+      "category": "TECNOLOGÍA & IA",
+      "urgencyScore": 72,
+      "headline": "EL REY CARLOS ADVIERTE CONTRA LA SOMBRA DE LA INTELIGENCIA ARTIFICIAL",
+      "subHeadline": "Durante su mensaje de Navidad, el monarca británico instó a proteger la condición humana frente al avance desmedido de los sistemas algorítmicos.",
+      "blindSpotAngle": "La intervención real no es un simple ejercicio de retórica humanista navideña, sino una maniobra calculada de la Corona para posicionarse en el debate ético global sobre la regulación tecnológica, buscando cooptar la narrativa que hasta ahora dominan las grandes corporaciones de Silicon Valley y los reguladores estatales.",
+      "facebookPost": "El rey Carlos utilizó su tradicional mensaje navideño para lanzar una advertencia directa sobre los peligros de la inteligencia artificial, señalando que los sistemas algorítmicos no deben eclipsar la luz de la humanidad. Mientras los medios tradicionales celebran el tono poético del monarca, el trasfondo revela un intento deliberado por parte de la Corona de incidir en la agenda regulatoria global de la tecnología.\n\nEste movimiento sitúa a la institución en el centro de un debate que trasciende las fronteras británicas, disputando el discurso ético a los gigantes tecnológicos y a los gobiernos que priorizan la carrera por el dominio digital.\n\n¿Debe una monarquía hereditaria convertirse en la brújula moral frente a los riesgos existenciales de la tecnología moderna?\n\nFuente: Reuters\n\n#TecnologíaIA #InteligenciaArtificial #PuntoCiego",
+      "telegramPost": "<b>EL REY CARLOS ADVIERTE CONTRA LA SOMBRA DE LA INTELIGENCIA ARTIFICIAL</b>\n\n• <b>Qué ocurrió:</b> El rey Carlos III advirtió en su discurso de Navidad que la inteligencia artificial no debe eclipsar la humanidad.\n• <b>Por qué importa:</b> La intervención representa un movimiento estratégico de la Corona para incidir en la discusión global sobre la regulación y la ética tecnológica.\n• <b>Qué sigue:</b> Se espera que la institución refuerce su papel en foros internacionales de debate sobre gobernanza digital y control algorítmico.",
+      "linkedInPost": "La irrupción de la monarquía británica en el debate sobre la gobernanza de la inteligencia artificial no es anecdótica. Durante su mensaje navideño, el rey Carlos III situó el riesgo existencial y ético de la tecnología en el centro de la agenda pública, buscando influir en un terreno dominado hasta ahora por actores corporativos y estatales. Este tipo de intervenciones de poder blando reconfiguran el debate sobre el cumplimiento normativo y la soberanía digital en Europa.\n\nFuente: Reuters\n\n#InteligenciaArtificial #GobernanzaDigital #PuntoCiego",
+      "blueskyPost": "El rey Carlos advirtió sobre el peligro de que la IA eclipse a la humanidad. Detrás del tono pastoral hay una jugada de la Corona para disputar el relato ético de la tecnología a Silicon Valley. #TecnologíaIA #PuntoCiego",
+      "copies": {
+        "facebook": "El rey Carlos utilizó su tradicional mensaje navideño para lanzar una advertencia directa sobre los peligros de la inteligencia artificial, señalando que los sistemas algorítmicos no deben eclipsar la luz de la humanidad. Mientras los medios tradicionales celebran el tono poético del monarca, el trasfondo revela un intento deliberado por parte de la Corona de incidir en la agenda regulatoria global de la tecnología.\n\nEste movimiento sitúa a la institución en el centro de un debate que trasciende las fronteras británicas, disputando el discurso ético a los gigantes tecnológicos y a los gobiernos que priorizan la carrera por el dominio digital.\n\n¿Debe una monarquía hereditaria convertirse en la brújula moral frente a los riesgos existenciales de la tecnología moderna? #TecnologíaIA #InteligenciaArtificial #PuntoCiego",
+        "telegram": "<b>EL REY CARLOS ADVIERTE CONTRA LA SOMBRA DE LA INTELIGENCIA ARTIFICIAL</b>\n\n• <b>Qué ocurrió:</b> El rey Carlos III advirtió en su discurso de Navidad que la inteligencia artificial no debe eclipsar la humanidad.\n• <b>Por qué importa:</b> La intervención representa un movimiento estratégico de la Corona para incidir en la discusión global sobre la regulación y la ética tecnológica.\n• <b>Qué sigue:</b> Se espera que la institución refuerce su papel en foros internacionales de debate sobre gobernanza digital y control algorítmico.",
+        "bluesky": "El rey Carlos advirtió sobre el peligro de que la IA eclipse a la humanidad. Detrás del tono pastoral hay una jugada de la Corona para disputar el relato ético de la tecnología a Silicon Valley. #TecnologíaIA #PuntoCiego",
+        "linkedIn": "La irrupción de la monarquía británica en el debate sobre la gobernanza de la inteligencia artificial no es anecdótica. Durante su mensaje navideño, el rey Carlos III situó el riesgo existencial y ético de la tecnología en el centro de la agenda pública, buscando influir en un terreno dominado hasta ahora por actores corporativos y estatales. Este tipo de intervenciones de poder blando reconfiguran el debate sobre el cumplimiento normativo y la soberanía digital en Europa. #InteligenciaArtificial #GobernanzaDigital #PuntoCiego"
+      },
+      "article": {
+        "slug": "advertencia-rey-carlos-sobre-inteligencia-artificial-bgg5",
+        "title": "La advertencia del rey Carlos sobre la inteligencia artificial oculta una estrategia de poder blando",
+        "dek": "El monarca británico utilizó su mensaje de Navidad para alertar sobre los riesgos de los algoritmos. Más allá de la retórica, la intervención busca posicionar a la Corona en el debate regulatorio global.",
+        "keyFacts": [
+          "El rey Carlos III emitió su advertencia durante su discurso tradicional de Navidad.",
+          "La fuente principal de la cobertura fue la agencia Reuters.",
+          "El medio Informat.ro corroboró la cita textual del monarca sobre la luz de la humanidad."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "Durante su mensaje navideño, el rey Carlos III centró parte de su discurso en los riesgos asociados al desarrollo de la inteligencia artificial. Según la cobertura de Reuters, el monarca enfatizó que los avances tecnológicos no deben desplazar los valores esenciales de las personas.",
+              "El portal Informat.ro corroboró las palabras exactas del jefe de Estado británico, quien señaló que nunca se debe permitir que la tecnología eclipse \"la más brillante de todas las llamas: la luz de la humanidad que llevamos dentro\"."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "Los mensajes navideños de la monarquía británica son tradicionalmente espacios medidos al milímetro para trazar preocupaciones de carácter moral y social que afectan al Reino Unido y a la comunidad internacional. En un momento de expansión acelerada de los modelos de lenguaje y la automatización, la elección del tema no responde a la improvisación.",
+              "La discusión sobre los límites éticos de la inteligencia artificial ocupa hoy el centro de las agendas legislativas en Estados Unidos, la Unión Europea y el propio Reino Unido, convirtiéndose en un terreno de disputa geopolítica y económica de primer orden."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "Mientras la prensa generalista ha interpretado el discurso como una reflexión humanista propia de la época festiva, el análisis de Punto Ciego revela un propósito más ambicioso. La Corona británica utiliza esta plataforma para proyectar influencia en un sector donde carece de capacidad técnica o industrial, pero donde puede ejercer un poder blando decisivo.",
+              "Al instalarse como un referente ético frente a la deshumanización digital, la monarquía busca tutelar de algún modo la conversación sobre la gobernanza tecnológica, compitiendo directamente con los centros de poder de Silicon Valley y los organismos multilaterales."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "En este tablero, la institución monárquica gana relevancia geopolítica al asociar su imagen a los dilemas más apremiantes del siglo XXI, recuperando una pátina de modernidad y pertinencia institucional.",
+              "Por otro lado, los gigantes tecnológicos y los defensores de una desregulación acelerada ven cómo se consolida una narrativa de fricción moral que dificulta la aceptación pública ciega de sus innovaciones y presiona a los gobiernos hacia marcos de control más estrictos."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "Conviene observar si las futuras intervenciones de la casa real británica profundizan en alianzas con reguladores internacionales o si se limitan a pronunciamientos simbólicos.",
+              "El verdadero impacto se medirá en la capacidad de estas advertencias para influir en las futuras cumbres globales sobre seguridad de la inteligencia artificial."
+            ]
+          }
+        ],
+        "tags": [
+          "Inteligencia Artificial",
+          "Monarquía Británica",
+          "Ética Tecnológica",
+          "Geopolítica",
+          "Poder Blando"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5"
+          },
+          {
+            "name": "Informat.ro",
+            "title": "El rey Carlos advierte sobre los peligros de la inteligencia artificial en su discurso de Navidad: «Nunca debemos permitir que eclipse la más brillante de todas las llamas: la luz de la humanidad que llevamos dentro»",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMW1LTzJQMUhodEdyaXpJc2dDZG9JcG14MVQ5Zi02MVJCOWFiWFpsanVxTWJmb3hxZ2Z4WV9NbDIydUozdGNDQU03UjFKX195OFV4b0g3M3dsVlJ2RXFsek5zbWtjUmhkUmZNTC11c2hBNTcxSXlIcUNGNFpwZkZvNmY4aVgxYVUtTE1GLUltWTg0dFI2aENyQmtGTUMxNGFFVDdfME5oNWFHVGpoZ1YzaGsydXY?oc=5"
+          }
+        ],
+        "wordCount": 421
+      },
+      "videoScript": {
+        "hook": "El rey Carlos advirtió sobre la inteligencia artificial en su mensaje de Navidad.",
+        "beats": [
+          "El monarca aseguró que los algoritmos jamás deben eclipsar la luz de la humanidad.",
+          "Los medios lo presentaron como una simple reflexión humanista para estas fechas.",
+          "Pero la verdadera jugada es un intento de la Corona por controlar el debate ético de la tecnología."
+        ],
+        "close": "Lee el análisis completo en el enlace del perfil."
+      },
+      "rawImageUrl": "https://media-storage.informat.ro/6b2eb6b25c236_profimedia-1162377617.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "ZFSkMqmCPt0",
+        "title": "King Charles' 2026 Christmas Message: His Warning About AI",
+        "channel": "Trend Digest - Canada"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-26T02:07:46.646Z",
+      "cardImageUrl": "/news-cards/news-bj96k3ku2-1798250866646.jpg",
+      "reelCoverUrl": "/news-cards/news-bj96k3ku2-1798250867248-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-bj96k3ku2-1798250867783-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/advertencia-rey-carlos-sobre-inteligencia-artificial-bgg5/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-26T12:39:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-26T02:07:49.003Z"
   }
 ]

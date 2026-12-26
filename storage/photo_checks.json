@@ -1,9 +1,4 @@
 {
-  "599c693bfa0e752b:k60ecx7te": {
-    "relevant": true,
-    "reason": "Muestra a los servicios de emergencia y rescate trabajando en la escena de un grave incendio nocturno frente a un edificio destruido por el fuego en Tailandia.",
-    "at": "2026-11-16T08:02:33.453Z"
-  },
   "4d17cd04528058ec:txmuv9lbw": {
     "relevant": true,
     "reason": "Muestra carteles de protesta pegados en una fachada que hacen referencia directa a Ueno Bank.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a un grupo de personas en Nigeria, contexto geográfico y social coherente con el evento de reparto de alimentos mencionado.",
     "at": "2026-12-26T01:13:13.184Z"
+  },
+  "b07c2a327cac24dd:bj96k3ku2": {
+    "relevant": true,
+    "reason": "Muestra al Rey Carlos III, protagonista del titular sobre inteligencia artificial.",
+    "at": "2026-12-26T02:07:46.644Z"
   }
 }

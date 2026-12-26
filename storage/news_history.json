@@ -648,9 +648,37 @@
     "https://es.euronews.com/2026/12/25/una-navidad-en-las-ruinas-de-doble-terremoto-en-venezuela-el-silencio-se-corta-con-el-llan",
     "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUjFiSDdxZ1NGSmJrX0h4RW9VUGw0WVAtSzN4OEFtTjBZMkNfSjR4Tk9NV2RwSWxWa2QyeWpyV2VSQ2ZfUHJvcnIwSjRkOTdGQy1nRXd3MENEb04zNkRoZUhKcjY1RUpWX0FTZ3Y4TlJsN1VfU3VfcHhVTHZFWlFkTzNieVBLVUdEWXc?oc=5",
-    "https://www.eltiempo.com/mundo/africa/entrega-de-alimentos-navidenos-termina-en-tragedia-estampida-humana-deja-19-muertos-y-12-heridos-en-nigeria-testigo-relata-lo-sucedido-3611930"
+    "https://www.eltiempo.com/mundo/africa/entrega-de-alimentos-navidenos-termina-en-tragedia-estampida-humana-deja-19-muertos-y-12-heridos-en-nigeria-testigo-relata-lo-sucedido-3611930",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "EL REY CARLOS ADVIERTE CONTRA LA SOMBRA DE LA INTELIGENCIA ARTIFICIAL",
+      "normalizedTokens": [
+        "rey",
+        "carlos",
+        "advierte",
+        "sombra",
+        "inteligencia",
+        "artificial"
+      ],
+      "date": "2026-12-26T02:07:49.014Z"
+    },
+    {
+      "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+      "normalizedTokens": [
+        "king",
+        "charles",
+        "warns",
+        "must",
+        "not",
+        "eclipse",
+        "humanity",
+        "christmas",
+        "message"
+      ],
+      "date": "2026-12-26T02:07:49.013Z"
+    },
     {
       "title": "ESTAMPIDA EN REPARTO DE ALIMENTOS EN NIGERIA DEJA 19 MUERTOS",
       "normalizedTokens": [
@@ -7554,34 +7582,6 @@
         "demora"
       ],
       "date": "2026-12-05T01:58:10.974Z"
-    },
-    {
-      "title": "HOMENAJE EN FRANCIA REVELA LA FRACTURA SOBRE EL RACISMO ESTRUCTURAL",
-      "normalizedTokens": [
-        "homenaje",
-        "francia",
-        "revela",
-        "fractura",
-        "racismo",
-        "estructural"
-      ],
-      "date": "2026-12-05T00:53:26.726Z"
-    },
-    {
-      "title": "La presencia del partido de Le Pen en el homenaje a las víctimas del atentado racista de Trappes indigna a los familiares",
-      "normalizedTokens": [
-        "presencia",
-        "partido",
-        "pen",
-        "homenaje",
-        "victimas",
-        "atentado",
-        "racista",
-        "trappes",
-        "indigna",
-        "familiares"
-      ],
-      "date": "2026-12-05T00:53:26.724Z"
     }
   ]
 }
