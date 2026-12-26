@@ -659,6 +659,32 @@
   ],
   "processedSignatures": [
     {
+      "title": "EL BANCO CENTRAL DE CHINA BLINDA LOS MERCADOS FINANCIEROS",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "china",
+        "blinda",
+        "mercados",
+        "financieros"
+      ],
+      "date": "2026-12-26T13:31:21.460Z"
+    },
+    {
+      "title": "El banco central de China se compromete a mantener la estabilidad de los mercados financieros",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "china",
+        "compromete",
+        "mantener",
+        "estabilidad",
+        "mercados",
+        "financieros"
+      ],
+      "date": "2026-12-26T13:31:21.457Z"
+    },
+    {
       "title": "KOSOVO ACELERA SU REARME MILITAR CON ARMAMENTO ESTADOUNIDENSE",
       "normalizedTokens": [
         "kosovo",
@@ -7546,37 +7572,6 @@
         "lidera"
       ],
       "date": "2026-12-05T13:23:24.552Z"
-    },
-    {
-      "title": "OCCIDENTE PRESIONA A MOSCÚ PARA FIJAR FECHA DE NEGOCIACIONES SOBRE UCRANIA",
-      "normalizedTokens": [
-        "occidente",
-        "presiona",
-        "moscu",
-        "fijar",
-        "fecha",
-        "negociaciones",
-        "ucrania"
-      ],
-      "date": "2026-12-05T12:17:28.582Z"
-    },
-    {
-      "title": "Reino Unido, la OTAN y la Unión Europea piden a Rusia iniciar negociaciones sobre Ucrania «sin más demora»",
-      "normalizedTokens": [
-        "reino",
-        "unido",
-        "otan",
-        "union",
-        "europea",
-        "piden",
-        "rusia",
-        "iniciar",
-        "negociaciones",
-        "ucrania",
-        "mas",
-        "demora"
-      ],
-      "date": "2026-12-05T12:17:28.579Z"
     }
   ]
 }

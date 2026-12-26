@@ -24989,11 +24989,53 @@
       "threads": true,
       "youtube": true
     },
-    "scheduledFor": "2026-12-26T13:31:00.000Z",
+    "scheduledFor": "2026-12-26T13:34:24.812Z",
     "status": "queued",
-    "attempts": 0,
+    "attempts": 1,
     "maxAttempts": 3,
-    "createdAt": "2026-12-26T03:10:01.378Z"
+    "createdAt": "2026-12-26T03:10:01.378Z",
+    "lastAttemptAt": "2026-12-26T13:31:15.127Z",
+    "results": {
+      "facebook": {
+        "success": true,
+        "postId": "122122508871532441",
+        "simulated": false
+      },
+      "telegram": {
+        "success": true,
+        "messageId": "677",
+        "simulated": false
+      },
+      "bluesky": {
+        "success": true,
+        "simulated": false,
+        "uri": "at://did:plc:yuuycuqoj4oddtxoqs7qprnq/app.bsky.feed.post/3n5l7ugasep22"
+      },
+      "instagram": {
+        "success": false,
+        "skipped": true,
+        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: solo post con imagen"
+      },
+      "mastodon": {
+        "success": true,
+        "url": "https://mastodon.social/@PuntoCiego/117852856832607385"
+      },
+      "threads": {
+        "success": false,
+        "error": "Threads: An unknown error occurred"
+      },
+      "youtube": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: no se sube a YouTube"
+      }
+    },
+    "error": "Reintento 1/3: threads: Threads: An unknown error occurred"
   },
   {
     "id": "queue-1798261326545-9hvg1",
@@ -25961,5 +26003,129 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-26T12:42:35.170Z"
+  },
+  {
+    "id": "queue-1798291881445-7hrur",
+    "news": {
+      "id": "vvlkkep3m",
+      "originalUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwZ3ZOa3ZDcmtlQ3ZEc0p4bWoyVllqbmVXTWt0NzAyS1RmNGxTQVB3ZlFfMWJIMUxWeTF0bFNkOTdmLXFPb2tKdXFfTTJ1YlI5TU9PUVc1ck5FdmhwczQzRlZZVk9qeWpxZGpTbVU1NTA1Vl9LNEN4Qg?oc=5",
+      "originalTitle": "El banco central de China se compromete a mantener la estabilidad de los mercados financieros",
+      "sourceName": "TradingView",
+      "category": "ECONOMÍA GLOBAL",
+      "urgencyScore": 82,
+      "headline": "EL BANCO CENTRAL DE CHINA BLINDA LOS MERCADOS FINANCIEROS",
+      "subHeadline": "La máxima autoridad monetaria de Pekín promete intervenciones decisivas para contener la volatilidad ante presiones estructurales.",
+      "blindSpotAngle": "Mientras los mercados interpretan el anuncio como un salvavidas rutinario, el trasfondo revela la creciente urgencia del régimen por evitar una desestabilización en cadena de su deuda interna y el sector inmobiliario que afecte la liquidez global.",
+      "facebookPost": "El Banco Popular de China ha lanzado un compromiso formal para blindar la estabilidad de sus mercados financieros, intentando disipar los fantasmas de una crisis de liquidez mayor. La narrativa oficial busca proyectar control absoluto y confianza en un sistema financiero bajo constante presión por el sector ladrillo y el endeudamiento local.\n\nEl punto ciego reside en que estas promesas recurrentes reflejan la fragilidad subyacente de un modelo económico que ya no depende de ajustes orgánicos, sino de intervenciones estatales masivas y opacas para evitar el colapso.\n\n¿Hasta qué punto puede Pekín seguir conteniendo la presión estructural sin sacrificar el crecimiento a largo plazo?\n\nFuente: TradingView\n\n#EconomíaGlobal #China #BancosCentrales #PuntoCiego",
+      "telegramPost": "<b>EL BANCO CENTRAL DE CHINA BLINDA LOS MERCADOS FINANCIEROS</b>\n\n• <b>Qué ocurrió:</b> La máxima autoridad monetaria de China emitió un compromiso oficial para garantizar la estabilidad de los mercados financieros ante la creciente volatilidad.\n• <b>Por qué importa:</b> Revela la vulnerabilidad interna frente a la presión de la deuda y la falta de confianza de los inversores en la recuperación económica del gigante asiático.\n• <b>Qué sigue:</b> Se esperan inyecciones directas de liquidez y controles más estrictos sobre los flujos de capital para evitar desajustes sistémicos.",
+      "linkedInPost": "La reciente directriz del banco central de China para estabilizar sus mercados financieros pone de relieve los riesgos sistémicos derivados del apalancamiento estructural y la debilidad en sectores clave como el inmobiliario. Para los inversores institucionales y los gestores de riesgo, este tipo de intervenciones no resuelven los desequilibrios fundamentales, sino que trasladan el costo operativo hacia mecanismos de control estatal más rígidos. Monitorear la liquidez interna y la estabilidad del yuan será determinante para calibrar el verdadero impacto en las cadenas globales de valor.\n\nFuente: TradingView\n\n#EconomíaGlobal #BancosCentrales #RiesgoPaís #PuntoCiego",
+      "blueskyPost": "El banco central de China promete estabilidad financiera, pero el trasfondo expone la urgencia por contener una deuda insostenible sin perder el control del capital. #PuntoCiego #EconomíaGlobal",
+      "copies": {
+        "facebook": "El Banco Popular de China ha lanzado un compromiso formal para blindar la estabilidad de sus mercados financieros, intentando disipar los fantasmas de una crisis de liquidez mayor. La narrativa oficial busca proyectar control absoluto y confianza en un sistema financiero bajo constante presión por el sector ladrillo y el endeudamiento local.\n\nEl punto ciego reside en que estas promesas recurrentes reflejan la fragilidad subyacente de un modelo económico que ya no depende de ajustes orgánicos, sino de intervenciones estatales masivas y opacas para evitar el colapso.\n\n¿Hasta qué punto puede Pekín seguir conteniendo la presión estructural sin sacrificar el crecimiento a largo plazo? \n\n#EconomíaGlobal #China #BancosCentrales #PuntoCiego",
+        "telegram": "<b>EL BANCO CENTRAL DE CHINA BLINDA LOS MERCADOS FINANCIEROS</b>\n\n• <b>Qué ocurrió:</b> La máxima autoridad monetaria de China emitió un compromiso oficial para garantizar la estabilidad de los mercados financieros ante la creciente volatilidad.\n• <b>Por qué importa:</b> Revela la vulnerabilidad interna frente a la presión de la deuda y la falta de confianza de los inversores en la recuperación económica del gigante asiático.\n• <b>Qué sigue:</b> Se esperan inyecciones directas de liquidez y controles más estrictos sobre los flujos de capital para evitar desajustes sistémicos.",
+        "bluesky": "El banco central de China promete estabilidad financiera, pero el trasfondo expone la urgencia por contener una deuda insostenible sin perder el control del capital. #PuntoCiego #EconomíaGlobal",
+        "linkedIn": "La reciente directriz del banco central de China para estabilizar sus mercados financieros pone de relieve los riesgos sistémicos derivados del apalancamiento estructural y la debilidad en sectores clave como el inmobiliario. Para los inversores institucionales y los gestores de riesgo, este tipo de intervenciones no resuelven los desequilibrios fundamentales, sino que trasladan el costo operativo hacia mecanismos de control estatal más rígidos. Monitorear la liquidez interna y la estabilidad del yuan será determinante para calibrar el verdadero impacto en las cadenas globales de valor.\n\n#EconomíaGlobal #BancosCentrales #RiesgoPaís #PuntoCiego"
+      },
+      "article": {
+        "slug": "banco-central-china-promete-estabilidad-medio-aadx",
+        "title": "El banco central de China promete estabilidad en medio de la presión financiera",
+        "dek": "La máxima autoridad monetaria de Pekín refuerza su compromiso con los mercados ante la incertidumbre económica. Detrás de los anuncios de calma operan urgencias estructurales de gran escala.",
+        "keyFacts": [
+          "El Banco Popular de China emitió un compromiso formal para mantener la estabilidad de los mercados financieros.",
+          "La cobertura de este anuncio fue recogida por plataformas financieras como TradingView y MarketScreener España.",
+          "El foco de las autoridades se centra en contener la volatilidad en un entorno de tensiones sobre la liquidez."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "Según la información difundida por TradingView y corroborada por MarketScreener España, el banco central de China ha emitido un compromiso directo para garantizar la estabilidad de los mercados financieros. La medida busca enviar una señal clara de control y previsibilidad a los inversores en un momento de tensión económica."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "Este tipo de declaraciones oficiales no ocurren en el vacío. Responden a la necesidad de Pekín de contener cualquier atisbo de desconfianza en sus mercados internos, los cuales arrastran el peso de desequilibrios prolongados en el sector inmobiliario y niveles elevados de endeudamiento corporativo y local."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "El análisis de Punto Ciego revela que, más allá de la intención tranquilizadora del comunicado, la repetición de estas promesas evidencia la profundidad de las vulnerabilidades estructurales. El banco central se ve obligado a intervenir constantemente para evitar que la falta de dinamismo económico derive en episodios agudos de volatilidad."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "En este tablero, el aparato estatal y los reguladores consolidan su rol como controladores únicos del ritmo financiero, evitando desplomes abruptos a corto plazo. Sin embargo, los inversores internacionales asumen una mayor incertidumbre regulatoria y la pérdida de transparencia sobre los riesgos reales del mercado chino.",
+              "Es fundamental observar cómo estas dinámicas impactan la confianza global y la asignación de capital extranjero en economías emergentes."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "Los próximos movimientos de política monetaria en Pekín y los datos reales de inyección de liquidez serán los indicadores definitivos para medir la eficacia de estas medidas de contención."
+            ]
+          }
+        ],
+        "tags": [
+          "China",
+          "BancosCentrales",
+          "Mercados",
+          "EconomíaGlobal",
+          "Finanzas"
+        ],
+        "sources": [
+          {
+            "name": "TradingView",
+            "title": "El banco central de China se compromete a mantener la estabilidad de los mercados financieros",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwZ3ZOa3ZDcmtlQ3ZEc0p4bWoyVllqbmVXTWt0NzAyS1RmNGxTQVB3ZlFfMWJIMUxWeTF0bFNkOTdmLXFPb2tKdXFfTTJ1YlI5TU9PUVc1ck5FdmhwczQzRlZZVk9qeWpxZGpTbVU1NTA1Vl9LNEN4Qg?oc=5"
+          },
+          {
+            "name": "MarketScreener España",
+            "title": "El banco central de China se compromete a mantener la estabilidad de los mercados financieros",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOWRWMm5oNkQ4T0FZYXpTOGs1RTRSR2MyNXQ4Q3lDby12NzVHS3B1Rkw5T3VMQnQwb3JyTGtwU21uT2tBTElDLWtBdjRPR3QxeDQ3ZVpkaEVaSDFRNFNEU0dWYjh2S3laQ295NE1HRUt1a19lZVRlSjNQclZiOXNTeExrT3FpR3dyS1E0bGtTV1lXcVFDOXR3dmNGakFHSXhyQkpDdG1VY05ya0o0MFRQeHFDUHZ2VUxvUlFMYTFQWmdITE1rTXlrd1FxWWNraEY0dXNGWng3T1BhRjVFNmNPZTFwUQ?oc=5"
+          },
+          {
+            "name": "El Universo",
+            "title": "Un incidente de seguridad compromete datos de clientes de Iberia",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYXVVa1NGb0dydGE1eXNULTNjcURxbFcxQjBQcHduNVM4WGd0dnR2YkRzRWlHS2NEZm4wZ2NnX3drb0EzbXNLaU1vdDNhQnlfbm5lOWFiSWdnR2lNYW1MZmtxR1lrS21ERElzbmwwNDcxeUdDMXAyNHZBSVlPS2xvVmlPMjJ3eDU4dmtSV3F3QXZQVjJIM19mRzRpUUpuNi11OTVTZzRTbmhBaEZJSm5yRTZJTXNXamExWGfSAc4BQVVfeXFMTTRnbEdISUUwRTA4cTVoV3VhVEJOWF9FblEwTXNiTWVPS05hSEtJWm5xaGRPeDBoUmtGRWZvWjFFTUs3SDRsMVhpcy1CbjVydUg2eldYQ1pCUlh5MTdqcjVqMzNSYmVrSmhhV3dxY0J0U2p2UkFLYW5YUDBnMHVFaTk1NjRXTy16QmxEZWVEVnR5VWE4UXluVTVfc25qQ2tuSVByVlVVVkZ3MVFSMHNmMGNSWFJYcmlQRTdrd29wUmwxeFRZMGZRWjlXNnBHOVE?oc=5"
+          }
+        ],
+        "wordCount": 267
+      },
+      "videoScript": {
+        "hook": "El banco central de china acaba de lanzar una promesa desesperada",
+        "beats": [
+          "La máxima autoridad monetaria prometió mantener la estabilidad a toda costa",
+          "La narrativa oficial habla de control absoluto y mercados firmes",
+          "Lo que nadie dice es que buscan evitar un colapso masivo de deuda interna"
+        ],
+        "close": "Lee el análisis completo en el enlace del perfil"
+      },
+      "rawImageUrl": "https://s03.s3c.es/imag/_v0/1200x655/c/c/1/PBOC-banco-central-china-istock.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-26T03:09:59.500Z",
+      "cardImageUrl": "/news-cards/news-vvlkkep3m-1798254599501.jpg",
+      "reelCoverUrl": "/news-cards/news-vvlkkep3m-1798254600143-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-vvlkkep3m-1798254600743-ig.jpg"
+    },
+    "channels": {
+      "facebook": false,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": false,
+      "mastodon": false,
+      "threads": false,
+      "youtube": false
+    },
+    "scheduledFor": "2026-12-26T23:00:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-26T13:31:21.445Z",
+    "igDeferred": true
   }
 ]
