@@ -646,9 +646,37 @@
     "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
     "https://www.europapress.es/internacional/noticia-cuatro-provincias-rdc-cumplen-42-dias-nuevos-casos-ebola-mientras-brote-roza-7000-muertos-20261225113744.html",
     "https://es.euronews.com/2026/12/25/una-navidad-en-las-ruinas-de-doble-terremoto-en-venezuela-el-silencio-se-corta-con-el-llan",
-    "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas"
+    "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUjFiSDdxZ1NGSmJrX0h4RW9VUGw0WVAtSzN4OEFtTjBZMkNfSjR4Tk9NV2RwSWxWa2QyeWpyV2VSQ2ZfUHJvcnIwSjRkOTdGQy1nRXd3MENEb04zNkRoZUhKcjY1RUpWX0FTZ3Y4TlJsN1VfU3VfcHhVTHZFWlFkTzNieVBLVUdEWXc?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "MOSCÚ MANTIENE TREGUA FORMAL MIENTRAS DENUNCIA ACOSO MILITAR UCRANIANO",
+      "normalizedTokens": [
+        "moscu",
+        "mantiene",
+        "tregua",
+        "formal",
+        "mientras",
+        "denuncia",
+        "acoso",
+        "militar",
+        "ucraniano"
+      ],
+      "date": "2026-12-26T00:03:43.703Z"
+    },
+    {
+      "title": "El Kremlin dice que el alto el fuego con Ucrania sigue vigente",
+      "normalizedTokens": [
+        "kremlin",
+        "alto",
+        "fuego",
+        "ucrania",
+        "sigue",
+        "vigente"
+      ],
+      "date": "2026-12-26T00:03:43.701Z"
+    },
     {
       "title": "LÍDERES DE IA PIDEN PAUSA TRAS FALLOS EN PRUEBAS DE SEGURIDAD",
       "normalizedTokens": [
@@ -7546,31 +7574,6 @@
         "eeuu"
       ],
       "date": "2026-12-04T23:56:45.708Z"
-    },
-    {
-      "title": "MERCADO AJUSTA EXPECTATIVAS DE INFLACIÓN Y DÓLAR EN ARGENTINA",
-      "normalizedTokens": [
-        "mercado",
-        "ajusta",
-        "expectativas",
-        "inflacion",
-        "dolar",
-        "argentina"
-      ],
-      "date": "2026-12-04T23:04:40.761Z"
-    },
-    {
-      "title": "Inflación de Argentina terminaría 2026 en 31,1%: encuesta banco central",
-      "normalizedTokens": [
-        "inflacion",
-        "argentina",
-        "terminaria",
-        "2026",
-        "encuesta",
-        "banco",
-        "central"
-      ],
-      "date": "2026-12-04T23:04:40.759Z"
     }
   ]
 }

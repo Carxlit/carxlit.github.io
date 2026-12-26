@@ -1,9 +1,4 @@
 {
-  "69422ce2cda9e4c0:ebhz6h9ln": {
-    "relevant": false,
-    "reason": "La imagen muestra las consecuencias de un incendio en África Occidental (evidenciado por la vestimenta tradicional de la persona) y no en Phuket, Tailandia.",
-    "at": "2026-11-16T05:34:31.968Z"
-  },
   "e7c647d8ab229f76:ebhz6h9ln": {
     "relevant": true,
     "reason": "La imagen muestra bomberos respondiendo a un incendio en un edificio comercial en Tailandia, lo cual ilustra adecuadamente la noticia sobre el siniestro y las operaciones de emerge",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "La imagen muestra una calle y un vehículo estacionado detrás de una reja, lo cual no tiene relación con el desarrollo de inteligencia artificial ni con Dario Amodei, Sam Altman o E",
     "at": "2026-12-25T23:05:25.270Z"
+  },
+  "464136727c999c73:nziuwsoda": {
+    "relevant": true,
+    "reason": "La imagen muestra a funcionarios del Kremlin (Yuri Ushakov y Dmitry Peskov), lo cual es relevante para una noticia sobre los anuncios y declaraciones oficiales del gobierno ruso re",
+    "at": "2026-12-26T00:03:41.393Z"
   }
 }
