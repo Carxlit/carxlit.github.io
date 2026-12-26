@@ -651,9 +651,35 @@
     "https://www.eltiempo.com/mundo/africa/entrega-de-alimentos-navidenos-termina-en-tragedia-estampida-humana-deja-19-muertos-y-12-heridos-en-nigeria-testigo-relata-lo-sucedido-3611930",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwZ3ZOa3ZDcmtlQ3ZEc0p4bWoyVllqbmVXTWt0NzAyS1RmNGxTQVB3ZlFfMWJIMUxWeTF0bFNkOTdmLXFPb2tKdXFfTTJ1YlI5TU9PUVc1ck5FdmhwczQzRlZZVk9qeWpxZGpTbVU1NTA1Vl9LNEN4Qg?oc=5",
-    "https://www.france24.com/es/am%C3%A9rica-latina/20261226-per%C3%BA-letal-alud-deja-ya-m%C3%A1s-de-70-muertos-otros-derrumbes-mantienen-varados-a-cientos-de-personas"
+    "https://www.france24.com/es/am%C3%A9rica-latina/20261226-per%C3%BA-letal-alud-deja-ya-m%C3%A1s-de-70-muertos-otros-derrumbes-mantienen-varados-a-cientos-de-personas",
+    "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "OCHO MUERTOS EN MINA ILEGAL DE MEGHALAYA",
+      "normalizedTokens": [
+        "ocho",
+        "muertos",
+        "mina",
+        "ilegal",
+        "meghalaya"
+      ],
+      "date": "2026-12-26T06:16:48.444Z"
+    },
+    {
+      "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+      "normalizedTokens": [
+        "india",
+        "news",
+        "killed",
+        "explosion",
+        "illegal",
+        "meghalaya",
+        "coal",
+        "mine"
+      ],
+      "date": "2026-12-26T06:16:48.436Z"
+    },
     {
       "title": "ACTUALIZACIÓN: ALUD EN PERÚ DEJA 73 FALLECIDOS",
       "normalizedTokens": [
@@ -7555,30 +7581,6 @@
         "kyiv"
       ],
       "date": "2026-12-05T06:02:16.023Z"
-    },
-    {
-      "title": "INCENDIO EN TÚNEL DE FUJIAN DEJA 26 MUERTOS EN CHINA",
-      "normalizedTokens": [
-        "incendio",
-        "tunel",
-        "fujian",
-        "deja",
-        "muertos",
-        "china"
-      ],
-      "date": "2026-12-05T05:32:00.908Z"
-    },
-    {
-      "title": "Incendio en un túnel vial causa 26 muertos en el este de China",
-      "normalizedTokens": [
-        "incendio",
-        "tunel",
-        "vial",
-        "causa",
-        "muertos",
-        "china"
-      ],
-      "date": "2026-12-05T05:32:00.905Z"
     }
   ]
 }
