@@ -1,9 +1,4 @@
 {
-  "062bee6c72cd6464:bkxfl4fjb": {
-    "relevant": false,
-    "reason": "La imagen muestra un barco encallado o partido en el mar (Castillo de S...), completamente ajeno a una recompensa para proteger infraestructura hidráulica o a la plaga de mejillone",
-    "at": "2026-11-16T13:21:37.336Z"
-  },
   "d4d1c34fa7884ce2:bkxfl4fjb": {
     "relevant": false,
     "reason": "La imagen se refiere a normativas de bioseguridad en Galápagos (Ecuador) y no a la infraestructura hidráulica de Estados Unidos.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra las labores de rescate y el lodo tras los deslizamientos en Ecuador.",
     "at": "2026-12-26T06:49:53.840Z"
+  },
+  "e6e0168bac8f7a71:u2opcyp06": {
+    "relevant": true,
+    "reason": "Muestra un lanzagranadas MK47 de fabricación estadounidense recibido por las fuerzas militares en Kosovo.",
+    "at": "2026-12-26T12:42:31.503Z"
   }
 }

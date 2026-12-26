@@ -654,9 +654,35 @@
     "https://www.france24.com/es/am%C3%A9rica-latina/20261226-per%C3%BA-letal-alud-deja-ya-m%C3%A1s-de-70-muertos-otros-derrumbes-mantienen-varados-a-cientos-de-personas",
     "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
     "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss"
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbi1NQnhNVVF1TzZGbDljQ0FwbEVFMU5KWWtZTHhOOTdkTFlGSjVjNkw4WUxaRVFrdXpKRktYMEFQbE1FQmN0STk5NTMyX092dmQxQjNmWFZLNGNRdkN5NVItbDJWLURxSUN6X3Vmd1VUYWtCMURpVl9xTkp5ZjhDQ3JjMmI1N3dxMDhDVEdQcXVrMzFt?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "KOSOVO ACELERA SU REARME MILITAR CON ARMAMENTO ESTADOUNIDENSE",
+      "normalizedTokens": [
+        "kosovo",
+        "acelera",
+        "rearme",
+        "militar",
+        "armamento",
+        "estadounidense"
+      ],
+      "date": "2026-12-26T12:42:35.192Z"
+    },
+    {
+      "title": "Las FSK reciben miles de fusiles Colt y cientos de lanzagranadas",
+      "normalizedTokens": [
+        "fsk",
+        "reciben",
+        "miles",
+        "fusiles",
+        "colt",
+        "cientos",
+        "lanzagranadas"
+      ],
+      "date": "2026-12-26T12:42:35.190Z"
+    },
     {
       "title": "ESTAMPIDA EN REPARTO DE ALIMENTOS EN NIGERIA DEJA 19 MUERTOS",
       "normalizedTokens": [
@@ -7551,34 +7577,6 @@
         "demora"
       ],
       "date": "2026-12-05T12:17:28.579Z"
-    },
-    {
-      "title": "HOMENAJE EN FRANCIA REVELA LA FRACTURA SOBRE EL RACISMO ESTRUCTURAL",
-      "normalizedTokens": [
-        "homenaje",
-        "francia",
-        "revela",
-        "fractura",
-        "racismo",
-        "estructural"
-      ],
-      "date": "2026-12-05T11:24:28.384Z"
-    },
-    {
-      "title": "La presencia del partido de Le Pen en el homenaje a las víctimas del atentado racista de Trappes indigna a los familiares",
-      "normalizedTokens": [
-        "presencia",
-        "partido",
-        "pen",
-        "homenaje",
-        "victimas",
-        "atentado",
-        "racista",
-        "trappes",
-        "indigna",
-        "familiares"
-      ],
-      "date": "2026-12-05T11:24:28.382Z"
     }
   ]
 }
