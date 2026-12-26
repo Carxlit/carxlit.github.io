@@ -658,6 +658,38 @@
   ],
   "processedSignatures": [
     {
+      "title": "ESTAMPIDA EN REPARTO DE ALIMENTOS EN NIGERIA DEJA 19 MUERTOS",
+      "normalizedTokens": [
+        "estampida",
+        "reparto",
+        "alimentos",
+        "nigeria",
+        "deja",
+        "muertos"
+      ],
+      "date": "2026-12-26T11:05:26.755Z"
+    },
+    {
+      "title": "Entrega de alimentos navideños termina en tragedia: estampida humana deja 19 muertos y 12 heridos en Nigeria; testigo relata lo sucedido",
+      "normalizedTokens": [
+        "entrega",
+        "alimentos",
+        "navidenos",
+        "termina",
+        "tragedia",
+        "estampida",
+        "humana",
+        "deja",
+        "muertos",
+        "heridos",
+        "nigeria",
+        "testigo",
+        "relata",
+        "sucedido"
+      ],
+      "date": "2026-12-26T11:05:26.752Z"
+    },
+    {
       "title": "DIECISIETE MUERTOS POR DESLAVES E INUNDACIONES EN ECUADOR",
       "normalizedTokens": [
         "diecisiete",
@@ -7547,36 +7579,6 @@
         "familiares"
       ],
       "date": "2026-12-05T11:24:28.382Z"
-    },
-    {
-      "title": "MILITANTES SECUETRAN TRABAJADORES EN MINA REKO DIQ PAKISTÁN",
-      "normalizedTokens": [
-        "militantes",
-        "secuetran",
-        "trabajadores",
-        "mina",
-        "reko",
-        "diq",
-        "pakistan"
-      ],
-      "date": "2026-12-05T06:46:33.731Z"
-    },
-    {
-      "title": "At least 30 hostages taken at Canadian-run Reko Diq copper-gold mine in Pakistan",
-      "normalizedTokens": [
-        "least",
-        "hostages",
-        "taken",
-        "canadian",
-        "run",
-        "reko",
-        "diq",
-        "copper",
-        "gold",
-        "mine",
-        "pakistan"
-      ],
-      "date": "2026-12-05T06:46:33.729Z"
     }
   ]
 }
