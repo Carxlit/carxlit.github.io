@@ -1,0 +1,70 @@
+name: Dato Oculto - Reel Diario Animado
+
+on:
+  schedule:
+    # 1 vez al día a las 23:05 UTC = 18:05 hora de Bogotá (dentro de la franja 18:00-21:00)
+    - cron: '5 23 * * *'
+  workflow_dispatch:
+    inputs:
+      script_path:
+        description: 'Ruta del guion JSON a renderizar'
+        required: false
+        default: 'dato-oculto/examples/cleopatra-iphone.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dato-oculto-daily
+  cancel-in-progress: false
+
+jobs:
+  reel-diario:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      # Compuerta de aprobación: por defecto false (queda en cola hasta aprobación de Carlos)
+      DATO_OCULTO_AUTO_PUBLISH: ${{ vars.DATO_OCULTO_AUTO_PUBLISH || 'false' }}
+      DATO_OCULTO_IG_USER_ID: ${{ vars.DATO_OCULTO_IG_USER_ID }}
+      DATO_OCULTO_IG_ACCESS_TOKEN: ${{ secrets.DATO_OCULTO_IG_ACCESS_TOKEN }}
+      # Clips IA desactivados por defecto (nunca bloquean el Reel diario)
+      HERO_CLIP_ENABLED: 'false'
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias Node
+        run: npm ci --no-fund --no-audit
+
+      - name: Instalar Edge TTS, ffmpeg y fuentes
+        run: |
+          pip install --quiet --disable-pip-version-check edge-tts
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+
+      - name: Renderizar y encolar Reel diario
+        run: npx tsx dato-oculto/src/cli/daily-pipeline.ts produce "${{ github.event.inputs.script_path || 'dato-oculto/examples/cleopatra-iphone.json' }}"
+
+      - name: Subir artefacto para revisión de Carlos
+        uses: actions/upload-artifact@v4
+        with:
+          name: dato-oculto-reel-${{ github.run_number }}
+          path: |
+            output/*/reel.mp4
+            output/*/cover.jpg
+            output/*/caption.txt
+          retention-days: 7
+
+      - name: Despachar solo si está aprobado y en franja 18:00-21:00 Bogotá
+        run: npx tsx dato-oculto/src/cli/daily-pipeline.ts dispatch

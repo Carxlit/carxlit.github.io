@@ -1,0 +1,140 @@
+{
+  "id": "cleopatra-iphone-2491-vs-2075",
+  "titulo": "Cleopatra vivió más cerca del iPhone que de las Pirámides",
+  "cifraHeroe": "2.491 vs 2.075 AÑOS",
+  "subtituloHeroe": "Pirámide de Guiza · Cleopatra · Primer iPhone",
+  "fuente": {
+    "nombre": "Wikidata / Wikipedia ES",
+    "anio": 2026,
+    "url": "https://es.wikipedia.org/wiki/Cleopatra",
+    "valorVerificado": 2491,
+    "unidad": "años"
+  },
+  "preguntaBinaria": "¿Creías que Cleopatra y las pirámides eran de la misma época: SÍ o NO?",
+  "hashtags": [
+    "#DatoOculto",
+    "#Cleopatra",
+    "#Historia",
+    "#Curiosidades",
+    "#SabiasQue"
+  ],
+  "velocidadVoz": "+24%",
+  "escenas": [
+    {
+      "rol": "gancho",
+      "texto": "Cleopatra vivió más cerca del primer iPhone que de la Gran Pirámide de Guiza.",
+      "emocion": "sorpresa",
+      "gesto": "senalar",
+      "prop": "smartphone",
+      "fondo": "desierto",
+      "cifraHeroe": "2.491 vs 2.075 AÑOS",
+      "subtituloHeroe": "Paradoja histórica real"
+    },
+    {
+      "rol": "open_loop",
+      "texto": "Suena imposible, ¿verdad? Tu cerebro mete todo Egipto antiguo en el mismo cajón.",
+      "emocion": "duda",
+      "gesto": "encogerse",
+      "prop": "cerebro",
+      "fondo": "historia"
+    },
+    {
+      "rol": "open_loop",
+      "texto": "Pero mira las fechas reales, porque esta resta rompe tu línea del tiempo.",
+      "emocion": "asombro",
+      "gesto": "linterna",
+      "prop": "reloj",
+      "fondo": "historia"
+    },
+    {
+      "rol": "metafora",
+      "texto": "Imagina que toda la historia de Egipto es una película de tres horas y tú crees que todo pasa en la misma escena.",
+      "emocion": "duda",
+      "gesto": "contar",
+      "prop": "reloj",
+      "fondo": "historia",
+      "cifraHeroe": "2.491 vs 2.075 AÑOS",
+      "subtituloHeroe": "El engaño de la memoria"
+    },
+    {
+      "rol": "metafora",
+      "texto": "La Gran Pirámide se terminó hacia el año 2560 a. C., un pasado brutalmente lejano.",
+      "emocion": "serio",
+      "gesto": "senalar",
+      "prop": "piramide",
+      "fondo": "desierto",
+      "cifraHeroe": "2560 a. C.",
+      "subtituloHeroe": "Construcción de la Gran Pirámide"
+    },
+    {
+      "rol": "metafora",
+      "texto": "Cleopatra nació en el 69 a. C. Para ella, esa pirámide ya era una ruina milenaria y misteriosa.",
+      "emocion": "asombro",
+      "gesto": "contar",
+      "prop": "linea_tiempo",
+      "fondo": "desierto",
+      "cifraHeroe": "2.491 AÑOS",
+      "subtituloHeroe": "De la Pirámide al nacimiento de Cleopatra"
+    },
+    {
+      "rol": "giro",
+      "texto": "Entre la pirámide y Cleopatra pasaron exactamente 2.491 años de historia acumulada.",
+      "emocion": "sorpresa",
+      "gesto": "senalar",
+      "prop": "grafico_barras",
+      "fondo": "laboratorio",
+      "cifraHeroe": "2.491 AÑOS",
+      "subtituloHeroe": "Pirámide → Cleopatra"
+    },
+    {
+      "rol": "giro",
+      "texto": "En cambio, desde Cleopatra hasta el primer iPhone en 2007 solo pasaron 2.075 años.",
+      "emocion": "asombro",
+      "gesto": "senalar",
+      "prop": "smartphone",
+      "fondo": "ciudad",
+      "cifraHeroe": "2.075 AÑOS",
+      "subtituloHeroe": "Cleopatra → Primer iPhone (2007)"
+    },
+    {
+      "rol": "ejemplo",
+      "texto": "Incluso el alunizaje de 1969 ocurrió más cerca de Cleopatra que la pirámide cuando ella gobernaba.",
+      "emocion": "sorpresa",
+      "gesto": "linterna",
+      "prop": "globo",
+      "fondo": "espacio",
+      "cifraHeroe": "416 AÑOS MÁS CERCA",
+      "subtituloHeroe": "Del iPhone que de Guiza"
+    },
+    {
+      "rol": "ejemplo",
+      "texto": "Es decir, hoy te separan menos años de Cleopatra que los que la separaban a ella de los obreros de Guiza.",
+      "emocion": "risa",
+      "gesto": "contar",
+      "prop": "animal",
+      "fondo": "naturaleza",
+      "cifraHeroe": "2.491 vs 2.075 AÑOS",
+      "subtituloHeroe": "Tu línea temporal engañada"
+    },
+    {
+      "rol": "pregunta",
+      "texto": "Ahora dime sin mentir: ¿creías que eran de la misma época, sí o no?",
+      "emocion": "risa",
+      "gesto": "encogerse",
+      "prop": "cerebro",
+      "fondo": "abstracto",
+      "cifraHeroe": "¿SÍ O NO?",
+      "subtituloHeroe": "Comenta tu respuesta abajo"
+    },
+    {
+      "rol": "cierre",
+      "texto": "Síguenos: mañana, otra cifra que no viste.",
+      "emocion": "risa",
+      "gesto": "linterna",
+      "prop": "ninguno",
+      "fondo": "historia",
+      "cifraHeroe": "2.491 vs 2.075 AÑOS",
+      "subtituloHeroe": "@datooculto.global"
+    }
+  ]
+}

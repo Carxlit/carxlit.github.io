@@ -1,0 +1,24 @@
+{
+  "name": "dato-oculto-engine",
+  "version": "1.0.0",
+  "description": "Motor de animación 2D reutilizable para Reels diarios de @datooculto.global (familia Punto Ciego)",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "vitest run",
+    "render:example": "tsx src/cli/render-reel.ts --input examples/cleopatra-iphone.json --output output/cleopatra-iphone",
+    "render": "tsx src/cli/render-reel.ts",
+    "daily:produce": "tsx src/cli/daily-pipeline.ts produce",
+    "daily:dispatch": "tsx src/cli/daily-pipeline.ts dispatch"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
