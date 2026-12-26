@@ -1,9 +1,4 @@
 {
-  "d4d1c34fa7884ce2:bkxfl4fjb": {
-    "relevant": false,
-    "reason": "La imagen se refiere a normativas de bioseguridad en Galápagos (Ecuador) y no a la infraestructura hidráulica de Estados Unidos.",
-    "at": "2026-11-16T13:21:42.383Z"
-  },
   "e39ef9a8bbcb7d77:c7ajyzdg6": {
     "relevant": true,
     "reason": "Representa a Vladimir Putin junto a elementos visuales de aviación, supermercados y redes de servidores relacionados con el sabotaje híbrido en Europa.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra un lanzagranadas MK47 de fabricación estadounidense recibido por las fuerzas militares en Kosovo.",
     "at": "2026-12-26T12:42:31.503Z"
+  },
+  "3c66dec99a722227:63djaeaft": {
+    "relevant": true,
+    "reason": "El barco en la imagen es el USS Hershel Woody Williams, la misma embarcación mencionada en el contexto sobre el despliegue naval frente a Cuba.",
+    "at": "2026-12-26T23:04:42.203Z"
   }
 }

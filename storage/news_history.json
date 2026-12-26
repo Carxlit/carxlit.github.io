@@ -655,9 +655,38 @@
     "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
     "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbi1NQnhNVVF1TzZGbDljQ0FwbEVFMU5KWWtZTHhOOTdkTFlGSjVjNkw4WUxaRVFrdXpKRktYMEFQbE1FQmN0STk5NTMyX092dmQxQjNmWFZLNGNRdkN5NVItbDJWLURxSUN6X3Vmd1VUYWtCMURpVl9xTkp5ZjhDQ3JjMmI1N3dxMDhDVEdQcXVrMzFt?oc=5"
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbi1NQnhNVVF1TzZGbDljQ0FwbEVFMU5KWWtZTHhOOTdkTFlGSjVjNkw4WUxaRVFrdXpKRktYMEFQbE1FQmN0STk5NTMyX092dmQxQjNmWFZLNGNRdkN5NVItbDJWLURxSUN6X3Vmd1VUYWtCMURpVl9xTkp5ZjhDQ3JjMmI1N3dxMDhDVEdQcXVrMzFt?oc=5",
+    "https://www.clarin.com/mundo/cuba-medio-crecientes-rumores-invasion-avistan-buque-guerra-eeuu-frente-isla_0_1r3EIVsVOJ.html"
   ],
   "processedSignatures": [
+    {
+      "title": "DESPLIEGUE NAVAL DE ESTADOS UNIDOS FRENTE A CUBA",
+      "normalizedTokens": [
+        "despliegue",
+        "naval",
+        "estados",
+        "unidos",
+        "frente",
+        "cuba"
+      ],
+      "date": "2026-12-26T23:04:45.999Z"
+    },
+    {
+      "title": "Cuba: en medio de crecientes rumores de invasión, avistan un buque de guerra de EE.UU. frente a la isla",
+      "normalizedTokens": [
+        "cuba",
+        "medio",
+        "crecientes",
+        "rumores",
+        "invasion",
+        "avistan",
+        "buque",
+        "guerra",
+        "frente",
+        "isla"
+      ],
+      "date": "2026-12-26T23:04:45.988Z"
+    },
     {
       "title": "EL BANCO CENTRAL DE CHINA BLINDA LOS MERCADOS FINANCIEROS",
       "normalizedTokens": [
@@ -7544,34 +7573,6 @@
         "encanta"
       ],
       "date": "2026-12-05T23:05:02.457Z"
-    },
-    {
-      "title": "BANCOS CENTRALES COMPRAN 40 TONELADAS DE ORO CON CHINA AL FRENTE",
-      "normalizedTokens": [
-        "bancos",
-        "centrales",
-        "compran",
-        "toneladas",
-        "oro",
-        "china",
-        "frente"
-      ],
-      "date": "2026-12-05T13:23:24.554Z"
-    },
-    {
-      "title": "Bancos centrales globales compran 40 toneladas de oro en octubre, China lidera",
-      "normalizedTokens": [
-        "bancos",
-        "centrales",
-        "globales",
-        "compran",
-        "toneladas",
-        "oro",
-        "octubre",
-        "china",
-        "lidera"
-      ],
-      "date": "2026-12-05T13:23:24.552Z"
     }
   ]
 }
