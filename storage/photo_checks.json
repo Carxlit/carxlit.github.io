@@ -1,9 +1,4 @@
 {
-  "e7c647d8ab229f76:ebhz6h9ln": {
-    "relevant": true,
-    "reason": "La imagen muestra bomberos respondiendo a un incendio en un edificio comercial en Tailandia, lo cual ilustra adecuadamente la noticia sobre el siniestro y las operaciones de emerge",
-    "at": "2026-11-16T05:35:04.672Z"
-  },
   "599c693bfa0e752b:k60ecx7te": {
     "relevant": true,
     "reason": "Muestra a los servicios de emergencia y rescate trabajando en la escena de un grave incendio nocturno frente a un edificio destruido por el fuego en Tailandia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a funcionarios del Kremlin (Yuri Ushakov y Dmitry Peskov), lo cual es relevante para una noticia sobre los anuncios y declaraciones oficiales del gobierno ruso re",
     "at": "2026-12-26T00:03:41.393Z"
+  },
+  "976c0fb61fe9452d:xtcf0xl0x": {
+    "relevant": true,
+    "reason": "La imagen muestra a un grupo de personas en Nigeria, contexto geográfico y social coherente con el evento de reparto de alimentos mencionado.",
+    "at": "2026-12-26T01:13:13.184Z"
   }
 }

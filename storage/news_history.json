@@ -647,9 +647,42 @@
     "https://www.europapress.es/internacional/noticia-cuatro-provincias-rdc-cumplen-42-dias-nuevos-casos-ebola-mientras-brote-roza-7000-muertos-20261225113744.html",
     "https://es.euronews.com/2026/12/25/una-navidad-en-las-ruinas-de-doble-terremoto-en-venezuela-el-silencio-se-corta-con-el-llan",
     "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUjFiSDdxZ1NGSmJrX0h4RW9VUGw0WVAtSzN4OEFtTjBZMkNfSjR4Tk9NV2RwSWxWa2QyeWpyV2VSQ2ZfUHJvcnIwSjRkOTdGQy1nRXd3MENEb04zNkRoZUhKcjY1RUpWX0FTZ3Y4TlJsN1VfU3VfcHhVTHZFWlFkTzNieVBLVUdEWXc?oc=5"
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUjFiSDdxZ1NGSmJrX0h4RW9VUGw0WVAtSzN4OEFtTjBZMkNfSjR4Tk9NV2RwSWxWa2QyeWpyV2VSQ2ZfUHJvcnIwSjRkOTdGQy1nRXd3MENEb04zNkRoZUhKcjY1RUpWX0FTZ3Y4TlJsN1VfU3VfcHhVTHZFWlFkTzNieVBLVUdEWXc?oc=5",
+    "https://www.eltiempo.com/mundo/africa/entrega-de-alimentos-navidenos-termina-en-tragedia-estampida-humana-deja-19-muertos-y-12-heridos-en-nigeria-testigo-relata-lo-sucedido-3611930"
   ],
   "processedSignatures": [
+    {
+      "title": "ESTAMPIDA EN REPARTO DE ALIMENTOS EN NIGERIA DEJA 19 MUERTOS",
+      "normalizedTokens": [
+        "estampida",
+        "reparto",
+        "alimentos",
+        "nigeria",
+        "deja",
+        "muertos"
+      ],
+      "date": "2026-12-26T01:13:15.738Z"
+    },
+    {
+      "title": "Entrega de alimentos navideños termina en tragedia: estampida humana deja 19 muertos y 12 heridos en Nigeria; testigo relata lo sucedido",
+      "normalizedTokens": [
+        "entrega",
+        "alimentos",
+        "navidenos",
+        "termina",
+        "tragedia",
+        "estampida",
+        "humana",
+        "deja",
+        "muertos",
+        "heridos",
+        "nigeria",
+        "testigo",
+        "relata",
+        "sucedido"
+      ],
+      "date": "2026-12-26T01:13:15.734Z"
+    },
     {
       "title": "MOSCÚ MANTIENE TREGUA FORMAL MIENTRAS DENUNCIA ACOSO MILITAR UCRANIANO",
       "normalizedTokens": [
@@ -7549,31 +7582,6 @@
         "familiares"
       ],
       "date": "2026-12-05T00:53:26.724Z"
-    },
-    {
-      "title": "LA INTELIGENCIA ARTIFICIAL FRENA EL EMPLEO JUVENIL EN ESTADOS UNIDOS",
-      "normalizedTokens": [
-        "inteligencia",
-        "artificial",
-        "frena",
-        "empleo",
-        "juvenil",
-        "estados",
-        "unidos"
-      ],
-      "date": "2026-12-04T23:56:45.711Z"
-    },
-    {
-      "title": "La inteligencia artificial transforma el mercado laboral en EEUU",
-      "normalizedTokens": [
-        "inteligencia",
-        "artificial",
-        "transforma",
-        "mercado",
-        "laboral",
-        "eeuu"
-      ],
-      "date": "2026-12-04T23:56:45.708Z"
     }
   ]
 }
