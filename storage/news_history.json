@@ -650,9 +650,38 @@
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUjFiSDdxZ1NGSmJrX0h4RW9VUGw0WVAtSzN4OEFtTjBZMkNfSjR4Tk9NV2RwSWxWa2QyeWpyV2VSQ2ZfUHJvcnIwSjRkOTdGQy1nRXd3MENEb04zNkRoZUhKcjY1RUpWX0FTZ3Y4TlJsN1VfU3VfcHhVTHZFWlFkTzNieVBLVUdEWXc?oc=5",
     "https://www.eltiempo.com/mundo/africa/entrega-de-alimentos-navidenos-termina-en-tragedia-estampida-humana-deja-19-muertos-y-12-heridos-en-nigeria-testigo-relata-lo-sucedido-3611930",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwZ3ZOa3ZDcmtlQ3ZEc0p4bWoyVllqbmVXTWt0NzAyS1RmNGxTQVB3ZlFfMWJIMUxWeTF0bFNkOTdmLXFPb2tKdXFfTTJ1YlI5TU9PUVc1ck5FdmhwczQzRlZZVk9qeWpxZGpTbVU1NTA1Vl9LNEN4Qg?oc=5"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwZ3ZOa3ZDcmtlQ3ZEc0p4bWoyVllqbmVXTWt0NzAyS1RmNGxTQVB3ZlFfMWJIMUxWeTF0bFNkOTdmLXFPb2tKdXFfTTJ1YlI5TU9PUVc1ck5FdmhwczQzRlZZVk9qeWpxZGpTbVU1NTA1Vl9LNEN4Qg?oc=5",
+    "https://www.france24.com/es/am%C3%A9rica-latina/20261226-per%C3%BA-letal-alud-deja-ya-m%C3%A1s-de-70-muertos-otros-derrumbes-mantienen-varados-a-cientos-de-personas"
   ],
   "processedSignatures": [
+    {
+      "title": "ACTUALIZACIÓN: ALUD EN PERÚ DEJA 73 FALLECIDOS",
+      "normalizedTokens": [
+        "actualizacion",
+        "alud",
+        "peru",
+        "deja",
+        "fallecidos"
+      ],
+      "date": "2026-12-26T05:02:06.559Z"
+    },
+    {
+      "title": "Perú: letal alud deja ya más de 70 muertos, otros derrumbes mantienen varados a cientos de personas",
+      "normalizedTokens": [
+        "peru",
+        "letal",
+        "alud",
+        "deja",
+        "mas",
+        "muertos",
+        "derrumbes",
+        "mantienen",
+        "varados",
+        "cientos",
+        "personas"
+      ],
+      "date": "2026-12-26T05:02:06.557Z"
+    },
     {
       "title": "EL BANCO CENTRAL DE CHINA BLINDA LOS MERCADOS FINANCIEROS",
       "normalizedTokens": [
@@ -7550,34 +7579,6 @@
         "china"
       ],
       "date": "2026-12-05T05:32:00.905Z"
-    },
-    {
-      "title": "BANCOS CENTRALES COMPRAN 40 TONELADAS DE ORO CON CHINA AL FRENTE",
-      "normalizedTokens": [
-        "bancos",
-        "centrales",
-        "compran",
-        "toneladas",
-        "oro",
-        "china",
-        "frente"
-      ],
-      "date": "2026-12-05T02:55:28.497Z"
-    },
-    {
-      "title": "Bancos centrales globales compran 40 toneladas de oro en octubre, China lidera",
-      "normalizedTokens": [
-        "bancos",
-        "centrales",
-        "globales",
-        "compran",
-        "toneladas",
-        "oro",
-        "octubre",
-        "china",
-        "lidera"
-      ],
-      "date": "2026-12-05T02:55:28.495Z"
     }
   ]
 }

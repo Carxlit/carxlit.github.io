@@ -1,9 +1,4 @@
 {
-  "f8a04bdfad5315d0:pzzctiijk": {
-    "relevant": true,
-    "reason": "La imagen muestra un cartel rasgado con el rostro de Yolanda Díaz, protagonista central de la noticia.",
-    "at": "2026-11-16T11:31:38.873Z"
-  },
   "afc1a7caf8d035f5:bqrr3k3o4": {
     "relevant": true,
     "reason": "Muestra billetes de dólar estadounidense, representando directamente la moneda sobre la cual trata la predicción del titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra el edificio de la sede del Banco Central de China, ilustrando directamente la institución protagonista del titular.",
     "at": "2026-12-26T03:09:57.765Z"
+  },
+  "0ae1c63933c97af6:9u0koudel": {
+    "relevant": true,
+    "reason": "La imagen muestra una zona inundada o afectada por deslizamientos y huaicos en Perú, lo cual ilustra visualmente las consecuencias de la emergencia descrita en el titular y el resu",
+    "at": "2026-12-26T05:02:02.487Z"
   }
 }
