@@ -18,7 +18,7 @@ import { collectReelImages, imageCredits } from '@/lib/news/news-images';
  *
  * Configuración (variables de entorno):
  *  REEL_PYTHON / PIPER_PYTHON  intérprete con `edge-tts` (y `piper-tts` para el respaldo)
- *  REEL_VOICE  voz de Edge (por defecto es-MX-JorgeNeural) · REEL_RATE velocidad (por defecto +8%)
+ *  REEL_VOICE  voz de Edge (por defecto es-MX-JorgeNeural) · REEL_RATE velocidad (por defecto +4%)
  *  REEL_CAPTIONS  estilo de subtítulos: box (por defecto, MAYÚSCULAS con recuadro rojo) o karaoke (palabra amarilla)
  *  PIPER_VOICE / PIPER_DATA_DIR  voz local de respaldo · FFMPEG_PATH binario de ffmpeg
  */
@@ -27,8 +27,8 @@ const W = 1080;
 const H = 1920;
 const FPS = 30;
 /** Respiro tras cada frase y cola final con el logo */
-const GAP_SECONDS = 0.3;
-const TAIL_SECONDS = 1.2;
+const GAP_SECONDS = 0.18;
+const TAIL_SECONDS = 0.8;
 /** Fundido entre escenas */
 const FADE_SECONDS = 0.3;
 
@@ -65,15 +65,49 @@ export function scriptFor(news: ProcessedNews): VideoScript {
     // Guiones antiguos llegaron en minúsculas: al menos mayúscula inicial en pantalla
     const cap = (s: string) => s.replace(FIRST_LOWER, (_m, p, c) => p + c.toLocaleUpperCase('es'));
     const v = news.videoScript;
-    return { hook: cap(v.hook), beats: v.beats.map(cap), close: cap(v.close || 'Lee el análisis completo en el enlace de nuestro perfil.') };
+    return { hook: cap(v.hook), beats: v.beats.map(cap), close: 'Síguenos: cada noche, una cifra que no te contaron.' };
   }
   const facts = (news.article?.keyFacts || []).filter(Boolean).slice(0, 3);
   const beats = facts.length >= 2 ? facts : [news.subHeadline, news.blindSpotAngle].filter(Boolean).slice(0, 3) as string[];
   return {
     hook: news.article?.title || sentenceCase(news.headline || 'Lo que los titulares no te cuentan'),
     beats: beats.length ? beats : [news.subHeadline || news.headline],
-    close: 'Lee el análisis completo en el enlace de nuestro perfil.',
+    close: 'Síguenos: cada noche, una cifra que no te contaron.',
   };
+}
+
+/** Cifra grande como se habla: 28000 → "28 mil", 34800 → "34 mil 800", 5000000000 → "5 mil millones" */
+function spokenNumber(n: number): string {
+  if (n >= 1_000_000_000) {
+    const head = Math.floor(n / 1_000_000_000);
+    const rest = n % 1_000_000_000;
+    return `${head} mil millones${rest ? ` ${spokenNumber(rest)}` : ''}`;
+  }
+  if (n >= 1_000_000) {
+    const head = Math.floor(n / 1_000_000);
+    const rest = n % 1_000_000;
+    return `${head} ${head === 1 ? 'millón' : 'millones'}${rest ? ` ${spokenNumber(rest)}` : ''}`;
+  }
+  if (n >= 1_000) {
+    const head = Math.floor(n / 1_000);
+    const rest = n % 1_000;
+    return `${head} mil${rest ? ` ${rest}` : ''}`;
+  }
+  return String(n);
+}
+
+/**
+ * Red de seguridad antes del TTS: las cifras con separador de miles ("28.000") o
+ * grandes sin formato ("28000") se dicen como se hablan ("28 mil"), no dígito a
+ * dígito. No toca años (1900–2099 sin separador), porcentajes ni decimales con coma.
+ */
+export function normalizeNumbersForSpeech(text: string): string {
+  return text
+    .replace(/\b\d{1,3}(?:\.\d{3})+\b(?!\s?%)/g, (m) => spokenNumber(Number(m.replace(/\./g, ''))))
+    .replace(/\b\d{4,}\b(?!\s?%)/g, (m) => {
+      const n = Number(m);
+      return n >= 1900 && n <= 2099 ? m : spokenNumber(n);
+    });
 }
 
 interface Word { t: number; text: string }
@@ -154,8 +188,8 @@ function narrateWithEdge(lines: string[], work: string): { wavs: string[]; marks
   const cfg = path.join(work, 'tts.json');
   fs.writeFileSync(cfg, JSON.stringify({
     voice: process.env.REEL_VOICE || 'es-MX-JorgeNeural',
-    rate: process.env.REEL_RATE || '+8%',
-    pitch: process.env.REEL_PITCH || '+0Hz',
+    rate: process.env.REEL_RATE || '+4%',
+    pitch: process.env.REEL_PITCH || '-2Hz',
     lines,
   }));
   const script = path.join(process.cwd(), 'scripts', 'reel_tts.py');
@@ -225,7 +259,7 @@ function chunkWords(words: Word[], sectionEnd: number) {
   };
   for (const w of words) {
     const len = cur.reduce((s, x) => s + x.text.length + 1, 0);
-    if (cur.length >= 3 || (cur.length && len + w.text.length > 18)) flush();
+    if (cur.length >= 2 || (cur.length && len + w.text.length > 14)) flush();
     cur.push(w);
     if (/[.,;:?!…]$/.test(w.text)) flush();
   }
@@ -282,7 +316,7 @@ function reelHtml(news: ProcessedNews, sections: Section[], total: number, photo
     }
     return `<section id="s${i}" class="scene close">
       <div class="logo">PUNTO<br>CIEGO<b>.</b></div><div class="rule"></div>
-      <div class="cta">LINK EN EL PERFIL</div><div class="site">${escapeHtml(site)}</div></section>`;
+      <div class="cta">SÍGUENOS</div><div class="site">Cada noche, una cifra que no te contaron</div></section>`;
   }).join('');
 
   const data = JSON.stringify({
@@ -449,8 +483,8 @@ async function renderVideo(html: string, total: number, audio: string, out: stri
 export async function generateNewsReel(news: ProcessedNews, opts: { allowAi?: boolean } = {}): Promise<string> {
   const script = scriptFor(news);
   const lines: { kind: Section['kind']; text: string }[] = [
-    { kind: 'hook', text: script.hook },
-    ...script.beats.map((t) => ({ kind: 'beat' as const, text: t })),
+    { kind: 'hook', text: normalizeNumbersForSpeech(script.hook) },
+    ...script.beats.map((t) => ({ kind: 'beat' as const, text: normalizeNumbersForSpeech(t) })),
     { kind: 'close', text: script.close },
   ];
   const work = fs.mkdtempSync(path.join(os.tmpdir(), `reel-${(news.id || 'x').slice(0, 12)}-`));

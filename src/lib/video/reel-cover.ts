@@ -22,6 +22,10 @@ export async function generateReelCover(news: ProcessedNews): Promise<string> {
   const serious = chooseReelStyle(news) === 'serio';
   const accent = ACCENTS[String(news.category)] || '#ef4444';
   const headline = escapeHtml((news.headline || 'NOTICIA').toUpperCase());
+  // Cifra héroe del hook/guion para la cuadrícula (anuncio del Reel)
+  const statMatch = `${news.videoScript?.hook || ''} ${(news.videoScript?.beats || []).join(' ')}`
+    .match(/\d[\d.,]*\s?(?:%|millones|mil|muertos|personas|dólares|pesos)?/);
+  const stat = statMatch ? escapeHtml(statMatch[0].trim().toUpperCase()) : '';
   const category = escapeHtml(String(news.category || 'ACTUALIDAD').toUpperCase());
   const size = headline.length > 80 ? 68 : headline.length > 58 ? 78 : headline.length > 38 ? 90 : 102;
   const photoUrl = news.rawImageUrl ? news.rawImageUrl.replace(/&amp;/g, '&') : '';
@@ -37,6 +41,7 @@ export async function generateReelCover(news: ProcessedNews): Promise<string> {
     .tag i{display:block;width:14px;height:52px;background:var(--accent);border-radius:4px}
     h1{font-size:${size}px;line-height:1.05;font-weight:900;letter-spacing:-.01em;text-transform:uppercase;
        display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 6px 28px rgba(0,0,0,.6)}
+    .stat{font-size:150px;font-weight:900;color:#ef4444;line-height:1;text-shadow:0 8px 30px rgba(0,0,0,.6)}
     .bar{width:170px;height:12px;background:var(--accent);margin-top:34px;border-radius:6px}
     .foot{position:absolute;left:70px;right:70px;top:1640px;font-size:28px;font-weight:700;letter-spacing:.1em;color:rgba(255,255,255,.7)}`;
 
@@ -52,8 +57,8 @@ export async function generateReelCover(news: ProcessedNews): Promise<string> {
     <div class="logo">PUNTO CIEGO<b>.</b></div>
     <div class="tag"><i></i>${category}</div>
     <div class="card">${img('')}</div>
-    <div class="txt"><h1>${headline}</h1><div class="bar"></div></div>
-    <div class="foot">ANÁLISIS COMPLETO · LINK EN EL PERFIL</div></body></html>`
+    <div class="txt">${stat ? `<div class="stat">${stat}</div>` : ''}<h1>${headline}</h1><div class="bar"></div></div>
+    <div class="foot">LO QUE NO CONTARON · @PUNTOCIEGO.GLOB</div></body></html>`
     : `<!DOCTYPE html><html><head><meta charset="utf-8"><style>:root{--accent:${accent}}${base}
     body{background:radial-gradient(ellipse at 50% 28%,#16264d 0%,#0a1330 55%,#050a1c 100%)}
     body:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.04) 0 110px,rgba(255,255,255,0) 110px 220px)}
@@ -66,8 +71,8 @@ export async function generateReelCover(news: ProcessedNews): Promise<string> {
     <div class="logo">PUNTO CIEGO<b>.</b></div>
     <div class="tag"><i></i>${category}</div>
     <div class="frame">${img('')}</div>
-    <div class="txt"><h1>${headline}</h1><div class="bar"></div></div>
-    <div class="foot">ANÁLISIS COMPLETO · LINK EN EL PERFIL</div></body></html>`;
+    <div class="txt">${stat ? `<div class="stat">${stat}</div>` : ''}<h1>${headline}</h1><div class="bar"></div></div>
+    <div class="foot">LO QUE NO CONTARON · @PUNTOCIEGO.GLOB</div></body></html>`;
 
   await renderHtmlToJpeg(html, outputPath, 1080, 1920);
   return `/news-cards/${fileName}`;

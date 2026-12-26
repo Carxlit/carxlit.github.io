@@ -10,9 +10,9 @@ import { ArticleSchema, ARTICLE_SYSTEM_PROMPT, finalizeArticle } from './article
 
 /** Guion del Reel: cada línea es una diapositiva y se narra en voz alta (sin cifras dudosas ni siglas raras) */
 const VideoScriptSchema = z.object({
-  hook: z.string().describe('Frase gancho de apertura, máximo 14 palabras, sin mayúsculas sostenidas'),
-  beats: z.array(z.string()).describe('3 frases cortas (máximo 22 palabras cada una) con los hechos clave y el punto ciego'),
-  close: z.string().describe('Cierre de máximo 14 palabras que invite a leer el análisis completo en el enlace del perfil'),
+  hook: z.string().describe('Gancho de máximo 9 palabras que empiece por la cifra o el contraste más fuerte; debe entenderse en 2 segundos'),
+  beats: z.array(z.string()).describe('3 frases cortas (máximo 16 palabras cada una): hecho, contraste oficial vs real, punto ciego'),
+  close: z.string().describe('Cierre fijo de seguimiento, máximo 10 palabras'),
 });
 
 const DeskSchema = z.object({
@@ -29,12 +29,12 @@ export interface DeskOutput {
   video?: VideoScript;
 }
 
-const VIDEO_SYSTEM_PROMPT = `ROL 4 - GUIONISTA DE REELS ("video"): guion de 25 a 40 segundos para un video vertical narrado.
-- "hook": abre con el dato más sorprendente o la pregunta que nadie se hace. Nada de "En esta noticia...".
-- "beats": exactamente 3 frases, una idea por frase, lenguaje hablado y claro; la última revela el punto ciego.
-- "close": invita a leer el análisis completo en el enlace del perfil.
-- CIFRAS: si el dossier trae una cifra clave real (porcentaje, cantidad, monto), inclúyela en UNA de las frases con el número en dígitos y la unidad pegada ("62%", "435 escaños", "2,5 millones de personas"): el video la muestra en grande. Solo cifras que estén en el dossier; nunca inventes ni redondees por tu cuenta.
-- Tono humano y cercano, como un creador de contenido que le cuenta la noticia a un amigo: tutea, usa conectores naturales ("ojo", "y aquí viene lo interesante", "lo que nadie dice es que"), nada de lenguaje de comunicado.
+const VIDEO_SYSTEM_PROMPT = `ROL 4 - GUIONISTA DE REELS ("video"): guion de 20 a 32 segundos para un video vertical narrado. Serie «Lo que no contaron»: cifra oculta + oficial vs real + indignación Latam cuando el dossier lo sostenga.
+- "hook": máximo 9 palabras y empieza por la cifra o el contraste ("28 mil muertos que no contaron"). Nada de saludos, contexto ni "En esta noticia...". Si no hay cifra, abre con la contradicción.
+- "beats": exactamente 3 frases de máximo 16 palabras: 1) qué pasó, 2) lo oficial contra lo real, 3) el punto ciego. Una idea por frase.
+- "close": usa exactamente "Síguenos: cada noche, una cifra que no te contaron." (el enlace al análisis va en el caption, no en la voz).
+- CIFRAS: la cifra clave va en el hook Y en un beat. Escríbela como se habla, con dígitos y escala, nunca con separador de miles: "28 mil muertos", "34 mil 800", "6 mil 509", "1,2 millones", "62%". La voz la lee bien y el video la muestra en grande. Solo cifras del dossier; nunca inventes ni redondees.
+- Tono directo, como quien cuenta un secreto con pruebas: tutea, frases cortas, cero lenguaje de comunicado. Prohibido: "cabe destacar", "en este contexto", "es importante señalar".
 - Escribe como se habla: frases cortas, sin paréntesis, sin URLs, sin hashtags, sin emojis, números en cifras simples.
 - Ortografía impecable: mayúscula inicial, tildes, signos de apertura (¿¡) y nombres propios con mayúscula. Nunca todo en mayúsculas ni todo en minúsculas.`;
 
@@ -47,8 +47,9 @@ function finalizeVideoScript(raw: any): VideoScript | undefined {
   };
   const hook = clean(raw?.hook);
   const beats = (Array.isArray(raw?.beats) ? raw.beats : []).map(clean).filter(Boolean).slice(0, 3);
-  const close = clean(raw?.close);
-  return hook && beats.length >= 2 ? { hook, beats, close: close || 'Lee el análisis completo en el enlace de nuestro perfil.' } : undefined;
+  return hook && beats.length >= 2
+    ? { hook, beats, close: 'Síguenos: cada noche, una cifra que no te contaron.' }
+    : undefined;
 }
 
 const SLUG_STOPWORDS = new Set(['el', 'la', 'los', 'las', 'de', 'del', 'en', 'y', 'a', 'un', 'una', 'por', 'para', 'con', 'que', 'su', 'sus', 'al', 'lo', 'se', 'actualizacion']);

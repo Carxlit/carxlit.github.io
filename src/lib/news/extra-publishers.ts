@@ -64,8 +64,9 @@ export function buildReelCaption(news: ProcessedNews): string {
   const hook = news.videoScript?.hook ? `${news.videoScript.hook.replace(/[.\s]+$/, '')} 👇` : '';
   const parts = [
     hook,
+    '📌 Síguenos: cada noche, una cifra que no te contaron.',
     buildInstagramCaption(news).replace(TRAILING_HASHTAGS, ''),
-    '💬 ¿Tú qué opinas? Te leemos en los comentarios.',
+    '💬 ¿A quién le conviene que esto no se sepa? Te leemos.',
     videoCredit(news),
     news.photoCredits?.length ? `📷 Fotos: ${news.photoCredits.join(' · ')}` : '',
     reelHashtags(news),
