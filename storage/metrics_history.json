@@ -1429,7 +1429,7 @@
   },
   {
     "date": "2026-12-25",
-    "at": "2026-12-26T02:07:49.064Z",
+    "at": "2026-12-26T02:16:08.808Z",
     "facebook": {
       "followers": 2
     },
@@ -1437,22 +1437,22 @@
       "followers": 5,
       "posts": 644
     },
+    "telegram": {
+      "members": 2
+    },
     "instagram": {
-      "followers": 416,
+      "followers": 419,
       "posts": 477,
-      "likes": 356,
-      "comments": 66,
+      "likes": 369,
+      "comments": 67,
       "reels": 50
     },
     "topPost": {
       "url": "https://www.instagram.com/reel/DhY6Rx-h2y6/",
-      "likes": 140,
-      "comments": 11,
+      "likes": 153,
+      "comments": 12,
       "type": "REELS",
       "at": "2026-12-25T23:02:07+0000"
-    },
-    "telegram": {
-      "members": 2
     }
   }
 ]
