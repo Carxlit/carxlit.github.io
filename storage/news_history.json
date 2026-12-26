@@ -649,9 +649,36 @@
     "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUjFiSDdxZ1NGSmJrX0h4RW9VUGw0WVAtSzN4OEFtTjBZMkNfSjR4Tk9NV2RwSWxWa2QyeWpyV2VSQ2ZfUHJvcnIwSjRkOTdGQy1nRXd3MENEb04zNkRoZUhKcjY1RUpWX0FTZ3Y4TlJsN1VfU3VfcHhVTHZFWlFkTzNieVBLVUdEWXc?oc=5",
     "https://www.eltiempo.com/mundo/africa/entrega-de-alimentos-navidenos-termina-en-tragedia-estampida-humana-deja-19-muertos-y-12-heridos-en-nigeria-testigo-relata-lo-sucedido-3611930",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5"
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwZ3ZOa3ZDcmtlQ3ZEc0p4bWoyVllqbmVXTWt0NzAyS1RmNGxTQVB3ZlFfMWJIMUxWeTF0bFNkOTdmLXFPb2tKdXFfTTJ1YlI5TU9PUVc1ck5FdmhwczQzRlZZVk9qeWpxZGpTbVU1NTA1Vl9LNEN4Qg?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "EL BANCO CENTRAL DE CHINA BLINDA LOS MERCADOS FINANCIEROS",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "china",
+        "blinda",
+        "mercados",
+        "financieros"
+      ],
+      "date": "2026-12-26T03:10:01.399Z"
+    },
+    {
+      "title": "El banco central de China se compromete a mantener la estabilidad de los mercados financieros",
+      "normalizedTokens": [
+        "banco",
+        "central",
+        "china",
+        "compromete",
+        "mantener",
+        "estabilidad",
+        "mercados",
+        "financieros"
+      ],
+      "date": "2026-12-26T03:10:01.393Z"
+    },
     {
       "title": "EL REY CARLOS ADVIERTE CONTRA LA SOMBRA DE LA INTELIGENCIA ARTIFICIAL",
       "normalizedTokens": [
@@ -7551,37 +7578,6 @@
         "lidera"
       ],
       "date": "2026-12-05T02:55:28.495Z"
-    },
-    {
-      "title": "OCCIDENTE PRESIONA A MOSCÚ PARA FIJAR FECHA DE NEGOCIACIONES SOBRE UCRANIA",
-      "normalizedTokens": [
-        "occidente",
-        "presiona",
-        "moscu",
-        "fijar",
-        "fecha",
-        "negociaciones",
-        "ucrania"
-      ],
-      "date": "2026-12-05T01:58:10.976Z"
-    },
-    {
-      "title": "Reino Unido, la OTAN y la Unión Europea piden a Rusia iniciar negociaciones sobre Ucrania «sin más demora»",
-      "normalizedTokens": [
-        "reino",
-        "unido",
-        "otan",
-        "union",
-        "europea",
-        "piden",
-        "rusia",
-        "iniciar",
-        "negociaciones",
-        "ucrania",
-        "mas",
-        "demora"
-      ],
-      "date": "2026-12-05T01:58:10.974Z"
     }
   ]
 }

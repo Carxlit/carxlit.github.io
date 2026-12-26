@@ -1,14 +1,4 @@
 {
-  "4d17cd04528058ec:txmuv9lbw": {
-    "relevant": true,
-    "reason": "Muestra carteles de protesta pegados en una fachada que hacen referencia directa a Ueno Bank.",
-    "at": "2026-11-16T11:02:31.064Z"
-  },
-  "a928de96fafc8ff7:rumeallbo": {
-    "relevant": true,
-    "reason": "Muestra el logotipo de Nvidia, la empresa protagonista del titular.",
-    "at": "2026-11-16T11:20:00.641Z"
-  },
   "f8a04bdfad5315d0:pzzctiijk": {
     "relevant": true,
     "reason": "La imagen muestra un cartel rasgado con el rostro de Yolanda Díaz, protagonista central de la noticia.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "Muestra al Rey Carlos III, protagonista del titular sobre inteligencia artificial.",
     "at": "2026-12-26T02:07:46.644Z"
+  },
+  "ceb4faf03cfad53d:vvlkkep3m": {
+    "relevant": false,
+    "reason": "La imagen muestra un avión de Iberia sobre una ciudad, lo cual no tiene ninguna relación con el Banco Central de China ni con los mercados financieros.",
+    "at": "2026-12-26T03:09:54.089Z"
+  },
+  "327b2b21887fd105:vvlkkep3m": {
+    "relevant": true,
+    "reason": "La imagen muestra el edificio de la sede del Banco Central de China, ilustrando directamente la institución protagonista del titular.",
+    "at": "2026-12-26T03:09:57.765Z"
   }
 }
