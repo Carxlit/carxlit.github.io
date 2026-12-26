@@ -1,9 +1,4 @@
 {
-  "6824432db81139e9:dsjf5n8vp": {
-    "relevant": true,
-    "reason": "muestra a militares ucranianos preparando drones de combate en un centro de operaciones.",
-    "at": "2026-11-16T12:19:38.114Z"
-  },
   "25305cd4587e50d2:bkxfl4fjb": {
     "relevant": false,
     "reason": "La imagen muestra un barco hundido y un buceador en lugar de la infraestructura hidráulica mencionada en el titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a rescatistas o mineros en una zona de excavación, lo cual ilustra adecuadamente una noticia sobre un accidente en una mina ilegal de carbón.",
     "at": "2026-12-26T06:16:46.084Z"
+  },
+  "a918ed7f78fa6d20:n0x0hiolk": {
+    "relevant": true,
+    "reason": "La imagen muestra un retrato de Clarence Munyai, el velocista sudafricano mencionado en el titular.",
+    "at": "2026-12-26T06:31:38.811Z"
   }
 }

@@ -652,9 +652,36 @@
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwZ3ZOa3ZDcmtlQ3ZEc0p4bWoyVllqbmVXTWt0NzAyS1RmNGxTQVB3ZlFfMWJIMUxWeTF0bFNkOTdmLXFPb2tKdXFfTTJ1YlI5TU9PUVc1ck5FdmhwczQzRlZZVk9qeWpxZGpTbVU1NTA1Vl9LNEN4Qg?oc=5",
     "https://www.france24.com/es/am%C3%A9rica-latina/20261226-per%C3%BA-letal-alud-deja-ya-m%C3%A1s-de-70-muertos-otros-derrumbes-mantienen-varados-a-cientos-de-personas",
-    "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
+    "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "MUERE CLARENCE MUNYAI A LOS VEINTIOCHO AÑOS",
+      "normalizedTokens": [
+        "muere",
+        "clarence",
+        "munyai",
+        "veintiocho",
+        "anos"
+      ],
+      "date": "2026-12-26T06:31:41.645Z"
+    },
+    {
+      "title": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
+      "normalizedTokens": [
+        "clarence",
+        "munyai",
+        "south",
+        "africa",
+        "men",
+        "200m",
+        "record",
+        "holder",
+        "dies"
+      ],
+      "date": "2026-12-26T06:31:41.643Z"
+    },
     {
       "title": "OCHO MUERTOS EN MINA ILEGAL DE MEGHALAYA",
       "normalizedTokens": [
@@ -7551,36 +7578,6 @@
         "tunez"
       ],
       "date": "2026-12-05T06:17:13.664Z"
-    },
-    {
-      "title": "MISILES RUSOS GOLPEAN KIEV MIENTRAS ESTADOS UNIDOS NEGOCIA",
-      "normalizedTokens": [
-        "misiles",
-        "rusos",
-        "golpean",
-        "kiev",
-        "mientras",
-        "estados",
-        "unidos",
-        "negocia"
-      ],
-      "date": "2026-12-05T06:02:16.025Z"
-    },
-    {
-      "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
-      "normalizedTokens": [
-        "two",
-        "people",
-        "killed",
-        "and",
-        "least",
-        "wounded",
-        "russian",
-        "missile",
-        "attack",
-        "kyiv"
-      ],
-      "date": "2026-12-05T06:02:16.023Z"
     }
   ]
 }
