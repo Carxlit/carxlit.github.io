@@ -653,9 +653,33 @@
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwZ3ZOa3ZDcmtlQ3ZEc0p4bWoyVllqbmVXTWt0NzAyS1RmNGxTQVB3ZlFfMWJIMUxWeTF0bFNkOTdmLXFPb2tKdXFfTTJ1YlI5TU9PUVc1ck5FdmhwczQzRlZZVk9qeWpxZGpTbVU1NTA1Vl9LNEN4Qg?oc=5",
     "https://www.france24.com/es/am%C3%A9rica-latina/20261226-per%C3%BA-letal-alud-deja-ya-m%C3%A1s-de-70-muertos-otros-derrumbes-mantienen-varados-a-cientos-de-personas",
     "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
-    "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss"
+    "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "DIECISIETE MUERTOS POR DESLAVES E INUNDACIONES EN ECUADOR",
+      "normalizedTokens": [
+        "diecisiete",
+        "muertos",
+        "deslaves",
+        "inundaciones",
+        "ecuador"
+      ],
+      "date": "2026-12-26T06:49:56.466Z"
+    },
+    {
+      "title": "17 people killed in landslides and floods in Ecuador",
+      "normalizedTokens": [
+        "people",
+        "killed",
+        "landslides",
+        "and",
+        "floods",
+        "ecuador"
+      ],
+      "date": "2026-12-26T06:49:56.458Z"
+    },
     {
       "title": "MUERE CLARENCE MUNYAI A LOS VEINTIOCHO AÑOS",
       "normalizedTokens": [
@@ -7553,31 +7577,6 @@
         "pakistan"
       ],
       "date": "2026-12-05T06:46:33.729Z"
-    },
-    {
-      "title": "NAUFRAGIO EN TÚNEZ REVELA EL COSTO DE LA EXTERNALIZACIÓN FRONTERIZA",
-      "normalizedTokens": [
-        "naufragio",
-        "tunez",
-        "revela",
-        "costo",
-        "externalizacion",
-        "fronteriza"
-      ],
-      "date": "2026-12-05T06:17:13.667Z"
-    },
-    {
-      "title": "Mueren 23 migrantes africanos en naufragio frente a costas de Túnez",
-      "normalizedTokens": [
-        "mueren",
-        "migrantes",
-        "africanos",
-        "naufragio",
-        "frente",
-        "costas",
-        "tunez"
-      ],
-      "date": "2026-12-05T06:17:13.664Z"
     }
   ]
 }

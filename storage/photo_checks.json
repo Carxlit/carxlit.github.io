@@ -1,9 +1,4 @@
 {
-  "25305cd4587e50d2:bkxfl4fjb": {
-    "relevant": false,
-    "reason": "La imagen muestra un barco hundido y un buceador en lugar de la infraestructura hidráulica mencionada en el titular.",
-    "at": "2026-11-16T13:21:04.167Z"
-  },
   "062bee6c72cd6464:bkxfl4fjb": {
     "relevant": false,
     "reason": "La imagen muestra un barco encallado o partido en el mar (Castillo de S...), completamente ajeno a una recompensa para proteger infraestructura hidráulica o a la plaga de mejillone",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra un retrato de Clarence Munyai, el velocista sudafricano mencionado en el titular.",
     "at": "2026-12-26T06:31:38.811Z"
+  },
+  "f271cc55bb40973d:g03a5hswb": {
+    "relevant": true,
+    "reason": "Muestra las labores de rescate y el lodo tras los deslizamientos en Ecuador.",
+    "at": "2026-12-26T06:49:53.840Z"
   }
 }
