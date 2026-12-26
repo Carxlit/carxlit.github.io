@@ -29,7 +29,10 @@ const CATCH_UP_SPACING_MINUTES = 50;
 /** Se conservan en disco solo los últimos N elementos cerrados (publicados/fallidos/caducados) */
 const MAX_CLOSED_ITEMS = 150;
 
-const CHANNELS = ['facebook', 'telegram', 'bluesky', 'linkedIn', 'instagram', 'facebookReel', 'mastodon', 'threads', 'youtube'] as const;
+// Decisión del dueño 2026-12-26: solo Instagram de momento. Facebook, Telegram, Bluesky,
+// LinkedIn, Mastodon, Threads y YouTube quedan fuera para centrar recursos en los Reels de IG.
+// Los publishers se conservan en el código para reactivar un canal añadiéndolo aquí.
+const CHANNELS = ['instagram'] as const;
 
 const reelsEnabled = () => process.env.REELS_ENABLED === 'true';
 /**
