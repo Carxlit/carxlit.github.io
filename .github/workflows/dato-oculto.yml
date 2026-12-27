@@ -1,0 +1,100 @@
+name: Dato Oculto
+
+on:
+  schedule:
+    - cron: '30 12 * * *'  # 07:30 America/Bogota
+    - cron: '0 21 * * *'   # 16:00 America/Bogota
+    - cron: '30 0 * * *'   # 19:30 America/Bogota
+  workflow_dispatch:
+    inputs:
+      hora:
+        description: 'Hora del ciclo (America/Bogota)'
+        required: true
+        default: '07:30'
+        type: choice
+        options:
+          - '07:30'
+          - '16:00'
+          - '19:30'
+      modo:
+        description: 'Modo de ejecucion'
+        required: true
+        default: 'ciclo'
+        type: choice
+        options:
+          - 'ciclo'
+          - 'sombra'
+          - 'estado'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dato-oculto-bot
+  cancel-in-progress: false
+
+jobs:
+  dato-oculto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GLM_API_KEY: ${{ secrets.GLM_API_KEY }}
+      DATO_OCULTO_PAGE_TOKEN: ${{ secrets.DATO_OCULTO_PAGE_TOKEN }}
+      TZ: America/Bogota
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar ffmpeg y fuentes
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core fonts-liberation
+
+      - name: Instalar dependencias Python
+        run: pip install -r dato-oculto-bot/requirements.txt
+
+      - name: Ejecutar Dato Oculto
+        env:
+          EVENTO: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+          HORA_INPUT: ${{ inputs.hora }}
+          MODO_INPUT: ${{ inputs.modo }}
+        run: |
+          if [ "$EVENTO" = "workflow_dispatch" ]; then
+            HORA="$HORA_INPUT"
+            MODO="$MODO_INPUT"
+          else
+            MODO="ciclo"
+            case "$CRON" in
+              '30 12 * * *') HORA='07:30' ;;
+              '0 21 * * *') HORA='16:00' ;;
+              '30 0 * * *') HORA='19:30' ;;
+              *) HORA='07:30' ;;
+            esac
+          fi
+          echo "Modo: $MODO Hora: $HORA"
+          case "$MODO" in
+            ciclo) python dato-oculto-bot/produccion.py ciclo "$HORA" ;;
+            sombra) python dato-oculto-bot/produccion.py sombra 1 ;;
+            estado) python dato-oculto-bot/produccion.py estado ;;
+          esac
+
+      - name: Guardar estado
+        if: always()
+        run: |
+          git config user.name 'dato-oculto-bot'
+          git config user.email 'dato-oculto-bot@users.noreply.github.com'
+          git add dato-oculto-bot/estado.json
+          if git diff --cached --quiet; then
+            echo 'Sin cambios de estado'
+          else
+            git commit -m 'Dato Oculto: actualizar estado'
+            git push
+            
+          fi
+
