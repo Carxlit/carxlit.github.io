@@ -668,6 +668,32 @@
   ],
   "processedSignatures": [
     {
+      "title": "LA INFLACIÓN SE MODERA MIENTRAS LA VIVIENDA APLASTA LOS INGRESOS",
+      "normalizedTokens": [
+        "inflacion",
+        "modera",
+        "mientras",
+        "vivienda",
+        "aplasta",
+        "ingresos"
+      ],
+      "date": "2026-12-27T11:04:15.432Z"
+    },
+    {
+      "title": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
+      "normalizedTokens": [
+        "sube",
+        "baja",
+        "2027",
+        "inflacion",
+        "modera",
+        "vivienda",
+        "seguira",
+        "encareciendose"
+      ],
+      "date": "2026-12-27T11:04:15.430Z"
+    },
+    {
       "title": "HEZBOLLÁ CONFIRMA BAJA DE ALTO MANDO EN BEIRUT",
       "normalizedTokens": [
         "hezbolla",
@@ -7567,38 +7593,6 @@
         "central"
       ],
       "date": "2026-12-06T11:04:28.349Z"
-    },
-    {
-      "title": "MATANZA EN COMPLEJO MINERO EN BALOCHISTAN EXPONE FRÁGIL SEGURIDAD",
-      "normalizedTokens": [
-        "matanza",
-        "complejo",
-        "minero",
-        "balochistan",
-        "expone",
-        "fragil",
-        "seguridad"
-      ],
-      "date": "2026-12-06T05:47:22.299Z"
-    },
-    {
-      "title": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages",
-      "normalizedTokens": [
-        "pakistan",
-        "says",
-        "all",
-        "attackers",
-        "are",
-        "dead",
-        "following",
-        "mining",
-        "camp",
-        "attack",
-        "that",
-        "killed",
-        "hostages"
-      ],
-      "date": "2026-12-06T05:47:22.296Z"
     }
   ]
 }
