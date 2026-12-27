@@ -1,9 +1,4 @@
 {
-  "decb34a82b11ed4b:twm82qyso": {
-    "relevant": false,
-    "reason": "La imagen muestra a Vitali Klitschko, alcalde de Kiev, inspeccionando un edificio dañado y no los puentes del Norte o del Sur mencionados en el titular.",
-    "at": "2026-11-17T05:46:39.134Z"
-  },
   "f21afa7655b9717b:ez880f7wj": {
     "relevant": true,
     "reason": "La imagen muestra el incendio de un tren de combustible en el puente de Crimea tras el ataque, ilustrando directamente el evento central del titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra rescatistas inspeccionando los daños de un edificio tras un ataque en Beirut.",
     "at": "2026-12-27T06:16:41.652Z"
+  },
+  "7982b288db8f72d3:2y3w6ybg6": {
+    "relevant": true,
+    "reason": "La imagen muestra a un político sonriente recibiendo apoyo en un evento público, lo cual encaja con el contexto de una victoria electoral presidencial en Serbia.",
+    "at": "2026-12-27T23:05:01.677Z"
   }
 }

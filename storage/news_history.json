@@ -664,9 +664,35 @@
     "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
     "https://www.dw.com/es/nigeria-20-muertos-en-estampida-durante-reparto-navideño-de-alimentos/a-80299363?maca=spa-rss-sp-all-1122-rdf",
     "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html",
-    "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
+    "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
+    "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "EL MOVIMIENTO ESTUDIANTIL ARRASA EN LAS PRESIDENCIALES SERBIAS",
+      "normalizedTokens": [
+        "movimiento",
+        "estudiantil",
+        "arrasa",
+        "presidenciales",
+        "serbias"
+      ],
+      "date": "2026-12-27T23:05:05.639Z"
+    },
+    {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "normalizedTokens": [
+        "serbia",
+        "student",
+        "led",
+        "movement",
+        "declares",
+        "victory",
+        "presidential",
+        "election"
+      ],
+      "date": "2026-12-27T23:05:05.636Z"
+    },
     {
       "title": "EL EJÉRCITO DE EEUU USÓ EL METRO DE NUEVA YORK COMO LABORATORIO BACTERIOLÓGICO",
       "normalizedTokens": [
@@ -7575,33 +7601,6 @@
         "supervivencia"
       ],
       "date": "2026-12-06T23:04:43.232Z"
-    },
-    {
-      "title": "MODELOS DE IA HALLAN FALLAS CRÍTICAS EN LA CRIPTOGRAFÍA GLOBAL",
-      "normalizedTokens": [
-        "modelos",
-        "hallan",
-        "fallas",
-        "criticas",
-        "criptografia",
-        "global"
-      ],
-      "date": "2026-12-06T13:33:29.378Z"
-    },
-    {
-      "title": "Modelos de IA de Anthropic y OpenAI hallan puntos débiles en cómo se protegen datos en línea",
-      "normalizedTokens": [
-        "modelos",
-        "anthropic",
-        "openai",
-        "hallan",
-        "puntos",
-        "debiles",
-        "protegen",
-        "datos",
-        "linea"
-      ],
-      "date": "2026-12-06T13:33:29.376Z"
     }
   ]
 }
