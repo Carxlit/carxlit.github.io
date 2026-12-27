@@ -1,0 +1,237 @@
+{
+ "cuenta": "@datooculto.global",
+ "formato": "v4",
+ "generado": "2026-12-27",
+ "nota": "REGLA CARLOS: Dato Oculto SOLO publica el bot vía produccion.py ciclo. 2026-12-27 15:27 Carlos pidió adelantar publicación del bot: Rusia/Plutón sale hoy como tercero (franja 19:30 adelantada), Mapa pasa a 2026-12-28 19:30.",
+ "reglas_anti_repeticion": [
+  "No repetir tema ni cifra héroe en 14 días (huella tema+cifra+guion).",
+  "No repetir la misma combinación de gráficas dos días seguidos.",
+  "Variar categoría por franja: 07:30 cuerpo/ciencia, 16:00 historia/geografía, 19:30 el dato más fuerte.",
+  "No reutilizar el mismo archivo B-roll de Commons en videos del mismo día."
+ ],
+ "videos": [
+  {
+   "id": "dia1-0730-huesos",
+   "dia": 1,
+   "fecha_sugerida": "2026-12-27",
+   "fecha_estado": "publicado hoy por pedido de Carlos 2026-12-27, cron de mañana cancelado",
+   "hora_bogota": "07:30",
+   "zona_horaria": "America/Bogota",
+   "estado": "published",
+   "titulo": "Huesos que perdiste",
+   "categoria": "cuerpo/ciencia",
+   "guion_numero": 1,
+   "cifra_heroe": "300 → 206",
+   "duracion_s": 46.4,
+   "archivos": {
+    "video": "salida/dia1-0730-huesos/video.mp4",
+    "portada": "salida/dia1-0730-huesos/portada.jpg",
+    "caption_ig": "salida/dia1-0730-huesos/caption-ig.txt",
+    "caption_fb": "salida/dia1-0730-huesos/caption-fb.txt",
+    "primer_comentario": "salida/dia1-0730-huesos/primer-comentario.txt",
+    "registro_derechos": "salida/dia1-0730-huesos/registro-derechos.md",
+    "caption_ig_publicar": "salida/dia1-0730-huesos/caption-ig-publicar.txt",
+    "caption_fb_publicar": "salida/dia1-0730-huesos/caption-fb-publicar.txt",
+    "primer_comentario_fb_publicar": "salida/dia1-0730-huesos/primer-comentario-fb-publicar.txt"
+   },
+   "anti_repeticion": {
+    "huella": "9b66c75b276e7e6b",
+    "tema": "huesos recien nacido 300 adulto 206 fusion",
+    "graficas": [
+     "hero",
+     "diagram",
+     "counter",
+     "compare",
+     "bars",
+     "question",
+     "cierre"
+    ],
+    "broll_commons": [
+     "File:Human Skeleton 01.jpg",
+     "File:Human skeleton remains.jpg",
+     "File:2018-06-07 Newborn baby feet & mother.jpg",
+     "File:Baby-Parenthood-Finger-Father-Hand-Love-Mother-1271742.jpg",
+     "File:Human Skull-1-Govt Museum-egmore-chennai-India.jpg",
+     "File:Skeleton relaxing.png",
+     "File:Exhibit Museum of Natural History, Ann Arbor - IMG 9087.JPG",
+     "File:Accessory bones of the wrist.jpg",
+     "File:Rib Cage (PSF).png",
+     "File:Human skull side bones tr.png",
+     "File:Human skull 2008.jpg",
+     "File:3D CT reconstruction of human lumbar spine and sacrum (anterior view) - Navi Mumbai.jpg",
+     "File:Pelvix and Lower Spine of Human Embryo (3460140262).jpg",
+     "File:BonesLigamentsofHand (10819005776).jpg",
+     "File:Human Bones-2-Govt Museum-egmore-chennai-India.jpg",
+     "File:Human and Ape Skeletons (10436646903).jpg",
+     "File:Human skeleton and mammal skulls in the Bolton Museum on 11 August 2024.jpg",
+     "File:Human skull - black and white.jpg",
+     "File:Skull bone (6851711249).jpg",
+     "File:Stonehenge Archer - Salisbury and South Wiltshire Museum.jpg"
+    ]
+   },
+   "programado_para": null,
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DhdrpkoBcO8/",
+    "facebook": "https://www.facebook.com/reel/1178483598263820/"
+   },
+   "progreso_graph": {
+    "ig_container": "18118542898992777",
+    "ig_media_id": "18136049140860231",
+    "fb_video_id": "1178483598263820"
+   },
+   "fecha_publicada": "2026-12-27",
+   "nota_publicacion": "IG+FB vía Graph token bóveda 2026-12-27. Primer comentario FB falló: permiso pages_manage_engagement no disponible en el token.",
+   "fecha": "2026-12-27"
+  },
+  {
+   "id": "dia1-1600-cleopatra",
+   "dia": 1,
+   "fecha_sugerida": "2026-12-28",
+   "fecha_estado": "sugerida, confirmar con Carlos antes de publicar",
+   "hora_bogota": "16:00",
+   "zona_horaria": "America/Bogota",
+   "estado": "published",
+   "titulo": "Cleopatra y el iPhone",
+   "categoria": "historia",
+   "guion_numero": 11,
+   "cifra_heroe": "416 años menos",
+   "duracion_s": 52.6,
+   "archivos": {
+    "video": "salida/dia1-1600-cleopatra/video.mp4",
+    "portada": "salida/dia1-1600-cleopatra/portada.jpg",
+    "caption_ig": "salida/dia1-1600-cleopatra/caption-ig.txt",
+    "caption_fb": "salida/dia1-1600-cleopatra/caption-fb.txt",
+    "primer_comentario": "salida/dia1-1600-cleopatra/primer-comentario.txt",
+    "registro_derechos": "salida/dia1-1600-cleopatra/registro-derechos.md"
+   },
+   "anti_repeticion": {
+    "huella": "3740d72377a47925",
+    "tema": "cleopatra piramides iphone 2491 2075",
+    "graficas": [
+     "hero",
+     "timeline",
+     "bars",
+     "counter",
+     "question"
+    ],
+    "broll_commons": []
+   },
+   "fecha_publicada": "2026-12-27",
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/Dhdap9CJNBN/",
+    "facebook": "https://facebook.com/reel/2989260028126304/"
+   }
+  },
+  {
+   "id": "dia1-1930-mapa",
+   "dia": 1,
+   "fecha_sugerida": "2026-12-28",
+   "fecha_estado": "movido a mañana 2026-12-28 19:30: hoy el tercero es Rusia/Plutón del bot, tope 3/día",
+   "hora_bogota": "19:30",
+   "zona_horaria": "America/Bogota",
+   "estado": "ready",
+   "titulo": "El mapa te mintió: 14 Groenlandias en África",
+   "categoria": "geografia/mapas",
+   "guion_numero": 5,
+   "cifra_heroe": "14 ×",
+   "duracion_s": 48.2,
+   "archivos": {
+    "video": "salida/dia1-1930-mapa/video.mp4",
+    "portada": "salida/dia1-1930-mapa/portada.jpg",
+    "caption_ig": "salida/dia1-1930-mapa/caption-ig.txt",
+    "caption_fb": "salida/dia1-1930-mapa/caption-fb.txt",
+    "primer_comentario": "salida/dia1-1930-mapa/primer-comentario.txt",
+    "registro_derechos": "salida/dia1-1930-mapa/registro-derechos.md",
+    "caption_ig_publicar": "salida/dia1-1930-mapa/caption-ig-publicar.txt",
+    "caption_fb_publicar": "salida/dia1-1930-mapa/caption-fb-publicar.txt",
+    "primer_comentario_fb_publicar": "salida/dia1-1930-mapa/primer-comentario-fb-publicar.txt"
+   },
+   "anti_repeticion": {
+    "huella": "d4b202c4531c8658",
+    "tema": "mapa mercator groenlandia africa 14 veces",
+    "graficas": [
+     "hero",
+     "compare",
+     "diagram",
+     "counter",
+     "pictogram",
+     "bars",
+     "question",
+     "cierre"
+    ],
+    "broll_commons": [
+     "File:World Map 1689.JPG",
+     "File:NASA-Apollo8-Dec24-Earthrise.jpg",
+     "File:Map of the world on the Mercator projection. LOC 2005625107.jpg",
+     "File:Sea ice off Arctic refuge coastal plain.jpg",
+     "File:Iceberg in North Star Bay, Greenland.jpg",
+     "File:Iluileq Fjord - Greenland.jpg",
+     "File:Animal Lion Africa Nature Wildlife Savanna Safari Predator Cat Landscape (257023085).jpeg",
+     "File:Sossusvlei Duenen anagoria.JPG",
+     "File:(Aerial view of a savanna ecosystem in Papua New Guinea) - DPLA - e3b77176451ebbe92308750584e6da35.jpg",
+     "File:Sand dunes in the desert, Sahara Desert, Dakhla Oasis, Egypt.jpg",
+     "File:ISS-57 North Africa and the Mediterranean Sea.jpg",
+     "File:Greenland ice sheet USGS.jpg",
+     "File:Ca. 1900 Russian pictorial map game board of Africa.jpg",
+     "File:1591 map of Africa by Filippo Pigafetta.jpg",
+     "File:Savanna towards the south-east from the south-west of Taita Hills Game Lodge within the Taita Hills Wildlife Sanctuary in Kenya.jpg",
+     "File:African bush elephant (Loxodonta africana), Masai Mara.jpg",
+     "File:NASA-NOAA's Suomi NPP Satellite Cyclone Haruna Near Madagascar at Night (8497849029).jpg",
+     "File:Le Globe Terrestre presenté d'une maniere nouvelle.jpg",
+     "File:First color image of the earth from outer space (Dodge Satellite).png"
+    ]
+   },
+   "cron_id": "dato-oculto-mapa-2026-12-28-1930",
+   "programado_para": "2026-12-28T19:30:00-05:00",
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-0730-7-200-litros-al-da",
+   "fecha": "2026-12-28",
+   "hora_bogota": "07:30",
+   "estado": "ready",
+   "titulo": "7.200 litros al día",
+   "categoria": "Cuerpo humano",
+   "guion_numero": 2,
+   "cifra_heroe": "7.200 litros/día",
+   "duracion_s": 50.4,
+   "modelo": "glm-4.7-flash",
+   "huella": "2d7514690013d732",
+   "archivos": {
+    "video": "salida/2026-12-28-0730-7-200-litros-al-da/video.mp4",
+    "portada": "salida/2026-12-28-0730-7-200-litros-al-da/portada.jpg",
+    "caption_ig_publicar": "salida/2026-12-28-0730-7-200-litros-al-da/caption-ig-publicar.txt",
+    "caption_fb_publicar": "salida/2026-12-28-0730-7-200-litros-al-da/caption-fb-publicar.txt",
+    "primer_comentario_fb_publicar": "salida/2026-12-28-0730-7-200-litros-al-da/primer-comentario-fb-publicar.txt",
+    "registro_derechos": "salida/2026-12-28-0730-7-200-litros-al-da/registro-derechos.md"
+   },
+   "enlaces": {}
+  },
+  {
+   "id": "2026-12-27-1451-rusia-no-le-gana-a-plutn",
+   "fecha": "2026-12-27",
+   "hora_bogota": "19:30",
+   "estado": "ready",
+   "titulo": "Rusia no le gana a Plutón",
+   "categoria": "Geografía y mapas",
+   "guion_numero": 6,
+   "cifra_heroe": "Plutón gana por 637.226 km²",
+   "duracion_s": 62.8,
+   "modelo": "glm-4.5-flash",
+   "huella": "2f15e18c1db41f54",
+   "archivos": {
+    "video": "salida/2026-12-27-1451-rusia-no-le-gana-a-plutn/video.mp4",
+    "portada": "salida/2026-12-27-1451-rusia-no-le-gana-a-plutn/portada.jpg",
+    "caption_ig_publicar": "salida/2026-12-27-1451-rusia-no-le-gana-a-plutn/caption-ig-publicar.txt",
+    "caption_fb_publicar": "salida/2026-12-27-1451-rusia-no-le-gana-a-plutn/caption-fb-publicar.txt",
+    "primer_comentario_fb_publicar": "salida/2026-12-27-1451-rusia-no-le-gana-a-plutn/primer-comentario-fb-publicar.txt",
+    "registro_derechos": "salida/2026-12-27-1451-rusia-no-le-gana-a-plutn/registro-derechos.md"
+   },
+   "enlaces": {},
+   "nota": "Producido por bot 15:04. Carlos pidió 15:27 que el bot lo publique ya; pasa a franja 19:30 de hoy como tercero del día. Publicación solo vía produccion.py ciclo.",
+   "progreso_graph": {
+    "ig_container": "18118553212992777"
+   }
+  }
+ ]
+}
