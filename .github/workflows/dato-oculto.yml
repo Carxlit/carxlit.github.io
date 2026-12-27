@@ -2,9 +2,9 @@ name: Dato Oculto
 
 on:
   schedule:
-    - cron: '30 12 * * *'  # 07:30 America/Bogota
-    - cron: '0 21 * * *'   # 16:00 America/Bogota
-    - cron: '30 0 * * *'   # 19:30 America/Bogota
+    - cron: '30 12 * * *'
+    - cron: '0 21 * * *'
+    - cron: '30 0 * * *'
   workflow_dispatch:
     inputs:
       hora:
@@ -89,12 +89,11 @@ jobs:
         run: |
           git config user.name 'dato-oculto-bot'
           git config user.email 'dato-oculto-bot@users.noreply.github.com'
-          git add dato-oculto-bot/estado.json
+          git add dato-oculto-bot/estado.json dato-oculto-bot/cola.json dato-oculto-bot/produccion.log dato-oculto-bot/datos || true
           if git diff --cached --quiet; then
             echo 'Sin cambios de estado'
           else
             git commit -m 'Dato Oculto: actualizar estado'
+            git pull --rebase origin main || true
             git push
-            
           fi
-
