@@ -8,6 +8,14 @@ import { generateBackgroundMusic } from './background-music';
 import { chooseReelStyle, infographicHtml, Pic } from './reel-infographic';
 import { collectReelImages, imageCredits } from '@/lib/news/news-images';
 import { paintedCategory } from '@/lib/agents/category-classifier';
+import {
+  backgroundFootageCredit,
+  backgroundFootageKey,
+  downloadBackgroundFootage,
+  findBackgroundFootage,
+  recordBackgroundFootageUse,
+} from './background-footage';
+import type { LicensedBackgroundFootage } from '@/types/news';
 
 /**
  * Reels narrados (1080×1920, 25–45 s) sin servicios de pago:
@@ -37,14 +45,17 @@ const FADE_SECONDS = 0.3;
  * Video de fondo ya descargado y con licencia verificada, para la variante que
  * conserva la tarjeta principal y los textos tal cual y usa el video solo como
  * fondo completo tras un velo oscuro. Es la interfaz que debe entregar el
- * buscador de fondo (Commons/Pexels/Pixabay, aún sin conectar): `path` es la ruta
- * local del archivo y `credit` el crédito listo para pantalla (autor/fuente/licencia).
+ * buscador de fondo (background-footage.ts: Commons CC0/CC BY/PD gobierno;
+ * Pexels/Pixabay solo con clave ya existente): `path` es la ruta local del
+ * archivo y `credit` el crédito listo para pantalla (autor/fuente/licencia).
  * Sin `backgroundFootage`, o si el archivo no existe, el Reel sale como siempre:
  * imagen principal con su fondo difuminado.
  */
 export interface BackgroundFootage {
   path: string;
   credit: string;
+  /** Segundo de arranque dentro del clip (variación entre noticias) */
+  start?: number;
 }
 
 export interface ReelOptions {
@@ -465,7 +476,7 @@ async function renderVideo(html: string, total: number, audio: string, out: stri
     ? [
         // Video de fondo completo en bucle (recortado a 1080×1920, algo oscurecido y desaturado);
         // encima, tarjeta/letras/velo en PNG transparente. El audio original del fondo se descarta.
-        '-stream_loop', '-1', '-i', background.path,
+        '-ss', (background.start || 0).toFixed(2), '-stream_loop', '-1', '-i', background.path,
         '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'png', '-i', '-',
         '-i', audio,
         '-filter_complex', [
@@ -537,6 +548,60 @@ async function renderVideo(html: string, total: number, audio: string, out: stri
   await done;
 }
 
+/**
+ * Buscador de fondo licenciado conectado a la variante backgroundFootage:
+ * elige clip (lista blanca + anti-repetición 30 días), lo descarga, anota el
+ * registro de derechos y deja la ficha en news.backgroundFootage para el
+ * crédito del texto. Solo formato serio por defecto (la infografía no se
+ * toca; REEL_BACKGROUND_FOOTAGE=all lo amplía, =false lo apaga). Sin clip
+ * válido devuelve undefined: fallback a la imagen de siempre.
+ */
+async function resolveBackgroundFootage(news: ProcessedNews, work: string): Promise<BackgroundFootage | undefined> {
+  const mode = (process.env.REEL_BACKGROUND_FOOTAGE || 'serio').toLowerCase();
+  if (mode === 'false' || mode === 'off') return undefined;
+  if (mode !== 'all' && chooseReelStyle(news) !== 'serio') return undefined;
+
+  const toBackground = async (bg: LicensedBackgroundFootage): Promise<BackgroundFootage> => {
+    const file = await downloadBackgroundFootage(bg, work);
+    const probe = spawnSync(process.env.FFMPEG_PATH || 'ffmpeg', ['-hide_banner', '-i', file], { encoding: 'utf8' });
+    if (!/Video:/.test(probe.stderr || '')) throw new Error('el fondo descargado no trae pista de video');
+    const dur = (probe.stderr || '').match(/Duration: (\d+):(\d+):([\d.]+)/);
+    const seconds = dur ? Number(dur[1]) * 3600 + Number(dur[2]) * 60 + Number(dur[3]) : bg.durationSeconds || 0;
+    let h = 7;
+    const seed = news.id || news.headline;
+    for (let i = 0; i < seed.length; i++) h = (h * 31 + seed.charCodeAt(i)) >>> 0;
+    const maxStart = Math.max(0, seconds - 25);
+    return { path: file, credit: backgroundFootageCredit(bg), start: maxStart ? ((h % 1000) / 1000) * maxStart : 0 };
+  };
+
+  // Ya elegido para esta noticia (reintento): se reutiliza, no se quema otro clip
+  if (news.backgroundFootage) {
+    try {
+      const background = await toBackground(news.backgroundFootage);
+      recordBackgroundFootageUse(news.backgroundFootage, news.id);
+      return background;
+    } catch (err: any) {
+      console.warn(`[Reel] Fondo guardado no descargó (${err?.message}); se busca otro`);
+    }
+  }
+  const excludeKeys = news.backgroundFootage ? [backgroundFootageKey(news.backgroundFootage)] : [];
+  news.backgroundFootage = undefined;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const bg = await findBackgroundFootage(news, { record: false, excludeKeys });
+    if (!bg) return undefined;
+    try {
+      const background = await toBackground(bg);
+      news.backgroundFootage = bg;
+      recordBackgroundFootageUse(bg, news.id);
+      return background;
+    } catch (err: any) {
+      console.warn(`[Reel] Fondo "${bg.title}" no sirvió (${err?.message})`);
+      excludeKeys.push(backgroundFootageKey(bg));
+    }
+  }
+  return undefined;
+}
+
 export async function generateNewsReel(news: ProcessedNews, opts: ReelOptions = {}): Promise<string> {
   const script = scriptFor(news);
   const lines: { kind: Section['kind']; text: string }[] = [
@@ -564,6 +629,15 @@ export async function generateNewsReel(news: ProcessedNews, opts: ReelOptions = 
   if (!footage && opts.backgroundFootage) {
     if (fs.existsSync(opts.backgroundFootage.path)) background = opts.backgroundFootage;
     else console.warn(`[Reel] Video de fondo no encontrado (${opts.backgroundFootage.path}); se hace el Reel con la imagen`);
+  }
+  // Sin fondo entregado y solo en Instagram (allowAi): el buscador licenciado
+  // propone uno; si devuelve null, el Reel sigue con la imagen. Nunca
+  // satisface la puerta de "video real" de Facebook/YouTube (allowAi=false).
+  if (!footage && !background && opts.allowAi) {
+    background = await resolveBackgroundFootage(news, work).catch((err) => {
+      console.warn('[Reel] Sin fondo licenciado, se sigue con la imagen:', err?.message);
+      return undefined;
+    });
   }
 
   let wavs: string[];

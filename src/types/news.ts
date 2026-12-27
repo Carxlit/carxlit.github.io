@@ -113,6 +113,8 @@ export interface ProcessedNews {
   /** Créditos de las fotos de licencia libre usadas en el Reel (autor · licencia · origen) */
   photoCredits?: string[];
   sourceVideo?: NewsVideo; // Video real del hecho (YouTube) para incrustar en el artículo
+  /** Fondo de video licenciado (temático, NO es el hecho) elegido para el Reel; ver background-footage.ts */
+  backgroundFootage?: LicensedBackgroundFootage;
   instagramPermalink?: string; // Enlace del Reel publicado (se muestra en el artículo)
   /** Si esta historia es actualización de una anterior, slug del artículo original */
   updateOf?: string;
@@ -146,6 +148,31 @@ export interface NewsVideo {
   channel?: string;
   /** Licencia libre (Creative Commons Atribución): se puede volver a publicar dando crédito al autor */
   license?: 'cc-by';
+}
+
+/**
+ * Fondo de video con licencia verificada para el Reel (Wikimedia Commons
+ * CC0/CC BY/PD de gobierno; Pexels/Pixabay solo con clave ya existente).
+ * Es ilustración temática genérica: nunca se presenta como el hecho.
+ */
+export interface LicensedBackgroundFootage {
+  provider: 'wikimedia' | 'pexels' | 'pixabay';
+  id: string;
+  title: string;
+  /** URL directa del archivo de video */
+  url: string;
+  /** Página de la obra (prueba de licencia/autor) */
+  pageUrl: string;
+  author: string;
+  license: string;
+  licenseUrl?: string;
+  width: number;
+  height: number;
+  durationSeconds?: number;
+  mime?: string;
+  /** Consulta visual que lo encontró */
+  query: string;
+  retrievedAt: string;
 }
 
 export interface VideoScript {

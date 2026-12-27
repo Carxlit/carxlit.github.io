@@ -23,6 +23,14 @@ export function videoCredit(news: ProcessedNews, withLink = true): string {
   return `🎥 Video: ${v.channel || 'YouTube'} (licencia CC BY)${withLink ? ` youtube.com/watch?v=${v.id}` : ''}`;
 }
 
+/** Crédito del fondo licenciado: autor, licencia y página de la obra (prueba de derechos) */
+export function backgroundCredit(news: ProcessedNews): string {
+  const bg = news.backgroundFootage;
+  if (!bg) return '';
+  const origin = bg.provider === 'wikimedia' ? 'Wikimedia Commons' : bg.provider === 'pexels' ? 'Pexels' : 'Pixabay';
+  return `🎥 Fondo: ${bg.author} · ${bg.license} · ${origin} ${bg.pageUrl}`;
+}
+
 /** Instagram no enlaza URLs en el texto: se cambian por un aviso de "enlace en el perfil" */
 export function buildInstagramCaption(news: ProcessedNews): string {
   const base = (news.facebookPost || `${news.headline}\n\n${news.subHeadline}`)
@@ -68,6 +76,7 @@ export function buildReelCaption(news: ProcessedNews): string {
     buildInstagramCaption(news).replace(TRAILING_HASHTAGS, ''),
     '💬 ¿A quién le conviene que esto no se sepa? Te leemos.',
     videoCredit(news),
+    backgroundCredit(news),
     news.photoCredits?.length ? `📷 Fotos: ${news.photoCredits.join(' · ')}` : '',
     reelHashtags(news),
   ].filter(Boolean);
