@@ -657,9 +657,36 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbi1NQnhNVVF1TzZGbDljQ0FwbEVFMU5KWWtZTHhOOTdkTFlGSjVjNkw4WUxaRVFrdXpKRktYMEFQbE1FQmN0STk5NTMyX092dmQxQjNmWFZLNGNRdkN5NVItbDJWLURxSUN6X3Vmd1VUYWtCMURpVl9xTkp5ZjhDQ3JjMmI1N3dxMDhDVEdQcXVrMzFt?oc=5",
     "https://www.clarin.com/mundo/cuba-medio-crecientes-rumores-invasion-avistan-buque-guerra-eeuu-frente-isla_0_1r3EIVsVOJ.html",
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+    "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html"
   ],
   "processedSignatures": [
+    {
+      "title": "LA INFLACIÓN SE MODERA MIENTRAS LA VIVIENDA APLASTA LOS INGRESOS",
+      "normalizedTokens": [
+        "inflacion",
+        "modera",
+        "mientras",
+        "vivienda",
+        "aplasta",
+        "ingresos"
+      ],
+      "date": "2026-12-27T01:17:13.197Z"
+    },
+    {
+      "title": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
+      "normalizedTokens": [
+        "sube",
+        "baja",
+        "2027",
+        "inflacion",
+        "modera",
+        "vivienda",
+        "seguira",
+        "encareciendose"
+      ],
+      "date": "2026-12-27T01:17:13.192Z"
+    },
     {
       "title": "FINLANDIA DERRIBA MISIL RUSO E INCREMENTA LA TENSIÓN BÁLTICA",
       "normalizedTokens": [
@@ -7551,34 +7578,6 @@
         "central"
       ],
       "date": "2026-12-06T01:09:07.984Z"
-    },
-    {
-      "title": "NVIDIA ENFRONTA VULNERABILIDAD POLÍTICA TRAS CRISIS EN SU LIDERAZGO",
-      "normalizedTokens": [
-        "nvidia",
-        "enfronta",
-        "vulnerabilidad",
-        "politica",
-        "crisis",
-        "liderazgo"
-      ],
-      "date": "2026-12-06T00:17:36.429Z"
-    },
-    {
-      "title": "Los gráficos que muestran cómo Nvidia se convirtió en una máquina de hacer dinero valorada en billones de dólares",
-      "normalizedTokens": [
-        "graficos",
-        "muestran",
-        "nvidia",
-        "convirtio",
-        "maquina",
-        "hacer",
-        "dinero",
-        "valorada",
-        "billones",
-        "dolares"
-      ],
-      "date": "2026-12-06T00:17:36.423Z"
     }
   ]
 }

@@ -1,9 +1,4 @@
 {
-  "026f51f245ba9aea:9yt5t1ghb": {
-    "relevant": true,
-    "reason": "La imagen muestra claramente a Jensen Huang, el protagonista directo del titular principal sobre su supuesta dimisión.",
-    "at": "2026-11-16T15:58:35.279Z"
-  },
   "24c1a3133a8b2dde:iwl9ghu5c": {
     "relevant": true,
     "reason": "Robert Pattinson aparece vestido de esmoquin con una pistola, una estética clásica de espía que encaja con James Bond.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra un avión de combate militar, acorde al contexto de una interceptación aérea y un incidente de defensa nacional.",
     "at": "2026-12-27T00:02:29.512Z"
+  },
+  "3bbf059a58f677ce:48un3e1pz": {
+    "relevant": true,
+    "reason": "Muestra el precio de los carburantes en una gasolinera, ilustrando los costes y la inflación del nuevo ciclo económico.",
+    "at": "2026-12-27T01:17:08.176Z"
   }
 }
