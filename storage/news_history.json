@@ -656,9 +656,44 @@
     "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbi1NQnhNVVF1TzZGbDljQ0FwbEVFMU5KWWtZTHhOOTdkTFlGSjVjNkw4WUxaRVFrdXpKRktYMEFQbE1FQmN0STk5NTMyX092dmQxQjNmWFZLNGNRdkN5NVItbDJWLURxSUN6X3Vmd1VUYWtCMURpVl9xTkp5ZjhDQ3JjMmI1N3dxMDhDVEdQcXVrMzFt?oc=5",
-    "https://www.clarin.com/mundo/cuba-medio-crecientes-rumores-invasion-avistan-buque-guerra-eeuu-frente-isla_0_1r3EIVsVOJ.html"
+    "https://www.clarin.com/mundo/cuba-medio-crecientes-rumores-invasion-avistan-buque-guerra-eeuu-frente-isla_0_1r3EIVsVOJ.html",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "FINLANDIA DERRIBA MISIL RUSO E INCREMENTA LA TENSIÓN BÁLTICA",
+      "normalizedTokens": [
+        "finlandia",
+        "derriba",
+        "misil",
+        "ruso",
+        "incrementa",
+        "tension",
+        "baltica"
+      ],
+      "date": "2026-12-27T00:02:32.186Z"
+    },
+    {
+      "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+      "normalizedTokens": [
+        "finland",
+        "says",
+        "object",
+        "shot",
+        "down",
+        "was",
+        "highly",
+        "likely",
+        "russian",
+        "cruise",
+        "missile",
+        "reports",
+        "new",
+        "airspace",
+        "violation"
+      ],
+      "date": "2026-12-27T00:02:32.184Z"
+    },
     {
       "title": "DESPLIEGUE NAVAL DE ESTADOS UNIDOS FRENTE A CUBA",
       "normalizedTokens": [
@@ -7544,35 +7579,6 @@
         "dolares"
       ],
       "date": "2026-12-06T00:17:36.423Z"
-    },
-    {
-      "title": "JOLIE RECHAZA LA INDUSTRIA DE LA ESTÉTICA EN HOLLYWOOD",
-      "normalizedTokens": [
-        "jolie",
-        "rechaza",
-        "industria",
-        "estetica",
-        "hollywood"
-      ],
-      "date": "2026-12-05T23:05:02.459Z"
-    },
-    {
-      "title": "Angelina Jolie a sus 51 años: \"Cuando me miro en el espejo y veo que me parezco a mi madre, me reconforta. Me veo envejecer y me encanta\"",
-      "normalizedTokens": [
-        "angelina",
-        "jolie",
-        "anos",
-        "miro",
-        "espejo",
-        "veo",
-        "parezco",
-        "madre",
-        "reconforta",
-        "veo",
-        "envejecer",
-        "encanta"
-      ],
-      "date": "2026-12-05T23:05:02.457Z"
     }
   ]
 }

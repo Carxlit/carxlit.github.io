@@ -1,9 +1,4 @@
 {
-  "e39ef9a8bbcb7d77:c7ajyzdg6": {
-    "relevant": true,
-    "reason": "Representa a Vladimir Putin junto a elementos visuales de aviación, supermercados y redes de servidores relacionados con el sabotaje híbrido en Europa.",
-    "at": "2026-11-16T14:33:24.334Z"
-  },
   "026f51f245ba9aea:9yt5t1ghb": {
     "relevant": true,
     "reason": "La imagen muestra claramente a Jensen Huang, el protagonista directo del titular principal sobre su supuesta dimisión.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "El barco en la imagen es el USS Hershel Woody Williams, la misma embarcación mencionada en el contexto sobre el despliegue naval frente a Cuba.",
     "at": "2026-12-26T23:04:42.203Z"
+  },
+  "a27019108f4d297a:nrbdzoa8x": {
+    "relevant": true,
+    "reason": "La imagen muestra un avión de combate militar, acorde al contexto de una interceptación aérea y un incidente de defensa nacional.",
+    "at": "2026-12-27T00:02:29.512Z"
   }
 }
