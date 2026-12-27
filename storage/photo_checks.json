@@ -1,9 +1,4 @@
 {
-  "4fc2ebf481d49c57:88xkyhpim": {
-    "relevant": true,
-    "reason": "La imagen muestra elementos visuales relacionados con la inteligencia artificial y la privacidad de datos, alineándose con el tema del titular.",
-    "at": "2026-11-16T18:58:29.791Z"
-  },
   "bb0a9f40f4a6c260:fwv7jf2tx": {
     "relevant": true,
     "reason": "la alambrada ilustra visualmente el concepto de control migratorio y restricción de fronteras asociado a los centros de deportación.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra al presidente Mahamat Idriss Deby visitando a soldados heridos tras el ataque de Boko Haram.",
     "at": "2026-12-27T02:07:33.143Z"
+  },
+  "8908f26c79af45dc:vtkzubzzy": {
+    "relevant": true,
+    "reason": "La imagen muestra una estación de metro de Nueva York, el lugar central donde ocurrieron los hechos del experimento militar.",
+    "at": "2026-12-27T03:22:47.090Z"
   }
 }
