@@ -33,6 +33,25 @@ const TAIL_SECONDS = 0.8;
 /** Fundido entre escenas */
 const FADE_SECONDS = 0.3;
 
+/**
+ * Video de fondo ya descargado y con licencia verificada, para la variante que
+ * conserva la tarjeta principal y los textos tal cual y usa el video solo como
+ * fondo completo tras un velo oscuro. Es la interfaz que debe entregar el
+ * buscador de fondo (Commons/Pexels/Pixabay, aún sin conectar): `path` es la ruta
+ * local del archivo y `credit` el crédito listo para pantalla (autor/fuente/licencia).
+ * Sin `backgroundFootage`, o si el archivo no existe, el Reel sale como siempre:
+ * imagen principal con su fondo difuminado.
+ */
+export interface BackgroundFootage {
+  path: string;
+  credit: string;
+}
+
+export interface ReelOptions {
+  allowAi?: boolean;
+  backgroundFootage?: BackgroundFootage;
+}
+
 const cache = new Map<string, Promise<string>>();
 /** Pistas de música propias (opcional): si hay archivos aquí, se usan en vez de la música sintetizada */
 const MUSIC_DIR = path.join(process.cwd(), 'music');
@@ -43,8 +62,8 @@ const MUSIC_DIR = path.join(process.cwd(), 'music');
  *  - allowAi=false: SOLO con las imágenes reales del video libre de la noticia (lanza si no hay).
  *  - allowAi=true: video real si existe; si no (o no se pudo descargar), el Reel narrado con la foto.
  */
-export function getNewsReel(news: ProcessedNews, opts: { allowAi?: boolean } = {}): Promise<string> {
-  const key = `${news.id || news.originalUrl}:${opts.allowAi ? 'ia' : 'real'}`;
+export function getNewsReel(news: ProcessedNews, opts: ReelOptions = {}): Promise<string> {
+  const key = `${news.id || news.originalUrl}:${opts.allowAi ? 'ia' : 'real'}${opts.backgroundFootage ? `:fondo:${opts.backgroundFootage.path}` : ''}`;
   if (!cache.has(key)) {
     const p = generateNewsReel(news, opts);
     p.catch(() => cache.delete(key));
@@ -269,9 +288,9 @@ function chunkWords(words: Word[], sectionEnd: number) {
   return chunks;
 }
 
-function reelHtml(news: ProcessedNews, sections: Section[], total: number, photos: Pic[], footage?: Footage): string {
-  // Infografía animada para lo corriente; las noticias graves (y los Reels con video real) llevan el formato serio de abajo
-  if (!footage && chooseReelStyle(news) === 'infografia') {
+function reelHtml(news: ProcessedNews, sections: Section[], total: number, photos: Pic[], footage?: Footage, background?: BackgroundFootage): string {
+  // Infografía animada para lo corriente; las noticias graves (y los Reels con video real o de fondo) llevan el formato serio de abajo
+  if (!footage && !background && chooseReelStyle(news) === 'infografia') {
     return infographicHtml({
       news,
       sections: sections.map((s) => ({ kind: s.kind, start: s.start, end: s.end, chunks: chunkWords(s.words, s.end), text: s.text })),
@@ -295,11 +314,22 @@ function reelHtml(news: ProcessedNews, sections: Section[], total: number, photo
   // Encuadres distintos de la misma foto para que cada escena se vea diferente (fijos, sin movimiento)
   const framings = ['50% 30%', '22% 30%', '78% 30%'];
 
-  const credit = footage ? `<div class="credit">🎥 Video: ${escapeHtml(footage.credit)} · CC BY</div>` : '';
+  const credit = footage
+    ? `<div class="credit">🎥 Video: ${escapeHtml(footage.credit)} · CC BY</div>`
+    : background
+      ? `<div class="credit">🎥 Video de fondo: ${escapeHtml(background.credit)}</div>`
+      : '';
 
   let beat = 0;
   const layers = sections.map((s, i) => {
     if (s.kind === 'hook') {
+      // Con video de fondo, el hook conserva la tarjeta principal (como los beats)
+      // para que el fondo se vea completo tras el velo; sin él, foto a pantalla completa
+      if (background) {
+        return `<section id="s${i}" class="scene hook"><div class="veil"></div>
+        <div class="card">${img('sharp')}${pics.length ? '' : `<div class="qt">${escapeHtml(s.text)}</div>`}</div>
+        <div class="tag">${category}</div>${credit}</section>`;
+      }
       return `<section id="s${i}" class="scene hook">${img('full')}<div class="shade"></div>
         <div class="tag">${category}</div>${credit}</section>`;
     }
@@ -311,11 +341,17 @@ function reelHtml(news: ProcessedNews, sections: Section[], total: number, photo
         return `<section id="s${i}" class="scene beat"><div class="shade"></div>
         <div class="tag">${beat} / ${beatsTotal}</div>${credit}</section>`;
       }
+      if (background) {
+        // Tarjeta y textos intactos; el fondo difuminado de la foto lo reemplaza el video tras el velo
+        return `<section id="s${i}" class="scene beat"><div class="veil"></div>
+        <div class="card">${img('sharp', k, pos)}${pics.length ? '' : `<div class="qt">${escapeHtml(s.text)}</div>`}</div>
+        <div class="step"><b>${beat}</b> / ${beatsTotal}</div>${credit}</section>`;
+      }
       return `<section id="s${i}" class="scene beat">${img('blur', k)}<div class="dim"></div>
         <div class="card">${img('sharp', k, pos)}${pics.length ? '' : `<div class="qt">${escapeHtml(s.text)}</div>`}</div>
         <div class="step"><b>${beat}</b> / ${beatsTotal}</div></section>`;
     }
-    return `<section id="s${i}" class="scene close">
+    return `<section id="s${i}" class="scene close">${background ? '<div class="veil"></div>' : ''}
       <div class="logo">PUNTO<br>CIEGO<b>.</b></div><div class="rule"></div>
       <div class="cta">SÍGUENOS</div><div class="site">Cada noche, una cifra que no te contaron</div></section>`;
   }).join('');
@@ -366,8 +402,14 @@ function reelHtml(news: ProcessedNews, sections: Section[], total: number, photo
   .footage{background:transparent}
   .footage .scene.hook,.footage .scene.beat{background:transparent}
   .footage .shade{background:linear-gradient(to bottom,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 14%,rgba(0,0,0,0) 52%,rgba(0,0,0,.72) 70%,rgba(0,0,0,.85) 100%)}
+  /* Video de fondo: HTML transparente (debajo va el video, lo compone ffmpeg) y velo oscuro
+     degradado sobre él; la tarjeta y las letras quedan exactamente como en el Reel con imagen */
+  .bgvideo{background:transparent}
+  .bgvideo .scene{background:transparent}
+  .veil{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(5,8,17,.71) 0%,rgba(5,8,17,.56) 25%,rgba(5,8,17,.41) 50%,rgba(5,8,17,.56) 75%,rgba(5,8,17,.71) 100%)}
+  .bgvideo .close .logo,.bgvideo .close .rule{position:relative}
   .credit{position:absolute;left:0;right:0;top:1700px;text-align:center;font-size:30px;font-weight:700;color:rgba(255,255,255,.85);text-shadow:0 2px 8px #000}
-</style></head><body class="${process.env.REEL_CAPTIONS === 'karaoke' ? 'karaoke' : 'box'}${footage ? ' footage' : ''}">
+</style></head><body class="${process.env.REEL_CAPTIONS === 'karaoke' ? 'karaoke' : 'box'}${footage ? ' footage' : ''}${background ? ' bgvideo' : ''}">
 ${layers}
 <div class="brand" id="brand">PUNTO CIEGO<b>.</b></div>
 <div id="cap"></div>
@@ -415,11 +457,25 @@ ${layers}
 }
 
 /** Pinta cada fotograma en Chromium y lo envía a ffmpeg junto con la narración */
-async function renderVideo(html: string, total: number, audio: string, out: string, footage?: Footage) {
+async function renderVideo(html: string, total: number, audio: string, out: string, footage?: Footage, background?: BackgroundFootage) {
   const browser = await getBrowser();
   const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
   const encode = ['-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-r', String(FPS), '-c:a', 'aac', '-b:a', '160k', '-ar', '44100', '-ac', '2'];
-  const args = footage
+  const args = background
+    ? [
+        // Video de fondo completo en bucle (recortado a 1080×1920, algo oscurecido y desaturado);
+        // encima, tarjeta/letras/velo en PNG transparente. El audio original del fondo se descarta.
+        '-stream_loop', '-1', '-i', background.path,
+        '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'png', '-i', '-',
+        '-i', audio,
+        '-filter_complex', [
+          `[0:v]fps=${FPS},scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},eq=brightness=-0.08:saturation=0.85[bg]`,
+          `[bg][1:v]overlay=0:0:eof_action=endall,format=yuv420p[v]`,
+          `[2:a]anull[a]`,
+        ].join(';'),
+        '-map', '[v]', '-map', '[a]', '-t', total.toFixed(2),
+      ]
+    : footage
     ? [
         // Video real en bucle: de fondo ampliado y difuminado, y encima completo (horizontal arriba, vertical a pantalla
         // completa); sobre todo, los subtítulos y la marca (PNG transparentes) y la narración con el sonido original bajito
@@ -468,7 +524,7 @@ async function renderVideo(html: string, total: number, audio: string, out: stri
       const key = await page.evaluate((t) => (window as any).render(t), f / FPS);
       // Fotograma idéntico al anterior: se reutiliza (ahorra capturas)
       if (key !== lastKey || !lastFrame) {
-        lastFrame = footage ? await page.screenshot({ type: 'png', omitBackground: true }) : await page.screenshot({ type: 'jpeg', quality: 90 });
+        lastFrame = footage || background ? await page.screenshot({ type: 'png', omitBackground: true }) : await page.screenshot({ type: 'jpeg', quality: 90 });
       }
       lastKey = key;
       if (ff.exitCode !== null) break; // ffmpeg terminó (p. ej. alcanzó la duración)
@@ -481,7 +537,7 @@ async function renderVideo(html: string, total: number, audio: string, out: stri
   await done;
 }
 
-export async function generateNewsReel(news: ProcessedNews, opts: { allowAi?: boolean } = {}): Promise<string> {
+export async function generateNewsReel(news: ProcessedNews, opts: ReelOptions = {}): Promise<string> {
   const script = scriptFor(news);
   const lines: { kind: Section['kind']; text: string }[] = [
     { kind: 'hook', text: normalizeNumbersForSpeech(script.hook) },
@@ -501,6 +557,13 @@ export async function generateNewsReel(news: ProcessedNews, opts: { allowAi?: bo
     }
   } else if (!opts.allowAi) {
     throw new Error('la noticia no tiene video libre');
+  }
+  // Variante fondo video: solo sin video real de la noticia (ese manda) y solo si el
+  // archivo existe; si no, fallback silencioso al Reel actual con imagen principal
+  let background: BackgroundFootage | undefined;
+  if (!footage && opts.backgroundFootage) {
+    if (fs.existsSync(opts.backgroundFootage.path)) background = opts.backgroundFootage;
+    else console.warn(`[Reel] Video de fondo no encontrado (${opts.backgroundFootage.path}); se hace el Reel con la imagen`);
   }
 
   let wavs: string[];
@@ -579,7 +642,7 @@ export async function generateNewsReel(news: ProcessedNews, opts: { allowAi?: bo
   }
 
   const out = path.join(work, 'reel.mp4');
-  await renderVideo(reelHtml(news, sections, total, photos, footage), total, audioTrack, out, footage);
-  console.log(`[Reel] Video listo (${total.toFixed(1)} s, voz ${voice}${footage ? `, imágenes de ${footage.credit}` : ''}, ${(fs.statSync(out).size / 1e6).toFixed(1)} MB): ${out}`);
+  await renderVideo(reelHtml(news, sections, total, photos, footage, background), total, audioTrack, out, footage, background);
+  console.log(`[Reel] Video listo (${total.toFixed(1)} s, voz ${voice}${footage ? `, imágenes de ${footage.credit}` : ''}${background ? `, fondo de ${background.credit}` : ''}, ${(fs.statSync(out).size / 1e6).toFixed(1)} MB): ${out}`);
   return out;
 }
