@@ -662,9 +662,42 @@
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
     "https://www.xataka.com/medicina-y-salud/1966-ejercito-eeuu-solto-billones-bacterias-metro-nueva-york-millon-personas-respiro-saberlo",
     "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
-    "https://www.dw.com/es/nigeria-20-muertos-en-estampida-durante-reparto-navideño-de-alimentos/a-80299363?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/nigeria-20-muertos-en-estampida-durante-reparto-navideño-de-alimentos/a-80299363?maca=spa-rss-sp-all-1122-rdf",
+    "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html"
   ],
   "processedSignatures": [
+    {
+      "title": "EL LEGADO PENITENCIARIO DE NETANYAHU Y LOS ABUSOS A PRESOS PALESTINOS",
+      "normalizedTokens": [
+        "legado",
+        "penitenciario",
+        "netanyahu",
+        "abusos",
+        "presos",
+        "palestinos"
+      ],
+      "date": "2026-12-27T05:32:00.944Z"
+    },
+    {
+      "title": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
+      "normalizedTokens": [
+        "palizas",
+        "presos",
+        "palestinos",
+        "violaciones",
+        "sarna",
+        "atroz",
+        "legado",
+        "penitenciario",
+        "netanyahu",
+        "ojala",
+        "hubiese",
+        "muerto",
+        "antes",
+        "entrar"
+      ],
+      "date": "2026-12-27T05:32:00.941Z"
+    },
     {
       "title": "ACTUALIZACIÓN: NUEVA ESTAMPIDA EN NIGERIA DEJA 20 MUERTOS",
       "normalizedTokens": [
@@ -7565,33 +7598,6 @@
         "ecuador"
       ],
       "date": "2026-12-06T05:31:28.507Z"
-    },
-    {
-      "title": "ACTUALIZACIÓN: ESCALADA LETAL EN PROYECTO MINERO CANADIENSE",
-      "normalizedTokens": [
-        "actualizacion",
-        "escalada",
-        "letal",
-        "proyecto",
-        "minero",
-        "canadiense"
-      ],
-      "date": "2026-12-06T05:16:19.120Z"
-    },
-    {
-      "title": "8 muertos, incluidos trabajadores extranjeros, tras una toma de rehenes en una mina canadiense en Pakistán",
-      "normalizedTokens": [
-        "muertos",
-        "incluidos",
-        "trabajadores",
-        "extranjeros",
-        "toma",
-        "rehenes",
-        "mina",
-        "canadiense",
-        "pakistan"
-      ],
-      "date": "2026-12-06T05:16:19.119Z"
     }
   ]
 }
