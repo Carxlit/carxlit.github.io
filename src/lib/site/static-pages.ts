@@ -9,7 +9,7 @@ export interface StaticPage {
   updated?: string;
 }
 
-const UPDATED = '1 de noviembre de 2026';
+const UPDATED = '26 de diciembre de 2026';
 
 function contactLine(config: SiteConfig): string {
   if (config.contactEmail) {
@@ -64,13 +64,30 @@ export function getStaticPages(config: SiteConfig): StaticPage[] {
 <p>Si consideras que algún contenido vulnera tus derechos, contáctanos con los detalles y lo revisaremos con prioridad.</p>`,
     },
     {
+      rel: 'correcciones/',
+      title: 'Política de correcciones',
+      description: `Cómo corrige ${SITE_NAME} sus errores y cómo pedir una corrección.`,
+      updated: UPDATED,
+      bodyHtml: `
+<p>${SITE_NAME} corrige los errores que detecta o que los lectores nos señalan, y deja constancia de ello.</p>
+<h2>Cómo corregimos</h2>
+<ul>
+<li><strong>Errores de hecho</strong> (cifras, nombres, fechas, atribuciones): se corrigen en el texto y se añade al pie de la nota una nota de corrección con la fecha y qué cambió.</li>
+<li><strong>Errores menores</strong> de ortografía o formato que no alteran el sentido: se corrigen sin nota.</li>
+<li><strong>Información nueva</strong> en una historia en desarrollo: se actualiza la nota indicando la hora, o se publica una nota nueva enlazada desde la anterior.</li>
+<li><strong>No borramos notas</strong> para ocultar errores. Solo retiramos contenido por orden judicial o riesgo grave para una persona, indicándolo en la misma URL.</li>
+</ul>
+<h2>Cómo pedir una corrección o rectificación</h2>
+<p>Escribe a ${contact} con el enlace de la nota, el dato que consideras erróneo y la fuente que lo respalda. Revisamos cada solicitud y respondemos si procede o no la corrección. Responsable: Carlos Mario Ospina, Medellín, Colombia.</p>`,
+    },
+    {
       rel: 'aviso-legal/',
       title: 'Aviso legal',
       description: `Condiciones de uso del sitio web de ${SITE_NAME}.`,
       updated: UPDATED,
       bodyHtml: `
 <h2>Titularidad</h2>
-<p>Este sitio web es operado por el proyecto editorial ${SITE_NAME}. Contacto: ${contact}.</p>
+<p>Responsable del sitio: <strong>Carlos Mario Ospina</strong>, Medellín, Colombia. Contacto: ${contact}.</p>
 <h2>Objeto</h2>
 <p>El sitio ofrece artículos de análisis de actualidad con fines informativos. Su contenido no constituye asesoramiento financiero, legal ni de inversión.</p>
 <h2>Contenido elaborado con IA</h2>
@@ -88,6 +105,7 @@ export function getStaticPages(config: SiteConfig): StaticPage[] {
       description: `Qué datos trata ${SITE_NAME} y cómo ejercer tus derechos.`,
       updated: UPDATED,
       bodyHtml: `
+<p>Responsable del tratamiento: <strong>Carlos Mario Ospina</strong>, Medellín, Colombia. Contacto: ${contact}.</p>
 <p>En ${SITE_NAME} respetamos tu privacidad. Este sitio no tiene registro de usuarios, comentarios ni formularios, por lo que <strong>no recogemos directamente datos personales</strong> de nuestros lectores.</p>
 <h2>Datos técnicos de navegación</h2>
 <p>El sitio se aloja en Cloudflare Pages. Como cualquier servidor web, nuestro proveedor procesa datos técnicos como la dirección IP o el tipo de navegador para servir las páginas y protegerlas frente a ataques. Puedes consultar la <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener" target="_blank">política de privacidad de Cloudflare</a>.</p>

@@ -35,6 +35,7 @@ import { SITE_CATEGORIES, categoryPath } from './categories';
 
 export const SITE_DIR = path.join(process.cwd(), 'site');
 const STORE_PATH = path.join(process.cwd(), 'storage', 'site_articles.json');
+const EVERGREEN_PATH = path.join(process.cwd(), 'storage', 'evergreen_articles.json');
 /** Artículos por página de portada/archivo */
 const PAGE_SIZE = 15;
 const MAX_CATEGORY_ITEMS = 60;
@@ -48,7 +49,10 @@ export function getPublicSiteUrl(): string {
 }
 
 export function getSiteEntries(): SiteEntry[] {
-  return readJsonFile<SiteEntry[]>(STORE_PATH, []);
+  const entries = readJsonFile<SiteEntry[]>(STORE_PATH, []);
+  const evergreen = readJsonFile<SiteEntry[]>(EVERGREEN_PATH, []);
+  const slugs = new Set(entries.map((e) => e.slug));
+  return [...entries, ...evergreen.filter((e) => !slugs.has(e.slug))];
 }
 
 function articlePath(slug: string) {
@@ -88,6 +92,11 @@ export function rebuildSiteIndex(entries: SiteEntry[] = getSiteEntries()) {
   for (const category of categories) {
     const items = latest.filter((e) => e.category === category).slice(0, MAX_CATEGORY_ITEMS);
     writePage(categoryPath(category), renderCategoryPage(category, items, baseUrl, config, latest));
+  }
+
+  // Evergreen: su página se regenera en cada rebuild del índice
+  for (const entry of readJsonFile<SiteEntry[]>(EVERGREEN_PATH, [])) {
+    writeArticle(entry, latest, baseUrl, config);
   }
 
   // Páginas informativas y legales

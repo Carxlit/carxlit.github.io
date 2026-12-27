@@ -346,6 +346,9 @@ interface PageOpts {
   noindex?: boolean;
   /** Últimos titulares para la barra "Último minuto" */
   ticker?: SiteEntry[];
+  publishedAt?: string;
+  modifiedAt?: string;
+  section?: string;
 }
 
 function layout(o: PageOpts): string {
@@ -357,16 +360,23 @@ function layout(o: PageOpts): string {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(o.title)}</title>
 <meta name="description" content="${esc(o.description)}">
-${o.noindex ? '<meta name="robots" content="noindex">' : '<meta name="robots" content="index,follow,max-image-preview:large">'}
+${o.noindex ? '<meta name="robots" content="noindex">' : '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">'}
 ${o.canonical ? `<link rel="canonical" href="${esc(o.canonical)}">` : ''}
 <meta property="og:site_name" content="${SITE_NAME}">
-<meta property="og:locale" content="es_ES">
+<meta property="og:locale" content="es_CO">
 <meta property="og:type" content="${o.type}">
 <meta property="og:title" content="${esc(o.title)}">
 <meta property="og:description" content="${esc(o.description)}">
 ${o.canonical ? `<meta property="og:url" content="${esc(o.canonical)}">` : ''}
 ${o.image ? `<meta property="og:image" content="${esc(o.image)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">` : ''}
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(o.title)}">
+<meta name="twitter:description" content="${esc(o.description)}">
+${o.image ? `<meta name="twitter:image" content="${esc(o.image)}"><meta property="og:image:alt" content="${esc(o.title)}">` : ''}
+${o.publishedAt ? `<meta property="article:published_time" content="${esc(o.publishedAt)}">` : ''}
+${o.modifiedAt ? `<meta property="article:modified_time" content="${esc(o.modifiedAt)}">` : ''}
+${o.section ? `<meta property="article:section" content="${esc(o.section)}">` : ''}
+${o.type === 'article' ? '<meta property="article:author" content="Carlos Mario Ospina">' : ''}
 <meta name="theme-color" content="#d0021b">
 ${o.config.googleSiteVerification ? `<meta name="google-site-verification" content="${esc(o.config.googleSiteVerification)}">` : ''}
 ${o.config.bingSiteVerification ? `<meta name="msvalidate.01" content="${esc(o.config.bingSiteVerification)}">` : ''}
@@ -428,11 +438,11 @@ function footer(root: string, config: SiteConfig) {
 <div class="cols3">
 <div><div class="logo">Punto <span>Ciego</span></div><p>${esc(config.siteDescription || DEFAULT_DESCRIPTION)}</p></div>
 <div><h4>Secciones</h4><nav aria-label="Secciones">${sections}</nav></div>
-<div><h4>Información</h4><nav aria-label="Información"><a href="${root}quienes-somos/">Quiénes somos</a><a href="${root}contacto/">Contacto</a><a href="${root}aviso-legal/">Aviso legal</a><a href="${root}privacidad/">Privacidad</a><a href="${root}cookies/">Cookies</a><a href="${root}rss.xml">RSS</a>${
+<div><h4>Información</h4><nav aria-label="Información"><a href="${root}quienes-somos/">Quiénes somos</a><a href="${root}contacto/">Contacto</a><a href="${root}correcciones/">Correcciones</a><a href="${root}aviso-legal/">Aviso legal</a><a href="${root}privacidad/">Privacidad</a><a href="${root}cookies/">Cookies</a><a href="${root}rss.xml">RSS</a>${
     config.donationUrl ? `<a href="${esc(config.donationUrl)}" rel="noopener" target="_blank">Apóyanos</a>` : ''
   }</nav>${socialLinks ? `<h4 style="margin-top:18px">Síguenos</h4><nav aria-label="Redes">${socialLinks}</nav>` : ''}</div>
 </div>
-<div class="legal">© ${new Date().getFullYear()} ${SITE_NAME}. Piezas elaboradas con asistencia de inteligencia artificial a partir de las fuentes citadas en cada artículo.</div>
+<div class="legal">© ${new Date().getFullYear()} ${SITE_NAME}. Responsable: Carlos Mario Ospina, Medellín, Colombia. Contacto: carlosmarioospina2@gmail.com. Piezas elaboradas con asistencia de inteligencia artificial a partir de las fuentes citadas en cada artículo.</div>
 </div></footer>`;
 }
 
@@ -633,13 +643,14 @@ export function renderArticlePage(entry: SiteEntry, baseUrl: string, ctx: Articl
     articleSection: catLabel,
     keywords: a.tags.join(', '),
     wordCount: a.wordCount,
-    inLanguage: 'es',
+    inLanguage: 'es-CO',
+    isAccessibleForFree: true,
     image: articleImages,
     ...(canonical ? { mainEntityOfPage: { '@type': 'WebPage', '@id': canonical }, url: canonical } : {}),
     author: {
-      '@type': 'Organization',
-      name: SITE_NAME,
-      ...(baseUrl ? { url: `${baseUrl}/` } : {}),
+      '@type': 'Person',
+      name: 'Carlos Mario Ospina',
+      ...(baseUrl ? { url: `${baseUrl}/quienes-somos/` } : {}),
     },
     publisher: {
       '@type': 'Organization',
@@ -701,7 +712,7 @@ export function renderArticlePage(entry: SiteEntry, baseUrl: string, ctx: Articl
   <a class="kicker" href="${root}${categoryPath(entry.category)}">${esc(catLabel)}</a>
   <h1>${esc(a.title)}</h1>
   <p class="dek">${esc(a.dek)}</p>
-  <div class="byline"><div class="avatar">P<i>C</i></div><div><strong>Redacción ${SITE_NAME}</strong><span class="meta"><time datetime="${esc(entry.publishedAt)}">${formatDate(entry.publishedAt)}</time> · ${readingMinutes(a.wordCount)} min de lectura · Fuente principal: ${esc(entry.sourceName)}</span></div></div>
+  <div class="byline"><div class="avatar">P<i>C</i></div><div><strong>Por <a href="${root}quienes-somos/" rel="author">Carlos Mario Ospina</a></strong><span class="meta"><time datetime="${esc(entry.publishedAt)}">${formatDate(entry.publishedAt)}</time> · ${readingMinutes(a.wordCount)} min de lectura · Fuente principal: ${esc(entry.sourceName)}</span></div></div>
   ${updateNotices}
   ${media ? `<div class="media">${media}</div>` : ''}
   ${adSlot(config.adSlots?.articleTop, 'top')}
@@ -713,6 +724,7 @@ export function renderArticlePage(entry: SiteEntry, baseUrl: string, ctx: Articl
   <section class="sources"><h2>Fuentes consultadas</h2><ul>${a.sources
     .map((s) => `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.name)}</a>: ${esc(s.title)}</li>`)
     .join('')}</ul></section>
+  <aside class="transparencia"><p>Esta nota fue elaborada con apoyo de herramientas automatizadas y revisión editorial, a partir de las fuentes citadas. Si encuentras un error, escríbenos a carlosmarioospina2@gmail.com: revisa nuestra <a href="${root}correcciones/">política de correcciones</a>.</p></aside>
   ${a.tags.length ? `<div class="tags">${a.tags.map((t) => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
   ${adSlot(config.adSlots?.articleBottom, 'bottom')}
   ${
@@ -742,6 +754,9 @@ export function renderArticlePage(entry: SiteEntry, baseUrl: string, ctx: Articl
     small: true,
     activeCategory: entry.category,
     ticker: everything,
+    publishedAt: entry.publishedAt,
+    modifiedAt: updateEntry?.publishedAt || entry.publishedAt,
+    section: catLabel,
   });
 }
 
@@ -783,7 +798,8 @@ export function renderIndexPage(
         alternateName: 'Punto Ciego Global',
         url: `${baseUrl}/`,
         description: formatMetaDescription(description, 140, 160),
-        inLanguage: 'es',
+        inLanguage: 'es-CO',
+    isAccessibleForFree: true,
         publisher: {
           '@type': 'Organization',
           name: SITE_NAME,
@@ -965,25 +981,28 @@ ${entries
 
 export function renderSitemap(entries: SiteEntry[], baseUrl: string, extraRels: string[] = []): string {
   if (!baseUrl) return '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"></urlset>';
-  const newest = entries[0]?.publishedAt.slice(0, 10);
+  const now = Date.now();
+  const iso = (d: string) => new Date(Math.min(new Date(d).getTime(), now)).toISOString();
+  const newest = entries[0]?.publishedAt;
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>${esc(baseUrl)}/</loc>${newest ? `<lastmod>${newest}</lastmod>` : ''}</url>
+<url><loc>${esc(baseUrl)}/</loc>${newest ? `<lastmod>${iso(newest)}</lastmod>` : ''}</url>
 ${extraRels.map((rel) => `<url><loc>${esc(`${baseUrl}/${rel}`)}</loc></url>`).join('\n')}
-${entries.map((e) => `<url><loc>${esc(`${baseUrl}/${e.path}`)}</loc><lastmod>${e.publishedAt.slice(0, 10)}</lastmod></url>`).join('\n')}
+${entries.map((e) => `<url><loc>${esc(`${baseUrl}/${e.path}`)}</loc><lastmod>${iso(e.publishedAt)}</lastmod></url>`).join('\n')}
 </urlset>`;
 }
 
 /** Sitemap de Google News: solo artículos de las últimas 48 h */
 export function renderNewsSitemap(entries: SiteEntry[], baseUrl: string): string {
   const cutoff = Date.now() - 48 * 3600 * 1000;
-  const fresh = baseUrl ? entries.filter((e) => new Date(e.publishedAt).getTime() >= cutoff).slice(0, 1000) : [];
+  const now = Date.now();
+  const fresh = baseUrl ? entries.filter((e) => { const t = new Date(e.publishedAt).getTime(); return t > cutoff && t <= now; }).slice(0, 1000) : [];
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 ${fresh
   .map(
     (e) =>
-      `<url><loc>${esc(`${baseUrl}/${e.path}`)}</loc><news:news><news:publication><news:name>${SITE_NAME}</news:name><news:language>es</news:language></news:publication><news:publication_date>${esc(e.publishedAt)}</news:publication_date><news:title>${esc(e.title)}</news:title></news:news></url>`
+      `<url><loc>${esc(`${baseUrl}/${e.path}`)}</loc><news:news><news:publication><news:name>${SITE_NAME}</news:name><news:language>es</news:language></news:publication><news:publication_date>${esc(new Date(Math.min(new Date(e.publishedAt).getTime(), now)).toISOString())}</news:publication_date><news:title>${esc(e.title)}</news:title></news:news></url>`
   )
   .join('\n')}
 </urlset>`;

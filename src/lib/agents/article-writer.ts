@@ -5,7 +5,7 @@ import { z } from 'zod';
  * Escribe la pieza larga que se publica en el sitio de Punto Ciego y a la que enlazan todos los posts.
  */
 export const ArticleSchema = z.object({
-  title: z.string().describe('Título del artículo en tipo oración (no todo en mayúsculas), 8 a 14 palabras.'),
+  title: z.string().describe('Título informativo en tipo oración, 8 a 14 palabras, máximo 110 caracteres. Dice qué pasó, dónde y la cifra clave si existe. Sin clickbait: prohibido "oculta", "la sombra de", "desnuda", "nadie te cuenta", preguntas retóricas y mayúsculas sostenidas. El ángulo de Punto Ciego va en la entradilla, no en el título.'),
   dek: z.string().describe('Entradilla de 2 oraciones que resume el hecho y el ángulo de Punto Ciego.'),
   keyFacts: z.array(z.string()).describe('3 a 5 datos duros verificables tomados del dossier (cifras, fechas, nombres). Sin inventar.'),
   sections: z
@@ -27,7 +27,8 @@ export const ARTICLE_SYSTEM_PROMPT = `ROL 3 - REDACTOR DE ARTÍCULO COMPLETO par
 - Entre 550 y 900 palabras en total. Prosa de corresponsal: concreta, con nombres, cifras y fechas del dossier.
 - Separa con claridad los HECHOS (atribuidos a las fuentes: "según BBC Mundo...") del ANÁLISIS de Punto Ciego.
 - Nunca inventes citas textuales, cifras ni declaraciones. Si un dato no está en el dossier, no existe.
-- Sin clichés de IA, sin exclamaciones, sin emojis.`;
+- Sin clichés de IA, sin exclamaciones, sin emojis.
+- TITULAR: informativo y verificable (qué, dónde, cifra). Nada de titulares vagos o exagerados tipo "la sombra de…", "la tragedia oculta…", "…desnuda la fragilidad…". Si el hecho no cabe claro en el titular, el titular está mal.`;
 
 /**
  * Limpia el borrador: quita secciones vacías y recorta listas a tamaños razonables
