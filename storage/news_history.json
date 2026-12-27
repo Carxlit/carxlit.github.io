@@ -661,9 +661,34 @@
     "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
     "https://www.xataka.com/medicina-y-salud/1966-ejercito-eeuu-solto-billones-bacterias-metro-nueva-york-millon-personas-respiro-saberlo",
-    "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html"
+    "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
+    "https://www.dw.com/es/nigeria-20-muertos-en-estampida-durante-reparto-navideño-de-alimentos/a-80299363?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "ACTUALIZACIÓN: NUEVA ESTAMPIDA EN NIGERIA DEJA 20 MUERTOS",
+      "normalizedTokens": [
+        "actualizacion",
+        "nueva",
+        "estampida",
+        "nigeria",
+        "deja",
+        "muertos"
+      ],
+      "date": "2026-12-27T05:16:39.691Z"
+    },
+    {
+      "title": "Nigeria: 20 muertos en estampida durante reparto navideño de alimentos",
+      "normalizedTokens": [
+        "nigeria",
+        "muertos",
+        "estampida",
+        "reparto",
+        "navideno",
+        "alimentos"
+      ],
+      "date": "2026-12-27T05:16:39.688Z"
+    },
     {
       "title": "ISRAEL ANUNCIA LA MUERTE DEL JEFE MILITAR DE HEZBOLÁ CERCA DE BEIRUT",
       "normalizedTokens": [
@@ -7567,34 +7592,6 @@
         "pakistan"
       ],
       "date": "2026-12-06T05:16:19.119Z"
-    },
-    {
-      "title": "SEPARATISTAS BALUCHES GOLPEAN EL PROYECTO MINERO REKO DIQ",
-      "normalizedTokens": [
-        "separatistas",
-        "baluches",
-        "golpean",
-        "proyecto",
-        "minero",
-        "reko",
-        "diq"
-      ],
-      "date": "2026-12-06T05:01:47.157Z"
-    },
-    {
-      "title": "Militantes separatistas del Baluchistán reivindican ataque con toma de rehenes en mina en Pakistán",
-      "normalizedTokens": [
-        "militantes",
-        "separatistas",
-        "baluchistan",
-        "reivindican",
-        "ataque",
-        "toma",
-        "rehenes",
-        "mina",
-        "pakistan"
-      ],
-      "date": "2026-12-06T05:01:47.155Z"
     }
   ]
 }

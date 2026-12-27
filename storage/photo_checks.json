@@ -1,9 +1,4 @@
 {
-  "4383e39c6f27094a:wi4os8qq1": {
-    "relevant": false,
-    "reason": "La imagen muestra un accidente de tráfico de un vehículo terrestre y no el accidente de una avioneta.",
-    "at": "2026-11-17T05:16:27.999Z"
-  },
   "dd12485021b23644:wi4os8qq1": {
     "relevant": false,
     "reason": "La imagen muestra un avión comercial grande estrellado y rescatistas con uniformes asiáticos, lo cual no corresponde a una avioneta Piper Comanche en el Gran Cañón.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "muestra los daños estructurales y rescatistas en el Líbano tras un bombardeo israelí.",
     "at": "2026-12-27T05:02:02.426Z"
+  },
+  "602dd72ca8302659:2oy4dgt37": {
+    "relevant": true,
+    "reason": "Muestra a una mujer herida siendo auxiliada tras una estampida por alimentos en Nigeria.",
+    "at": "2026-12-27T05:16:35.909Z"
   }
 }
