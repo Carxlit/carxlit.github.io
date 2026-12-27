@@ -1,5 +1,76 @@
 [
   {
+    "slug": "masacre-chad-porosidad-fronteriza-alimenta-boko-8ze9",
+    "path": "noticias/masacre-chad-porosidad-fronteriza-alimenta-boko-8ze9/",
+    "title": "La masacre de Chad y la porosidad fronteriza que alimenta a Boko Haram",
+    "headline": "CHAD ACUSA A BOKO HARAM TRAS MATANZA DE 56 SOLDADOS",
+    "dek": "El presidente Mahamat Idriss Deby confirmó la muerte de 56 soldados y apuntó a Níger como refugio de los atacantes. El episodio expone las fallas crónicas de la seguridad regional.",
+    "category": "SEGURIDAD & DEFENSA",
+    "sourceName": "Reuters",
+    "image": "img/masacre-chad-porosidad-fronteriza-alimenta-boko-8ze9.jpg",
+    "photo": "img/masacre-chad-porosidad-fronteriza-alimenta-boko-8ze9-foto.jpg",
+    "publishedAt": "2026-12-27T02:07:36.453Z",
+    "article": {
+      "slug": "masacre-chad-porosidad-fronteriza-alimenta-boko-8ze9",
+      "title": "La masacre de Chad y la porosidad fronteriza que alimenta a Boko Haram",
+      "dek": "El presidente Mahamat Idriss Deby confirmó la muerte de 56 soldados y apuntó a Níger como refugio de los atacantes. El episodio expone las fallas crónicas de la seguridad regional.",
+      "keyFacts": [
+        "56 soldados chadianos murieron en el ataque atribuido a Boko Haram.",
+        "El presidente Mahamat Idriss Deby informó que los militantes huyeron hacia Níger.",
+        "La información fue reportada inicialmente por la agencia Reuters desde Yamena."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El presidente de Chad, Mahamat Idriss Deby, confirmó públicamente que un ataque perpetrado por milicianos de Boko Haram dejó un saldo de 56 soldados muertos. Según la información difundida por la agencia Reuters, tras concretar la ofensiva contra las fuerzas de seguridad chadianas, los agresores lograron cruzar la frontera y refugiarse en el territorio de Níger."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La cuenca del lago Chad ha sido históricamente uno de los epicentros de la violencia yihadista en África central y occidental. A pesar de los esfuerzos conjuntos de los países de la región a través de la Fuerza Multinacional Mixta, los grupos armados conservan la capacidad de golpear unidades militares y replegarse con rapidez aprovechando la vastedad del terreno.",
+            "La respuesta oficial del gobierno chadiano se produce en un momento de alta sensibilidad política y militar para el régimen de Yamena, que intenta sostener su imagen de bastión de estabilidad frente al avance de las redes extremistas en el Sahel."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Más allá de la condena y el balance de bajas, el núcleo del problema reside en la absoluta porosidad de las fronteras estatales y las limitaciones de la cooperación bilateral. Que los atacantes hayan cruzado a Níger sin impedimentos evidencia que las fronteras siguen funcionando como salvoconductos para los insurgentes, mientras que las respuestas de los Estados vecinos suelen estar lastradas por la desconfianza mutua y la precariedad logística."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este tablero, Boko Haram consolida su ventaja táctica al demostrar que puede golpear y eludir la persecución interestatal simplemente cambiando de jurisdicción. Quienes pierden son los gobiernos de la región, incapaces de coordinar un cerco efectivo, y las poblaciones locales que quedan expuestas a una espiral de violencia ininterrumpida."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es necesario observar si Yamena y Niamey logran articular una respuesta militar conjunta o si el incidente se traduce en recriminaciones diplomáticas que debiliten aún más la arquitectura de seguridad en la cuenca del lago Chad."
+          ]
+        }
+      ],
+      "tags": [
+        "Chad",
+        "Niger",
+        "Boko Haram",
+        "Sahel",
+        "Seguridad"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5"
+        }
+      ],
+      "wordCount": 341
+    },
+    "blindSpot": "La huida hacia Níger expone las fallas de coordinación militar regional en la cuenca del lago Chad y la incapacidad de los dispositivos bilaterales para contener la movilidad táctica de los remanentes insurgentes."
+  },
+  {
     "slug": "ilusion-tregua-inflacionaria-2027-no-aliviara-kgk5",
     "path": "noticias/ilusion-tregua-inflacionaria-2027-no-aliviara-kgk5/",
     "title": "La ilusión de la tregua inflacionaria: por qué 2027 no aliviará el bolsillo",

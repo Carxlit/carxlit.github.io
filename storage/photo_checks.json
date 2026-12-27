@@ -1,9 +1,4 @@
 {
-  "24c1a3133a8b2dde:iwl9ghu5c": {
-    "relevant": true,
-    "reason": "Robert Pattinson aparece vestido de esmoquin con una pistola, una estética clásica de espía que encaja con James Bond.",
-    "at": "2026-11-16T18:04:46.916Z"
-  },
   "4fc2ebf481d49c57:88xkyhpim": {
     "relevant": true,
     "reason": "La imagen muestra elementos visuales relacionados con la inteligencia artificial y la privacidad de datos, alineándose con el tema del titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra el precio de los carburantes en una gasolinera, ilustrando los costes y la inflación del nuevo ciclo económico.",
     "at": "2026-12-27T01:17:08.176Z"
+  },
+  "2d39537eab6ad976:p61caxlo2": {
+    "relevant": true,
+    "reason": "Muestra al presidente Mahamat Idriss Deby visitando a soldados heridos tras el ataque de Boko Haram.",
+    "at": "2026-12-27T02:07:33.143Z"
   }
 }

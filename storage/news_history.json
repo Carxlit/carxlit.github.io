@@ -658,9 +658,39 @@
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbi1NQnhNVVF1TzZGbDljQ0FwbEVFMU5KWWtZTHhOOTdkTFlGSjVjNkw4WUxaRVFrdXpKRktYMEFQbE1FQmN0STk5NTMyX092dmQxQjNmWFZLNGNRdkN5NVItbDJWLURxSUN6X3Vmd1VUYWtCMURpVl9xTkp5ZjhDQ3JjMmI1N3dxMDhDVEdQcXVrMzFt?oc=5",
     "https://www.clarin.com/mundo/cuba-medio-crecientes-rumores-invasion-avistan-buque-guerra-eeuu-frente-isla_0_1r3EIVsVOJ.html",
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-    "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html"
+    "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "CHAD ACUSA A BOKO HARAM TRAS MATANZA DE 56 SOLDADOS",
+      "normalizedTokens": [
+        "chad",
+        "acusa",
+        "boko",
+        "haram",
+        "matanza",
+        "soldados"
+      ],
+      "date": "2026-12-27T02:07:36.638Z"
+    },
+    {
+      "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
+      "normalizedTokens": [
+        "chad",
+        "president",
+        "deby",
+        "says",
+        "boko",
+        "haram",
+        "militants",
+        "who",
+        "killed",
+        "fled",
+        "niger"
+      ],
+      "date": "2026-12-27T02:07:36.636Z"
+    },
     {
       "title": "LA INFLACIÓN SE MODERA MIENTRAS LA VIVIENDA APLASTA LOS INGRESOS",
       "normalizedTokens": [
@@ -7551,33 +7581,6 @@
         "boost"
       ],
       "date": "2026-12-06T02:06:01.363Z"
-    },
-    {
-      "title": "CHINA PROMETE IMPULSAR EL CONSUMO INTERNO TRAS INTERVENCION BANCARIA",
-      "normalizedTokens": [
-        "china",
-        "promete",
-        "impulsar",
-        "consumo",
-        "interno",
-        "intervencion",
-        "bancaria"
-      ],
-      "date": "2026-12-06T01:09:07.986Z"
-    },
-    {
-      "title": "China seguirá impulsando la demanda interna, dice funcionario del banco central",
-      "normalizedTokens": [
-        "china",
-        "seguira",
-        "impulsando",
-        "demanda",
-        "interna",
-        "funcionario",
-        "banco",
-        "central"
-      ],
-      "date": "2026-12-06T01:09:07.984Z"
     }
   ]
 }
