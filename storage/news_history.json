@@ -660,9 +660,42 @@
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
     "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
-    "https://www.xataka.com/medicina-y-salud/1966-ejercito-eeuu-solto-billones-bacterias-metro-nueva-york-millon-personas-respiro-saberlo"
+    "https://www.xataka.com/medicina-y-salud/1966-ejercito-eeuu-solto-billones-bacterias-metro-nueva-york-millon-personas-respiro-saberlo",
+    "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html"
   ],
   "processedSignatures": [
+    {
+      "title": "ISRAEL ANUNCIA LA MUERTE DEL JEFE MILITAR DE HEZBOLÁ CERCA DE BEIRUT",
+      "normalizedTokens": [
+        "israel",
+        "anuncia",
+        "muerte",
+        "jefe",
+        "militar",
+        "hezbola",
+        "cerca",
+        "beirut"
+      ],
+      "date": "2026-12-27T05:02:07.082Z"
+    },
+    {
+      "title": "El ejército israelí asegura haber matado al jefe militar de Hezbolá en un bombardeo aéreo cerca de Beirut",
+      "normalizedTokens": [
+        "ejercito",
+        "israeli",
+        "asegura",
+        "haber",
+        "matado",
+        "jefe",
+        "militar",
+        "hezbola",
+        "bombardeo",
+        "aereo",
+        "cerca",
+        "beirut"
+      ],
+      "date": "2026-12-27T05:02:07.079Z"
+    },
     {
       "title": "EL EJÉRCITO DE EEUU USÓ EL METRO DE NUEVA YORK COMO LABORATORIO BACTERIOLÓGICO",
       "normalizedTokens": [
@@ -7562,33 +7595,6 @@
         "pakistan"
       ],
       "date": "2026-12-06T05:01:47.155Z"
-    },
-    {
-      "title": "MODELOS DE IA HALLAN FALLAS CRÍTICAS EN LA CRIPTOGRAFÍA GLOBAL",
-      "normalizedTokens": [
-        "modelos",
-        "hallan",
-        "fallas",
-        "criticas",
-        "criptografia",
-        "global"
-      ],
-      "date": "2026-12-06T03:03:02.861Z"
-    },
-    {
-      "title": "Modelos de IA de Anthropic y OpenAI hallan puntos débiles en cómo se protegen datos en línea",
-      "normalizedTokens": [
-        "modelos",
-        "anthropic",
-        "openai",
-        "hallan",
-        "puntos",
-        "debiles",
-        "protegen",
-        "datos",
-        "linea"
-      ],
-      "date": "2026-12-06T03:03:02.859Z"
     }
   ]
 }

@@ -1,9 +1,4 @@
 {
-  "bb0a9f40f4a6c260:fwv7jf2tx": {
-    "relevant": true,
-    "reason": "la alambrada ilustra visualmente el concepto de control migratorio y restricción de fronteras asociado a los centros de deportación.",
-    "at": "2026-11-16T20:02:03.021Z"
-  },
   "4383e39c6f27094a:wi4os8qq1": {
     "relevant": false,
     "reason": "La imagen muestra un accidente de tráfico de un vehículo terrestre y no el accidente de una avioneta.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra una estación de metro de Nueva York, el lugar central donde ocurrieron los hechos del experimento militar.",
     "at": "2026-12-27T03:22:47.090Z"
+  },
+  "fff392612ec0242f:idmf74bpb": {
+    "relevant": true,
+    "reason": "muestra los daños estructurales y rescatistas en el Líbano tras un bombardeo israelí.",
+    "at": "2026-12-27T05:02:02.426Z"
   }
 }
