@@ -125,7 +125,7 @@ INSTRUCCIÓN EDITORIAL OBLIGATORIA: ya la publicamos; cuenta SOLO lo nuevo, sin 
   return `Noticia a trabajar:
 Titular recibido: "${article.title}"
 Fuente principal: ${article.sourceName}
-Categoría sugerida por el radar: ${article.category}
+Pista del radar (débil, no heredar; clasifica el hecho): ${article.feedHint ?? article.category}
 URL de origen: ${article.link}${updateBlock}
 
 DOSSIER DE INVESTIGACIÓN MULTI-FUENTE (${dossier?.sourcesConsultedCount || 1} fuentes: ${dossier?.sourcesList?.join(', ') || article.sourceName}):
@@ -156,7 +156,7 @@ export async function runEditorialDesk(article: RawArticle, dossier?: ResearchDo
   });
 
   const brief = finalizeBrief(raw.brief, article);
-  const copies = finalizeCopies(raw.copies);
+  const copies = finalizeCopies(raw.copies, brief.category);
   const draft = finalizeArticle(raw.article);
 
   // Las fuentes del artículo salen del dossier (enlaces reales), nunca del modelo

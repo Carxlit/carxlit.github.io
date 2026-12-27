@@ -1,7 +1,8 @@
 import Parser from 'rss-parser';
 import fs from 'fs';
 import path from 'path';
-import { RawArticle, EditorialCategory, StoryUpdateInfo } from '@/types/news';
+import { RawArticle, NewsCategory, StoryUpdateInfo } from '@/types/news';
+import { classifyCategory, categoryShadowMode, categoryDiffers, logCategoryShadow } from './category-classifier';
 import { readJsonFile, writeJsonFileAtomic, localDateKey } from '@/lib/storage/json-store';
 
 const QUEUE_PATH = path.join(process.cwd(), 'storage', 'publication_queue.json');
@@ -20,7 +21,14 @@ const parser = new Parser({
 export interface ExpandedFeedConfig {
   url: string;
   sourceName: string;
-  category: EditorialCategory;
+  /**
+   * Pista débil del feed (feedHint), YA NO la categoría de la noticia:
+   * la categoría sale del hecho (category-classifier.ts). Se conserva el
+   * nombre del campo y las etiquetas viejas de cada feed para no cambiar
+   * lo pintado durante el modo sombra; al encender, conviene pasar los
+   * feeds generales de 'GEOPOLÍTICA' a 'SOCIEDAD' como pista.
+   */
+  category: NewsCategory;
   weight: number; // Prioridad periodística (1-10)
 }
 
@@ -782,6 +790,17 @@ export async function runNewsScout(limitPerFeed: number = 3): Promise<RawArticle
 
         const snippet = item.contentSnippet || item.content || cleanTitle;
         const { urgency, geopoliticalImpact } = scoreNewsImpact(cleanTitle, snippet, feed.weight);
+        // La categoría sale del hecho, no del feed (la pista del feed jamás
+        // crea GEOPOLÍTICA). En sombra se guarda/pinta la vieja del feed y
+        // la nueva queda en shadowCategory + log [CategoryShadow].
+        const classified = classifyCategory({ title: cleanTitle, snippet, feedHint: feed.category });
+        const shadow = categoryShadowMode();
+        if (shadow) {
+          logCategoryShadow({
+            stage: 'scout', legacy: feed.category, next: classified.category,
+            confidence: classified.confidence, reason: classified.reason, title: cleanTitle,
+          });
+        }
 
         feedCandidates.push({
           tier1: TIER1_SOURCES.test(sourceName.trim()),
@@ -791,7 +810,11 @@ export async function runNewsScout(limitPerFeed: number = 3): Promise<RawArticle
           pubDate: item.pubDate || new Date().toISOString(),
           contentSnippet: snippet,
           sourceName,
-          category: feed.category,
+          category: shadow ? feed.category : classified.category,
+          categoryReason: classified.reason,
+          categoryConfidence: classified.confidence,
+          feedHint: feed.category,
+          shadowCategory: classified.category,
           imageUrl,
           urgencyScore: urgency,
           geopoliticalImpact,
@@ -854,6 +877,11 @@ export async function runNewsScout(limitPerFeed: number = 3): Promise<RawArticle
     // Un hecho grave de una fuente de primer nivel vale por sí solo; el resto lo refuerzan los medios que lo repiten
     const bonus = Math.min(20, ((u.coverageCount || 1) - 1) * 7) + (severe ? 8 : 0) + (severe && u.tier1 ? 10 : 0);
     if (bonus > 0) u.urgencyScore = Math.min(99, (u.urgencyScore || 70) + bonus);
+  }
+  if (categoryShadowMode()) {
+    // Comparación semántica: ECONOMÍA GLOBAL vs ECONOMÍA no es diferencia
+    const differs = unique.filter((u) => u.shadowCategory && categoryDiffers(u.category, u.shadowCategory)).length;
+    console.log(`[CategoryShadow] stage=scout-summary total=${unique.length} differs=${differs}`);
   }
   return unique;
 }

@@ -21,16 +21,21 @@ import { findNewsVideo } from '@/lib/news/news-video';
 import { resolveGoogleNewsUrl } from '@/lib/news/article-image';
 import { fetchArticlePage } from './deep-researcher';
 import { dropSemanticDuplicates } from './semantic-dedupe';
+import {
+  CORE_EDITORIAL_CATEGORIES as CORE_CATEGORIES,
+  EDITORIAL_CATEGORIES,
+  categoryShadowMode,
+  mappedCategory,
+} from './category-classifier';
 
 const PUBLISHED_STORE_PATH = path.join(process.cwd(), 'storage', 'published_news.json');
 
-export const CORE_EDITORIAL_CATEGORIES: EditorialCategory[] = [
-  'TECNOLOGÍA & IA',
-  'GEOPOLÍTICA',
-  'ECONOMÍA GLOBAL',
-  'SEGURIDAD & DEFENSA',
-  'PODER & SOCIEDAD'
-];
+/**
+ * Balance/cupo diario solo sobre las 5 núcleo. DEPORTE, SALUD, CLIMA y
+ * TECNOLOGÍA entran por urgencia/cifra, no por cuota: el balance no debe
+ * forzar deporte a diario ni castigarlo cuando el hecho manda.
+ */
+export const CORE_EDITORIAL_CATEGORIES: EditorialCategory[] = [...CORE_CATEGORIES];
 
 export interface AutonomousConfig {
   maxDailyPosts: number; // Configurable: 4, 6, 8, 10 o 12 publicaciones al día
@@ -171,19 +176,13 @@ export function getDailyEditorialReport(config: AutonomousConfig = getAutonomous
     (q) => q.isBreaking && localDateKey(q.createdAt) === todayStr
   ).length;
 
-  const categoryDistribution: Record<EditorialCategory, number> = {
-    'TECNOLOGÍA & IA': 0,
-    'GEOPOLÍTICA': 0,
-    'ECONOMÍA GLOBAL': 0,
-    'SEGURIDAD & DEFENSA': 0,
-    'PODER & SOCIEDAD': 0,
-  };
+  const categoryDistribution = Object.fromEntries(
+    EDITORIAL_CATEGORIES.map((c) => [c, 0])
+  ) as Record<EditorialCategory, number>;
 
   [...publishedToday, ...queuedToday.map((q) => q.news)].forEach((n) => {
-    const cat = n.category as EditorialCategory;
-    if (categoryDistribution[cat] !== undefined) {
-      categoryDistribution[cat]++;
-    }
+    // Lo viejo/en cola se cuenta mapeado a la taxonomía nueva, sin re-etiquetarlo
+    categoryDistribution[mappedCategory(n.category)]++;
   });
 
   const totalToday = publishedToday.length + queuedToday.length;
@@ -191,7 +190,7 @@ export function getDailyEditorialReport(config: AutonomousConfig = getAutonomous
 
   // Encontrar la categoría menos cubierta hoy para priorizarla
   let minCount = Infinity;
-  let recommendedCategory: EditorialCategory = 'TECNOLOGÍA & IA';
+  let recommendedCategory: EditorialCategory = CORE_EDITORIAL_CATEGORIES[0];
 
   for (const cat of CORE_EDITORIAL_CATEGORIES) {
     if (categoryDistribution[cat] < minCount) {
@@ -322,21 +321,26 @@ export function selectBestDiverseArticle(
   const queue = [...getPublicationQueue()].sort(
     (a, b) => new Date(a.createdAt).getTime() - new Date(b.createdAt).getTime()
   );
-  const lastQueuedCategory = queue.length > 0 ? (queue[queue.length - 1].news.category as EditorialCategory) : null;
+  const lastQueuedCategory = queue.length > 0 ? mappedCategory(queue[queue.length - 1].news.category) : null;
 
   let bestArticle: RawArticle | null = null;
   let highestScore = -Infinity;
   let bestRationale = '';
 
   for (const article of candidates) {
-    const cat = article.category as EditorialCategory;
+    // En sombra el candidato trae la etiqueta vieja (o shadowCategory nueva):
+    // para el balance se usa la nueva medida, sin cambiar lo que se pinta.
+    const cat = article.shadowCategory ?? mappedCategory(article.category);
+    const isCore = CORE_EDITORIAL_CATEGORIES.includes(cat);
     const timesUsedToday = report.categoryDistribution[cat] || 0;
 
     let score = article.urgencyScore || 70;
     const rationaleParts: string[] = [`Urgencia base: ${score}`];
 
-    // 1. Bono de diversidad temática
-    if (timesUsedToday === 0) {
+    // 1. Bono de diversidad temática (solo núcleo; lo extendido entra por urgencia)
+    if (!isCore) {
+      rationaleParts.push('+0 (Categoría extendida: entra por urgencia/cifra, no por cuota)');
+    } else if (timesUsedToday === 0) {
       score += 40; // Máxima prioridad si el tema no ha sido tocado hoy
       rationaleParts.push('+40 (Tema no cubierto hoy)');
     } else if (timesUsedToday === 1) {
@@ -352,10 +356,12 @@ export function selectBestDiverseArticle(
       rationaleParts.push('-30 (Consecutivo con el último post)');
     }
 
-    // 3. Prioridad especial a Tecnología & IA si está disponible
-    if (cat === 'TECNOLOGÍA & IA' && timesUsedToday === 0) {
+    // 3. Prioridad especial a Tecnología solo durante la sombra (comportamiento
+    //    de hoy, para medir sin cambiar la selección); al encender sale del
+    //    núcleo y entra por urgencia como el resto de extendidas.
+    if (categoryShadowMode() && cat === 'TECNOLOGÍA' && timesUsedToday === 0) {
       score += 15;
-      rationaleParts.push('+15 (Pilar Tech & IA prioritario)');
+      rationaleParts.push('+15 (Pilar Tech prioritario, solo en sombra)');
     }
 
     // 4. Frescura: las noticias de las últimas 3 horas suman

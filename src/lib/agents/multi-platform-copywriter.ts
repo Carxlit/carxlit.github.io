@@ -38,7 +38,19 @@ REGLAS POR CANAL:
 3. BLUESKY (micro-análisis): máximo 230 caracteres; el dato incómodo o la contradicción + 2 hashtags.
 4. LINKEDIN (análisis macroestratégico): tono de analista senior; cadenas de suministro, riesgo país, estabilidad institucional, flujos de capital e implicaciones regulatorias.
 
-HASHTAGS: acordes a la categoría (no siempre #Geopolítica); #PuntoCiego siempre.`;
+HASHTAGS: acordes a la categoría indicada de la noticia (una de: #Geopolítica, #Economía, #Política, #Seguridad, #Sociedad, #Deporte, #Salud, #Clima, #Tecnología); #Geopolítica SOLO si esa es la categoría indicada, nunca por defecto ni porque la noticia pase en otro país; #PuntoCiego siempre.`;
+
+/** Hashtag de la categoría que se pinta (en sombra puede ser la etiqueta vieja). */
+export function categoryHashtag(category: string | undefined): string {
+  const clean = String(category || 'SOCIEDAD')
+    .toLowerCase()
+    .replace(/&/g, ' ')
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+    .join('');
+  return `#${clean || 'Sociedad'}`;
+}
 
 const forbiddenFilter = /(🚨|🔴|📢|⚠️|\b([úu]ltima\s*hora|noticias\s*(en\s*vivo\s*)?24\/7|noticias\s*24\/7)\b:?)/gi;
 
@@ -49,14 +61,28 @@ function cleanCopy(text: string): string {
     .trim();
 }
 
+const CATEGORY_HASHTAGS = /#(Geopol[ií]tica|Econom[ií]a(\s*Global)?|Pol[ií]tica|Seguridad(\s*&?\s*Defensa)?|Sociedad|Poder\s*&?\s*Sociedad|Deporte|Salud|Clima|Tecnolog[ií]a(\s*&?\s*IA)?)\b/gi;
+
 /**
- * Limpia los 4 copys. El recorte de Bluesky a 300 grafemas se hace al publicar, sin partir palabras.
+ * Limpia los 4 copys. Si se pasa la categoría pintada, cualquier hashtag de
+ * categoría que el modelo haya puesto se lleva a esa: en sombra no se
+ * filtra la etiqueta nueva y encendido no queda un #Geopolítica rechazado
+ * por la compuerta. El recorte de Bluesky a 300 grafemas se hace al publicar.
  */
-export function finalizeCopies(raw: z.infer<typeof MultiPlatformCopySchema>): MultiPlatformCopies {
+export function finalizeCopies(
+  raw: z.infer<typeof MultiPlatformCopySchema>,
+  paintedCategory?: string
+): MultiPlatformCopies {
+  const fix = (text: string) => {
+    const cleaned = cleanCopy(text);
+    return paintedCategory
+      ? cleaned.replace(CATEGORY_HASHTAGS, categoryHashtag(paintedCategory))
+      : cleaned;
+  };
   return {
-    facebook: cleanCopy(raw.facebookPost),
-    telegram: cleanCopy(raw.telegramPost),
-    bluesky: cleanCopy(raw.blueskyPost),
-    linkedIn: cleanCopy(raw.linkedInPost),
+    facebook: fix(raw.facebookPost),
+    telegram: fix(raw.telegramPost),
+    bluesky: fix(raw.blueskyPost),
+    linkedIn: fix(raw.linkedInPost),
   };
 }

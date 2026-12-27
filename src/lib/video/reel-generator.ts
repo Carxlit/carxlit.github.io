@@ -7,6 +7,7 @@ import { getBrowser, escapeHtml } from '@/lib/news/card-generator';
 import { generateBackgroundMusic } from './background-music';
 import { chooseReelStyle, infographicHtml, Pic } from './reel-infographic';
 import { collectReelImages, imageCredits } from '@/lib/news/news-images';
+import { paintedCategory } from '@/lib/agents/category-classifier';
 
 /**
  * Reels narrados (1080×1920, 25–45 s) sin servicios de pago:
@@ -282,7 +283,7 @@ function reelHtml(news: ProcessedNews, sections: Section[], total: number, photo
     });
   }
   const pics = photos.filter((p) => p && p.src);
-  const category = escapeHtml(String(news.category || 'ACTUALIDAD').toUpperCase());
+  const category = escapeHtml(paintedCategory(news).toUpperCase());
   const site = (process.env.PUBLIC_SITE_URL || 'puntociegoglobal.pages.dev').replace(/^https?:\/\//, '').replace(/\/+$/, '');
   const beatsTotal = sections.filter((s) => s.kind === 'beat').length;
   // Con video libre, las escenas son transparentes: debajo va el video real (lo compone ffmpeg)

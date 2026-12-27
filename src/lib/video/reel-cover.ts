@@ -4,6 +4,7 @@ import { ProcessedNews } from '@/types/news';
 import { escapeHtml, renderHtmlToJpeg } from '@/lib/news/card-generator';
 import { isGenericImageUrl } from '@/lib/news/news-images';
 import { chooseReelStyle, ACCENTS } from './reel-infographic';
+import { paintedCategory } from '@/lib/agents/category-classifier';
 
 /**
  * Portada del Reel (la que se ve en la cuadrícula del perfil de Instagram): foto + titular grande, con la misma
@@ -20,13 +21,14 @@ export async function generateReelCover(news: ProcessedNews): Promise<string> {
   const outputPath = path.join(outputDir, fileName);
 
   const serious = chooseReelStyle(news) === 'serio';
-  const accent = ACCENTS[String(news.category)] || '#ef4444';
+  const painted = paintedCategory(news);
+  const accent = ACCENTS[painted] || '#ef4444';
   const headline = escapeHtml((news.headline || 'NOTICIA').toUpperCase());
   // Cifra héroe del hook/guion para la cuadrícula (anuncio del Reel)
   const statMatch = `${news.videoScript?.hook || ''} ${(news.videoScript?.beats || []).join(' ')}`
     .match(/\d[\d.,]*\s?(?:%|millones|mil|muertos|personas|dólares|pesos)?/);
   const stat = statMatch ? escapeHtml(statMatch[0].trim().toUpperCase()) : '';
-  const category = escapeHtml(String(news.category || 'ACTUALIDAD').toUpperCase());
+  const category = escapeHtml(painted.toUpperCase());
   const size = headline.length > 80 ? 68 : headline.length > 58 ? 78 : headline.length > 38 ? 90 : 102;
   const photoUrl = news.rawImageUrl ? news.rawImageUrl.replace(/&amp;/g, '&') : '';
   const photo = /^https?:\/\//.test(photoUrl) && !isGenericImageUrl(photoUrl) ? escapeHtml(photoUrl) : '';

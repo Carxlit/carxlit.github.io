@@ -1,11 +1,34 @@
-/** Secciones fijas del menú (mismas categorías que usa el Director Editorial) */
-export const SITE_CATEGORIES = [
+import {
+  EDITORIAL_CATEGORIES,
+  categoryShadowMode,
+  mappedCategory,
+} from '../agents/category-classifier';
+import type { NewsCategory } from '../../types/news';
+
+/** Secciones del menú de siempre (modo sombra: el sitio no cambia). */
+export const LEGACY_SITE_CATEGORIES: NewsCategory[] = [
   'GEOPOLÍTICA',
   'ECONOMÍA GLOBAL',
   'TECNOLOGÍA & IA',
   'SEGURIDAD & DEFENSA',
   'PODER & SOCIEDAD',
-] as const;
+];
+
+/**
+ * Secciones fijas del menú: las 5 de siempre mientras dure la sombra y las
+ * 9 nuevas al encender (CATEGORY_SHADOW_MODE=0). Se evalúa al importar:
+ * reiniciar el proceso/reconstruir el sitio tras cambiar la variable.
+ * Las URLs viejas (categoria/economia-global/…) no se tocan: lo publicado
+ * no se re-etiqueta; para agrupar, usar siteCategoryFor().
+ */
+export const SITE_CATEGORIES: NewsCategory[] = categoryShadowMode()
+  ? LEGACY_SITE_CATEGORIES
+  : [...EDITORIAL_CATEGORIES];
+
+/** Sección donde se agrupa una noticia: mapeada a la nueva solo al encender. */
+export function siteCategoryFor(category: string | undefined): NewsCategory {
+  return categoryShadowMode() ? ((category || 'PODER & SOCIEDAD') as NewsCategory) : mappedCategory(category);
+}
 
 export function categorySlug(category: string): string {
   return (

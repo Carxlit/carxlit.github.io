@@ -1,6 +1,7 @@
 import { ProcessedNews } from '@/types/news';
 import { escapeHtml } from '@/lib/news/card-generator';
 import { SEVERE_EVENT } from '@/lib/agents/news-scout';
+import { CATEGORY_ACCENTS, paintedCategory } from '@/lib/agents/category-classifier';
 
 /**
  * Formato "infografía animada" de los Reels (el que más engancha en Instagram): fondo azul oscuro con rayas suaves,
@@ -123,15 +124,17 @@ interface Opts {
 /** Página HTML animada: window.render(t) coloca todo en el instante t y devuelve una clave de "fotograma cambiado" */
 /** Color de acento por sección: cada tema se reconoce de un vistazo (los subtítulos conservan el rojo de la marca) */
 export const ACCENTS: Record<string, string> = {
+  ...CATEGORY_ACCENTS,
+  // Etiquetas viejas (modo sombra / cola anterior): mismo color de siempre
   'ECONOMÍA GLOBAL': '#22c55e',
   'TECNOLOGÍA & IA': '#38bdf8',
   'SEGURIDAD & DEFENSA': '#f59e0b',
   'PODER & SOCIEDAD': '#a78bfa',
-  GEOPOLÍTICA: '#ef4444',
 };
 
 export function infographicHtml({ news, sections, total, fade, W, H, photos }: Opts): string {
-  const accent = ACCENTS[String(news.category)] || '#ef4444';
+  const painted = paintedCategory(news);
+  const accent = ACCENTS[painted] || '#ef4444';
   const pics = photos.filter((p) => p && p.src);
   const pic = (k: number) => (pics.length ? pics[k % pics.length] : null);
   const imgTag = (p: Pic | null, pos: string) =>
@@ -139,7 +142,7 @@ export function infographicHtml({ news, sections, total, fade, W, H, photos }: O
   // Sin ninguna imagen verificada, el marco muestra la frase en letras grandes (nunca un recuadro vacío ni una imagen que no viene al caso)
   const quote = (text: string) => (pics.length ? '' : `<div class="qt">${escapeHtml(text)}</div>`);
   const creditTag = (p: Pic | null) => (p?.credit ? `<div class="credit">Foto: ${escapeHtml(p.credit)}</div>` : '');
-  const category = escapeHtml(String(news.category || 'ACTUALIDAD').toUpperCase());
+  const category = escapeHtml(painted.toUpperCase());
   const site = (process.env.PUBLIC_SITE_URL || 'puntociegoglobal.pages.dev').replace(/^https?:\/\//, '').replace(/\/+$/, '');
   const beatsTotal = sections.filter((s) => s.kind === 'beat').length;
   const framings = pics.length > 1 ? ['50% 30%'] : ['50% 30%', '25% 30%', '75% 30%'];

@@ -1,19 +1,39 @@
-export type EditorialCategory = 
+/**
+ * Taxonomía editorial vigente: 9 etiquetas, una palabra clara cada una.
+ * GEOPOLÍTICA solo con evidencia de poder entre Estados (ver
+ * category-classifier.ts); fallback seguro SOCIEDAD, nunca GEOPOLÍTICA.
+ */
+export type EditorialCategory =
   | 'GEOPOLÍTICA'
-  | 'SEGURIDAD & DEFENSA'
+  | 'ECONOMÍA'
+  | 'POLÍTICA'
+  | 'SEGURIDAD'
+  | 'SOCIEDAD'
+  | 'DEPORTE'
+  | 'SALUD'
+  | 'CLIMA'
+  | 'TECNOLOGÍA';
+
+/**
+ * Etiquetas anteriores: siguen existiendo en lo ya publicado/en cola y,
+ * durante el modo sombra (CATEGORY_SHADOW_MODE), en lo que se pinta.
+ * No se re-etiqueta el histórico; se agrupa con LEGACY_CATEGORY_MAP.
+ */
+export type LegacyCategory =
   | 'ECONOMÍA GLOBAL'
   | 'PODER & SOCIEDAD'
-  | 'TECNOLOGÍA & IA';
-
-export type LegacyCategory = 
-  | 'mundo' 
-  | 'tecnologia' 
-  | 'deportes' 
-  | 'economia' 
-  | 'insolito' 
+  | 'SEGURIDAD & DEFENSA'
+  | 'TECNOLOGÍA & IA'
+  | 'mundo'
+  | 'tecnologia'
+  | 'deportes'
+  | 'economia'
+  | 'insolito'
   | 'seguridad';
 
-export type NewsCategory = LegacyCategory | EditorialCategory | string;
+// Sin `| string`: ese comodín dejaba pasar cualquier etiqueta heredada del
+// feed o inventada por el modelo. Lo libre va en campos aparte (feedHint).
+export type NewsCategory = EditorialCategory | LegacyCategory;
 
 export interface StoryUpdateInfo {
   id: string;
@@ -34,6 +54,13 @@ export interface RawArticle {
   contentSnippet: string;
   sourceName: string;
   category: NewsCategory;
+  /** Auditoría de clasificación (no se pinta): regla que clasificó el hecho */
+  categoryReason?: string;
+  categoryConfidence?: 'alta' | 'media' | 'baja';
+  /** Categoría cruda del feed: pista débil, ya no se hereda como categoría */
+  feedHint?: string;
+  /** Categoría nueva medida en modo sombra (la pintada sigue siendo `category`) */
+  shadowCategory?: EditorialCategory;
   imageUrl?: string;
   urgencyScore?: number;
   geopoliticalImpact?: number;
@@ -63,6 +90,11 @@ export interface ProcessedNews {
   originalTitle: string;
   sourceName: string;
   category: NewsCategory;
+  /** Auditoría de clasificación (no se pinta); ver RawArticle */
+  categoryReason?: string;
+  categoryConfidence?: 'alta' | 'media' | 'baja';
+  feedHint?: string;
+  shadowCategory?: EditorialCategory;
   urgencyScore: number; // 60-99
   headline: string; // Titular corto en mayúsculas para la imagen
   subHeadline: string; // Bajada de título para la imagen
