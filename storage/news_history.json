@@ -668,6 +668,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "CHAD ACUSA A BOKO HARAM TRAS MATANZA DE 56 SOLDADOS",
+      "normalizedTokens": [
+        "chad",
+        "acusa",
+        "boko",
+        "haram",
+        "matanza",
+        "soldados"
+      ],
+      "date": "2026-12-27T12:36:15.358Z"
+    },
+    {
+      "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
+      "normalizedTokens": [
+        "chad",
+        "president",
+        "deby",
+        "says",
+        "boko",
+        "haram",
+        "militants",
+        "who",
+        "killed",
+        "fled",
+        "niger"
+      ],
+      "date": "2026-12-27T12:36:15.355Z"
+    },
+    {
       "title": "LA INFLACIÓN SE MODERA MIENTRAS LA VIVIENDA APLASTA LOS INGRESOS",
       "normalizedTokens": [
         "inflacion",
@@ -7566,33 +7595,6 @@
         "boost"
       ],
       "date": "2026-12-06T12:42:27.947Z"
-    },
-    {
-      "title": "CHINA PROMETE IMPULSAR EL CONSUMO INTERNO TRAS INTERVENCION BANCARIA",
-      "normalizedTokens": [
-        "china",
-        "promete",
-        "impulsar",
-        "consumo",
-        "interno",
-        "intervencion",
-        "bancaria"
-      ],
-      "date": "2026-12-06T11:04:28.351Z"
-    },
-    {
-      "title": "China seguirá impulsando la demanda interna, dice funcionario del banco central",
-      "normalizedTokens": [
-        "china",
-        "seguira",
-        "impulsando",
-        "demanda",
-        "interna",
-        "funcionario",
-        "banco",
-        "central"
-      ],
-      "date": "2026-12-06T11:04:28.349Z"
     }
   ]
 }
