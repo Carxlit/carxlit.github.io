@@ -1,5 +1,86 @@
 [
   {
+    "slug": "muere-comandante-hezbolla-ataque-israeli-cerca-e16l",
+    "path": "noticias/muere-comandante-hezbolla-ataque-israeli-cerca-e16l/",
+    "title": "Muere comandante de Hezbollá en ataque israelí cerca de Beirut tras el alto el fuego",
+    "headline": "HEZBOLLÁ CONFIRMA BAJA DE ALTO MANDO EN BEIRUT",
+    "dek": "El asesinato selectivo de un alto cargo militar en el Monte Líbano fractura el frágil acuerdo diplomático de junio y redefine los márgenes del conflicto en la capital libanesa.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "France 24",
+    "image": "img/muere-comandante-hezbolla-ataque-israeli-cerca-e16l.jpg",
+    "photo": "img/muere-comandante-hezbolla-ataque-israeli-cerca-e16l-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "iHuNl4Xm6lU",
+      "title": "Hezbollah Confirms Its Military Chief Is Killed in an Israeli Strike South of Beirut",
+      "channel": "Scroll Daily News"
+    },
+    "publishedAt": "2026-12-27T06:16:43.990Z",
+    "article": {
+      "slug": "muere-comandante-hezbolla-ataque-israeli-cerca-e16l",
+      "title": "Muere comandante de Hezbollá en ataque israelí cerca de Beirut tras el alto el fuego",
+      "dek": "El asesinato selectivo de un alto cargo militar en el Monte Líbano fractura el frágil acuerdo diplomático de junio y redefine los márgenes del conflicto en la capital libanesa.",
+      "keyFacts": [
+        "El comandante fallecido fue identificado como Mohammad Ali Sharaf, conocido como Hajj Abu Issa.",
+        "El ataque aéreo israelí ocurrió el sábado en la zona del Monte Líbano.",
+        "La confirmación oficial fue emitida por Hezbollá este domingo.",
+        "El incidente representa la acción militar más cercana a Beirut desde el alto el fuego de junio."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El grupo chií Hezbollá confirmó este domingo la muerte de uno de sus mandos militares de alto rango, Mohammad Ali Sharaf, abatido durante un ataque aéreo perpetrado por las fuerzas israelíes. El bombardeo tuvo lugar el sábado en la región del Monte Líbano, situada al sur de la capital del país.",
+            "La operación militar constituye el suceso de mayor cercanía geográfica a la ciudad de Beirut desde que el gobierno israelí y la milicia acordaron un alto el fuego mediado por Estados Unidos el pasado mes de junio."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Según la información difundida por France 24, el ataque rompe con la tensa quietud que había imperado en los alrededores de la capital libanesa tras la firma del pacto diplomático patrocinado por Washington. El cese de hostilidades pretendía contener la expansión de los enfrentamientos frontales tras meses de guerra abierta.",
+            "La pérdida de Hajj Abu Issa representa un golpe significativo para la estructura operativa de la organización en un sector estratégico próximo al centro neurálgico del Líbano."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La cobertura informativa internacional se ha centrado en verificar los detalles de la baja y en registrar las inevitables tensiones sobre la continuidad del alto el fuego. Sin embargo, se omite el análisis sobre el cambio doctrinal que este ataque supone para la contención regional.",
+            "La acción no es un incidente aislado, sino la demostración de que Israel mantiene una estrategia de operaciones selectivas que vacía de contenido práctico los acuerdos diplomáticos, asumiendo que la contraparte medirá su respuesta para evitar una confrontación generalizada."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el plano militar, el Estado de Israel capitaliza la iniciativa al demostrar capacidad de golpe profundo en las inmediaciones de Beirut sin activar una guerra a gran escala. Por el contrario, Hezbollá y las instituciones estatales libanesas sufren una pérdida de control territorial y un deterioro evidente de su capacidad disuasoria.",
+            "El acuerdo de junio queda relegado a un papel testimonial, evidenciando la incapacidad de los mediadores internacionales para garantizar el cumplimiento de los términos pactados."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los próximos movimientos en el tablero dependerán de la magnitud y la naturaleza de la respuesta que elabore la cúpula de Hezbollá. Cualquier réplica que supere los límites tradicionales de la disputa fronteriza reabrirá el escenario de guerra abierta en el Levante."
+          ]
+        }
+      ],
+      "tags": [
+        "Hezbollá",
+        "Israel",
+        "Beirut",
+        "Líbano",
+        "Medio Oriente"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
+          "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
+        }
+      ],
+      "wordCount": 397
+    },
+    "blindSpot": "Mientras la cobertura se limita a contabilizar bajas y confirmar la autoría del ataque, se ignora el cálculo estratégico de Israel para redefinir unilateralmente las líneas rojas del cese de hostilidades y probar la respuesta iraní en la región."
+  },
+  {
     "slug": "abusos-sistematicos-crisis-sanitaria-prisiones-israelies-j6b6",
     "path": "noticias/abusos-sistematicos-crisis-sanitaria-prisiones-israelies-j6b6/",
     "title": "Abusos sistemáticos y crisis sanitaria en las prisiones israelíes marcan el legado de Netanyahu",

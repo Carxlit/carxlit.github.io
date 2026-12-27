@@ -663,9 +663,38 @@
     "https://www.xataka.com/medicina-y-salud/1966-ejercito-eeuu-solto-billones-bacterias-metro-nueva-york-millon-personas-respiro-saberlo",
     "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
     "https://www.dw.com/es/nigeria-20-muertos-en-estampida-durante-reparto-navideño-de-alimentos/a-80299363?maca=spa-rss-sp-all-1122-rdf",
-    "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html"
+    "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html",
+    "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
   ],
   "processedSignatures": [
+    {
+      "title": "HEZBOLLÁ CONFIRMA BAJA DE ALTO MANDO EN BEIRUT",
+      "normalizedTokens": [
+        "hezbolla",
+        "confirma",
+        "baja",
+        "alto",
+        "mando",
+        "beirut"
+      ],
+      "date": "2026-12-27T06:16:44.197Z"
+    },
+    {
+      "title": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
+      "normalizedTokens": [
+        "live",
+        "hezbollah",
+        "confirms",
+        "senior",
+        "commander",
+        "killed",
+        "israeli",
+        "strike",
+        "near",
+        "beirut"
+      ],
+      "date": "2026-12-27T06:16:44.195Z"
+    },
     {
       "title": "EL LEGADO PENITENCIARIO DE NETANYAHU Y LOS ABUSOS A PRESOS PALESTINOS",
       "normalizedTokens": [
@@ -7570,34 +7599,6 @@
         "hostages"
       ],
       "date": "2026-12-06T05:47:22.296Z"
-    },
-    {
-      "title": "EL FENÓMENO EL NIÑO COBRA TREINTA Y OCHO VIDAS EN ECUADOR",
-      "normalizedTokens": [
-        "fenomeno",
-        "nino",
-        "cobra",
-        "treinta",
-        "ocho",
-        "vidas",
-        "ecuador"
-      ],
-      "date": "2026-12-06T05:31:28.510Z"
-    },
-    {
-      "title": "38 muertos desde agosto: inundaciones por el fenómeno El Niño siguen cobrando vidas en Ecuador",
-      "normalizedTokens": [
-        "muertos",
-        "agosto",
-        "inundaciones",
-        "fenomeno",
-        "nino",
-        "siguen",
-        "cobrando",
-        "vidas",
-        "ecuador"
-      ],
-      "date": "2026-12-06T05:31:28.507Z"
     }
   ]
 }

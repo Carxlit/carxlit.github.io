@@ -1,9 +1,4 @@
 {
-  "4cfe0b23716b188c:an3xyatt4": {
-    "relevant": true,
-    "reason": "La imagen muestra una ambulancia prestando auxilio tras el ataque armado reportado en la noticia.",
-    "at": "2026-11-17T05:31:45.853Z"
-  },
   "decb34a82b11ed4b:twm82qyso": {
     "relevant": false,
     "reason": "La imagen muestra a Vitali Klitschko, alcalde de Kiev, inspeccionando un edificio dañado y no los puentes del Norte o del Sur mencionados en el titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a detenidos palestinos semidesnudos vigilados por soldados israelíes, lo cual ilustra directamente el contexto de abusos en centros de detención militar.",
     "at": "2026-12-27T05:31:55.838Z"
+  },
+  "21dcc5a7bb7bd15e:66r6ijgos": {
+    "relevant": true,
+    "reason": "Muestra rescatistas inspeccionando los daños de un edificio tras un ataque en Beirut.",
+    "at": "2026-12-27T06:16:41.652Z"
   }
 }
