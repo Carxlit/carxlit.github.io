@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "key": "wikimedia:197394207",
+    "newsId": "az4fu8fes",
+    "usedAt": "2026-12-28T05:04:23.281Z",
+    "provider": "wikimedia",
+    "title": "Drought and Heatwaves in Europe Lead to Visible Changes From Satellites (CIRA 2026-08-11 - labels portrait)",
+    "author": "JPSS imagery: CSU/CIRA & NOAA/NESDIS",
+    "license": "Dominio público (gobierno de EE. UU.)",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Drought_and_Heatwaves_in_Europe_Lead_to_Visible_Changes_From_Satellites_(CIRA_2026-08-11_-_labels_portrait).webm",
+    "query": "drought"
+  }
+]
