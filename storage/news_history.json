@@ -678,6 +678,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "CONGRESO ARGENTINO APRUEBA REFORMA ELECTORAL QUE ELIMINA LAS PRIMARIAS",
+      "normalizedTokens": [
+        "congreso",
+        "argentino",
+        "aprueba",
+        "reforma",
+        "electoral",
+        "elimina",
+        "primarias"
+      ],
+      "date": "2026-12-28T12:54:15.338Z"
+    },
+    {
+      "title": "La eliminación de las primarias en Argentina acentúa la división y obliga a rearmar el escenario político",
+      "normalizedTokens": [
+        "eliminacion",
+        "primarias",
+        "argentina",
+        "acentua",
+        "division",
+        "obliga",
+        "rearmar",
+        "escenario",
+        "politico"
+      ],
+      "date": "2026-12-28T12:54:15.335Z"
+    },
+    {
       "title": "TRUMP PERMITIRÁ LEY DE CONTROL DE CHIPS A CHINA",
       "normalizedTokens": [
         "trump",
@@ -7579,35 +7607,6 @@
         "caribe"
       ],
       "date": "2026-12-07T12:36:29.161Z"
-    },
-    {
-      "title": "RUSIA DESPLEGARÍA UN ARMA NUCLEAR EN EL ESPACIO",
-      "normalizedTokens": [
-        "rusia",
-        "desplegaria",
-        "arma",
-        "nuclear",
-        "espacio"
-      ],
-      "date": "2026-12-07T11:10:27.816Z"
-    },
-    {
-      "title": "Rusia desplegaría un arma nuclear en el espacio capaz de provocar un apagón mundial, según medios internacionales",
-      "normalizedTokens": [
-        "rusia",
-        "desplegaria",
-        "arma",
-        "nuclear",
-        "espacio",
-        "capaz",
-        "provocar",
-        "apagon",
-        "mundial",
-        "segun",
-        "medios",
-        "internacionales"
-      ],
-      "date": "2026-12-07T11:10:27.814Z"
     }
   ]
 }
