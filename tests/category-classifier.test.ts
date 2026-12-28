@@ -28,6 +28,9 @@ const cases: [string, string, string][] = [
   ['La selección gana el mundial de fútbol con un gol en el minuto 90', 'DEPORTE', 'mundial no es geopolítica'],
   ['Una escuela rural estrena biblioteca con donaciones de vecinos', 'SOCIEDAD', 'fallback seguro'],
   ['Fallece una cantante muy querida a los 80 años', 'SOCIEDAD', 'cultura/farándula va a Sociedad'],
+  ['Intensa nevada en la Cachemira india deja muertos, desaparecidos y zonas sin electricidad', 'CLIMA', 'caso 2026-12-28: era GEOPOLÍTICA; Cachemira disputada no convierte nieve en geopolítica'],
+  ['Familia muere en accidente vial tras liberación de su hijo', 'SOCIEDAD', 'caso 2026-12-28: era GEOPOLÍTICA; accidente es sociedad'],
+  ['New York family killed in crash while driving son home from jail', 'SOCIEDAD', 'mismo caso, titular en inglés del feed'],
 ];
 
 for (const [title, expected, note] of cases) {
@@ -57,8 +60,8 @@ test('sin señal: SOCIEDAD, nunca GEOPOLÍTICA', () => {
 
 /* ---- Modo sombra: medir sin cambiar lo pintado ---- */
 
-test('sombra activa por defecto; solo se apaga con CATEGORY_SHADOW_MODE=0', () => {
-  assert.equal(categoryShadowMode({}), true);
+test('taxonomía encendida por defecto; sombra solo con CATEGORY_SHADOW_MODE=1', () => {
+  assert.equal(categoryShadowMode({}), false);
   assert.equal(categoryShadowMode({ CATEGORY_SHADOW_MODE: '1' }), true);
   assert.equal(categoryShadowMode({ CATEGORY_SHADOW_MODE: '0' }), false);
   assert.equal(categoryShadowMode({ CATEGORY_SHADOW_MODE: 'off' }), false);

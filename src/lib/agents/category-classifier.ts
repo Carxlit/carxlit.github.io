@@ -1,13 +1,12 @@
 /**
  * Punto Ciego — clasificador editorial determinista (taxonomía de 9 etiquetas).
  *
- * MODO SOMBRA (por defecto ACTIVO): se clasifica con la taxonomía nueva y se
- * loguea viejo vs nuevo (`[CategoryShadow]`), pero la categoría que se guarda
- * y se pinta sigue siendo la vieja. Para ENCENDER la taxonomía nueva tras
- * revisar 2–3 días de logs: `CATEGORY_SHADOW_MODE=0` en el entorno del
- * proceso (daemon/cloud) y reiniciar. Sin la variable, o con `=1`, sombra.
- * Opcional: `CATEGORY_SHADOW_UNTIL=2026-12-30T23:59:59-05:00` apaga la sombra
- * sola al pasar esa fecha/hora; si no se define, nunca se apaga sola.
+ * TAXONOMÍA NUEVA ENCENDIDA (2026-12-28, orden de Carlos tras ver
+ * GEOPOLÍTICA en una nevada en Cachemira y en un accidente familiar):
+ * la categoría que se guarda y se pinta es la nueva validada. El modo
+ * sombra ya no es el defecto — el workflow nunca cableó la variable, así
+ * que la sombra pintó legacy indefinidamente. Solo vuelve la sombra con
+ * `CATEGORY_SHADOW_MODE=1` explícito en el entorno.
  *
  * Regla de oro: la categoría sale del HECHO (titular + bajada), nunca del feed.
  * El feed solo aporta una pista débil (`feedHint`) que jamás puede crear
@@ -175,8 +174,10 @@ const DOMAIN_PATTERNS: Record<Exclude<EditorialCategory, 'GEOPOLÍTICA' | 'SOCIE
     'huracan', 'terremoto', 'sismo', 'tsunami', 'inundacion', 'inundaciones',
     'sequia', 'ola de calor', 'incendio forestal', 'incendios forestales',
     'erupcion', 'volcan', 'cambio climatico', 'emisiones', 'cop', 'lluvias',
-    'deslizamiento', 'hurricane', 'earthquake', 'flood', 'drought', 'heatwave',
-    'wildfire', 'climate change', 'emissions',
+    'deslizamiento', 'nevada', 'nieve', 'tormenta invernal', 'ola de frio',
+    'alud', 'avalancha', 'granizo', 'helada', 'temporal', 'tormenta',
+    'hurricane', 'earthquake', 'flood', 'drought', 'heatwave',
+    'wildfire', 'climate change', 'emissions', 'snowfall', 'blizzard',
   ],
   'TECNOLOGÍA': [
     'inteligencia artificial', 'ia', 'openai', 'chatgpt', 'google', 'apple',
@@ -353,9 +354,9 @@ Si dudas entre GEOPOLÍTICA y otra, elige la otra. Nunca uses GEOPOLÍTICA como 
 /* ------------------------------------------------------------------ */
 
 /**
- * ¿Sombra activa? Por defecto SÍ (medir 2–3 días antes de encender).
- * Se apaga solo con `CATEGORY_SHADOW_MODE=0|false|off|no`, o al pasar
- * `CATEGORY_SHADOW_UNTIL` si esa variable está definida con fecha válida.
+ * ¿Sombra activa? Por defecto NO: taxonomía nueva encendida desde
+ * 2026-12-28. Solo vuelve con `CATEGORY_SHADOW_MODE=1|true|on|si`
+ * explícito, o con `CATEGORY_SHADOW_UNTIL` futuro definido a propósito.
  */
 export function categoryShadowMode(
   env: Record<string, string | undefined> = typeof process !== 'undefined' ? process.env : {}
@@ -365,7 +366,7 @@ export function categoryShadowMode(
   if (['1', 'true', 'on', 'si', 'sí'].includes(flag)) return true;
   const until = env.CATEGORY_SHADOW_UNTIL ? Date.parse(env.CATEGORY_SHADOW_UNTIL) : NaN;
   if (Number.isFinite(until)) return Date.now() < until;
-  return true;
+  return false;
 }
 
 /** Etiqueta vieja llevada a la taxonomía nueva solo para comparar/contar. */
