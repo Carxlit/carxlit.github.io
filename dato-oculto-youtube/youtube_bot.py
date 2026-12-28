@@ -413,7 +413,7 @@ def subir_publico(ep, salida):
         headers={"Content-Type": "video/mp4", "Content-Length": str(len(datos))})
     with urllib.request.urlopen(req, timeout=900) as r:
         vid = json.load(r)["id"]
-    log(f"subido PÚBLICO https://youtu.be/{vid} (espera aprobación Carlos)")
+    log(f"subido PÚBLICO https://youtu.be/{vid} (público en @datooculto.global)")
     return vid
 
 # ---------------------------------------------------------------- main
@@ -449,7 +449,7 @@ def main():
             log("sin episodios pendientes ni cola: nada que hacer"); return
         salida, qa = producir(ep)
         vid = subir_publico(ep, salida)
-        ep["estado"] = "producido_privado" if vid else "producido_artefacto"
+        ep["estado"] = "producido_publico" if vid else "producido_artefacto"
         if vid: ep["youtube_id"] = vid
         ep["qa"] = qa; guardar(datos)
         log(f"semanal listo {ep['id']} estado={ep['estado']}"); return
