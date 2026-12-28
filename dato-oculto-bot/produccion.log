@@ -30,3 +30,4 @@
 2026-12-28T12:43:12-05:00 IG subida intento 1 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
 2026-12-28T12:45:14-05:00 IG contenedor no rescatable intento 1: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
 2026-12-28T12:46:29-05:00 publicado 2026-12-28-0730-7-200-litros-al-da {"instagram": "https://www.instagram.com/reel/DhgEgYEBNH4/", "facebook": "https://www.facebook.com/reel/1546220394061668/"}
+2026-12-28T17:53:02-05:00 franja 07:30 ya publicada hoy: 2026-12-28-0730-7-200-litros-al-da
