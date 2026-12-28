@@ -1,9 +1,4 @@
 {
-  "12ecfab15511c5d0:q0nscxcwm": {
-    "relevant": true,
-    "reason": "Muestra el puente de Crimea dañado, que es el tema central del titular.",
-    "at": "2026-11-17T18:07:57.157Z"
-  },
   "b172033dc79d29d5:gizif95gd": {
     "relevant": true,
     "reason": "La imagen muestra a Galia Borja, subgobernadora de Banxico, quien es la protagonista de la noticia sobre la postura de cautela monetaria.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a Donald Trump, quien es el protagonista principal mencionado en el titular.",
     "at": "2026-12-28T11:18:34.612Z"
+  },
+  "dfb0a079006b11a4:a27mt9vun": {
+    "relevant": true,
+    "reason": "Muestra a Sheikh Hasina, la protagonista central de la noticia sobre su posible retorno.",
+    "at": "2026-12-28T23:20:36.317Z"
   }
 }

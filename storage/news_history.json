@@ -674,9 +674,35 @@
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa05qM0Y5UnU4VHpORlZFVDkzNVZFQWxZbmxGTkFTZUwwY0l1d1JYbkMtVk5hWkZGWk15SjR5TkxCcjNycXpiTUlaeXJUcUd3dnhVWXpHMEc1VUM4cmhlR3hhMUVocnFLUnp1T1FGZHlUR3ZEOXV1SjZsdmRZRDE3aDIzbWk1cUFZc3E1c0hwdDFDcWp6WWlN?oc=5",
     "https://www.europapress.es/internacional/noticia-partido-sheij-hasina-denuncia-menos-muerto-marcha-apoyo-antes-regreso-bangladesh-20261228053640.html",
     "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5"
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSloxRGwtUnRORlVFeUU0aXJKNkdzV3pDQVpuNm84Z18xSTlfQVRlb2Z2dzVxWmwzNVpZdEY5aUx2bDM1OFlIbEZ3THZjQ3Y1V0g5LThGMU9NQTRIMkF6cGlaRGdXaEh3QkxVdEU1ZXhQYklqdjVaQWJDejVaaXd4djJqdzI1bVM1ZHVpbGFPZ2Eyc094eFQ4SE1qcFB4Z1dndU5hd3JOVlhtck1rN0pycTItTnMzTE9hTGtON09uTWxNUdIBxwFBVV95cUxQVlNweWI4Q3VGcXRnVm56NU1kem9aUTRHY1NfVzdQS2h6WWxrM1Via2JnWVdmbm03UldQeFF6TDFNejVxenAyeWl1Q3FycVF5N29oRnF5eEpRWWpSbVBzRVMzMGMtWDNUZHZCNGs5QnJXS2liM0xpYUdFaXlPbU9ZOVFiM0taX1FWc0dfVjFaek5USjdoWTRlbndFcmlyMnVJeXY3cWNxaTUxU1RsRi13dEVDSThKUGVtdlh4ZkR0T1ZDa0pmeDU0?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "BANGLADÉS BLINDA FRONTERA ANTE EL RETORNO DE HASINA",
+      "normalizedTokens": [
+        "banglades",
+        "blinda",
+        "frontera",
+        "retorno",
+        "hasina"
+      ],
+      "date": "2026-12-28T23:20:39.674Z"
+    },
+    {
+      "title": "La exprimera ministro Sheikh Hasina, condenada a muerte, regresará a su país",
+      "normalizedTokens": [
+        "exprimera",
+        "ministro",
+        "sheikh",
+        "hasina",
+        "condenada",
+        "muerte",
+        "regresara",
+        "pais"
+      ],
+      "date": "2026-12-28T23:20:39.672Z"
+    },
     {
       "title": "TRUMP PERMITIRÁ LEY DE CONTROL DE CHIPS A CHINA",
       "normalizedTokens": [
@@ -7572,35 +7598,6 @@
         "cosas"
       ],
       "date": "2026-12-07T23:59:44.572Z"
-    },
-    {
-      "title": "NIGERIA LOGRA CONTENER EL ÉBOLA PERO ÁFRICA ENFRENTA AMENAZA SIN VACUNA",
-      "normalizedTokens": [
-        "nigeria",
-        "logra",
-        "contener",
-        "ebola",
-        "africa",
-        "enfrenta",
-        "amenaza",
-        "vacuna"
-      ],
-      "date": "2026-12-07T23:05:47.690Z"
-    },
-    {
-      "title": "El gobierno de Nigeria declara al país libre de ébola tras 42 días sin nuevos casos",
-      "normalizedTokens": [
-        "gobierno",
-        "nigeria",
-        "declara",
-        "pais",
-        "libre",
-        "ebola",
-        "dias",
-        "nuevos",
-        "casos"
-      ],
-      "date": "2026-12-07T23:05:47.688Z"
     }
   ]
 }
