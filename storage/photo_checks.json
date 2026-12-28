@@ -1,14 +1,4 @@
 {
-  "def4118b8952f8aa:wr0r8w4jr": {
-    "relevant": true,
-    "reason": "Muestra la fachada con el letrero de un banco Chase, la filial bancaria de consumo de JPMorgan Chase objeto de la noticia.",
-    "at": "2026-11-17T13:33:08.961Z"
-  },
-  "ed122b5d04004348:gpvyvaqu1": {
-    "relevant": true,
-    "reason": "La imagen muestra a migrantes en Canarias, ilustrando directamente el flujo migratorio que marca la campaña.",
-    "at": "2026-11-17T14:32:03.336Z"
-  },
   "ea4973eff9c77d80:ewrx22dxh": {
     "relevant": true,
     "reason": "La imagen muestra a Jensen Huang, protagonista central de la noticia sobre Nvidia y su dimisión, rodeado de dinero.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "Muestra a las fuerzas de seguridad antidisturbios en Bangladesh equipadas con equipo de protección y escudos, lo cual ilustra razonablemente una noticia sobre represión y enfrentam",
     "at": "2026-12-28T06:08:52.769Z"
+  },
+  "3bd3b1ede26b5399:s374jhmn1": {
+    "relevant": false,
+    "reason": "La imagen muestra a un político cubano sosteniendo una bandera, pero la noticia trata sobre el Congreso de Estados Unidos advirtiendo contra una acción militar.",
+    "at": "2026-12-28T06:32:20.385Z"
+  },
+  "d29db6d04f47b77d:s374jhmn1": {
+    "relevant": false,
+    "reason": "La imagen muestra símbolos de Cuba y Estados Unidos, pero se trata de una escena general en La Habana, no del Congreso de Estados Unidos ni de una acción militar.",
+    "at": "2026-12-28T06:32:30.652Z"
   }
 }
