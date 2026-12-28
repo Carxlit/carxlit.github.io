@@ -177,13 +177,22 @@ def overlay_png(bloque, primero, destino):
     # velo inferior para subtítulos
     for y in range(H-260, H):
         d.line([(0, y), (W, y)], fill=(7, 51, 46, int(190*(y-(H-260))/260)))
+    titulo = re.sub(r"^Bloque \d+ — ", "", bloque["titulo"]).upper()
+    cifra = bloque.get("cifra", "")
     if primero:
-        d.rounded_rectangle([70, 60, 1180, 300], 28, fill=(7, 51, 46, 215))
-        d.text((110, 92), bloque["titulo"].upper()[:44], font=font(54), fill=MENTA)
-        d.text((110, 165), bloque.get("cifra", "")[:34], font=font(96), fill=AMBAR)
+        sz = 96
+        while d.textlength(cifra, font=font(sz)) > 1500 and sz > 48: sz -= 6
+        ancho = int(max(d.textlength(titulo, font=font(54)),
+                        d.textlength(cifra, font=font(sz)))) + 90
+        d.rounded_rectangle([70, 60, 70+ancho, 300], 28, fill=(7, 51, 46, 215))
+        d.text((110, 92), titulo[:44], font=font(54), fill=MENTA)
+        d.text((110, 165), cifra, font=font(sz), fill=AMBAR)
     else:
-        d.rounded_rectangle([70, 56, 760, 150], 22, fill=(7, 51, 46, 185))
-        d.text((105, 78), bloque.get("cifra", "")[:30], font=font(52), fill=AMBAR)
+        sz = 52
+        while d.textlength(cifra, font=font(sz)) > 1500 and sz > 34: sz -= 4
+        ancho = int(d.textlength(cifra, font=font(sz))) + 80
+        d.rounded_rectangle([70, 56, 70+ancho, 150], 22, fill=(7, 51, 46, 185))
+        d.text((105, 78), cifra, font=font(sz), fill=AMBAR)
     im.save(destino)
 
 def segmento(img, overlay, dur, destino, zoom_in=True):
@@ -270,7 +279,15 @@ def producir(ep):
     # B-roll por bloque (lista blanca, anti-repetición)
     usados, registros, fondos = set(), [], {}
     ultimo = None
+    cache_reg = salida / "registros.json"
+    if cache_reg.exists() and list(assets.glob("b*")):
+        registros = json.loads(cache_reg.read_text())
+        for bi in range(len(ep["bloques"])):
+            fondos[bi] = sorted(str(x) for x in assets.glob(f"b{bi}-*"))
+            if fondos[bi]: ultimo = fondos[bi][0]
+        log(f"fondos desde caché local: {len(registros)}")
     for bi, bloque in enumerate(ep["bloques"]):
+        if fondos.get(bi): continue
         rutas = []
         for q in bloque.get("broll", []):
             try:
@@ -290,6 +307,7 @@ def producir(ep):
         fondos[bi] = rutas
         log(f"bloque {bi} {bloque['titulo']}: {len(rutas)} fondos")
     if not ultimo: raise SystemExit("sin B-roll licenciado: no se produce")
+    cache_reg.write_text(json.dumps(registros, ensure_ascii=False, indent=1))
     # Voz por trozo
     frases, t, capitulos = [], 0.0, []
     for bi, bloque in enumerate(ep["bloques"]):
