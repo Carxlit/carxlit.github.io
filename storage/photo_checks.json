@@ -1,9 +1,4 @@
 {
-  "5d1de38c68e69864:zcyofwucl": {
-    "relevant": true,
-    "reason": "El hombre en la imagen es Valdis Dombrovskis, comisario europeo, frente a la bandera de la Unión Europea, lo cual ilustra adecuadamente un anuncio económico de Bruselas.",
-    "at": "2026-11-17T11:02:50.121Z"
-  },
   "35159c7b221a407b:z8r2tdtns": {
     "relevant": true,
     "reason": "La imagen muestra a rescatistas ucranianos transportando a una víctima tras un bombardeo, lo cual se alinea con la cobertura de la tragedia en Zaporiyia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra claramente a Amir Yaron, gobernador del Banco de Israel y protagonista de la noticia.",
     "at": "2026-12-28T00:02:37.628Z"
+  },
+  "7661029fcdaabece:2v9nbjumm": {
+    "relevant": true,
+    "reason": "Muestra una calle típica de Potosí, Bolivia, lugar central del contexto sobre los extremos climáticos en el país.",
+    "at": "2026-12-28T00:56:40.771Z"
   }
 }

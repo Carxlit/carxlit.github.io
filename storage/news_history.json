@@ -666,9 +666,35 @@
     "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html",
     "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
     "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcF9vUUYxbF8wRF9Tc1l0QUJPOERxWVlxcjRXTEtQTTB3c3RpMHB4a0NhS0F4bHZXSFFWRmF2R29VWllzcVpsN0N6cDhoZjA2R3M1eDU4bldxYWFaNXg5OHJYQThIcU9Ha3l3NHJuR2VlMXY3UGhmUW1HLXFBdm1wOHFTZmt6anBUNjJUQ1lnSFdkR2h5d1Bhbm1wQ2hmVHh1U0tubEJiZXJVdjY3LWRVNTlrSVBwUkJRR2I4eXI4U3M?oc=5"
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcF9vUUYxbF8wRF9Tc1l0QUJPOERxWVlxcjRXTEtQTTB3c3RpMHB4a0NhS0F4bHZXSFFWRmF2R29VWllzcVpsN0N6cDhoZjA2R3M1eDU4bldxYWFaNXg5OHJYQThIcU9Ha3l3NHJuR2VlMXY3UGhmUW1HLXFBdm1wOHFTZmt6anBUNjJUQ1lnSFdkR2h5d1Bhbm1wQ2hmVHh1U0tubEJiZXJVdjY3LWRVNTlrSVBwUkJRR2I4eXI4U3M?oc=5",
+    "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "EXTREMOS CLIMÁTICOS EN BOLIVIA DEJAN AL MENOS 22 MUERTOS",
+      "normalizedTokens": [
+        "extremos",
+        "climaticos",
+        "bolivia",
+        "dejan",
+        "menos",
+        "muertos"
+      ],
+      "date": "2026-12-28T00:56:44.745Z"
+    },
+    {
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "normalizedTokens": [
+        "nino",
+        "linked",
+        "heatwave",
+        "bolivia",
+        "kills",
+        "president",
+        "says"
+      ],
+      "date": "2026-12-28T00:56:44.742Z"
+    },
     {
       "title": "GOBERNADOR DEL BANCO DE ISRAEL DIMITE ANTES DE TIEMPO",
       "normalizedTokens": [
@@ -7573,35 +7599,6 @@
         "internacionales"
       ],
       "date": "2026-12-07T01:06:44.190Z"
-    },
-    {
-      "title": "DRON HUTÍ IMPACTA LA TORRE AL FAISALIAH EN RIAD",
-      "normalizedTokens": [
-        "dron",
-        "huti",
-        "impacta",
-        "torre",
-        "faisaliah",
-        "riad"
-      ],
-      "date": "2026-12-07T00:11:19.694Z"
-    },
-    {
-      "title": "Emblemático rascacielos en Riad, Arabia Saudita, es impactado por un proyectil durante ataque de rebeldes hutíes en Yemen",
-      "normalizedTokens": [
-        "emblematico",
-        "rascacielos",
-        "riad",
-        "arabia",
-        "saudita",
-        "impactado",
-        "proyectil",
-        "ataque",
-        "rebeldes",
-        "huties",
-        "yemen"
-      ],
-      "date": "2026-12-07T00:11:19.688Z"
     }
   ]
 }

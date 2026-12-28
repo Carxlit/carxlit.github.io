@@ -1,5 +1,82 @@
 [
   {
+    "slug": "extremos-climaticos-vinculados-nino-provocan-22-068d",
+    "path": "noticias/extremos-climaticos-vinculados-nino-provocan-22-068d/",
+    "title": "Extremos climáticos vinculados a El Niño provocan 22 muertes en Bolivia",
+    "headline": "EXTREMOS CLIMÁTICOS EN BOLIVIA DEJAN AL MENOS 22 MUERTOS",
+    "dek": "El calor extremo en el sur del país y las severas inundaciones en La Paz exponen la fragilidad de las infraestructuras locales. El desastre deja comunidades aisladas y pérdidas humanas entre los sectores más vulnerables.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "BBC News",
+    "image": "img/extremos-climaticos-vinculados-nino-provocan-22-068d.jpg",
+    "photo": "img/extremos-climaticos-vinculados-nino-provocan-22-068d-foto.jpg",
+    "publishedAt": "2026-12-28T00:56:44.467Z",
+    "article": {
+      "slug": "extremos-climaticos-vinculados-nino-provocan-22-068d",
+      "title": "Extremos climáticos vinculados a El Niño provocan 22 muertes en Bolivia",
+      "dek": "El calor extremo en el sur del país y las severas inundaciones en La Paz exponen la fragilidad de las infraestructuras locales. El desastre deja comunidades aisladas y pérdidas humanas entre los sectores más vulnerables.",
+      "keyFacts": [
+        "13 personas murieron debido a una ola de calor con temperaturas de 40 °C en la región de Tarija.",
+        "Inundaciones en la región de La Paz provocaron la muerte de 9 personas y afectaron a unas 2 000 familias.",
+        "Las autoridades declararon estado de desastre en el departamento de La Paz tras el daño a viviendas, cultivos e infraestructura.",
+        "Un desbordamiento repentino atrapó a 28 trabajadores en una mina de oro cerca de La Paz, resultando en un minero fallecido."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El territorio boliviano enfrenta un episodio de severidad climática caracterizado por fenómenos opuestos y simultáneos atribuidos al impacto del evento meteorológico El Niño. En la región de Tarija, ubicada en el sur del país, las temperaturas ascendieron hasta los 40 °C durante la última semana, desencadenando una ola de calor que provocó el fallecimiento de 13 personas, según información proporcionada por las autoridades nacionales.",
+            "De forma paralela, intensas precipitaciones registradas en el occidente del país provocaron el desbordamiento de ríos e inundaciones masivas en la región de La Paz. Las riadas cobraron la vida de 9 personas y dejaron a aproximadamente 2 000 familias damnificadas. Ante la gravedad del escenario, las autoridades locales declararon el estado de desastre para movilizar recursos institucionales de emergencia."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El fenómeno de El Niño, caracterizado por el calentamiento periódico de las aguas superficiales en el Océano Pacífico, ha generado alteraciones drásticas en los patrones climáticos globales. En la franja andina de América del Sur, su presencia ha desencadenado tanto sequías y olas de calor extremas como lluvias fuera de los promedios históricos que provocan desprendimientos de tierra e inundaciones repentinas.",
+            "En la ciudad sureña de Bermejo, perteneciente al departamento de Tarija, la agencia estatal ABI confirmó la muerte de 8 personas debido a las altas temperaturas, figurando entre las víctimas personas en situación de calle. En la localidad de Villa Montes se reportaron 5 fallecimientos adicionales, correspondientes a adultos mayores con enfermedades de base. Por su parte, los registros en la zona andina dan cuenta de daños severos a las redes de transporte, cultivos agrícolas e infraestructura básica, dejando aisladas a múltiples comunidades rurales."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La narrativa oficial tiende a encuadrar estas muertes y destrozos materiales como consecuencia inevitable de un fenómeno natural descontrolado. Sin embargo, el análisis de la distribución de los daños demuestra que la letalidad del evento responde directamente a deficiencias estructurales acumuladas en materia de servicios públicos, saneamiento e infraestructura vial.",
+            "El colapso en la región minera cerca de La Paz, donde un golpe de agua atrapó a 28 trabajadores en un yacimiento aurífero cobrándose la vida de un operario, evidencia la falta de protocolos de seguridad ambiental y la precariedad en la que operan los centros de extracción. Asimismo, el fallecimiento de personas en situación de calle en Bermejo evidencia la insuficiencia de los esquemas de protección social urbana ante emergencias climáticas previsibles."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Los sectores informales, las poblaciones de menores recursos y las comunidades agrícolas aisladas asumen el costo más elevado de la contingencia. El deterioro de las rutas de abastecimiento amenaza con reducir los ingresos de los pequeños productores agrícolas y encarecer el costo de la canasta básica en los centros urbanos más afectados.",
+            "En el plano político e institucional, los gobiernos departamentales y municipales enfrentan el desgaste de administrar emergencias con presupuestos limitados. Por otro lado, la intervención del Ministerio de Defensa mediante el reparto de raciones de alimentos proporciona un alivio temporal, pero desplaza los recursos necesarios para inversiones estructurales de prevención a largo plazo."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Resultará crítico observar la evolución de las condiciones meteorológicas en el sur de Bolivia, donde las proyecciones indican que las temperaturas se mantendrán elevadas hacia fines de diciembre. Asimismo, la capacidad de los equipos de rescate para localizar a las personas desaparecidas, incluyendo un menor de tres años en la zona de inundación, determinará el alcance final de la tragedia.",
+            "En el mediano plazo, el seguimiento deberá centrarse en la asignación presupuestaria para la reconstrucción de infraestructura dañada y en la adopción de medidas regulatorias que exijan mayor seguridad ambiental en la actividad minera de la cuenca andina."
+          ]
+        }
+      ],
+      "tags": [
+        "Bolivia",
+        "El Niño",
+        "Desastres Naturales",
+        "La Paz",
+        "Tarija",
+        "Infraestructura"
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "wordCount": 630
+    },
+    "blindSpot": "Mientras la atención oficial se centra en la distribución de ayuda de emergencia, el desastre expone la grave vulnerabilidad de las infraestructuras rurales y la desprotección de poblaciones marginadas, como personas sin hogar, ancianos e informales en la minería de oro. El impacto desigual del clima evidencia cómo contingencias meteorológicas previsibles derivan en crisis humanas por la ausencia de planes de prevención estructural."
+  },
+  {
     "slug": "gobernador-banco-israel-renuncia-dos-anos-qswu",
     "path": "noticias/gobernador-banco-israel-renuncia-dos-anos-qswu/",
     "title": "El gobernador del Banco de Israel renuncia dos años antes de terminar su mandato",
