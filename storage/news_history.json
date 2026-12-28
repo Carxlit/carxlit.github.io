@@ -671,9 +671,39 @@
     "https://www.abc.es/internacional/eliminacion-primarias-argentina-acentua-division-obliga-rearmar-20261228021435-nt.html",
     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVHpYOWltVkJhSmtUd3FKTzVHRDVURzV2LUNGVFFhbk1lOUhMTTdjVnJmS09pcWxWb3JDMEpFdVcycDBrQThGYnEzV0xEbkQ5Nk0wT1VvRUw4b2lZV3BZWTFLaVFUNndWUjNZWUlQYXdBLVhWbHBPRWF4OFdLNjFkVEI2ODhGR096WFcwd0pycWlzSGkxeVl0cUdQWkw5bXF4dndjS082U1lBM3NnLWhsUHNVczVCT1dLTGEyUWVid3huc0JHd1FKSHFsb002NXR2UERkWUxlYw?oc=5",
     "https://www.france24.com/es/video/20261228-intensa-nevada-en-la-cachemira-india-deja-muertos-desaparecidos-y-zonas-sin-electricidad",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa05qM0Y5UnU4VHpORlZFVDkzNVZFQWxZbmxGTkFTZUwwY0l1d1JYbkMtVk5hWkZGWk15SjR5TkxCcjNycXpiTUlaeXJUcUd3dnhVWXpHMEc1VUM4cmhlR3hhMUVocnFLUnp1T1FGZHlUR3ZEOXV1SjZsdmRZRDE3aDIzbWk1cUFZc3E1c0hwdDFDcWp6WWlN?oc=5"
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa05qM0Y5UnU4VHpORlZFVDkzNVZFQWxZbmxGTkFTZUwwY0l1d1JYbkMtVk5hWkZGWk15SjR5TkxCcjNycXpiTUlaeXJUcUd3dnhVWXpHMEc1VUM4cmhlR3hhMUVocnFLUnp1T1FGZHlUR3ZEOXV1SjZsdmRZRDE3aDIzbWk1cUFZc3E1c0hwdDFDcWp6WWlN?oc=5",
+    "https://www.europapress.es/internacional/noticia-partido-sheij-hasina-denuncia-menos-muerto-marcha-apoyo-antes-regreso-bangladesh-20261228053640.html"
   ],
   "processedSignatures": [
+    {
+      "title": "LA LIGA AWAMI DENUNCIA REPRESIÓN LETAL EN LA FRONTERA",
+      "normalizedTokens": [
+        "liga",
+        "awami",
+        "denuncia",
+        "represion",
+        "letal",
+        "frontera"
+      ],
+      "date": "2026-12-28T06:08:55.531Z"
+    },
+    {
+      "title": "El partido de Sheij Hasina denuncia al menos un muerto en una marcha de apoyo antes de su regreso a Bangladesh",
+      "normalizedTokens": [
+        "partido",
+        "sheij",
+        "hasina",
+        "denuncia",
+        "menos",
+        "muerto",
+        "marcha",
+        "apoyo",
+        "antes",
+        "regreso",
+        "bangladesh"
+      ],
+      "date": "2026-12-28T06:08:55.528Z"
+    },
     {
       "title": "FAMILIA MUERE EN ACCIDENTE VIAL TRAS LIBERACIÓN DE SU HIJO",
       "normalizedTokens": [
@@ -7573,33 +7603,6 @@
         "cauca"
       ],
       "date": "2026-12-07T05:32:16.535Z"
-    },
-    {
-      "title": "COMBATES EN BAIDOA REVELAN LA FRACTURA FEDERAL EN SOMALIA",
-      "normalizedTokens": [
-        "combates",
-        "baidoa",
-        "revelan",
-        "fractura",
-        "federal",
-        "somalia"
-      ],
-      "date": "2026-12-07T05:16:39.342Z"
-    },
-    {
-      "title": "Somalia: varios muertos tras combates entre el ejército y partidarios del líder local Laftagareen",
-      "normalizedTokens": [
-        "somalia",
-        "varios",
-        "muertos",
-        "combates",
-        "ejercito",
-        "partidarios",
-        "lider",
-        "local",
-        "laftagareen"
-      ],
-      "date": "2026-12-07T05:16:39.339Z"
     }
   ]
 }

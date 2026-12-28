@@ -1,9 +1,4 @@
 {
-  "59b4bb908b8f6239:wr0r8w4jr": {
-    "relevant": false,
-    "reason": "La imagen muestra la fachada de un edificio genérico sin identificación clara de JPMorgan ni elementos relacionados con una falla bancaria o de software.",
-    "at": "2026-11-17T13:33:03.489Z"
-  },
   "def4118b8952f8aa:wr0r8w4jr": {
     "relevant": true,
     "reason": "Muestra la fachada con el letrero de un banco Chase, la filial bancaria de consumo de JPMorgan Chase objeto de la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a la familia fallecida en el accidente vial junto a fotos del auto destrozado, ilustrando directamente a los protagonistas del titular.",
     "at": "2026-12-28T05:16:42.042Z"
+  },
+  "2c7eee9971249c57:i4a32t6s8": {
+    "relevant": true,
+    "reason": "Muestra a las fuerzas de seguridad antidisturbios en Bangladesh equipadas con equipo de protección y escudos, lo cual ilustra razonablemente una noticia sobre represión y enfrentam",
+    "at": "2026-12-28T06:08:52.769Z"
   }
 }

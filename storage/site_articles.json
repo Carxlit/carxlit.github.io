@@ -1,5 +1,107 @@
 [
   {
+    "slug": "liga-awami-denuncia-muerto-disparos-frontera-aflt",
+    "path": "noticias/liga-awami-denuncia-muerto-disparos-frontera-aflt/",
+    "title": "La Liga Awami denuncia un muerto por disparos en la frontera previa al regreso de Sheij Hasina a Bangladés",
+    "headline": "LA LIGA AWAMI DENUNCIA REPRESIÓN LETAL EN LA FRONTERA",
+    "dek": "La Guardia Fronteriza de Bangladés abrió fuego contra una marcha de simpatizantes que esperaban a la exmandataria, mientras en India desarticulaban un complot para asesinarla.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "Europa Press",
+    "image": "img/liga-awami-denuncia-muerto-disparos-frontera-aflt.jpg",
+    "photo": "img/liga-awami-denuncia-muerto-disparos-frontera-aflt-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "A0oyww62aek",
+      "title": "SHEIKH HASINA ANUNCIA SU REGRESO A BANGLADÉS PARA FINALES DE DICIEMBRE",
+      "channel": "ERM Digital"
+    },
+    "publishedAt": "2026-12-28T06:08:55.255Z",
+    "article": {
+      "slug": "liga-awami-denuncia-muerto-disparos-frontera-aflt",
+      "title": "La Liga Awami denuncia un muerto por disparos en la frontera previa al regreso de Sheij Hasina a Bangladés",
+      "dek": "La Guardia Fronteriza de Bangladés abrió fuego contra una marcha de simpatizantes que esperaban a la exmandataria, mientras en India desarticulaban un complot para asesinarla.",
+      "keyFacts": [
+        "Al menos una persona murió y cientos resultaron heridas en el distrito de Narail por disparos de la Guardia Fronteriza de Bangladesh.",
+        "Sheij Hasina acumula una condena a muerte por la represión de 2024 y 21 años de cárcel por corrupción.",
+        "La Policía india detuvo en Bongaon a tres sospechosos con armas y cartuchos vinculados a un plan para asesinar a la ex primera ministra.",
+        "El retorno de Hasina se produce tras más de dos años de exilio en la India y un proceso electoral calificado de fraudulento por su partido."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Una marcha de simpatizantes de la ex primera ministra de Bangladés Sheij Hasina fue reprimida este lunes en el distrito de Narail por la Guardia Fronteriza de Bangladesh (BGB), que abrió fuego con munición real. Según la formación política Liga Awami, el ataque dejó al menos una persona muerta y cientos de heridos de gravedad.",
+            "Los hechos ocurrieron pocas horas antes del regreso previsto de Hasina al país tras más de dos años de exilio en la India. A través de sus redes sociales, la Liga Awami denunció que el Gobierno actual y el Partido Nacionalista de Bangladesh ordenaron la represión contra ciudadanos desarmados que se dirigían a recibirla en la frontera."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El retorno de la exmandataria, quien gobernó entre 1996 y 2001 y desde 2009 hasta 2024, se gesta bajo un escenario judicial adverso. Sobre ella pesa una condena a muerte dictada por su responsabilidad en la represión de las protestas estudiantiles de 2024, que dejaron más de 1.400 muertos y forzaron su salida del poder. Asimismo, enfrenta una pena de 21 años de prisión por un caso de corrupción inmobiliaria en Daca.",
+            "La Liga Awami sostiene que estos procesos responden a una persecución política sistemática orquestada tras los comicios de febrero, calificados por la organización como fraudulentos. En paralelo a la movilización en territorio bangladesí, las fuerzas de seguridad indias reforzaron el paso fronterizo de Petrapole, en Bengala Occidental, ante la llegada masiva de seguidores."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la atención informativa se concentra en la tensión política interna y el inminente cruce de la frontera por parte de Hasina, la agencia de noticias ANI reveló que la Policía india desarticuló en la localidad de Bongaon un complot para asesinar a la ex primera ministra.",
+            "Los agentes detuvieron a tres sospechosos e incautaron dos armas de fuego y quince cartuchos. Los teléfonos de los arrestados contenían fotografías de concentraciones de la Liga Awami y de hoteles en Petrapole, imágenes que habrían sido compartidas con un simpatizante del BNP en Benapole que presuntamente financió el atentado frustrado."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "El actual Ejecutivo interino de Bangladés y el Partido Nacionalista de Bangladesh buscan consolidar su control institucional tras el colapso del régimen de Hasina, pero enfrentan el desafío de contener una base opositora movilizada que resiste lo que califica de terrorismo de Estado.",
+            "Por su parte, la India asume un coste de seguridad elevado al albergar en su territorio el epicentro de una crisis transfronteriza que amenaza con desestabilizar su zona limítrofe oriental, obligando a las autoridades de Nueva Delhi a desplegar operativos de contención policial tanto en el paso de Petrapole como en localidades vecinas."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los próximos movimientos en el tablero incluyen el desarrollo del operativo en el puesto fronterizo de Petrapole-Benapole, donde las autoridades bangladesíes han desplegado camiones para bloquear el acceso de los simpatizantes al punto cero.",
+            "Se debe seguir de cerca la reacción de la Liga Awami ante la convocatoria nacional a la resistencia y las medidas que adopte el gobierno indio para evitar que su territorio sea utilizado como plataforma o blanco de atentados políticos en la víspera del retorno de la exmandataria."
+          ]
+        }
+      ],
+      "tags": [
+        "Bangladesh",
+        "Sheij Hasina",
+        "India",
+        "Liga Awami",
+        "Frontera"
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "title": "El partido de Sheij Hasina denuncia al menos un muerto en una marcha de apoyo antes de su regreso a Bangladesh",
+          "url": "https://www.europapress.es/internacional/noticia-partido-sheij-hasina-denuncia-menos-muerto-marcha-apoyo-antes-regreso-bangladesh-20261228053640.html"
+        },
+        {
+          "name": "Infobae",
+          "title": "El partido de Sheij Hasina denuncia al menos un muerto en una marcha de apoyo antes de su regreso",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdWRGbEkxYXVUWEt1WWpHWV9XQ2xGQWUzQ00xal91M1F0QndyTm96VUxJMEZxT0F4bDZpOWxuYm45QUxBMkFyY3BTbDk2bEV2Q05jRndYaGUxR0prZ0IxNWFYeDYtWnk3c2x5eGxSbWdQRVdiYXctajVfYVJCX2RHNGEyaEY2T1RfSV9IcHlOSmxoemRVVnpnQ2w3N20zSU1wQTcwYnJUTFFTNHBzNjY5U2JRLWktTDRqMllkUHNoVEpiVzYwblZoS3NYbGwwMWdWSzRpbmxULWUwd3p2bW9oelk2My3SAf8BQVVfeXFMTV9wSWo4ZzRmOEhCbW9nZkVUTmlUT1NueDFPTnNZVnBDRWJXQ0VqSjJSd3NzbGRBaWdxR0VDS015czZIWWdiM3FVdk5TRUFwcWFhNDZyaXlhTE5NMVZHMjVPUmd1X2hxZk05TGpPOC1TV0dsbVVSdmdxbENWSzdEZ1VFa1FwQ19LV2pEWmhnMTRickhUSERtSE1aVkl4c2s3R19DbDhtNzJ0NlVfNjk5d2R6b2xfZGpYeEJvZGV2U1E1OWFrcUpkSF9UODFBd21EV0pnSEdLSGg5c1JLY0RpUF9GYlotSm5hWkpvRzhfNVBPSWRrUGJUYm5leXFJbDlZ?oc=5"
+        },
+        {
+          "name": "Infobae",
+          "title": "El partido de Hasina afirma que la exdirigente se dirige al paso fronterizo con Bangladés",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQVI4Q0JLQXJfXzBiSWFBVnJxY1Y0cjMzZHlhVzI3am5RT3ZERlQ2VWNCNW9XRzY0bVNwZnFQeVhzYzU1ZXBPcWpveFVjMER3azBRT2xCX2lrWkRFOWhpelJWUGNYcXlYVVZoN1o1SmhQN0NveWhUV1pYbUpYNlV6emVXRjF3UEFES0RoS2RyVnlaaXB4ZWxHS2psSUUtanlqODZaamhDVW5oWW95WU92OC0zYUVXVXN3UjVvUzg4R2gxTmY5WXdIdVNJVXdwNDRucFhyNmNqSEJ4Z9IB9AFBVV95cUxOcm9JY3F5Z3FTU0hMSXpmbldLaXl0Tmd6eURJVmNtdF9fTnZ6NV9DSmMxQnpCWTFzd1MySElOOXpfSlZSUGtVTmt2em5Lal9GSFk5TkpKdE9XNGVkZkttaGFQY3BHSWdSYnJZNUlVakd6SnJ3ZG5TMFlLTDlicjBXNTg2b05fYk5pcjNnUmgtV0Via0ZXemZyc1hFakZsazlTaWU2V3cycnFPYXVJdjVqY25ycFhhLVJqUHczX3ppLVNHMmxlNkxrdXJHS3M3T1NTaUpHV3ZvWW54TDRjQ0EwNEptS09LaWVTZndvVkJEWGptb0px?oc=5"
+        },
+        {
+          "name": "Demócrata",
+          "title": "La Liga Awami denuncia un muerto por disparos contra una marcha antes del regreso de Hasina",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZDhpb3JVdUJwOGlnRGhfcFBWYUQ4X1Q4QzUwZlhmLWVLMUJMX0hoZkQ5Q3ZOX3hFdktPek1FcGo0eFJ0Y1JwcE9DNE5RYlRLeUhPNmNhWGhjOWNSVWFtMHYwS0dYdnFER0VuUjI0MkFfd1d5V3BYOGl1SklmQmdGUFlFemNubDVGcjU4b3Q1R2NHcTlqeWxiLVIzX29RbXlDQTU3elF5VThTeEpaMHZKZWF2ZFFwaWRxWlNZaVRhUE9vMTF3MFRIaW01ONIB0AFBVV95cUxNQ0diUU5mdTRHR19jTm85OHhad01KN29JU2dxQnh1TVVWbjlTenZtcGFIMmROVTgwVmR2cHdVZ2ZfMkpTeXdodHZ4dnFpYlJCMUtNWmVFaXZKQ0FUOW5ZWEhmOERCQmE2WDhNZW0tSzJPYnd0Mzc2Y2M0cHlQS3p6NlpJUVM4cGVIN0c5aFhRLUZuZ3FPT3F5d0xaajZSd2g1blJoRWMwRllMZGtBREZMdDc2bUY5SGZpSUhmR005bUZ2SGQ4QlN3aFdzZEVkMko0?oc=5"
+        },
+        {
+          "name": "Infobae",
+          "title": "Daigneault, sobre los triples de Mara: \"Tendremos que frenarlo un poco\"",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa1YtSWZpSXh4OGVfZl9RdUxpVnZIZ20xUVZEMG41aFI5UDd6ZjE5LWc0bEZONHhhdmN3WE9wVm1PNUJsNmQwdXF4NUQ1a0JoSUktb2RkTlhxbXZIVFMzVkYzb18zT2FrMU12Z3VYUDhVTXVab2dIZTBwUXoxV0VNQzcwcnZZS0VrU0l0VHdiV1ppWHBDMWx1OFZ4d3lTa1lxelJoNV9OekgzRThaVC14RnMwcU9POGZXWElTZNIB1wFBVV95cUxQV2NLYUtfLXJDUFFfZnNoNGozbi1Gc0ZTdUVfMHBzRHVPQjBWMWpMS2pQYXk1NldiMmllUVdkVFRjbVctTUw1Q1V6WVdSNGpzQlJyczB4dTBzN1hxVWJoVHpLNmZtZDJXLXY2ek4xWG9aSTRHNFF3ZEVRdHY3Y213TENUZHhIWk82X1VvMXBTSTBfTTR1YXNhUjNlVmRvZlYtT1dINHI4SWhCR2dFYXVFbWtmZXUxY1otSnhxUmlESFRPZWQ4TXYzcDQtR1RvQUhtUm9lcTd5WQ?oc=5"
+        }
+      ],
+      "wordCount": 538
+    },
+    "blindSpot": "El foco mediático se concentra en el drama del regreso de Hasina, pero se omite la peligrosa instrumentalización de la frontera indo-bangladesí como teatro de operaciones para una crisis interna. Las autoridades de Nueva Delhi se ven obligadas a contener un polvorín migratorio y de seguridad en Bengala Occidental mientras el gobierno interino de Daca endurece su control militar."
+  },
+  {
     "slug": "familia-muere-accidente-vial-nueva-york-ehi0",
     "path": "noticias/familia-muere-accidente-vial-nueva-york-ehi0/",
     "title": "Familia muere en accidente vial en Nueva York tras la liberación judicial de su hijo",
