@@ -15,11 +15,11 @@
      "chart": "hero",
      "titulo": [
       {
-       "texto": "TU CORAZÓN",
+       "texto": "7.200",
        "color": "ambar"
       },
       {
-       "texto": "BOMBEA",
+       "texto": "LITROS",
        "color": "blanco"
       }
      ],
@@ -30,330 +30,11 @@
      "chart": "counter",
      "titulo": [
       {
-       "texto": "TU CORAZÓN",
-       "color": "ambar"
-      },
-      {
-       "texto": "BOMBEA",
-       "color": "blanco"
-      }
-     ],
-     "data": [
-      {
-       "label": "DATO",
-       "value": 100800.0,
-       "color": "arena"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "narracion": "En reposo, tu corazón mueve unos cinco litros por minuto.",
-   "cortes": [
-    {
-     "broll_query": "blood circulation",
-     "chart": "counter",
-     "titulo": [
-      {
-       "texto": "EN REPOSO",
-       "color": "ambar"
-      },
-      {
-       "texto": "MUEVE",
-       "color": "blanco"
-      }
-     ],
-     "data": [
-      {
-       "label": "DATO",
-       "value": 100800.0,
-       "color": "arena"
-      }
-     ]
-    },
-    {
-     "broll_query": "human heart anatomy",
-     "chart": "bars",
-     "titulo": [
-      {
-       "texto": "EN REPOSO",
-       "color": "ambar"
-      },
-      {
-       "texto": "MUEVE",
-       "color": "blanco"
-      }
-     ],
-     "data": [
-      {
-       "label": "DATO",
-       "value": 7200.0,
-       "color": "arena"
-      },
-      {
-       "label": "DATO",
-       "value": 100800.0,
-       "color": "ambar"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "narracion": "Multiplica por los mil cuatrocientos cuarenta minutos del día: siete mil doscientos litros diarios.",
-   "cortes": [
-    {
-     "broll_query": "heartbeat monitor",
-     "chart": "bars",
-     "titulo": [
-      {
-       "texto": "MULTIPLICA",
+       "texto": "7.200",
        "color": "ambar"
       },
       {
        "texto": "LITROS",
-       "color": "blanco"
-      }
-     ],
-     "data": [
-      {
-       "label": "DATO",
-       "value": 7200.0,
-       "color": "arena"
-      },
-      {
-       "label": "DATO",
-       "value": 100800.0,
-       "color": "ambar"
-      }
-     ]
-    },
-    {
-     "broll_query": "blood circulation",
-     "chart": "diagram",
-     "titulo": [
-      {
-       "texto": "MULTIPLICA",
-       "color": "ambar"
-      },
-      {
-       "texto": "LITROS",
-       "color": "blanco"
-      }
-     ],
-     "data": [
-      {
-       "label": "ANTES",
-       "value": 0,
-       "color": "arena"
-      },
-      {
-       "label": "AHORA",
-       "value": 0,
-       "color": "ambar"
-      }
-     ],
-     "relacion": "↓"
-    }
-   ]
-  },
-  {
-   "narracion": "Y late unas cien mil ochocientas veces en ese mismo día, sin pedirte permiso ni un solo descanso.",
-   "cortes": [
-    {
-     "broll_query": "human heart anatomy",
-     "chart": "diagram",
-     "titulo": [
-      {
-       "texto": "Y LATE",
-       "color": "ambar"
-      },
-      {
-       "texto": "SIN DESCANSO",
-       "color": "blanco"
-      }
-     ],
-     "data": [
-      {
-       "label": "ANTES",
-       "value": 0,
-       "color": "arena"
-      },
-      {
-       "label": "AHORA",
-       "value": 0,
-       "color": "ambar"
-      }
-     ],
-     "relacion": "↓"
-    },
-    {
-     "broll_query": "heartbeat monitor",
-     "chart": "hero",
-     "titulo": [
-      {
-       "texto": "Y LATE",
-       "color": "ambar"
-      },
-      {
-       "texto": "SIN DESCANSO",
-       "color": "blanco"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "narracion": "Tu corazón bombea miles de litros diarios.",
-   "cortes": [
-    {
-     "broll_query": "blood circulation",
-     "chart": "hero",
-     "titulo": [
-      {
-       "texto": "TU CORAZÓN",
-       "color": "ambar"
-      },
-      {
-       "texto": "BOMBEA",
-       "color": "blanco"
-      }
-     ]
-    },
-    {
-     "broll_query": "human heart anatomy",
-     "chart": "bars",
-     "titulo": [
-      {
-       "texto": "TU CORAZÓN",
-       "color": "ambar"
-      },
-      {
-       "texto": "BOMBEA",
-       "color": "blanco"
-      }
-     ],
-     "data": [
-      {
-       "label": "DATO",
-       "value": 7200.0,
-       "color": "arena"
-      },
-      {
-       "label": "DATO",
-       "value": 100800.0,
-       "color": "ambar"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "narracion": "En reposo, tu corazón mueve unos cinco litros por minuto.",
-   "cortes": [
-    {
-     "broll_query": "heartbeat monitor",
-     "chart": "bars",
-     "titulo": [
-      {
-       "texto": "EN REPOSO",
-       "color": "ambar"
-      },
-      {
-       "texto": "MUEVE",
-       "color": "blanco"
-      }
-     ],
-     "data": [
-      {
-       "label": "DATO",
-       "value": 7200.0,
-       "color": "arena"
-      },
-      {
-       "label": "DATO",
-       "value": 100800.0,
-       "color": "ambar"
-      }
-     ]
-    },
-    {
-     "broll_query": "blood circulation",
-     "chart": "question",
-     "titulo": [
-      {
-       "texto": "EN REPOSO",
-       "color": "ambar"
-      },
-      {
-       "texto": "MUEVE",
-       "color": "blanco"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "narracion": "Multiplica por los mil cuatrocientos cuarenta minutos del día: siete mil doscientos litros diarios.",
-   "cortes": [
-    {
-     "broll_query": "human heart anatomy",
-     "chart": "question",
-     "titulo": [
-      {
-       "texto": "MULTIPLICA",
-       "color": "ambar"
-      },
-      {
-       "texto": "LITROS",
-       "color": "blanco"
-      }
-     ]
-    },
-    {
-     "broll_query": "heartbeat monitor",
-     "chart": "hero",
-     "titulo": [
-      {
-       "texto": "MULTIPLICA",
-       "color": "ambar"
-      },
-      {
-       "texto": "LITROS",
-       "color": "blanco"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "narracion": "Y late unas cien mil ochocientas veces en ese mismo día, sin pedirte permiso ni un solo descanso.",
-   "cortes": [
-    {
-     "broll_query": "blood circulation",
-     "chart": "hero",
-     "titulo": [
-      {
-       "texto": "Y LATE",
-       "color": "ambar"
-      },
-      {
-       "texto": "SIN DESCANSO",
-       "color": "blanco"
-      }
-     ]
-    },
-    {
-     "broll_query": "human heart anatomy",
-     "chart": "counter",
-     "titulo": [
-      {
-       "texto": "Y LATE",
-       "color": "ambar"
-      },
-      {
-       "texto": "SIN DESCANSO",
        "color": "blanco"
       }
      ],
@@ -371,12 +52,16 @@
    "narracion": "En reposo, tu corazón mueve unos 5 litros por minuto.",
    "cortes": [
     {
-     "broll_query": "heartbeat monitor",
+     "broll_query": "blood circulation",
      "chart": "counter",
      "titulo": [
       {
-       "texto": "7.200 LITROS AL DÍA",
+       "texto": "7.200",
        "color": "ambar"
+      },
+      {
+       "texto": "LITROS",
+       "color": "blanco"
       }
      ],
      "data": [
@@ -388,12 +73,16 @@
      ]
     },
     {
-     "broll_query": "blood circulation",
+     "broll_query": "human heart anatomy",
      "chart": "bars",
      "titulo": [
       {
-       "texto": "7.200 LITROS AL DÍA",
+       "texto": "7.200",
        "color": "ambar"
+      },
+      {
+       "texto": "LITROS",
+       "color": "blanco"
       }
      ],
      "data": [
@@ -415,12 +104,16 @@
    "narracion": "Multiplica por los 1.440 minutos del día: 7.200 litros diarios.",
    "cortes": [
     {
-     "broll_query": "human heart anatomy",
+     "broll_query": "heartbeat monitor",
      "chart": "bars",
      "titulo": [
       {
-       "texto": "7.200 LITROS AL DÍA",
+       "texto": "7.200",
        "color": "ambar"
+      },
+      {
+       "texto": "LITROS",
+       "color": "blanco"
       }
      ],
      "data": [
@@ -437,12 +130,16 @@
      ]
     },
     {
-     "broll_query": "heartbeat monitor",
+     "broll_query": "blood circulation",
      "chart": "diagram",
      "titulo": [
       {
-       "texto": "7.200 LITROS AL DÍA",
+       "texto": "7.200",
        "color": "ambar"
+      },
+      {
+       "texto": "LITROS",
+       "color": "blanco"
       }
      ],
      "data": [
@@ -462,18 +159,187 @@
    ]
   },
   {
-   "narracion": "Tu corazón bombea miles de litros diarios.",
+   "narracion": "Y late unas 100.800 veces en ese mismo día, sin pedirte permiso ni un solo descanso.",
+   "cortes": [
+    {
+     "broll_query": "human heart anatomy",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "7.200",
+       "color": "ambar"
+      },
+      {
+       "texto": "LITROS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    },
+    {
+     "broll_query": "heartbeat monitor",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "7.200",
+       "color": "ambar"
+      },
+      {
+       "texto": "LITROS",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Detente un segundo y piensa en lo que esa cifra significa para ti, en tu vida de todos los días.",
+   "cortes": [
+    {
+     "broll_query": "blood circulation",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "human heart anatomy",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 7200.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 100800.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "No es un truco de pantalla ni una exageración: es un dato verificado que casi nadie se detiene a mirar.",
+   "cortes": [
+    {
+     "broll_query": "heartbeat monitor",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 7200.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 100800.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "blood circulation",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "La próxima vez que lo veas, ya no va a parecerte un número más entre tantos otros números sueltos.",
+   "cortes": [
+    {
+     "broll_query": "human heart anatomy",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "heartbeat monitor",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Síguenos: mañana, otra cifra que no viste.",
    "cortes": [
     {
      "broll_query": "blood circulation",
      "chart": "question",
      "titulo": [
       {
-       "texto": "TU CORAZÓN",
+       "texto": "OTRA CIFRA",
        "color": "ambar"
       },
       {
-       "texto": "BOMBEA",
+       "texto": "QUE NO VISTE",
        "color": "blanco"
       }
      ]
@@ -483,11 +349,11 @@
      "chart": "cierre",
      "titulo": [
       {
-       "texto": "TU CORAZÓN",
+       "texto": "OTRA CIFRA",
        "color": "ambar"
       },
       {
-       "texto": "BOMBEA",
+       "texto": "QUE NO VISTE",
        "color": "blanco"
       }
      ]
@@ -495,21 +361,21 @@
    ]
   }
  ],
- "caption_ig": "Tu corazón bombea miles de litros diarios. Descubre cuántos son.",
- "caption_fb": "Tu corazón bombea miles de litros diarios. En reposo, mueve unos cinco litros por minuto. Multiplica por los mil cuatrocientos cuarenta minutos del día: siete mil doscientos litros diarios.",
- "pregunta": "¿Tu corazón bombea más de mil litros al día?",
- "primer_comentario": "¿Tu corazón bombea más de mil litros al día? 👁️ Mañana, otra cifra que no viste.",
+ "caption_ig": "Tu corazón bombea miles de litros diarios. En reposo, tu corazón mueve unos 5 litros por minuto. Multiplica por los 1.440 minutos del día: 7.200 litros diarios. Y late unas 100.800 veces en ese mismo día, sin pedirte permiso ni un solo descanso. Síguenos: mañana, otra cifra que no viste.",
+ "caption_fb": "Tu corazón bombea miles de litros diarios. En reposo, tu corazón mueve unos 5 litros por minuto. Multiplica por los 1.440 minutos del día: 7.200 litros diarios. Y late unas 100.800 veces en ese mismo día, sin pedirte permiso ni un solo descanso. ¿Te lo imaginabas? Sí o no, te leemos. Síguenos: mañana, otra cifra que no viste.",
+ "pregunta": "¿Te lo imaginabas? Sí o no.",
+ "primer_comentario": "¿Te lo imaginabas? Sí o no. 👁️ Mañana, otra cifra que no viste.",
  "portada_titulo": [
   {
-   "texto": "TU CORAZÓN BOMBEA",
+   "texto": "7.200",
    "color": "blanco"
   },
   {
-   "texto": "MILES DE LITROS",
+   "texto": "LITROS",
    "color": "ambar"
   },
   {
-   "texto": "DIARIOS",
+   "texto": "AL",
    "color": "blanco"
   }
  ],

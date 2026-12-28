@@ -11,3 +11,12 @@
 2026-12-28T11:23:22-05:00 producido 2026-12-28-0730-7-200-litros-al-da modelo=glm-4.7-flash dur=56.5s
 2026-12-28T11:23:58-05:00 IG subida intento 1 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
 2026-12-28T11:25:07-05:00 publicado 2026-12-28-0730-7-200-litros-al-da {"instagram": "https://www.instagram.com/reel/Dhf7Lf3SDun/", "facebook": "https://www.facebook.com/reel/1914390916221991/"}
+2026-12-28T12:09:35-05:00 GLM glm-4.7-flash guion rechazado: palabras=66 fuera de 85-145
+2026-12-28T12:10:48-05:00 GLM glm-4.7-flash guion rechazado: palabras=79 fuera de 85-145
+2026-12-28T12:11:05-05:00 GLM glm-4.5-flash guion rechazado: palabras=80 fuera de 85-145
+2026-12-28T12:11:25-05:00 GLM glm-4.5-flash guion rechazado: falta cierre Síguenos
+2026-12-28T12:11:25-05:00 fallback banco guion 2
+2026-12-28T12:13:10-05:00 producido 2026-12-28-0730-7-200-litros-al-da modelo=banco-verificado dur=45.2s
+2026-12-28T12:13:44-05:00 IG subida intento 1 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
+2026-12-28T12:14:32-05:00 IG subida intento 2 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
+2026-12-28T12:15:20-05:00 IG subida intento 3 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
