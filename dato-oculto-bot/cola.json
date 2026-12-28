@@ -214,6 +214,38 @@
    "progreso_graph": {
     "ig_container": "18118553212992777"
    }
+  },
+  {
+   "id": "2026-12-28-0730-7-200-litros-al-da",
+   "fecha": "2026-12-28",
+   "hora_bogota": "07:30",
+   "estado": "published",
+   "titulo": "7.200 litros al día",
+   "categoria": "Cuerpo humano",
+   "guion_numero": 2,
+   "cifra_heroe": "7.200 litros/día",
+   "duracion_s": 56.5,
+   "modelo": "glm-4.7-flash",
+   "huella": "2d7514690013d732",
+   "archivos": {
+    "video": "salida/2026-12-28-0730-7-200-litros-al-da/video.mp4",
+    "portada": "salida/2026-12-28-0730-7-200-litros-al-da/portada.jpg",
+    "caption_ig_publicar": "salida/2026-12-28-0730-7-200-litros-al-da/caption-ig-publicar.txt",
+    "caption_fb_publicar": "salida/2026-12-28-0730-7-200-litros-al-da/caption-fb-publicar.txt",
+    "primer_comentario_fb_publicar": "salida/2026-12-28-0730-7-200-litros-al-da/primer-comentario-fb-publicar.txt",
+    "registro_derechos": "salida/2026-12-28-0730-7-200-litros-al-da/registro-derechos.md"
+   },
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/Dhf7Lf3SDun/",
+    "facebook": "https://www.facebook.com/reel/1914390916221991/"
+   },
+   "progreso_graph": {
+    "ig_container": "18118778581992777",
+    "ig_media_id": "18124044878585445",
+    "ig_comentario": "",
+    "fb_video_id": "1914390916221991"
+   },
+   "fecha_publicada": "2026-12-28"
   }
  ]
 }
