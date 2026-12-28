@@ -1,0 +1,70 @@
+name: Dato Oculto YouTube largo
+
+# Bot semanal Dato Oculto (@datooculto.global): produce el primer episodio
+# pendiente de dato-oculto-youtube/episodios.json y lo sube SOLO PÚBLICO
+# (aprobación de Carlos 2026-12-28, ep01 Cleopatra y futuros).
+# Sin secretos YOUTUBE_* no publica nada.
+on:
+  schedule:
+    - cron: '0 15 * * 6'  # sábado 10:00 America/Bogota (15:00 UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dato-oculto-youtube
+  cancel-in-progress: false
+
+jobs:
+  producir-y-publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      TZ: America/Bogota
+      GLM_API_KEY: ${{ secrets.GLM_API_KEY }}
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar ffmpeg y fuentes
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - name: Instalar dependencias Python
+        run: pip install edge-tts Pillow requests
+      - name: Verificar secretos (sin mostrar valores)
+        run: |
+          faltan=""
+          [ -z "$GLM_API_KEY" ] && faltan="$faltan GLM_API_KEY"
+          [ -z "$YOUTUBE_CLIENT_ID" ] && faltan="$faltan YOUTUBE_CLIENT_ID"
+          [ -z "$YOUTUBE_CLIENT_SECRET" ] && faltan="$faltan YOUTUBE_CLIENT_SECRET"
+          [ -z "$YOUTUBE_REFRESH_TOKEN" ] && faltan="$faltan YOUTUBE_REFRESH_TOKEN"
+          if [ -n "$faltan" ]; then echo "Faltan secretos:$faltan"; exit 1; fi
+          echo "Secretos presentes (valores no mostrados)."
+      - name: Producir y subir público el episodio pendiente
+        run: python dato-oculto-youtube/youtube_bot.py semanal
+      - name: Guardar artefacto de salida
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dato-oculto-youtube-salida
+          path: dato-oculto-youtube/salida/**
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Confirmar estado de episodios
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dato-oculto-youtube/episodios.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios de estado."
+          else
+            git commit -m "Dato Oculto YouTube: estado del episodio publicado"
+            git push
+          fi
