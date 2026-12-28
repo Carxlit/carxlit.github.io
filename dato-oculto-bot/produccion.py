@@ -299,7 +299,13 @@ def producir(fecha,hora):
     # captions publicar adaptados a límites, fuentes/créditos completos en comentario
     cap_ig=(Path(destino)/"caption-ig.txt").read_text(); cap_fb=(Path(destino)/"caption-fb.txt").read_text()
     comentario=(plan["primer_comentario"]+"\n\n"+cap_ig)
-    (Path(destino)/"caption-ig-publicar.txt").write_text(cap_ig[:2180])
+    # IG admite 2.200 caracteres: cortar en límite de párrafo/palabra,
+    # nunca a mitad de un crédito.
+    cap_ig_pub=cap_ig[:2180]
+    if len(cap_ig)>2180:
+        corte=max(cap_ig_pub.rfind("\n\n"),cap_ig_pub.rfind(" "))
+        if corte>1500: cap_ig_pub=cap_ig_pub[:corte].rstrip()
+    (Path(destino)/"caption-ig-publicar.txt").write_text(cap_ig_pub)
     (Path(destino)/"caption-fb-publicar.txt").write_text(cap_fb[:1000])
     (Path(destino)/"primer-comentario-fb-publicar.txt").write_text(comentario[:7900])
     cola=cola_load()
@@ -339,7 +345,7 @@ def publicar(vid):
             log(f"IG ya estaba publicado, no duplico: {enlaces['instagram']}")
         else:
             ultimo=None
-            for intento in range(3):
+            for intento in range(5):
                 cont=call("POST",f"{IG}/media",{"media_type":"REELS","upload_type":"resumable",
                   "caption":cap_ig,"share_to_feed":True},token=ptok,version="v23.0")
                 if not cont.get("id"): ultimo=cont; time.sleep(10); continue
@@ -348,11 +354,24 @@ def publicar(vid):
                 # Meta devuelve 400 ProcessingFailedError "unauthorized".
                 up=subir_binario(cont.get("uri") or
                     f"https://rupload.facebook.com/ig-api-upload/v23.0/{cont['id']}",video,ptok,oauth=True)
-                if up.get("success") is False or up.get("error_http"):
-                    ultimo=up; log(f"IG subida intento {intento+1} falló {up}; contenedor fresco")
-                    prog.pop("ig_container",None); cola_save(cola); time.sleep(15); continue
                 cid=cont["id"]; listo=False
-                for _ in range(90):
+                if up.get("success") is False or up.get("error_http"):
+                    # rupload procesa dentro del request: si Meta tarda,
+                    # devuelve 400 ProcessingFailedError (~35 s) aunque el
+                    # contenedor siga procesando. Antes de descartarlo,
+                    # sondear su estado: si llega a FINISHED se publica ese.
+                    ultimo=up; log(f"IG subida intento {intento+1} falló {up}; sondeando contenedor")
+                    for _ in range(12):
+                        st=call("GET",f"{cid}?fields=status_code,status",token=ptok)
+                        if st.get("status_code")=="FINISHED": listo=True; break
+                        if st.get("status_code") in ("ERROR","EXPIRED"): ultimo=st; break
+                        time.sleep(10)
+                    if not listo:
+                        log(f"IG contenedor no rescatable intento {intento+1}: {ultimo}; contenedor fresco")
+                        prog.pop("ig_container",None); cola_save(cola)
+                        time.sleep(30*(intento+1)); continue
+                    log(f"IG contenedor rescatado tras ProcessingFailedError intento {intento+1}")
+                for _ in range(90 if not listo else 0):
                     st=call("GET",f"{cid}?fields=status_code,status",token=ptok)
                     if st.get("status_code")=="FINISHED": listo=True; break
                     if st.get("status_code") in ("ERROR","EXPIRED"): ultimo=st; break
@@ -372,7 +391,7 @@ def publicar(vid):
                 prog["ig_comentario"]=c.get("id",""); cola_save(cola)
                 break
             else:
-                raise SystemExit(f"IG falló tras 3 contenedores frescos: {ultimo}")
+                raise SystemExit(f"IG falló tras 5 contenedores frescos: {ultimo}")
     if not enlaces.get("facebook"):
         start=call("POST",f"{PAGE}/video_reels",{"upload_phase":"start"},token=ptok)
         if not start.get("video_id"): raise SystemExit(f"FB video_reels start falló {start}")

@@ -593,11 +593,23 @@ def generar(plan, salida_base):
           check=True, capture_output=True)
     mezclar_audio(frases, total, audio, musica)
     video = os.path.join(destino, "video.mp4")
-    run(["ffmpeg", "-y", "-i", sin_audio, "-i", audio, "-vf", f"ass={ass}",
-         "-map", "0:v", "-map", "1:a", "-c:v", "libx264",
-         "-pix_fmt", "yuv420p", "-crf", "19", "-preset", "veryfast",
-         "-c:a", "aac", "-ac", "2", "-ar", "48000", "-b:a", "160k",
-         "-movflags", "+faststart", "-shortest", video])
+    # Spec IG Reels estricta: rupload procesa dentro del request y devuelve
+    # 400 ProcessingFailedError si tarda (~35 s observados 2026-12-28).
+    # Archivo liviano y sin sorpresas: H.264 High L4.0, GOP cerrado 2 s,
+    # bitrate capado, AAC 128k (spec), bt709, moov al frente, sin edit
+    # lists y pistas de igual duración (nada de -shortest).
+    run(["ffmpeg", "-y", "-i", sin_audio, "-i", audio,
+         "-vf", f"ass={ass},fps=30,format=yuv420p",
+         "-af", f"apad,atrim=0:{total:.3f}",
+         "-map", "0:v", "-map", "1:a", "-t", f"{total:.3f}",
+         "-c:v", "libx264", "-profile:v", "high", "-level", "4.0",
+         "-crf", "22", "-preset", "veryfast",
+         "-maxrate", "4500k", "-bufsize", "9000k",
+         "-g", "60", "-keyint_min", "60", "-sc_threshold", "0",
+         "-color_primaries", "bt709", "-color_trc", "bt709",
+         "-colorspace", "bt709",
+         "-c:a", "aac", "-ac", "2", "-ar", "48000", "-b:a", "128k",
+         "-movflags", "+faststart", "-use_editlist", "0", video])
 
     # 5. Portada, captions, registro, copia del plan
     portada(plan, fondo, fondos["e0c0"], os.path.join(destino, "portada.jpg"))
