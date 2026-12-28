@@ -219,7 +219,7 @@
    "id": "2026-12-28-0730-7-200-litros-al-da",
    "fecha": "2026-12-28",
    "hora_bogota": "07:30",
-   "estado": "ready",
+   "estado": "published",
    "titulo": "7.200 litros al día",
    "categoria": "Cuerpo humano",
    "guion_numero": 2,
@@ -235,8 +235,17 @@
     "primer_comentario_fb_publicar": "salida/2026-12-28-0730-7-200-litros-al-da/primer-comentario-fb-publicar.txt",
     "registro_derechos": "salida/2026-12-28-0730-7-200-litros-al-da/registro-derechos.md"
    },
-   "enlaces": {},
-   "progreso_graph": {}
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DhgEgYEBNH4/",
+    "facebook": "https://www.facebook.com/reel/1546220394061668/"
+   },
+   "progreso_graph": {
+    "ig_container": "18118800937992777",
+    "ig_media_id": "18113252891453087",
+    "ig_comentario": "",
+    "fb_video_id": "1546220394061668"
+   },
+   "fecha_publicada": "2026-12-28"
   }
  ]
 }
