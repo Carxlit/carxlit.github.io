@@ -1,9 +1,4 @@
 {
-  "947013f6bf142584:ibv6txlqt": {
-    "relevant": true,
-    "reason": "La imagen muestra al submarino francés Le Tonnant, protagonista central de la noticia sobre su hallazgo frente a Rota.",
-    "at": "2026-11-17T12:39:07.618Z"
-  },
   "59b4bb908b8f6239:wr0r8w4jr": {
     "relevant": false,
     "reason": "La imagen muestra la fachada de un edificio genérico sin identificación clara de JPMorgan ni elementos relacionados con una falla bancaria o de software.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra una intensa nevada en una zona boscosa montañosa, lo cual ilustra visualmente el fenómeno meteorológico descrito en Cachemira.",
     "at": "2026-12-28T05:02:03.683Z"
+  },
+  "f0966e46a7c6b10a:vfk641k83": {
+    "relevant": true,
+    "reason": "La imagen muestra a la familia fallecida en el accidente vial junto a fotos del auto destrozado, ilustrando directamente a los protagonistas del titular.",
+    "at": "2026-12-28T05:16:42.042Z"
   }
 }
