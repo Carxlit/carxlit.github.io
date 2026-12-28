@@ -1,0 +1,434 @@
+{
+ "id": "2026-12-28-0730-7-200-litros-al-da",
+ "titulo": "7.200 litros al día",
+ "tema": "7.200 litros al día",
+ "categoria": "Cuerpo humano",
+ "guion_numero": 2,
+ "cifra_heroe": "7.200 litros/día",
+ "horario_bogota": "07:30",
+ "escenas": [
+  {
+   "narracion": "Tu corazón bombea miles de litros diarios. Una cifra que redefine lo que significa ser una máquina de vida.",
+   "cortes": [
+    {
+     "broll_query": "human heart anatomy",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "CORAZÓN",
+       "color": "ambar"
+      },
+      {
+       "texto": "MÁQUINA VIDA",
+       "color": "blanco"
+      }
+     ],
+     "cifra": "7.200 litros/día"
+    },
+    {
+     "broll_query": "heartbeat monitor",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "CORAZÓN",
+       "color": "ambar"
+      },
+      {
+       "texto": "MÁQUINA VIDA",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 100800.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "En reposo, tu corazón mueve unos cinco litros por minuto. Un flujo constante que sostiene cada célula de tu cuerpo.",
+   "cortes": [
+    {
+     "broll_query": "blood circulation",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "CINCO LITROS",
+       "color": "ambar"
+      },
+      {
+       "texto": "POR MINUTO",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 100800.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "human heart anatomy",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "CINCO LITROS",
+       "color": "ambar"
+      },
+      {
+       "texto": "POR MINUTO",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 7200.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 100800.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Cada minuto, sin descanso, bombea esa cantidad. Un trabajo silencioso y perfecto que nunca se detiene.",
+   "cortes": [
+    {
+     "broll_query": "heartbeat monitor",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "TRABAJO",
+       "color": "ambar"
+      },
+      {
+       "texto": "SILENCIOSO",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 7200.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 100800.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "blood circulation",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "TRABAJO",
+       "color": "ambar"
+      },
+      {
+       "texto": "SILENCIOSO",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    }
+   ]
+  },
+  {
+   "narracion": "Ahora, multiplica esos cinco litros por los mil cuatrocientos cuarenta minutos que tiene un día.",
+   "cortes": [
+    {
+     "broll_query": "human heart anatomy",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "MIL CUATROCIENTOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "CUARENTA MINUTOS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    },
+    {
+     "broll_query": "heartbeat monitor",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "MIL CUATROCIENTOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "CUARENTA MINUTOS",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "La operación es simple, pero el resultado es asombroso: siete mil doscientos litros bombeados diariamente.",
+   "cortes": [
+    {
+     "broll_query": "blood circulation",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "SIETE MIL",
+       "color": "ambar"
+      },
+      {
+       "texto": "DOSCIENTOS LITROS",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "human heart anatomy",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "SIETE MIL",
+       "color": "ambar"
+      },
+      {
+       "texto": "DOSCIENTOS LITROS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 7200.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 100800.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Esa cifra, siete mil doscientos litros al día, es suficiente para llenar más de trescientos cubos de veinte litros.",
+   "cortes": [
+    {
+     "broll_query": "heartbeat monitor",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "TRESCIENTOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "CUBOS LLENOS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 7200.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 100800.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "blood circulation",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "TRESCIENTOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "CUBOS LLENOS",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Y mientras hace esto, tu corazón late unas cien mil ochocientas veces en ese mismo día.",
+   "cortes": [
+    {
+     "broll_query": "human heart anatomy",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "CIEN MIL",
+       "color": "ambar"
+      },
+      {
+       "texto": "OCHOCIENTAS VECES",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "heartbeat monitor",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "CIEN MIL",
+       "color": "ambar"
+      },
+      {
+       "texto": "OCHOCIENTAS VECES",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Cada latido es un impulso vital. Sin pedirte permiso ni un solo descanso, cumple su misión.",
+   "cortes": [
+    {
+     "broll_query": "blood circulation",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "IMPULSO",
+       "color": "ambar"
+      },
+      {
+       "texto": "VITAL CONSTANTE",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "human heart anatomy",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "IMPULSO",
+       "color": "ambar"
+      },
+      {
+       "texto": "VITAL CONSTANTE",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 100800.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Síguenos: mañana, otra cifra que no viste sobre el increíble funcionamiento de tu cuerpo.",
+   "cortes": [
+    {
+     "broll_query": "heartbeat monitor",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "SÍGUENOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "MAÑANA",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "blood circulation",
+     "chart": "cierre",
+     "titulo": [
+      {
+       "texto": "SÍGUENOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "MAÑANA",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption_ig": "Tu corazón es una bomba increíble. Descubre la cifra que te dejará sin aliento.",
+ "caption_fb": "Tu corazón bombea miles de litros cada día sin descanso. Conoce la asombrosa cifra que revela el increíble trabajo de tu cuerpo y cómo puedes protegerlo.",
+ "pregunta": "¿Sabías que tu corazón bombea más de siete mil litros al día?",
+ "primer_comentario": "¿Sabías que tu corazón bombea más de siete mil litros al día? 👁️ Mañana, otra cifra que no viste.",
+ "portada_titulo": [
+  {
+   "texto": "TU CORAZÓN BOMBEA",
+   "color": "blanco"
+  },
+  {
+   "texto": "SIETE MIL DOSCIENTOS",
+   "color": "ambar"
+  },
+  {
+   "texto": "LITROS AL DÍA",
+   "color": "blanco"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Gaceta Facultad de Medicina UNAM",
+   "url": "https://gaceta.facmed.unam.mx/index.php/2024/10/04/como-proteger-tu-corazon/"
+  }
+ ],
+ "hashtags": [
+  "#DatoOculto",
+  "#DatosCuriosos",
+  "#SabiasQue",
+  "#Ciencia"
+ ]
+}

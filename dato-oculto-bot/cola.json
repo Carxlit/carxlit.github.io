@@ -186,33 +186,11 @@
    "fecha": "2026-12-28"
   },
   {
-   "id": "2026-12-28-0730-7-200-litros-al-da",
-   "fecha": "2026-12-28",
-   "hora_bogota": "07:30",
-   "estado": "ready",
-   "titulo": "7.200 litros al día",
-   "categoria": "Cuerpo humano",
-   "guion_numero": 2,
-   "cifra_heroe": "7.200 litros/día",
-   "duracion_s": 50.4,
-   "modelo": "glm-4.7-flash",
-   "huella": "2d7514690013d732",
-   "archivos": {
-    "video": "salida/2026-12-28-0730-7-200-litros-al-da/video.mp4",
-    "portada": "salida/2026-12-28-0730-7-200-litros-al-da/portada.jpg",
-    "caption_ig_publicar": "salida/2026-12-28-0730-7-200-litros-al-da/caption-ig-publicar.txt",
-    "caption_fb_publicar": "salida/2026-12-28-0730-7-200-litros-al-da/caption-fb-publicar.txt",
-    "primer_comentario_fb_publicar": "salida/2026-12-28-0730-7-200-litros-al-da/primer-comentario-fb-publicar.txt",
-    "registro_derechos": "salida/2026-12-28-0730-7-200-litros-al-da/registro-derechos.md"
-   },
-   "enlaces": {}
-  },
-  {
    "id": "2026-12-27-1451-rusia-no-le-gana-a-plutn",
    "fecha": "2026-12-27",
    "hora_bogota": "19:30",
    "estado": "published",
-      "fecha_publicada": "2026-12-27",
+   "fecha_publicada": "2026-12-27",
    "titulo": "Rusia no le gana a Plutón",
    "categoria": "Geografía y mapas",
    "guion_numero": 6,
@@ -228,7 +206,10 @@
     "primer_comentario_fb_publicar": "salida/2026-12-27-1451-rusia-no-le-gana-a-plutn/primer-comentario-fb-publicar.txt",
     "registro_derechos": "salida/2026-12-27-1451-rusia-no-le-gana-a-plutn/registro-derechos.md"
    },
-   "enlaces": {"instagram": "https://www.instagram.com/reel/DhdybACC9f5/", "facebook": "https://www.facebook.com/reel/2930826923967869/"},
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DhdybACC9f5/",
+    "facebook": "https://www.facebook.com/reel/2930826923967869/"
+   },
    "nota": "Producido por bot 15:04. Carlos pidió 15:27 que el bot lo publique ya; pasa a franja 19:30 de hoy como tercero del día. Publicación solo vía produccion.py ciclo.",
    "progreso_graph": {
     "ig_container": "18118553212992777"
