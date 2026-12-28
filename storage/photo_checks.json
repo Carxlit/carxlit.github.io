@@ -1,9 +1,4 @@
 {
-  "59eb26047b970c51:imdnpnx85": {
-    "relevant": false,
-    "reason": "Muestra a Donald Trump junto a Benjamin Netanyahu, lo cual no tiene relación con Nvidia ni con las acusaciones de espionaje chino.",
-    "at": "2026-11-17T11:33:32.308Z"
-  },
   "3d8c32184cbd5a95:y1e1abb0z": {
     "relevant": true,
     "reason": "La imagen muestra un petrolero en Venezuela, ilustrando visualmente la industria petrolera mencionada en el titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra al presidente Javier Milei y miembros de su gobierno, referentes del oficialismo impulsor de la reforma.",
     "at": "2026-12-28T01:53:02.579Z"
+  },
+  "002815957ccc5d36:qreotceic": {
+    "relevant": true,
+    "reason": "La imagen muestra el Capitolio de Estados Unidos, la institución central mencionada en el titular que debe aprobar cualquier operación militar.",
+    "at": "2026-12-28T03:00:58.207Z"
   }
 }
