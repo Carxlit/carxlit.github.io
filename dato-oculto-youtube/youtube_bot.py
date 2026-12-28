@@ -7,13 +7,13 @@ valida cifras contra el dossier (freno duro), baja B-roll Commons lista
 blanca PD/CC0/CC BY, renderiza 1920x1080 8-12 min con voz edge-tts,
 música propia con ducking y subtítulos karaoke, y deja video+miniatura+
 descripción+registro de derechos como artefacto. Si hay secretos de
-YouTube, sube en PRIVADO para revisión; solo pasa a público si el
-episodio está marcado aprobado (Carlos supervisa, no produce).
+YouTube, sube PÚBLICO (aprobación de Carlos 2026-12-28, ep01 y futuros);
+canal @datooculto.global (Carlos supervisa, no produce).
 
 Secretos Actions: GLM_API_KEY (ya existe), opcionales YOUTUBE_CLIENT_ID,
 YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN.
 Uso: youtube_bot.py producir [ep_id] | semanal | estado | tests
-Nunca publica en público sin aprobación registrada en episodios.json.
+Publica solo en público; sin secretos YouTube no publica nada.
 """
 import asyncio, hashlib, json, os, re, ssl, subprocess, sys, time
 import unicodedata, urllib.parse, urllib.request
@@ -391,7 +391,7 @@ def youtube_token():
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)["access_token"]
 
-def subir_privado(ep, salida):
+def subir_publico(ep, salida):
     token = youtube_token()
     if not token:
         log("sin secretos YouTube: queda artefacto para revisión"); return None
@@ -399,7 +399,7 @@ def subir_privado(ep, salida):
             "description": (salida/"descripcion.txt").read_text()[:4900],
             "tags": ["dato oculto","historia","datos curiosos"],
             "categoryId": "27", "defaultLanguage": "es"},
-            "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False}}
+            "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False}}
     req = urllib.request.Request(
         "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
         data=json.dumps(meta).encode(), method="POST",
@@ -413,7 +413,7 @@ def subir_privado(ep, salida):
         headers={"Content-Type": "video/mp4", "Content-Length": str(len(datos))})
     with urllib.request.urlopen(req, timeout=900) as r:
         vid = json.load(r)["id"]
-    log(f"subido PRIVADO https://youtu.be/{vid} (espera aprobación Carlos)")
+    log(f"subido PÚBLICO https://youtu.be/{vid} (espera aprobación Carlos)")
     return vid
 
 # ---------------------------------------------------------------- main
@@ -448,7 +448,7 @@ def main():
         if ep is None:
             log("sin episodios pendientes ni cola: nada que hacer"); return
         salida, qa = producir(ep)
-        vid = subir_privado(ep, salida)
+        vid = subir_publico(ep, salida)
         ep["estado"] = "producido_privado" if vid else "producido_artefacto"
         if vid: ep["youtube_id"] = vid
         ep["qa"] = qa; guardar(datos)
