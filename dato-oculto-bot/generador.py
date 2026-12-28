@@ -46,7 +46,15 @@ ARENA = (232, 197, 120)
 VERDE = (46, 204, 140)
 COLORES = {"ambar": AMBAR, "blanco": BLANCO, "menta": MENTA,
            "rojo": ROJO, "arena": ARENA, "verde": VERDE}
-FB = os.environ.get("FONT_PATH","/usr/share/fonts/truetype/noto/NotoSansDisplay-Black.ttf")
+_FUENTES = [os.environ.get("FONT_PATH"),
+            "/usr/share/fonts/truetype/noto/NotoSansDisplay-Black.ttf",
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+            "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+            "/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf"]
+FB = next((p for p in _FUENTES if p and os.path.exists(p)), _FUENTES[1])
+FUENTE_KARAOKE = ("DejaVu Sans" if "dejavu" in FB.lower() else
+                  "Liberation Sans" if "liberation" in FB.lower() else
+                  "Noto Sans Display")
 VOZ = "es-MX-JorgeNeural"
 GAP = 0.22
 
@@ -366,7 +374,7 @@ def karaoke_ass(frases, ruta):
         "OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, "
         "ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, "
         "Alignment, MarginL, MarginR, MarginV, Encoding",
-        "Style: Karaoke,Noto Sans Display,64,&H00FFFFFF,&H0000B8FF,"
+        f"Style: Karaoke,{FUENTE_KARAOKE},64,&H00FFFFFF,&H0000B8FF,"
         "&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,210,1",
         "", "[Events]",
         "Format: Layer, Start, End, Style, Name, MarginL, MarginR, "
