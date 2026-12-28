@@ -1,5 +1,96 @@
 [
   {
+    "slug": "nevada-historica-cachemira-deja-muertos-colapsa-52zt",
+    "path": "noticias/nevada-historica-cachemira-deja-muertos-colapsa-52zt/",
+    "title": "Nevada histórica en Cachemira deja muertos y colapsa redes eléctricas",
+    "headline": "INTENSA NEVADA EN CACHEMIRA DEJA MUERTOS Y AISLAMIENTO",
+    "dek": "Una tormenta sin precedentes en la última década paraliza el territorio de Cachemira controlado por India con cortes masivos y deslizamientos de tierra.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "France 24 Español",
+    "image": "img/nevada-historica-cachemira-deja-muertos-colapsa-52zt.jpg",
+    "photo": "img/nevada-historica-cachemira-deja-muertos-colapsa-52zt-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "_gUlQ7iKL-8",
+      "title": "Intensa nevada en la Cachemira india deja muertos, desaparecidos y zonas sin electricidad",
+      "channel": "FRANCE 24 Español"
+    },
+    "publishedAt": "2026-12-28T05:02:08.350Z",
+    "article": {
+      "slug": "nevada-historica-cachemira-deja-muertos-colapsa-52zt",
+      "title": "Nevada histórica en Cachemira deja muertos y colapsa redes eléctricas",
+      "dek": "Una tormenta sin precedentes en la última década paraliza el territorio de Cachemira controlado por India con cortes masivos y deslizamientos de tierra.",
+      "keyFacts": [
+        "La nevada es la más intensa registrada en la región en más de una década.",
+        "Se interrumpieron las redes de energía y de comunicación en amplias zonas.",
+        "La tormenta provocó inundaciones repentinas, derrumbes y deslizamientos de tierra.",
+        "La Policía confirmó la existencia de personas fallecidas y desaparecidas."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El lado de Cachemira controlado por India enfrenta una nevada inusual calificada como la más intensa en más de una década. Según los reportes iniciales de la Policía difundidos por France 24 Español, la acumulación de nieve y las condiciones meteorológicas extremas desencadenaron inundaciones repentinas, derrumbes y deslizamientos de tierra que destruyeron la conectividad terrestre en varios puntos.",
+            "El impacto directo de la tormenta se tradujo en un apagón generalizado y en la caída de las redes de comunicación, dejando a numerosas comunidades completamente aisladas y sin acceso a vías de transporte."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La región de Cachemira, caracterizada por su compleja topografía montañosa y su alta sensibilidad geopolítica, experimenta fenómenos meteorológicos severos de manera recurrente, pero la intensidad de este evento supera los parámetros habituales de la última década.",
+            "Medios internacionales como Yahoo e Independent en Español han corroborado la parálisis casi total de la vida cotidiana en los sectores bajo administración india, donde la red de infraestructura básica suele sufrir afectaciones severas ante temporales prolongados."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Más allá de la emergencia climática inmediata y las labores de rescate anunciadas por las autoridades, el verdadero fondo de la crisis radica en la vulnerabilidad crónica de la infraestructura civil en zonas de alta prioridad militar.",
+            "La falta de redes eléctricas subterráneas y de sistemas de transporte preparados para eventos extremos perpetúa un ciclo donde cada fenómeno natural aísla de forma sistemática a poblaciones enteras, un aspecto que los informes oficiales tienden a minimizar."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este escenario, las poblaciones civiles de las zonas montañosas aisladas cargan con todo el costo humanitario y material, enfrentando la pérdida de servicios básicos y riesgos directos a su vida.",
+            "Por otro lado, las administraciones locales y los organismos de seguridad enfrentan una presión operativa extraordinaria para demostrar capacidad de respuesta en un territorio donde el control estatal se pone a prueba ante contingencias climáticas."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es necesario seguir de cerca la evolución de los reportes policiales sobre víctimas y desaparecidos, así como la velocidad con la que el gobierno logra restablecer las rutas de suministro y la red eléctrica en los valles más afectados."
+          ]
+        }
+      ],
+      "tags": [
+        "Clima",
+        "Cachemira",
+        "India",
+        "Nevada",
+        "Infraestructura"
+      ],
+      "sources": [
+        {
+          "name": "France 24 Español",
+          "title": "Intensa nevada en la Cachemira india deja muertos, desaparecidos y zonas sin electricidad",
+          "url": "https://www.france24.com/es/video/20261228-intensa-nevada-en-la-cachemira-india-deja-muertos-desaparecidos-y-zonas-sin-electricidad"
+        },
+        {
+          "name": "Yahoo",
+          "title": "Intensa nevada en la Cachemira india deja muertos, desaparecidos y zonas sin electricidad",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNXV2bVRLMjk0c1BpUW43aGU3eTA0YjgxTjU1eHE0NVdKQTZsWUxOM2JmeU5samxxdUpjRUxhdWZ5QWVxZVdrMUNPMnRvWE0yTjRqWDJXOVFOdktCTG1Idm9VbFVrQkNBNk5oMkVWOGNjay15eC1YR2F3R1hlZDdYcWp6ZU5GbkRBYTQw?oc=5"
+        },
+        {
+          "name": "Independent en Español",
+          "title": "Intensa nevada paraliza la vida en la Cachemira controlada por India",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOenlSaVItQTd0T0xTVHdMdGRUbF9MamNCMUlLOXA4VE12QWNVdExoSFVjeHNYSHBfRzhWVGhtX2YxRnV3NE1jaF85UDMzRk1jS0pRWDNLOUlyUElTN0xtSzJZbGgydDBUZk9reGNyNTlVd1RoNDBtWUh3VW41WU9MVWlZQmdTX3BHX00tV1JxY3JTNk04eHdjS29NR0FZQWs5VXIyMGpiUjZIeE8tX3o3eW9nV1J2bzM4T09fWWd2RUR2M2pBWHMwa2MxbkFmakEwR0ZZ?oc=5"
+        }
+      ],
+      "wordCount": 368
+    },
+    "blindSpot": "Mientras la cobertura oficial se limita a reportar la emergencia meteorológica, la vulnerabilidad estructural de la región expone la falta de inversión a largo plazo en redes de resistencia para zonas disputadas altamente militarizadas."
+  },
+  {
     "slug": "trump-evalua-accion-militar-cuba-mientras-rwbw",
     "path": "noticias/trump-evalua-accion-militar-cuba-mientras-rwbw/",
     "title": "Trump evalúa una acción militar en Cuba mientras el Congreso cuestiona su autoridad",

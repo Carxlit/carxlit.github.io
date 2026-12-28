@@ -669,9 +669,37 @@
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcF9vUUYxbF8wRF9Tc1l0QUJPOERxWVlxcjRXTEtQTTB3c3RpMHB4a0NhS0F4bHZXSFFWRmF2R29VWllzcVpsN0N6cDhoZjA2R3M1eDU4bldxYWFaNXg5OHJYQThIcU9Ha3l3NHJuR2VlMXY3UGhmUW1HLXFBdm1wOHFTZmt6anBUNjJUQ1lnSFdkR2h5d1Bhbm1wQ2hmVHh1U0tubEJiZXJVdjY3LWRVNTlrSVBwUkJRR2I4eXI4U3M?oc=5",
     "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
     "https://www.abc.es/internacional/eliminacion-primarias-argentina-acentua-division-obliga-rearmar-20261228021435-nt.html",
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVHpYOWltVkJhSmtUd3FKTzVHRDVURzV2LUNGVFFhbk1lOUhMTTdjVnJmS09pcWxWb3JDMEpFdVcycDBrQThGYnEzV0xEbkQ5Nk0wT1VvRUw4b2lZV3BZWTFLaVFUNndWUjNZWUlQYXdBLVhWbHBPRWF4OFdLNjFkVEI2ODhGR096WFcwd0pycWlzSGkxeVl0cUdQWkw5bXF4dndjS082U1lBM3NnLWhsUHNVczVCT1dLTGEyUWVid3huc0JHd1FKSHFsb002NXR2UERkWUxlYw?oc=5"
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVHpYOWltVkJhSmtUd3FKTzVHRDVURzV2LUNGVFFhbk1lOUhMTTdjVnJmS09pcWxWb3JDMEpFdVcycDBrQThGYnEzV0xEbkQ5Nk0wT1VvRUw4b2lZV3BZWTFLaVFUNndWUjNZWUlQYXdBLVhWbHBPRWF4OFdLNjFkVEI2ODhGR096WFcwd0pycWlzSGkxeVl0cUdQWkw5bXF4dndjS082U1lBM3NnLWhsUHNVczVCT1dLTGEyUWVid3huc0JHd1FKSHFsb002NXR2UERkWUxlYw?oc=5",
+    "https://www.france24.com/es/video/20261228-intensa-nevada-en-la-cachemira-india-deja-muertos-desaparecidos-y-zonas-sin-electricidad"
   ],
   "processedSignatures": [
+    {
+      "title": "INTENSA NEVADA EN CACHEMIRA DEJA MUERTOS Y AISLAMIENTO",
+      "normalizedTokens": [
+        "intensa",
+        "nevada",
+        "cachemira",
+        "deja",
+        "muertos",
+        "aislamiento"
+      ],
+      "date": "2026-12-28T05:02:08.649Z"
+    },
+    {
+      "title": "Intensa nevada en la Cachemira india deja muertos, desaparecidos y zonas sin electricidad",
+      "normalizedTokens": [
+        "intensa",
+        "nevada",
+        "cachemira",
+        "india",
+        "deja",
+        "muertos",
+        "desaparecidos",
+        "zonas",
+        "electricidad"
+      ],
+      "date": "2026-12-28T05:02:08.646Z"
+    },
     {
       "title": "TRUMP EVALÚA OPERACIÓN MILITAR EN CUBA SIN APROBACIÓN DEL CONGRESO",
       "normalizedTokens": [
@@ -7564,37 +7592,6 @@
         "nigeria"
       ],
       "date": "2026-12-07T05:01:48.788Z"
-    },
-    {
-      "title": "EE.UU. REASIGNA AL EQUIPO DE VENEZUELA PARA OPERACIONES EN CUBA",
-      "normalizedTokens": [
-        "reasigna",
-        "equipo",
-        "venezuela",
-        "operaciones",
-        "cuba"
-      ],
-      "date": "2026-12-07T03:21:54.489Z"
-    },
-    {
-      "title": "Aseguran que autores de operación contra Nicolás Maduro están ahora en Cuba: esto reveló John Ratcliffe, director de la CIA",
-      "normalizedTokens": [
-        "aseguran",
-        "autores",
-        "operacion",
-        "nicolas",
-        "maduro",
-        "estan",
-        "ahora",
-        "cuba",
-        "esto",
-        "revelo",
-        "john",
-        "ratcliffe",
-        "director",
-        "cia"
-      ],
-      "date": "2026-12-07T03:21:54.486Z"
     }
   ]
 }

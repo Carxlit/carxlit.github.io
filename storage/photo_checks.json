@@ -1,9 +1,4 @@
 {
-  "3d8c32184cbd5a95:y1e1abb0z": {
-    "relevant": true,
-    "reason": "La imagen muestra un petrolero en Venezuela, ilustrando visualmente la industria petrolera mencionada en el titular.",
-    "at": "2026-11-17T11:48:06.641Z"
-  },
   "947013f6bf142584:ibv6txlqt": {
     "relevant": true,
     "reason": "La imagen muestra al submarino francés Le Tonnant, protagonista central de la noticia sobre su hallazgo frente a Rota.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra el Capitolio de Estados Unidos, la institución central mencionada en el titular que debe aprobar cualquier operación militar.",
     "at": "2026-12-28T03:00:58.207Z"
+  },
+  "7d039d365de969e2:az4fu8fes": {
+    "relevant": true,
+    "reason": "La imagen muestra una intensa nevada en una zona boscosa montañosa, lo cual ilustra visualmente el fenómeno meteorológico descrito en Cachemira.",
+    "at": "2026-12-28T05:02:03.683Z"
   }
 }
