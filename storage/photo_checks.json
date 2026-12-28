@@ -1,9 +1,4 @@
 {
-  "ea4973eff9c77d80:ewrx22dxh": {
-    "relevant": true,
-    "reason": "La imagen muestra a Jensen Huang, protagonista central de la noticia sobre Nvidia y su dimisión, rodeado de dinero.",
-    "at": "2026-11-17T16:33:32.421Z"
-  },
   "12ecfab15511c5d0:q0nscxcwm": {
     "relevant": true,
     "reason": "Muestra el puente de Crimea dañado, que es el tema central del titular.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "La imagen muestra símbolos de Cuba y Estados Unidos, pero se trata de una escena general en La Habana, no del Congreso de Estados Unidos ni de una acción militar.",
     "at": "2026-12-28T06:32:30.652Z"
+  },
+  "f13053064488b6ea:tgbtxjfc7": {
+    "relevant": true,
+    "reason": "Muestra a Donald Trump, quien es el protagonista principal mencionado en el titular.",
+    "at": "2026-12-28T11:18:34.612Z"
   }
 }
