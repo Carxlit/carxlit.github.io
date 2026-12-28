@@ -8,7 +8,7 @@
  "horario_bogota": "07:30",
  "escenas": [
   {
-   "narracion": "Tu corazón bombea miles de litros diarios. Una cifra que redefine lo que significa ser una máquina de vida.",
+   "narracion": "Tu corazón bombea miles de litros diarios. Una cifra que redefine la idea de esfuerzo constante.",
    "cortes": [
     {
      "broll_query": "human heart anatomy",
@@ -19,7 +19,7 @@
        "color": "ambar"
       },
       {
-       "texto": "MÁQUINA VIDA",
+       "texto": "MÁQUINA",
        "color": "blanco"
       }
      ],
@@ -34,7 +34,7 @@
        "color": "ambar"
       },
       {
-       "texto": "MÁQUINA VIDA",
+       "texto": "MÁQUINA",
        "color": "blanco"
       }
      ],
@@ -49,18 +49,18 @@
    ]
   },
   {
-   "narracion": "En reposo, tu corazón mueve unos cinco litros por minuto. Un flujo constante que sostiene cada célula de tu cuerpo.",
+   "narracion": "En reposo, tu corazón mueve unos cinco litros por minuto. Un flujo constante que nunca se detiene.",
    "cortes": [
     {
      "broll_query": "blood circulation",
      "chart": "counter",
      "titulo": [
       {
-       "texto": "CINCO LITROS",
+       "texto": "FLUJO",
        "color": "ambar"
       },
       {
-       "texto": "POR MINUTO",
+       "texto": "VITAL",
        "color": "blanco"
       }
      ],
@@ -77,11 +77,11 @@
      "chart": "bars",
      "titulo": [
       {
-       "texto": "CINCO LITROS",
+       "texto": "FLUJO",
        "color": "ambar"
       },
       {
-       "texto": "POR MINUTO",
+       "texto": "VITAL",
        "color": "blanco"
       }
      ],
@@ -101,7 +101,7 @@
    ]
   },
   {
-   "narracion": "Cada minuto, sin descanso, bombea esa cantidad. Un trabajo silencioso y perfecto que nunca se detiene.",
+   "narracion": "Cada minuto, cada hora, cada día. Tu corazón trabaja sin descanso para mantener con vida.",
    "cortes": [
     {
      "broll_query": "heartbeat monitor",
@@ -112,7 +112,7 @@
        "color": "ambar"
       },
       {
-       "texto": "SILENCIOSO",
+       "texto": "INCANSABLE",
        "color": "blanco"
       }
      ],
@@ -138,7 +138,7 @@
        "color": "ambar"
       },
       {
-       "texto": "SILENCIOSO",
+       "texto": "INCANSABLE",
        "color": "blanco"
       }
      ],
@@ -159,18 +159,18 @@
    ]
   },
   {
-   "narracion": "Ahora, multiplica esos cinco litros por los mil cuatrocientos cuarenta minutos que tiene un día.",
+   "narracion": "Ahora, multiplica ese flujo por los mil cuatrocientos cuarenta minutos que tiene un día.",
    "cortes": [
     {
      "broll_query": "human heart anatomy",
      "chart": "diagram",
      "titulo": [
       {
-       "texto": "MIL CUATROCIENTOS",
+       "texto": "LA",
        "color": "ambar"
       },
       {
-       "texto": "CUARENTA MINUTOS",
+       "texto": "MATEMÁTICA",
        "color": "blanco"
       }
      ],
@@ -193,11 +193,11 @@
      "chart": "hero",
      "titulo": [
       {
-       "texto": "MIL CUATROCIENTOS",
+       "texto": "LA",
        "color": "ambar"
       },
       {
-       "texto": "CUARENTA MINUTOS",
+       "texto": "MATEMÁTICA",
        "color": "blanco"
       }
      ]
@@ -205,7 +205,7 @@
    ]
   },
   {
-   "narracion": "La operación es simple, pero el resultado es asombroso: siete mil doscientos litros bombeados diariamente.",
+   "narracion": "El resultado es siete mil doscientos litros. La cantidad de sangre que circula por tu cuerpo.",
    "cortes": [
     {
      "broll_query": "blood circulation",
@@ -216,7 +216,7 @@
        "color": "ambar"
       },
       {
-       "texto": "DOSCIENTOS LITROS",
+       "texto": "DOSCIENTOS",
        "color": "blanco"
       }
      ]
@@ -230,7 +230,7 @@
        "color": "ambar"
       },
       {
-       "texto": "DOSCIENTOS LITROS",
+       "texto": "DOSCIENTOS",
        "color": "blanco"
       }
      ],
@@ -250,18 +250,18 @@
    ]
   },
   {
-   "narracion": "Esa cifra, siete mil doscientos litros al día, es suficiente para llenar más de trescientos cubos de veinte litros.",
+   "narracion": "Y mientras bombea esa cantidad, también late unas cien mil ochocientas veces en ese mismo lapso.",
    "cortes": [
     {
      "broll_query": "heartbeat monitor",
      "chart": "bars",
      "titulo": [
       {
-       "texto": "TRESCIENTOS",
+       "texto": "CIEN MIL",
        "color": "ambar"
       },
       {
-       "texto": "CUBOS LLENOS",
+       "texto": "OCHOCIENTAS",
        "color": "blanco"
       }
      ],
@@ -283,11 +283,11 @@
      "chart": "question",
      "titulo": [
       {
-       "texto": "TRESCIENTOS",
+       "texto": "CIEN MIL",
        "color": "ambar"
       },
       {
-       "texto": "CUBOS LLENOS",
+       "texto": "OCHOCIENTAS",
        "color": "blanco"
       }
      ]
@@ -295,18 +295,18 @@
    ]
   },
   {
-   "narracion": "Y mientras hace esto, tu corazón late unas cien mil ochocientas veces en ese mismo día.",
+   "narracion": "Todo esto ocurre sin que lo notes. Tu corazón es el héroe silencioso de tu existencia.",
    "cortes": [
     {
      "broll_query": "human heart anatomy",
      "chart": "question",
      "titulo": [
       {
-       "texto": "CIEN MIL",
+       "texto": "HÉROE",
        "color": "ambar"
       },
       {
-       "texto": "OCHOCIENTAS VECES",
+       "texto": "SILENCIOSO",
        "color": "blanco"
       }
      ]
@@ -316,11 +316,11 @@
      "chart": "hero",
      "titulo": [
       {
-       "texto": "CIEN MIL",
+       "texto": "HÉROE",
        "color": "ambar"
       },
       {
-       "texto": "OCHOCIENTAS VECES",
+       "texto": "SILENCIOSO",
        "color": "blanco"
       }
      ]
@@ -328,18 +328,18 @@
    ]
   },
   {
-   "narracion": "Cada latido es un impulso vital. Sin pedirte permiso ni un solo descanso, cumple su misión.",
+   "narracion": "Una máquina perfecta que no pide permiso para mantenerte activo y con vida.",
    "cortes": [
     {
      "broll_query": "blood circulation",
      "chart": "hero",
      "titulo": [
       {
-       "texto": "IMPULSO",
+       "texto": "MÁQUINA",
        "color": "ambar"
       },
       {
-       "texto": "VITAL CONSTANTE",
+       "texto": "PERFECTA",
        "color": "blanco"
       }
      ]
@@ -349,11 +349,11 @@
      "chart": "counter",
      "titulo": [
       {
-       "texto": "IMPULSO",
+       "texto": "MÁQUINA",
        "color": "ambar"
       },
       {
-       "texto": "VITAL CONSTANTE",
+       "texto": "PERFECTA",
        "color": "blanco"
       }
      ],
@@ -368,18 +368,18 @@
    ]
   },
   {
-   "narracion": "Síguenos: mañana, otra cifra que no viste sobre el increíble funcionamiento de tu cuerpo.",
+   "narracion": "Síguenos: mañana, otra cifra que no viste.",
    "cortes": [
     {
      "broll_query": "heartbeat monitor",
      "chart": "question",
      "titulo": [
       {
-       "texto": "SÍGUENOS",
+       "texto": "SIGUE",
        "color": "ambar"
       },
       {
-       "texto": "MAÑANA",
+       "texto": "NOSOTROS",
        "color": "blanco"
       }
      ]
@@ -389,11 +389,11 @@
      "chart": "cierre",
      "titulo": [
       {
-       "texto": "SÍGUENOS",
+       "texto": "SIGUE",
        "color": "ambar"
       },
       {
-       "texto": "MAÑANA",
+       "texto": "NOSOTROS",
        "color": "blanco"
       }
      ]
@@ -401,8 +401,8 @@
    ]
   }
  ],
- "caption_ig": "Tu corazón es una bomba increíble. Descubre la cifra que te dejará sin aliento.",
- "caption_fb": "Tu corazón bombea miles de litros cada día sin descanso. Conoce la asombrosa cifra que revela el increíble trabajo de tu cuerpo y cómo puedes protegerlo.",
+ "caption_ig": "Tu corazón es una máquina de bombeo increíble. Descubre la cifra exacta que te dejará sin aliento.",
+ "caption_fb": "Tu corazón es el motor de tu cuerpo, trabajando incansablemente cada minuto de tu vida. Descubre la asombrosa cifra de litros que bombea diariamente y las miles de veces que late sin descanso. ¡Te sorprenderá!",
  "pregunta": "¿Sabías que tu corazón bombea más de siete mil litros al día?",
  "primer_comentario": "¿Sabías que tu corazón bombea más de siete mil litros al día? 👁️ Mañana, otra cifra que no viste.",
  "portada_titulo": [
