@@ -29,10 +29,10 @@ const CATCH_UP_SPACING_MINUTES = 50;
 /** Se conservan en disco solo los últimos N elementos cerrados (publicados/fallidos/caducados) */
 const MAX_CLOSED_ITEMS = 150;
 
-// Decisión del dueño 2026-12-26: solo Instagram de momento. Facebook, Telegram, Bluesky,
-// LinkedIn, Mastodon, Threads y YouTube quedan fuera para centrar recursos en los Reels de IG.
-// Los publishers se conservan en el código para reactivar un canal añadiéndolo aquí.
-const CHANNELS = ['instagram'] as const;
+// Decisión del dueño 2026-12-27: Instagram + espejo Facebook Reel (mismo video, doble subida
+// por Graph API como Dato Oculto; el crossposting de la app no espeja Reels de API).
+// Telegram, Bluesky, LinkedIn, Mastodon, Threads y YouTube siguen fuera.
+const CHANNELS = ['instagram', 'facebookReel'] as const;
 
 const reelsEnabled = () => process.env.REELS_ENABLED === 'true';
 /**
@@ -321,8 +321,9 @@ async function publishToChannel(
         return await publishToInstagram(news, creds.facebookAccessToken);
       }
       case 'facebookReel': {
-        if (!wantsReel(news)) return { success: false, skipped: true, error: 'Noticia sin video libre: solo post con imagen' };
-        const video = await getNewsReel(news).catch((e) => ({ error: e?.message as string }));
+        // Espejo del Reel de Instagram: mismo video (caché por noticia), también narrado con foto
+        if (!wantsReel(news) && !igAlwaysReel()) return { success: false, skipped: true, error: 'Reels desactivados' };
+        const video = await getNewsReel(news, { allowAi: igAlwaysReel() }).catch((e) => ({ error: e?.message as string }));
         if (typeof video !== 'string') {
           // Un video que no se pudo generar no bloquea la publicación de la historia
           return { success: false, skipped: true, error: `Reel no generado: ${video.error}` };
@@ -410,7 +411,7 @@ export async function publishMissingChannels(
           // como ítem solo-Instagram para la próxima franja de audiencia.
           const igOnly: ChannelSelection = {
             facebook: false, telegram: false, bluesky: false, linkedIn: false,
-            instagram: true, facebookReel: false, mastodon: false, threads: false, youtube: false,
+            instagram: true, facebookReel: true, mastodon: false, threads: false, youtube: false,
           };
           const deferred = enqueuePublication(newsPayload, igOnly, undefined, {
             scheduledFor: nextInstagramWindowStart(),
@@ -424,6 +425,14 @@ export async function publishMissingChannels(
         }
         continue;
       }
+    }
+    if (ch === 'facebookReel' && !results.instagram?.success) {
+      if (results.instagram?.skipped) {
+        results[ch] = { success: false, skipped: true, error: 'Espejo FB: Instagram no publicó (puerta IG)' };
+        continue;
+      }
+      lastError = 'facebookReel: esperando Instagram para espejar sin duplicar';
+      continue;
     }
     const res = await publishToChannel(ch, newsPayload, creds, item.attempts >= item.maxAttempts);
     results[ch] = res as any;
