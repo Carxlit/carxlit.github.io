@@ -12,6 +12,8 @@ import json
 import os
 import re
 import ssl
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -21,15 +23,45 @@ LICENCIA_OK = re.compile(r"^(cc0|public domain|cc by( \d\.\d)?)$", re.I)
 _CTX = ssl.create_default_context(cafile=os.environ.get("SSL_CERT_FILE"))
 
 
-def _api(params):
-    import time
-    url = API + "?" + urllib.parse.urlencode(params)
-    for intento in range(5):
+_CACHE = {}
+_ULTIMA = [0.0]
+
+def _espera_429(e, intento):
+    ra = None
+    try: ra = float(e.headers.get("Retry-After"))
+    except Exception: pass
+    return min(ra if ra else 5 * (2 ** intento), 90)
+
+def _get(url, timeout=40):
+    """GET con throttle >=1.1s y backoff ante 429/5xx (Retry-After)."""
+    ultimo = None
+    for intento in range(6):
+        falta = 1.1 - (time.time() - _ULTIMA[0])
+        if falta > 0: time.sleep(falta)
+        _ULTIMA[0] = time.time()
         req = urllib.request.Request(url, headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, context=_CTX, timeout=40) as r:
-            datos = json.load(r)
+        try:
+            with urllib.request.urlopen(req, context=_CTX, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            ultimo = e
+            if e.code == 429 or e.code >= 500:
+                if intento < 5: time.sleep(_espera_429(e, intento)); continue
+            raise
+        except (urllib.error.URLError, TimeoutError) as e:
+            ultimo = e
+            if intento < 5: time.sleep(min(5 * (2 ** intento), 60)); continue
+            raise
+    raise ultimo
+
+def _api(params):
+    url = API + "?" + urllib.parse.urlencode(params)
+    if url in _CACHE: return _CACHE[url]
+    for intento in range(5):
+        datos = json.loads(_get(url))
         # CirrusSearch a veces responde "too busy": reintentar con espera.
         if "error" not in datos:
+            _CACHE[url] = datos
             return datos
         time.sleep(2 + intento * 3)
     return datos
@@ -139,10 +171,7 @@ def descargar(candidato, destino_dir, nombre_base):
     huella = hashlib.sha1(candidato["titulo_commons"].encode()).hexdigest()[:8]
     ruta = os.path.join(destino_dir, f"{nombre_base}-{huella}{ext}")
     if not os.path.exists(ruta):
-        req = urllib.request.Request(candidato["url_descarga"],
-                                     headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, context=_CTX, timeout=60) as r:
-            datos = r.read()
+        datos = _get(candidato["url_descarga"], timeout=60)
         with open(ruta, "wb") as f:
             f.write(datos)
     registro = dict(candidato)

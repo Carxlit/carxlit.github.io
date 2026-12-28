@@ -503,20 +503,34 @@ def generar(plan, salida_base):
             if corte.get("broll_titulo"):
                 cand = broll_commons.por_titulo(corte["broll_titulo"])
             else:
-                candidatos = broll_commons.buscar(
-                    corte["broll_query"], excluir_titulos=usados)
+                def _buscar(q):
+                    try: return broll_commons.buscar(q, excluir_titulos=usados)
+                    except Exception as e:
+                        print(f"  buscar '{q}' falló: {e}"); return []
+                candidatos = _buscar(corte["broll_query"])
                 for respaldo in ("earth from space", "human heart",
                                  "planet earth", "science laboratory"):
                     if candidatos:
                         break
-                    candidatos = broll_commons.buscar(
-                        respaldo, excluir_titulos=usados)
+                    candidatos = _buscar(respaldo)
                 if not candidatos:
-                    raise SystemExit(
-                        f"Sin B-roll en lista blanca para: {corte['broll_query']}")
+                    if not registros:
+                        raise SystemExit(
+                            f"Sin B-roll en lista blanca para: {corte['broll_query']}")
+                    print(f"  fondo {clave}: sin candidatos (429?); reutilizo fondo previo")
+                    fondos[clave] = list(fondos.values())[-1]
+                    registros.append(dict(registros[-1]))
+                    continue
                 cand = candidatos[0]
             usados.add(cand["titulo_commons"])
-            ruta, registro = broll_commons.descargar(cand, assets, clave)
+            try:
+                ruta, registro = broll_commons.descargar(cand, assets, clave)
+            except Exception as e:
+                if not registros: raise
+                # Commons 429 persistente: reutilizar fondo ya descargado
+                # de este video (licencia ya registrada) en vez de morir.
+                print(f"  fondo {clave}: descarga falló ({e}); reutilizo fondo previo")
+                registro = dict(registros[-1]); ruta = fondos[f"e{ei}c{ci-1}"] if ci else list(fondos.values())[-1]
             fondos[clave] = ruta
             registros.append(registro)
             print(f"  fondo {clave}: {cand['obra'][:60]} [{cand['licencia']}]")
@@ -567,7 +581,8 @@ def generar(plan, salida_base):
     run(["ffmpeg", "-y", "-i", sin_audio, "-i", audio, "-vf", f"ass={ass}",
          "-map", "0:v", "-map", "1:a", "-c:v", "libx264",
          "-pix_fmt", "yuv420p", "-crf", "19", "-preset", "veryfast",
-         "-c:a", "copy", "-shortest", video])
+         "-c:a", "aac", "-ac", "2", "-ar", "48000", "-b:a", "160k",
+         "-movflags", "+faststart", "-shortest", video])
 
     # 5. Portada, captions, registro, copia del plan
     portada(plan, fondo, fondos["e0c0"], os.path.join(destino, "portada.jpg"))

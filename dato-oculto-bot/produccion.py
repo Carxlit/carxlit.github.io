@@ -236,7 +236,9 @@ def producir(fecha,hora):
         log(f"franja {fecha} {hora} ya existe: {existente[0]['id']}"); return existente[0]["id"]
     if existente:  # ready sin archivo (render local no viaja al repo): re-producir
         log(f"franja {fecha} {hora} ready sin video en repo: se re-produce")
+        previo={k:existente[0].get(k) for k in ("enlaces","progreso_graph") if existente[0].get(k)}
         cola["videos"]=[v for v in cola["videos"] if v is not existente[0]]; cola_save(cola)
+        globals()["_PREVIO"]=previo
     d=siguiente_dossier(cola)
     if not d: raise SystemExit("banco agotado: toca ampliar dossiers verificados")
     freno=refresco_estructurado(d)
@@ -271,7 +273,9 @@ def producir(fecha,hora):
         "caption_ig_publicar":f"salida/{plan['id']}/caption-ig-publicar.txt",
         "caption_fb_publicar":f"salida/{plan['id']}/caption-fb-publicar.txt",
         "primer_comentario_fb_publicar":f"salida/{plan['id']}/primer-comentario-fb-publicar.txt",
-        "registro_derechos":f"salida/{plan['id']}/registro-derechos.md"},"enlaces":{}})
+        "registro_derechos":f"salida/{plan['id']}/registro-derechos.md"},
+      "enlaces":globals().get("_PREVIO",{}).get("enlaces",{}),
+      "progreso_graph":globals().get("_PREVIO",{}).get("progreso_graph",{})})
     cola_save(cola); log(f"producido {plan['id']} modelo={modelo} dur={total:.1f}s")
     return plan["id"]
 
@@ -289,31 +293,48 @@ def publicar(vid):
     comentario=(BASE/v["archivos"]["primer_comentario_fb_publicar"]).read_text()
     video=BASE/v["archivos"]["video"]; ptok=page_token()
     if not enlaces.get("instagram"):
-        if not prog.get("ig_container"):
-            cont=call("POST",f"{IG}/media",{"media_type":"REELS","upload_type":"resumable",
-              "caption":cap_ig,"share_to_feed":True},token=ptok,version="v23.0")
-            if not cont.get("id"): raise SystemExit(f"IG contenedor falló {cont}")
-            prog["ig_container"]=cont["id"]; cola_save(cola)
-            up=subir_binario(cont.get("uri") or
-                f"https://rupload.facebook.com/ig-api-upload/v23.0/{cont['id']}",video,ptok)
-            if up.get("success") is False or up.get("error_http"):
-                raise SystemExit(f"IG subida binaria falló {up}")
-        cid=prog["ig_container"]
-        for _ in range(90):
-            st=call("GET",f"{cid}?fields=status_code,status",token=ptok)
-            if st.get("status_code")=="FINISHED": break
-            if st.get("status_code")=="ERROR": raise SystemExit(f"IG contenedor ERROR {st}")
-            time.sleep(10)
-        pub=call("POST",f"{IG}/media_publish",{"creation_id":cid},token=ptok,version="v23.0")
-        if not pub.get("id"):
-            media=call("GET",f"{IG}/media?fields=id,permalink,caption&limit=5",token=ptok)
-            hit=next((m for m in media.get("data",[]) if cap_ig[:40] in (m.get("caption") or "")),None)
-            if not hit: raise SystemExit(f"IG publish falló {pub}")
-            pub=hit
-        enlaces["instagram"]=call("GET",f"{pub['id']}?fields=permalink",token=ptok).get("permalink") or pub.get("permalink","")
-        prog["ig_media_id"]=pub["id"]; cola_save(cola)
-        c=call("POST",f"{pub['id']}/comments",{"message":comentario},token=ptok)
-        prog["ig_comentario"]=c.get("id",""); cola_save(cola)
+        # Antes de crear contenedor: si ya salió (cola no guardada), no duplicar.
+        media=call("GET",f"{IG}/media?fields=id,permalink,caption&limit=10",token=ptok)
+        hit=next((m for m in media.get("data",[]) if cap_ig[:40] in (m.get("caption") or "")),None)
+        if hit:
+            enlaces["instagram"]=hit.get("permalink",""); prog["ig_media_id"]=hit["id"]; cola_save(cola)
+            log(f"IG ya estaba publicado, no duplico: {enlaces['instagram']}")
+        else:
+            ultimo=None
+            for intento in range(3):
+                cont=call("POST",f"{IG}/media",{"media_type":"REELS","upload_type":"resumable",
+                  "caption":cap_ig,"share_to_feed":True},token=ptok,version="v23.0")
+                if not cont.get("id"): ultimo=cont; time.sleep(10); continue
+                prog["ig_container"]=cont["id"]; cola_save(cola)
+                # rupload exige Authorization: OAuth (no Bearer); con Bearer
+                # Meta devuelve 400 ProcessingFailedError "unauthorized".
+                up=subir_binario(cont.get("uri") or
+                    f"https://rupload.facebook.com/ig-api-upload/v23.0/{cont['id']}",video,ptok,oauth=True)
+                if up.get("success") is False or up.get("error_http"):
+                    ultimo=up; log(f"IG subida intento {intento+1} falló {up}; contenedor fresco")
+                    prog.pop("ig_container",None); cola_save(cola); time.sleep(15); continue
+                cid=cont["id"]; listo=False
+                for _ in range(90):
+                    st=call("GET",f"{cid}?fields=status_code,status",token=ptok)
+                    if st.get("status_code")=="FINISHED": listo=True; break
+                    if st.get("status_code") in ("ERROR","EXPIRED"): ultimo=st; break
+                    time.sleep(10)
+                if not listo:
+                    log(f"IG contenedor no listo intento {intento+1}: {ultimo}; contenedor fresco")
+                    prog.pop("ig_container",None); cola_save(cola); time.sleep(15); continue
+                pub=call("POST",f"{IG}/media_publish",{"creation_id":cid},token=ptok,version="v23.0")
+                if not pub.get("id"):
+                    media=call("GET",f"{IG}/media?fields=id,permalink,caption&limit=10",token=ptok)
+                    hit=next((m for m in media.get("data",[]) if cap_ig[:40] in (m.get("caption") or "")),None)
+                    if not hit: ultimo=pub; time.sleep(15); continue
+                    pub=hit
+                enlaces["instagram"]=call("GET",f"{pub['id']}?fields=permalink",token=ptok).get("permalink") or pub.get("permalink","")
+                prog["ig_media_id"]=pub["id"]; cola_save(cola)
+                c=call("POST",f"{pub['id']}/comments",{"message":comentario},token=ptok)
+                prog["ig_comentario"]=c.get("id",""); cola_save(cola)
+                break
+            else:
+                raise SystemExit(f"IG falló tras 3 contenedores frescos: {ultimo}")
     if not enlaces.get("facebook"):
         start=call("POST",f"{PAGE}/video_reels",{"upload_phase":"start"},token=ptok)
         if not start.get("video_id"): raise SystemExit(f"FB video_reels start falló {start}")
