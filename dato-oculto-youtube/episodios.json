@@ -1,0 +1,201 @@
+{
+ "canal": "Dato Oculto",
+ "handle": "@datooculto.global",
+ "newsletter": "https://datooculto.beehiiv.com/",
+ "episodios": [
+  {
+   "id": "ep01-cleopatra-iphone",
+   "numero": 1,
+   "titulo": "Cleopatra estaba más cerca del iPhone que de las pirámides",
+   "miniatura_texto": "¿MÁS CERCA DEL iPHONE?",
+   "miniatura_cifra": "2.491 vs 2.075",
+   "estado": "pendiente",
+   "bloques": [
+    {
+     "titulo": "Gancho",
+     "narracion": "Cleopatra estaba más cerca del iPhone que de las pirámides. Suena a mentira de internet, pero es aritmética. Y no es el único caso: hoy vas a ver una universidad enseñando antes de que existiera una capital famosa, mamuts vivos después de construidas las pirámides, y una guillotina funcionando el mismo año en que se estrenó Star Wars. La historia no va en el orden que crees. Vamos cifra por cifra, con fuentes.",
+     "cifra": "2.491 vs 2.075",
+     "broll": [
+      "Great Pyramid of Giza",
+      "Cleopatra statue",
+      "smartphone screen"
+     ]
+    },
+    {
+     "titulo": "El error de tu cabeza",
+     "narracion": "Tu cerebro ordena el pasado como una película: primero cavernas, luego pirámides, luego Roma, luego castillos, y de repente aviones y celulares. El problema es que entre escena y escena hay huecos gigantes que tu cabeza comprime. Cuando pones los años en una línea y restas, el orden se rompe. Eso vamos a hacer: restar.",
+     "cifra": "Restar, no imaginar",
+     "broll": [
+      "old calendar",
+      "timeline history",
+      "ancient ruins"
+     ]
+    },
+    {
+     "titulo": "Bloque 1 — Cleopatra y el iPhone",
+     "narracion": "La Gran Pirámide de Guiza se terminó hacia el año 2560 antes de Cristo. Cleopatra nació en el 69 antes de Cristo. Resta: entre la pirámide terminada y el nacimiento de Cleopatra pasaron 2.491 años. Ahora la otra resta: del nacimiento de Cleopatra al iPhone, que llegó en 2007, pasaron 2.075 años. Es decir, Cleopatra vivió más cerca en el tiempo de un teléfono con pantalla táctil que de la construcción de la pirámide que hoy asociamos con ella. Cuando Cleopatra miró la Gran Pirámide, esa pirámide ya era una ruina antiquísima, más vieja para ella de lo que Cleopatra es para nosotros. Qué significa: el Egipto de las pirámides y el Egipto de Cleopatra no son la misma época; entre ambos cabe casi toda la historia que conoces.",
+     "cifra": "2.491 años",
+     "broll": [
+      "Great Pyramid of Giza",
+      "Egyptian temple",
+      "smartphone"
+     ]
+    },
+    {
+     "titulo": "Bloque 2 — Oxford antes que Tenochtitlan",
+     "narracion": "Segundo golpe. Hay clases documentadas en la Universidad de Oxford desde el año 1096. México-Tenochtitlan, la capital mexica, se fundó en 1325. Resta otra vez: 229 años de diferencia. Una universidad europea ya estaba enseñando cuando la capital mexica ni siquiera existía. No estamos diciendo que Oxford sea «mejor» ni que Tenochtitlan fuera pequeña: fue una ciudad enorme y sofisticada. Lo que se rompe es tu línea mental, donde todo lo «antiguo» de América parece anterior a todo lo «moderno» de Europa. La realidad es que las civilizaciones no avanzan en fila india: avanzan en paralelo, cada una a su ritmo, y a veces una institución que hoy ves en fotos de graduación ya existía siglos antes que una ciudad que hoy ves en ruinas.",
+     "cifra": "1096 vs 1325",
+     "broll": [
+      "Oxford university building",
+      "Tenochtitlan ruins",
+      "Mexico City historic"
+     ]
+    },
+    {
+     "titulo": "Bloque 3 — Mamuts y pirámides",
+     "narracion": "Tercero, y este es el que más duele. Los mamuts no desaparecieron en una prehistoria remota e inalcanzable. Un grupo sobrevivió en la isla de Wrangel, en el Ártico, hasta hace unos 3.700 años. Las pirámides de Guiza ya estaban construidas siglos antes de que ese último grupo se apagara. Ojo con el matiz, porque aquí el dato viral suele mentir: coincidieron en el tiempo, no en el lugar. No había mamuts paseando frente a las pirámides; había mamuts en una isla helada mientras Egipto ya era una civilización antigua. Qué significa: la «era de los mamuts» y la «era de las pirámides» se solapan. Tu cabeza las pone en carpetas distintas porque una suena a naturaleza y la otra a historia, pero el calendario no tiene carpetas.",
+     "cifra": "3.700 años",
+     "broll": [
+      "woolly mammoth",
+      "Wrangel Island",
+      "pyramids of Giza"
+     ]
+    },
+    {
+     "titulo": "Bloque 4 — Star Wars y la guillotina",
+     "narracion": "Último, y es el más cercano. Star Wars se estrenó en mayo de 1977. En septiembre de ese mismo año, Francia hizo su última ejecución con guillotina. La asocias con la Revolución francesa, con pelucas y multitudes, pero siguió cortando cabezas legalmente hasta la era de las naves espaciales en el cine. No es un truco de fechas: es el mismo año, con cuatro meses de diferencia. Qué significa: lo «medieval» y lo «moderno» conviven más de lo que crees. Las instituciones viejas no desaparecen cuando aparece la tecnología nueva; a veces conviven décadas, y solo lo notas cuando alguien pone las dos fechas una al lado de la otra.",
+     "cifra": "1977",
+     "broll": [
+      "cinema projector",
+      "guillotine museum",
+      "Paris street"
+     ]
+    },
+    {
+     "titulo": "Por qué tu cabeza hace esto",
+     "narracion": "¿Por qué nos pasa con todos? Porque nadie recuerda años sueltos: recordamos escenas. Pirámides, Cleopatra, castillos, guillotina, cine. Cada escena ocupa el mismo espacio en tu cabeza, aunque entre una y otra haya siglos de diferencia. Es como guardar fotos en un álbum sin fechas: todas parecen vecinas. Por eso el truco de este canal no es memorizar más datos, es ponerle fecha a cada foto y restar. Cuando restas, aparecen los huecos, y en los huecos vive la historia de verdad: generaciones enteras que nacieron, trabajaron y murieron entre una escena famosa y la siguiente, sin salir en ninguna película. Cleopatra no «siguió» a las pirámides: llegó cuando ya eran pasado remoto. Oxford no «llegó después» de Tenochtitlan: ya enseñaba antes. Los mamuts no se apagaron en un mundo sin humanos civilizados: se apagaron en un mundo que ya levantaba monumentos. Y la guillotina no es solo pasado oscuro: es pasado reciente, del mismo año que una película que todavía se ve en cines. Ninguna de estas frases necesita exagerar. Solo necesita el calendario completo, no el resumen. Y ojo: esto también te protege de datos virales falsos. Cuando veas una cifra imposible, pide tres cosas: la fecha de inicio, la fecha de fin y la fuente. Si falta una, probablemente te están vendiendo la escena sin el álbum. Aquí hacemos lo contrario: cifra, fuente y qué significa. Si un dato no pasa ese filtro, no sale, aunque sea viral. Por eso algunos clásicos de internet no entran en este canal tal como circulan: entran corregidos o no entran.",
+     "cifra": "Sin fechas, todo parece vecino",
+     "broll": [
+      "photo album old",
+      "calendar pages",
+      "ancient monument"
+     ]
+    },
+    {
+     "titulo": "Giro final",
+     "narracion": "Fíjate en el patrón. Ninguno de estos datos necesita inventar nada: solo restar bien. 2.491 contra 2.075. 1096 contra 1325. Mamuts hasta hace 3.700 años. 1977 por partida doble. Tu cerebro comprime el pasado para que quepa en una historia simple, y en esa compresión se pierden los huecos. La próxima vez que escuches «eso fue hace muchísimo», pregunta: ¿muchísimo comparado con qué? Ahí, en esa comparación, vive el dato oculto.",
+     "cifra": "4 restas",
+     "broll": [
+      "Great Pyramid of Giza sunset",
+      "Oxford university",
+      "mammoth skeleton"
+     ]
+    },
+    {
+     "titulo": "Repaso en 30 segundos",
+     "narracion": "Repasemos sin mirar: ¿quién estaba más cerca del iPhone, Cleopatra o las pirámides? Cleopatra, por más de cuatro siglos de diferencia en la resta. ¿Qué existía primero, Oxford o Tenochtitlan? Oxford, por 229 años. ¿Los mamuts se acabaron antes de las pirámides? No: el último grupo sobrevivió siglos después de construidas, aunque lejos de Egipto. ¿La guillotina es solo de la Revolución francesa? No: su última ejecución fue en 1977, el año de Star Wars. Si acertaste las cuatro, ya piensas en calendario y no en escenas. Si fallaste alguna, bienvenido: para eso existe este canal. Cada semana tomamos una cifra que creías segura, la ponemos contra su fuente y miramos qué significa de verdad. Sin humo, sin inventar, y sin pedirte que creas: te mostramos la resta para que la compruebes tú.",
+     "cifra": "4 de 4",
+     "broll": [
+      "timeline",
+      "hourglass",
+      "ancient Egypt"
+     ]
+    },
+    {
+     "titulo": "Cierre",
+     "narracion": "Cada semana hacemos esto: una cifra imposible, con fuentes, sin humo. Si quieres las cinco cifras de la semana en tu correo, en menos de tres minutos, suscríbete a Dato Oculto semanal: el enlace está en la descripción. Y suscríbete al canal, porque el próximo episodio desarma otro dato que creías seguro. Mañana, otra cifra que no viste.",
+     "cifra": "Dato Oculto semanal",
+     "broll": [
+      "Great Pyramid of Giza",
+      "Oxford university",
+      "cinema"
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "My Modern Met — Cleopatra",
+     "url": "https://mymodernmet.com/es/cleopatra-datos/"
+    },
+    {
+     "nombre": "Universidad de Oxford — historia",
+     "url": "https://www.ox.ac.uk/about/the-university/history"
+    },
+    {
+     "nombre": "La Nación — datos históricos",
+     "url": "https://www.lanacion.com.ar/lifestyle/en-las-redes/star-wars-en-la-epoca-de-la-guillotina-y-otros-ocho-datos-historicos-que-te-pueden-parecer-mentira-nid27042024/"
+    }
+   ],
+   "descripcion": "Cleopatra estaba más cerca del iPhone que de las pirámides. Cuatro restas que rompen tu línea del tiempo: Cleopatra/iPhone, Oxford/Tenochtitlan, mamuts/pirámides y Star Wars/guillotina.\n\n📩 Dato Oculto semanal: https://datooculto.beehiiv.com/\n📷 Instagram/Facebook: @datooculto.global"
+  }
+ ],
+ "cola_futura": [
+  {
+   "numero": 2,
+   "tema": "Tu cuerpo no es el que crees",
+   "dossiers": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "numero": 3,
+   "tema": "El mapa y el planeta te mintieron",
+   "dossiers": [
+    5,
+    6,
+    7,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "numero": 4,
+   "tema": "Animales imposibles",
+   "dossiers": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "numero": 5,
+   "tema": "Dinero que no cuadra",
+   "dossiers": [
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "numero": 6,
+   "tema": "Tecnología más vieja de lo que crees",
+   "dossiers": [
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "numero": 7,
+   "tema": "Límites del cuerpo humano",
+   "dossiers": [
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "numero": 8,
+   "tema": "Comida y objetos con historia oculta",
+   "dossiers": [
+    28,
+    29,
+    30
+   ]
+  }
+ ]
+}
