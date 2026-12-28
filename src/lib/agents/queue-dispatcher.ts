@@ -9,7 +9,7 @@ import {
 import { publishToFacebook } from '@/lib/news/facebook-publisher';
 import { publishToTelegram, publishToBluesky } from '@/lib/news/multi-publisher';
 import { publishToLinkedInCompany } from '@/lib/news/linkedin-publisher';
-import { publishToInstagram, publishToMastodon, publishInstagramReel, publishFacebookReel } from '@/lib/news/extra-publishers';
+import { publishToInstagram, publishToMastodon, publishInstagramReel, publishFacebookReel, ensureFacebookReelArticleComment } from '@/lib/news/extra-publishers';
 import { getNewsReel } from '@/lib/video/reel-generator';
 import { publishToThreads } from '@/lib/news/threads-publisher';
 import { publishYoutubeShort } from '@/lib/news/youtube-publisher';
@@ -29,8 +29,10 @@ const CATCH_UP_SPACING_MINUTES = 50;
 /** Se conservan en disco solo los últimos N elementos cerrados (publicados/fallidos/caducados) */
 const MAX_CLOSED_ITEMS = 150;
 
-// Decisión del dueño 2026-12-27: Instagram + espejo Facebook Reel (mismo video, doble subida
-// por Graph API como Dato Oculto; el crossposting de la app no espeja Reels de API).
+// Decisión del dueño 2026-12-27: Instagram + espejo Facebook SOLO video/Reel (mismo video,
+// doble subida por Graph API como Dato Oculto; el crossposting de la app no espeja Reels de
+// API). En Facebook nada de posts de foto/texto, y el enlace a la noticia de nuestra página
+// va en el primer comentario del Reel, no en la descripción.
 // Telegram, Bluesky, LinkedIn, Mastodon, Threads y YouTube siguen fuera.
 const CHANNELS = ['instagram', 'facebookReel'] as const;
 
@@ -399,6 +401,31 @@ export async function publishMissingChannels(
   }
 
   for (const ch of effective) {
+    // Reel de Facebook ya publicado pero sin primer comentario con el enlace: se reintenta
+    // SOLO el comentario (idempotente en Graph), nunca se re-sube el video.
+    if (
+      ch === 'facebookReel' && results[ch]?.success && liveArticleUrl &&
+      results[ch]?.videoId && !results[ch]?.commentId && creds.facebookPageId && creds.facebookAccessToken
+    ) {
+      const comment = await ensureFacebookReelArticleComment(
+        results[ch]!.videoId!, creds.facebookPageId, creds.facebookAccessToken, liveArticleUrl
+      );
+      results[ch] = comment.success
+        ? { ...results[ch], commentId: comment.commentId, commentError: undefined }
+        : { ...results[ch], commentError: comment.error };
+      item.results = { ...results };
+      const curQueue = getPublicationQueue();
+      const idx = curQueue.findIndex((q) => q.id === item.id);
+      if (idx !== -1) {
+        curQueue[idx].results = { ...(curQueue[idx].results || {}), [ch]: results[ch] };
+        savePublicationQueue(curQueue);
+      }
+      if (!comment.success) {
+        lastError = `facebookReel: ${comment.error}`;
+        console.warn('[QueueDispatcher] Falló primer comentario FB:', comment.error);
+      }
+      continue;
+    }
     if (results[ch]?.success || results[ch]?.skipped) continue;
     if (ch === 'instagram') {
       const gate = evaluateInstagramGate(item);
@@ -453,8 +480,14 @@ export async function publishMissingChannels(
   }
 
   item.results = results;
-  // "skipped" (p. ej. un Reel que no se pudo generar) no bloquea ni se reintenta
-  return { pending: effective.filter((ch) => !results[ch]?.success && !results[ch]?.skipped), lastError };
+  // "skipped" (p. ej. un Reel que no se pudo generar) no bloquea ni se reintenta.
+  // Excepción: Reel FB publicado sin primer comentario con enlace sigue pendiente
+  // (solo el comentario) hasta lograrlo o agotar intentos.
+  const pending = effective.filter((ch) =>
+    (!results[ch]?.success && !results[ch]?.skipped) ||
+    (ch === 'facebookReel' && results[ch]?.success && liveArticleUrl && results[ch]?.videoId && !results[ch]?.commentId)
+  );
+  return { pending, lastError };
 }
 
 /**

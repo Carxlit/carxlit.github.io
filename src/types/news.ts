@@ -229,7 +229,7 @@ export interface QueuedPublication {
     linkedIn?: ChannelResult & { postId?: string };
     bluesky?: ChannelResult & { uri?: string };
     instagram?: ChannelResult & { mediaId?: string };
-    facebookReel?: ChannelResult & { videoId?: string };
+    facebookReel?: ChannelResult & { videoId?: string; commentId?: string; commentError?: string };
     mastodon?: ChannelResult & { url?: string };
     threads?: ChannelResult & { postId?: string };
     youtube?: ChannelResult & { url?: string };

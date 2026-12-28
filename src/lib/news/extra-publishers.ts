@@ -1,6 +1,9 @@
 import fs from 'fs';
 import path from 'path';
 import { ProcessedNews, ChannelResult } from '@/types/news';
+import { buildFacebookReelDescription as buildFbReelDescription, buildFacebookReelFirstComment } from './facebook-reel-text';
+
+export { buildFacebookReelFirstComment };
 
 const GRAPH = 'https://graph.facebook.com/v19.0';
 
@@ -380,10 +383,50 @@ export async function publishInstagramReel(
   }
 }
 
-/** Texto del Reel de Facebook: el post corto + el enlace al análisis */
 export function buildFacebookReelDescription(news: ProcessedNews): string {
-  const body = (news.blueskyPost || news.subHeadline || news.headline).trim();
-  return [body, news.articleUrl ? `Análisis completo: ${news.articleUrl}` : '', videoCredit(news)].filter(Boolean).join('\n\n');
+  return buildFbReelDescription(news, [videoCredit(news), backgroundCredit(news)]);
+}
+
+/**
+ * Deja el enlace del artículo como primer comentario del Reel de Facebook, idempotente:
+ * antes de comentar lee los comentarios del video y, si la página ya dejó ese enlace,
+ * devuelve ese comentario sin duplicarlo. Nunca lanza.
+ */
+export async function ensureFacebookReelArticleComment(
+  videoId: string,
+  pageId: string,
+  pageToken: string,
+  articleUrl: string
+): Promise<{ success: boolean; commentId?: string; error?: string }> {
+  const message = buildFacebookReelFirstComment(articleUrl);
+  let lastError = '';
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const list: any = await fetch(
+        `${GRAPH}/${videoId}/comments?fields=id,message,from&limit=100`,
+        { headers: { Authorization: `Bearer ${pageToken}` }, signal: AbortSignal.timeout(30_000) }
+      ).then((r) => r.json()).catch(() => ({}));
+      const existing = (list?.data || []).find(
+        (c: any) => typeof c?.message === 'string' && c.message.includes(articleUrl) && (!c.from?.id || c.from.id === pageId)
+      );
+      if (existing?.id) return { success: true, commentId: existing.id };
+
+      const res = await fetch(`${GRAPH}/${videoId}/comments`, {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${pageToken}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ message }),
+        signal: AbortSignal.timeout(30_000),
+      });
+      const data: any = await res.json().catch(() => ({}));
+      if (res.ok && data.id) return { success: true, commentId: data.id };
+      lastError = data.error?.message || `HTTP ${res.status}`;
+    } catch (err: any) {
+      lastError = err?.message || 'error de red';
+    }
+    // El video puede tardar unos segundos en aceptar comentarios tras publicarse
+    if (attempt < 2) await new Promise((r) => setTimeout(r, (attempt + 1) * 10_000));
+  }
+  return { success: false, error: `primer comentario FB: ${lastError}` };
 }
 
 /** Reel de la página de Facebook (API video_reels: iniciar → subir binario → publicar) */
@@ -392,7 +435,7 @@ export async function publishFacebookReel(
   pageId: string,
   pageToken: string,
   videoPath: string
-): Promise<ChannelResult & { videoId?: string }> {
+): Promise<ChannelResult & { videoId?: string; commentId?: string; commentError?: string }> {
   try {
     const start = await fetch(`${GRAPH}/${pageId}/video_reels`, {
       method: 'POST',
@@ -424,6 +467,17 @@ export async function publishFacebookReel(
     });
     const f: any = await finish.json();
     if (!finish.ok || f.success === false || f.error) throw new Error(f.error?.message || `HTTP ${finish.status}`);
+    // Enlace a nuestra noticia en el primer comentario (idempotente). Si el comentario
+    // falla, el Reel ya salió: se devuelve commentError y el dispatcher reintenta solo
+    // el comentario, nunca re-sube el video.
+    if (news.articleUrl) {
+      const comment = await ensureFacebookReelArticleComment(s.video_id, pageId, pageToken, news.articleUrl);
+      if (!comment.success) {
+        console.warn('[FacebookReel]', comment.error, '— se reintentará solo el comentario');
+        return { success: true, videoId: s.video_id, commentError: comment.error };
+      }
+      return { success: true, videoId: s.video_id, commentId: comment.commentId };
+    }
     return { success: true, videoId: s.video_id };
   } catch (err: any) {
     return { success: false, error: `Reel de Facebook: ${err?.message}` };
