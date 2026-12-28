@@ -16,7 +16,7 @@ Uso:
   produccion.py sombra [n]                # produce n sin publicar
   produccion.py estado
 """
-import hashlib, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+import hashlib, json, os, re, subprocess, sys, time, unicodedata, urllib.parse, urllib.request
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -155,12 +155,35 @@ def refresco_estructurado(d):
         log(f"refresco estructurado no disponible guion {d['guion_numero']}: {e} (sigue banco verificado)")
     return None
 
+def _tokens(texto):
+    t=unicodedata.normalize("NFKD",str(texto).lower())
+    t="".join(c for c in t if not unicodedata.combining(c))
+    return set(re.findall(r"[a-z0-9]+",t))
+
+def validar_guion(g):
+    """Freno anti-repetición (Litros 2026-12-28 se repetía a la mitad):
+    escenas únicas, cierre presente, duración hablada suficiente."""
+    escenas=g.get("escenas") or []
+    if not 7<=len(escenas)<=10: return f"escenas={len(escenas)} fuera de 7-10"
+    textos=[str(e.get("narracion","")).strip() for e in escenas]
+    if any(len(t.split())<5 for t in textos): return "escena demasiado corta"
+    total=sum(len(t.split()) for t in textos)
+    if not 85<=total<=145: return f"palabras={total} fuera de 85-145"
+    if "siguenos" not in " ".join(_tokens(textos[-1])): return "falta cierre Síguenos"
+    toks=[_tokens(t) for t in textos]
+    for i in range(len(toks)):
+        for j in range(i+1,len(toks)):
+            union=toks[i]|toks[j]
+            sim=len(toks[i]&toks[j])/len(union) if union else 1
+            if sim>=0.55: return f"escenas {i} y {j} repetidas sim={sim:.2f}"
+    return None
+
 def redactar_glm(d):
     prompt=("Eres redactor de Dato Oculto. SOLO con este dossier verificado devuelve JSON estricto sin markdown: "
       '{"escenas":[{"narracion":"frase hablada 12-20 palabras","titulo":["MAX 3 PALABRAS","MAX 3 PALABRAS"]}],'
       '"pregunta":"binaria sí o no","caption_ig":"2-3 frases con gancho","caption_fb":"3-4 frases",'
       '"portada":["LINEA 1","LINEA 2","LINEA 3"]} '
-      "Exactamente 9 escenas de 25-30 palabras cada una: gancho con la cifra, desarrollo, cierre exacto 'Síguenos: mañana, otra cifra que no viste.' "
+      "Exactamente 8 escenas de 13-17 palabras cada una (104-136 en total), TODAS distintas: prohibido repetir o parafrasear una escena anterior. Gancho con la cifra, desarrollo con ángulos nuevos, cierre exacto 'Síguenos: mañana, otra cifra que no viste.' "
       "PROHIBIDO cualquier número que no esté en el dossier. Números hablados en palabras. Dossier: "
       +json.dumps(d,ensure_ascii=False))
     for modelo in ("glm-4.7-flash","glm-4.5-flash"):
@@ -176,15 +199,30 @@ def redactar_glm(d):
                     g=json.loads(txt)
                     malos=validar(g,d)
                     if malos: log(f"GLM {modelo} cifra no permitida {malos}: descartado"); continue
-                    if len(g.get("escenas",[]))>=7: return modelo,g
+                    error=validar_guion(g)
+                    if error: log(f"GLM {modelo} guion rechazado: {error}"); continue
+                    return modelo,g
                 except Exception as e: log(f"GLM {modelo} JSON inválido: {e}")
             else: log(f"GLM {modelo} sin respuesta: {str(r)[:160]}")
             time.sleep(4)
     return None,None
 
 def guion_banco(d):
-    frases=re.split(r"(?<=[.!?]) ", d["gancho"]+". "+d["desarrollo"])
-    escenas=[{"narracion":f,"titulo":d["titulo"].upper().split()[:2]} for f in frases if f.strip()]
+    frases=[f for f in re.split(r"(?<=[.!?]) ", d["gancho"]+". "+d["desarrollo"]) if f.strip()]
+    unidas=[]
+    for f in frases:  # fusiona frases cortas con la siguiente
+        if unidas and len(unidas[-1].split())<5: unidas[-1]+=" "+f
+        else: unidas.append(f)
+    escenas=[{"narracion":f,"titulo":d["titulo"].upper().split()[:2]} for f in unidas]
+    # Relleno SIN repetir el dossier: ángulos de reflexión sin cifras nuevas.
+    extras=[
+      "Detente un segundo y piensa en lo que esa cifra significa para ti, en tu vida de todos los días.",
+      "No es un truco de pantalla ni una exageración: es un dato verificado que casi nadie se detiene a mirar.",
+      "La próxima vez que lo veas, ya no va a parecerte un número más entre tantos otros números sueltos.",
+      "Y eso es justamente lo que buscamos aquí: la cifra que estaba escondida a plena vista todo este tiempo."]
+    for extra in extras:
+        if sum(len(e["narracion"].split()) for e in escenas)>=92: break
+        escenas.append({"narracion":extra,"titulo":["PIÉNSALO","OTRA VEZ"]})
     escenas.append({"narracion":"Síguenos: mañana, otra cifra que no viste.","titulo":["OTRA CIFRA","QUE NO VISTE"]})
     return {"escenas":escenas,"pregunta":"¿Te lo imaginabas? Sí o no.",
       "caption_ig":f"{d['gancho']}. {d['desarrollo']} Síguenos: mañana, otra cifra que no viste.",
@@ -245,13 +283,13 @@ def producir(fecha,hora):
     if freno: raise SystemExit(freno)
     modelo,g=redactar_glm(d)
     if not g: modelo,g="banco-verificado",guion_banco(d); log(f"fallback banco guion {d['guion_numero']}")
-    palabras=sum(len(e["narracion"].split()) for e in g["escenas"])
-    if palabras<120:  # GLM corto: completar solo con frases del dossier verificado
-        for frase in re.split(r"(?<=[.!?]) ", d["desarrollo"]):
-            if palabras>=120: break
-            g["escenas"].insert(-1,{"narracion":frase,"titulo":[d["titulo"].upper()[:24]]})
-            palabras+=len(frase.split())
-        log(f"guion completado con dossier verificado hasta {palabras} palabras")
+    # NUNCA rellenar repitiendo frases del dossier (causa Litros 2026-12-28).
+    error=validar_guion(g)
+    if error:
+        log(f"guion {modelo} rechazado ({error}): fallback banco sin repetición")
+        modelo,g="banco-verificado",guion_banco(d)
+        error=validar_guion(g)
+        if error: raise SystemExit(f"guion banco también inválido: {error}")
     plan=plan_desde(d,g,fecha,hora)
     malos=validar({"escenas":[e["narracion"] for e in plan["escenas"]],"caption":plan["caption_ig"]},d)
     if malos: raise SystemExit(f"validador frenó plan {plan['id']}: {malos}")

@@ -29,6 +29,7 @@ import re
 import ssl
 import subprocess
 import sys
+import unicodedata
 
 from PIL import Image, ImageDraw, ImageEnhance, ImageFont
 
@@ -478,7 +479,21 @@ def revisar_cola(plan, ruta_cola):
 
 
 # -------------------------------------------------------------------- main
+def _sin_repeticion(plan):
+    """Freno final: ningún render con narración repetida (Litros 2026-12-28)."""
+    toks=[]
+    for e in plan["escenas"]:
+        t=unicodedata.normalize("NFKD",e["narracion"].lower())
+        t="".join(c for c in t if not unicodedata.combining(c))
+        toks.append(set(re.findall(r"[a-z0-9]+",t)))
+    for i in range(len(toks)):
+        for j in range(i+1,len(toks)):
+            u=toks[i]|toks[j]; sim=len(toks[i]&toks[j])/len(u) if u else 1
+            if sim>=0.55:
+                raise SystemExit(f"RENDER FRENADO: escenas {i} y {j} repetidas sim={sim:.2f}")
+
 def generar(plan, salida_base):
+    _sin_repeticion(plan)
     destino = os.path.join(salida_base, plan["id"])
     trabajo = os.path.join(destino, "trabajo")
     assets = os.path.join(destino, "assets")
