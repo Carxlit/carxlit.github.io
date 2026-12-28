@@ -1,9 +1,4 @@
 {
-  "35159c7b221a407b:z8r2tdtns": {
-    "relevant": true,
-    "reason": "La imagen muestra a rescatistas ucranianos transportando a una víctima tras un bombardeo, lo cual se alinea con la cobertura de la tragedia en Zaporiyia.",
-    "at": "2026-11-17T11:28:45.047Z"
-  },
   "59eb26047b970c51:imdnpnx85": {
     "relevant": false,
     "reason": "Muestra a Donald Trump junto a Benjamin Netanyahu, lo cual no tiene relación con Nvidia ni con las acusaciones de espionaje chino.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra una calle típica de Potosí, Bolivia, lugar central del contexto sobre los extremos climáticos en el país.",
     "at": "2026-12-28T00:56:40.771Z"
+  },
+  "c0d73aea33950fdc:vhceaberm": {
+    "relevant": true,
+    "reason": "Muestra al presidente Javier Milei y miembros de su gobierno, referentes del oficialismo impulsor de la reforma.",
+    "at": "2026-12-28T01:53:02.579Z"
   }
 }

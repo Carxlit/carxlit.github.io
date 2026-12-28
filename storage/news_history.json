@@ -667,9 +667,38 @@
     "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
     "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcF9vUUYxbF8wRF9Tc1l0QUJPOERxWVlxcjRXTEtQTTB3c3RpMHB4a0NhS0F4bHZXSFFWRmF2R29VWllzcVpsN0N6cDhoZjA2R3M1eDU4bldxYWFaNXg5OHJYQThIcU9Ha3l3NHJuR2VlMXY3UGhmUW1HLXFBdm1wOHFTZmt6anBUNjJUQ1lnSFdkR2h5d1Bhbm1wQ2hmVHh1U0tubEJiZXJVdjY3LWRVNTlrSVBwUkJRR2I4eXI4U3M?oc=5",
-    "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+    "https://www.abc.es/internacional/eliminacion-primarias-argentina-acentua-division-obliga-rearmar-20261228021435-nt.html"
   ],
   "processedSignatures": [
+    {
+      "title": "CONGRESO ARGENTINO APRUEBA REFORMA ELECTORAL QUE ELIMINA LAS PRIMARIAS",
+      "normalizedTokens": [
+        "congreso",
+        "argentino",
+        "aprueba",
+        "reforma",
+        "electoral",
+        "elimina",
+        "primarias"
+      ],
+      "date": "2026-12-28T01:53:07.097Z"
+    },
+    {
+      "title": "La eliminación de las primarias en Argentina acentúa la división y obliga a rearmar el escenario político",
+      "normalizedTokens": [
+        "eliminacion",
+        "primarias",
+        "argentina",
+        "acentua",
+        "division",
+        "obliga",
+        "rearmar",
+        "escenario",
+        "politico"
+      ],
+      "date": "2026-12-28T01:53:07.094Z"
+    },
     {
       "title": "EXTREMOS CLIMÁTICOS EN BOLIVIA DEJAN AL MENOS 22 MUERTOS",
       "normalizedTokens": [
@@ -7570,35 +7599,6 @@
         "caribe"
       ],
       "date": "2026-12-07T02:17:04.307Z"
-    },
-    {
-      "title": "RUSIA DESPLEGARÍA UN ARMA NUCLEAR EN EL ESPACIO",
-      "normalizedTokens": [
-        "rusia",
-        "desplegaria",
-        "arma",
-        "nuclear",
-        "espacio"
-      ],
-      "date": "2026-12-07T01:06:44.193Z"
-    },
-    {
-      "title": "Rusia desplegaría un arma nuclear en el espacio capaz de provocar un apagón mundial, según medios internacionales",
-      "normalizedTokens": [
-        "rusia",
-        "desplegaria",
-        "arma",
-        "nuclear",
-        "espacio",
-        "capaz",
-        "provocar",
-        "apagon",
-        "mundial",
-        "segun",
-        "medios",
-        "internacionales"
-      ],
-      "date": "2026-12-07T01:06:44.190Z"
     }
   ]
 }
