@@ -1,193 +1,5 @@
 [
   {
-    "id": "queue-1797462408244-d8v05",
-    "news": {
-      "id": "fkkt6vh5k",
-      "originalUrl": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-      "originalTitle": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-      "sourceName": "Ars Technica",
-      "category": "TECNOLOGÍA & IA",
-      "urgencyScore": 88,
-      "headline": "TRUMP Y XI PACTAN COOPERACIÓN EN CHIPS TRAS CUMBRE",
-      "subHeadline": "Beijing asegura que Donald Trump ofreció exportar más semiconductores a China durante una cena privada en la cumbre del G20 en Miami, a pesar de la escasa claridad sobre la regulación de inteligencia artificial.",
-      "blindSpotAngle": "Mientras la atención mediática se concentra en el supuesto acuerdo comercial sobre semiconductores, el verdadero triunfo geopolítico de Beijing radica en haber logrado que Trump critique públicamente al liderazgo taiwanés de Lai Ching-te, abriendo una peligrosa brecha sobre la fiabilidad de Washington en el Indo-Pacífico.",
-      "facebookPost": "La narrativa oficial que llega desde Beijing tras la cumbre del G20 en Miami apunta a un entendimiento directo entre Donald Trump y Xi Jinping para relajar el suministro de semiconductores hacia territorio chino. Sin embargo, el comunicado de la agencia Xinhua evitó cuidadosamente cualquier mención a la prometida regulación de la inteligencia artificial y omitió la prórroga de la tregua comercial que vence el próximo 10 de enero.\n\nEl verdadero punto ciego no es el mercado de los microchips, sino el flanco geopolítico de Taiwán. Al alinearse con la retórica de Beijing contra el presidente taiwanés Lai Ching-te y silenciar los contrapesos institucionales de Washington, la diplomacia de alto nivel deja abiertas grietas profundas sobre la verdadera postura de Estados Unidos en el Pacífico.\n\n¿Hasta qué punto está dispuesto el ejecutivo estadounidense a sacrificar su credibilidad regional por acuerdos bilaterales de última hora con Beijing?\n\nFuente: Ars Technica\n\n#Tecnología #Geopolítica #PuntoCiego",
-      "telegramPost": "<b>TRUMP Y XI PACTAN COOPERACIÓN EN CHIPS TRAS CUMBRE</b>\n\n• <b>Qué ocurrió:</b> Xi Jinping y Donald Trump acordaron cooperar en materia de semiconductores durante una cena privada al margen de la cumbre del G20 en Miami, según informó la agencia estatal Xinhua.\n• <b>Por qué importa:</b> El anuncio de Beijing contrasta con el escrutinio del Congreso sobre el acceso ilegal a chips de Nvidia y omite la regulación de la inteligencia artificial, utilizando la reunión para validar su postura contra el liderazgo taiwanés.\n• <b>Qué sigue:</b> La expiración de la tregua comercial el 10 de enero y la posible ejecución de un paquete de venta de armas a Taipei por 14 mil millones de dólares pondrán a prueba la estabilidad de este nuevo entendimiento bilateral.",
-      "linkedInPost": "La reciente reunión entre Donald Trump y Xi Jinping en la cumbre del G20 de Miami introduce una nueva capa de incertidumbre en las cadenas de suministro globales de tecnología y en la estabilidad macroestratégica del Indo-Pacífico. La promesa de exportar más semiconductores a China, difundida unilateralmente por medios estatales chinos, choca directamente con el rigor regulatorio que el Congreso estadounidense intenta blindar tras los recientes escándalos en torno a Nvidia.\n\nPara los mercados y los inversores, el riesgo país y la fiabilidad regulatoria de Washington vuelven a quedar bajo escrutinio. La ausencia de garantías sobre la tregua comercial que expira el 10 de enero y el debilitamiento de la postura tradicional respecto a Taiwán reconfiguran el tablero de la alta tecnología y la seguridad nacional.\n\nFuente: Ars Technica\n\n#Tecnología #EconomíaGlobal #PuntoCiego",
-      "blueskyPost": "Beijing celebra un pacto de chips con Trump mientras silencia la regulación de IA y debilita el respaldo a Taiwán. ¿Giro estratégico o concesión a ciegas? #PuntoCiego #Tecnología",
-      "copies": {
-        "facebook": "La narrativa oficial que llega desde Beijing tras la cumbre del G20 en Miami apunta a un entendimiento directo entre Donald Trump y Xi Jinping para relajar el suministro de semiconductores hacia territorio chino. Sin embargo, el comunicado de la agencia Xinhua evitó cuidadosamente cualquier mención a la prometida regulación de la inteligencia artificial y omitió la prórroga de la tregua comercial que vence el próximo 10 de enero.\n\nEl verdadero punto ciego no es el mercado de los microchips, sino el flanco geopolítico de Taiwán. Al alinearse con la retórica de Beijing contra el presidente taiwanés Lai Ching-te y silenciar los contrapesos institucionales de Washington, la diplomacia de alto nivel deja abiertas grietas profundas sobre la verdadera postura de Estados Unidos en el Pacífico.\n\n¿Hasta qué punto está dispuesto el ejecutivo estadounidense a sacrificar su credibilidad regional por acuerdos bilaterales de última hora con Beijing?\n\n#Tecnología #Geopolítica #PuntoCiego",
-        "telegram": "<b>TRUMP Y XI PACTAN COOPERACIÓN EN CHIPS TRAS CUMBRE</b>\n\n• <b>Qué ocurrió:</b> Xi Jinping y Donald Trump acordaron cooperar en materia de semiconductores durante una cena privada al margen de la cumbre del G20 en Miami, según informó la agencia estatal Xinhua.\n• <b>Por qué importa:</b> El anuncio de Beijing contrasta con el escrutinio del Congreso sobre el acceso ilegal a chips de Nvidia y omite la regulación de la inteligencia artificial, utilizando la reunión para validar su postura contra el liderazgo taiwanés.\n• <b>Qué sigue:</b> La expiración de la tregua comercial el 10 de enero y la posible ejecución de un paquete de venta de armas a Taipei por 14 mil millones de dólares pondrán a prueba la estabilidad de este nuevo entendimiento bilateral.",
-        "bluesky": "Beijing celebra un pacto de chips con Trump mientras silencia la regulación de IA y debilita el respaldo a Taiwán. ¿Giro estratégico o concesión a ciegas? #PuntoCiego #Tecnología",
-        "linkedIn": "La reciente reunión entre Donald Trump y Xi Jinping en la cumbre del G20 de Miami introduce una nueva capa de incertidumbre en las cadenas de suministro globales de tecnología y en la estabilidad macroestratégica del Indo-Pacífico. La promesa de exportar más semiconductores a China, difundida unilateralmente por medios estatales chinos, choca directamente con el rigor regulatorio que el Congreso estadounidense intenta blindar tras los recientes escándalos en torno a Nvidia.\n\nPara los mercados y los inversores, el riesgo país y la fiabilidad regulatoria de Washington vuelven a quedar bajo escrutinio. La ausencia de garantías sobre la tregua comercial que expira el 10 de enero y el debilitamiento de la postura tradicional respecto a Taiwán reconfiguran el tablero de la alta tecnología y la seguridad nacional.\n\n#Tecnología #EconomíaGlobal #PuntoCiego"
-      },
-      "article": {
-        "slug": "cumbre-miami-reabre-disputa-tecnologica-geopolitica-yln1",
-        "title": "La cumbre de Miami reabre la disputa tecnológica y geopolítica entre Washington y Beijing",
-        "dek": "Un supuesto entendimiento sobre semiconductores anunciado por China deja al descubierto las tensiones soterradas en torno a Taiwán y el control de la inteligencia artificial.",
-        "keyFacts": [
-          "Xi Jinping y Donald Trump se reunieron en una cena privada al final de la cumbre del G20 en Miami.",
-          "La agencia estatal Xinhua afirmó que ambos mandatarios acordaron cooperar en el sector de los chips.",
-          "La tregua comercial entre Estados Unidos y China tiene previsto expirar el próximo 10 de enero.",
-          "El Congreso estadounidense mantiene abierto un escrutinio sobre el acceso a la tecnología de Nvidia."
-        ],
-        "sections": [
-          {
-            "heading": "Qué pasó",
-            "paragraphs": [
-              "Los presidentes Donald Trump y Xi Jinping mantuvieron un encuentro bilateral enmarcado en una cena privada al término de la cumbre del G20 celebrada en Miami. Según la agencia de noticias estatal Xinhua, ambos líderes alcanzaron un entendimiento para cooperar en el sector de los semiconductores con el objetivo de lograr beneficios mutuos.",
-              "La cita representó el cuarto encuentro del año entre los mandatarios de ambas potencias. No obstante, hasta el momento la administración estadounidense no ha publicado un comunicado oficial que corrobore los detalles específicos difundidos por los medios de comunicación estatales chinos."
-            ]
-          },
-          {
-            "heading": "El contexto",
-            "paragraphs": [
-              "El supuesto ofrecimiento de flexibilización en las exportaciones de chips llega en un momento de máxima tensión institucional en Washington. Recientemente, el Congreso estadounidense incrementó su fiscalización sobre los mecanismos de adquisición de componentes avanzados de Nvidia, tras investigaciones relacionadas con intermediarios que habrían facilitado el acceso a clientes en territorio chino.",
-              "Antes de la cena en Miami, el propio Trump había señalado que la inteligencia artificial y el establecimiento de salvaguardas tecnológicas formarían parte de la agenda oficial. Sin embargo, el informe emitido por Xinhua omitió cualquier referencia a la regulación de la inteligencia artificial o a la prórroga de la tregua comercial bilateral, la cual expira el próximo 10 de enero."
-            ]
-          },
-          {
-            "heading": "El punto ciego",
-            "paragraphs": [
-              "Más allá de la retórica sobre los semiconductores, el verdadero calado político del encuentro se trasladó al tablero de Taiwán. Xinhua indicó que Trump reafirmó que la política exterior estadounidense hacia la isla no ha variado, pero añadió que Washington no respalda las acciones del liderazgo taiwanés actual.",
-              "Beijing, que mantiene una postura beligerante contra el presidente Lai Ching-te y ha intensificado sus maniobras militares en el estrecho, interpreta estas declaraciones como un espaldarazo a su narrativa. Analistas internacionales advierten que este tipo de declaraciones unilaterales agudizan la percepción de imprevisibilidad y debilitan la confianza en los compromisos estratégicos de Estados Unidos en la región."
-            ]
-          },
-          {
-            "heading": "Quién gana y quién pierde",
-            "paragraphs": [
-              "En el terreno diplomático, la administración de Xi Jinping capitaliza la cumbre para consolidar su influencia sobre la narrativa pública y presionar a Washington para que paralice la venta de armamento a Taipei aprobada previamente en el Congreso por un monto de 14 mil millones de dólares.",
-              "Por su parte, los aliados regionales de Estados Unidos, particularmente Taiwán, asumen el costo de la ambigüedad discursiva de la Casa Blanca, mientras que los fabricantes de tecnología occidental observan con inquietud cómo los acuerdos políticos de última hora amenazan con socavar los controles de exportación diseñados para proteger la seguridad nacional."
-            ]
-          },
-          {
-            "heading": "Qué vigilar",
-            "paragraphs": [
-              "El tablero inmediato estará determinado por la expiración de la tregua comercial prevista para el 10 de enero y por la confirmación o negativa formal de la Casa Blanca respecto a los términos del acuerdo de semiconductores difundido por Beijing.",
-              "Asimismo, será clave observar la respuesta legislativa en el Congreso ante cualquier intento de flexibilizar los controles de exportación tecnológica y la evolución de la presión militar china en el estrecho de Taiwán."
-            ]
-          }
-        ],
-        "tags": [
-          "Semiconductores",
-          "G20",
-          "Taiwán",
-          "Nvidia",
-          "Comercio exterior"
-        ],
-        "sources": [
-          {
-            "name": "Ars Technica",
-            "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-            "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
-          },
-          {
-            "name": "Bloomberg.com",
-            "title": "China afirma que Trump prometió cooperar en materia de chips durante su cena con Xi",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRmhrOVVVUmJtWWhLV0hOVENoeVhfcm9YSmdUbDhLWUp2ZTNWM2lTcXdOOXlNNlZBU0Z5dThaZDZaTXg1VUJRUk4zSjBqd0pCaU8wWlpiTmpxcmRnb01pQWd5cXJGNUlvSHd1NC01d3BuZm0wYnJLaTQ3VERPRlNHNlFzMFJTWktJdl9hRHJIN0FhVi0yQnpkNVZFOTZaRGhyWVVDRngweHNURzcwd0lvVnJJNUFueUhuYXloUVFaaw?oc=5"
-          },
-          {
-            "name": "DW.com",
-            "title": "Trump dice que podría establecer límites a la Inteligencia Artificial si China lo hace",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVhwVTNheWVacTA3MGFCbzNIYndINV9VZDhPVlFYUHlQaDRycGt3NXYza0JmV0ZWVzNfelRDOUZZTGlUT3FVSWhGSE5DT01Wdi1VaDZ4UjNXUjNRUmhzQ3Ftenp6UlNvTlFTLTVfa2o1WERFWGRyTGlwTFpmYnNHOWhLUXA2dnVjNllMTWlvV1VtaGxZNHRjOHF5dzFsVF91ZENSWDFtU20xYmRs0gGsAUFVX3lxTE1GTFZDMlpoMk9FX0ItNDVLV1F6WmFPS3lRUWZJdlQ1QS1IenNfeHpaNEhjd1pHOG9VSUM4ZUFibE52SS1KQy1lc2M2b2dOWEhlZGRRR2pNd1E3bTVSZU5MWF9kaVlEQnQ0UU9TNkxkYWJWSUM2YXItSUtxNnVybUNFRFFwOXk3cTRUWEJfSHFEWGJBemNHZ3lXNzB0b0RlTzNWRFg0VzQweFMxdUo?oc=5"
-          },
-          {
-            "name": "Chicago Tribune",
-            "title": "Trump ofreció exportar más chips a China, según un comunicado oficial de Beijing",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmdPMUU0VHVqa3J3N2hjR25telhON24xZ3FwZEw3Q0I5VXNpWDR1ZWd6S0JMSGwybDhZbW4yNkZRZ3NjVHN5TDFQeTRWUFRQUnBUQmk5VEh6NFZKQVJDanVMa1I4a0ZKdHF5Rk05RUxOenhEbVhTbmtvZEU0aUJ5X3hFLVF2bnNUZTRJMy1NSEY4UEw3YXVUbklmSFR4Vk5aeVhES3RtMnFEQ0NGRlJMd0RFdlV1SGVHQl9r?oc=5"
-          },
-          {
-            "name": "La Nación",
-            "title": "China's Xi Jinping says Donald Trump told him the US could export more computing chips to China",
-            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUlZKaXdNWjNOS2F1b1N5TXJjdlJTcTBzbDR3YnVVbDByQ0piQzZIWUgzV1Y3MGpLbndvVzE0QVEwanFYVm5VR2xVTHVuRVB3eDd1OE5GSV9GRUNxSnRjUk5nQmgxeWZ2bEVWV0tLc2FzOHpYcDV4aF9zQ3d2akEtLUlhamItM25uR0JuRHNNbTB1Y256bXd5RU81Y3VrSGtBOUZaNkl0Yk9ud3BfXzY5ZmhHMWF3Y01tclNyMkEzZjRRa09oNjAwTGYwQ0FWb3NUTlNlVDVB?oc=5"
-          }
-        ],
-        "wordCount": 509
-      },
-      "videoScript": {
-        "hook": "China asegura que Trump prometió exportar más chips en el G20",
-        "beats": [
-          "La cumbre de Miami dejó un supuesto pacto tecnológico que Xinhua hizo público sin confirmación de Washington.",
-          "El acuerdo ignora la regulación de la inteligencia artificial y pone en pausa el futuro de la tregua comercial que vence el 10 de enero.",
-          "Lo que nadie dice es que al cuestionar al liderazgo de Taiwán se abre una brecha peligrosa en la fiabilidad de Estados Unidos."
-        ],
-        "close": "Lee el análisis completo en el enlace de nuestro perfil."
-      },
-      "rawImageUrl": "https://www.chicagotribune.com/wp-content/uploads/2026/12/G2_-CHIPS_64886.jpg?w=5355&#038;h=3570",
-      "sourceVideo": {
-        "provider": "youtube",
-        "id": "lS7Gun7tmmM",
-        "title": "China Says Trump Vowed to ‘Cooperate’ on Chips at G20",
-        "channel": "Bloomberg Television"
-      },
-      "status": "published",
-      "createdAt": "2026-12-16T23:06:44.056Z",
-      "cardImageUrl": "/news-cards/news-fkkt6vh5k-1797462404056.jpg",
-      "reelCoverUrl": "/news-cards/news-fkkt6vh5k-1797462406308-cover.jpg",
-      "instagramCardUrl": "/news-cards/news-fkkt6vh5k-1797462406869-ig.jpg",
-      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/cumbre-miami-reabre-disputa-tecnologica-geopolitica-yln1/",
-      "publishedAt": "2026-12-17T02:14:40.356Z"
-    },
-    "channels": {
-      "facebook": true,
-      "telegram": true,
-      "bluesky": true,
-      "linkedIn": false,
-      "instagram": true,
-      "facebookReel": true,
-      "mastodon": true,
-      "threads": true,
-      "youtube": true
-    },
-    "scheduledFor": "2026-12-17T02:14:00.000Z",
-    "status": "published",
-    "attempts": 1,
-    "maxAttempts": 3,
-    "createdAt": "2026-12-16T23:06:48.244Z",
-    "lastAttemptAt": "2026-12-17T02:14:15.355Z",
-    "results": {
-      "facebook": {
-        "success": true,
-        "postId": "122120516451532441",
-        "simulated": false
-      },
-      "telegram": {
-        "success": true,
-        "messageId": "584",
-        "simulated": false
-      },
-      "bluesky": {
-        "success": true,
-        "simulated": false,
-        "uri": "at://did:plc:yuuycuqoj4oddtxoqs7qprnq/app.bsky.feed.post/3n4tftopcgh2v"
-      },
-      "instagram": {
-        "success": false,
-        "skipped": true,
-        "error": "Estrategia IG: límite diario de 5 Reels alcanzado"
-      },
-      "facebookReel": {
-        "success": false,
-        "skipped": true,
-        "error": "Noticia sin video libre: solo post con imagen"
-      },
-      "mastodon": {
-        "success": true,
-        "url": "https://mastodon.social/@PuntoCiego/117799234288674788"
-      },
-      "threads": {
-        "success": true,
-        "postId": "18174429919476864"
-      },
-      "youtube": {
-        "success": false,
-        "skipped": true,
-        "error": "Noticia sin video libre: no se sube a YouTube"
-      }
-    },
-    "publishedAt": "2026-12-17T02:14:40.356Z"
-  },
-  {
     "id": "queue-1797465877788-vh7z8",
     "news": {
       "id": "pmzmw1h2n",
@@ -24311,12 +24123,13 @@
         "title": "Was the US strike on Cuba legal? Breaking down the law",
         "channel": "Al Jazeera English"
       },
-      "status": "pending",
+      "status": "published",
       "createdAt": "2026-12-29T01:07:04.021Z",
       "cardImageUrl": "/news-cards/news-ikwdfk9wd-1798506424021.jpg",
       "reelCoverUrl": "/news-cards/news-ikwdfk9wd-1798506424601-cover.jpg",
       "instagramCardUrl": "/news-cards/news-ikwdfk9wd-1798506425138-ig.jpg",
-      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/estados-unidos-ataca-objetivos-militares-cuba-ez9r/"
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/estados-unidos-ataca-objetivos-militares-cuba-ez9r/",
+      "publishedAt": "2026-12-29T11:13:15.428Z"
     },
     "channels": {
       "facebook": true,
@@ -24330,10 +24143,24 @@
       "youtube": true
     },
     "scheduledFor": "2026-12-29T11:13:00.000Z",
-    "status": "queued",
-    "attempts": 0,
+    "status": "published",
+    "attempts": 1,
     "maxAttempts": 3,
-    "createdAt": "2026-12-29T01:07:06.391Z"
+    "createdAt": "2026-12-29T01:07:06.391Z",
+    "lastAttemptAt": "2026-12-29T11:13:15.321Z",
+    "results": {
+      "instagram": {
+        "success": false,
+        "skipped": true,
+        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Espejo FB: Instagram no publicó (puerta IG)"
+      }
+    },
+    "publishedAt": "2026-12-29T11:13:15.428Z"
   },
   {
     "id": "queue-1798510503079-gnah1",
@@ -25208,5 +25035,153 @@
       }
     },
     "publishedAt": "2026-12-29T07:23:07.769Z"
+  },
+  {
+    "id": "queue-1798542795369-t5nmj",
+    "news": {
+      "id": "ikwdfk9wd",
+      "originalUrl": "https://www.japantimes.co.jp/news/2026/12/29/world/us-cuba-attack-legal/",
+      "originalTitle": "Is the U.S. attack on Cuba legal?",
+      "sourceName": "The Japan Times",
+      "category": "SOCIEDAD",
+      "urgencyScore": 94,
+      "headline": "ESTADOS UNIDOS EJECUTA ATAQUE MILITAR CONTRA OBJETIVOS EN CUBA",
+      "subHeadline": "El presidente Donald Trump justificó la ofensiva militar alegando que los drones y misiles destruidos podían alcanzar territorio estadounidense en minutos. Expertos en derecho internacional califican la acción como una violación de la soberanía caribeña, mientras el Congreso exige explicaciones en 48 horas.",
+      "blindSpotAngle": "El debate mediático concentrado en el plazo reglamentario de 48 horas para que la Casa Blanca informe al Congreso desvía la atención de la verdadera ruptura estratégica: la instauración de una doctrina de intervención preventiva unilateral en el Caribe. Al invocar la amenaza inminente de drones sin presentar pruebas multilaterales, la administración estadounidense erosiona las normas de legítima defensa del derecho internacional y sienta un antecedente de fuerza sobre la soberanía regional.",
+      "facebookPost": "La Casa Blanca ha dado un paso sin retorno en la dinámica de seguridad del Caribe. El presidente Donald Trump confirmó una acción militar directa contra territorio cubano con el argumento de neutralizar drones, misiles y torpedos que presuntamente amenazaban el tráfico marítimo y la seguridad de su país. Según la versión oficial de Washington, la capacidad operativa de estos artefactos permitía un impacto en costas estadounidenses en cuestión de minutos.\n\nSin embargo, la narrativa de la defensa preventiva encubre un problema jurídico y estratégico mayor. Diversos expertos en derecho internacional ya señalan que la incursión violó flagrantemente el principio de soberanía y las normas globales sobre el uso de la fuerza. En el plano interno, el Ejecutivo dispone de apenas 48 horas para justificar ante el Congreso un acto de guerra ejecutado al margen de la supervisión legislativa tradicional.\n\n¿Representa este ataque el retorno definitivo a las intervenciones unilaterales desmedidas en la región caribeña?\n\nFuente: The Japan Times\n\n📖 Análisis completo y fuentes en el primer comentario 👇\n\n#Sociedad #PuntoCiego #Cuba",
+      "telegramPost": "<b>ESTADOS UNIDOS EJECUTA ATAQUE MILITAR CONTRA OBJETIVOS EN CUBA</b>\n\n• <b>Qué ocurrió:</b> El presidente Donald Trump confirmó que las fuerzas armadas estadounidenses atacaron objetivos en Cuba para destruir misiles, drones y torpedos que, según la Casa Blanca, podían alcanzar Estados Unidos en minutos.\n• <b>Por qué importa:</b> Juristas internacionales advierten que la acción carece de cobertura legal bajo el derecho internacional y la Carta de la ONU. La maniobra vulnera la soberanía regional y elude el control previo del Congreso norteamericano.\n• <b>Qué sigue:</b> El Ejecutivo estadounidense debe rendir cuentas al Congreso en un plazo de 48 horas, mientras la diplomacia internacional evalúa el impacto de este precedente en la estabilidad del Caribe.",
+      "linkedInPost": "El reciente ataque de las fuerzas armadas de Estados Unidos contra infraestructura militar en Cuba abre una fase de severa incertidumbre para la estabilidad del hemisferio occidental. Más allá del argumento de la administración estadounidense sobre la neutralización de drones y torpedos con capacidad de alcance en minutos, el evento reconfigura las matrices de riesgo operacional y geopolítico en el Caribe.\n\nDesde la perspectiva del análisis estratégico, la incursión genera tres vectores de impacto crítico: en primer lugar, el estrés sobre los marcos normativos internacionales que regulan el uso de la fuerza; en segundo término, la fricción institucional en Washington provocada por el mandato de informe al Congreso en 48 horas bajo la ley de poderes de guerra; y finalmente, la alteración de las rutas de transporte marítimo y las primas de riesgo para el comercio transatlántico.\n\nLa respuesta de los mercados y de los actores multilaterales medirá si estamos ante un evento aislado o ante una recalibración doctrinaria del uso del poder militar en América Latina.\n\nFuente: The Japan Times\n\nAnálisis completo: https://puntociegoglobal.pages.dev/noticias/estados-unidos-ataca-objetivos-militares-cuba-ez9r/\n\n#Sociedad #PuntoCiego #RelacionesInternacionales",
+      "blueskyPost": "Estados Unidos ataca Cuba argumentando que sus drones amenazaban el país en minutos. Expertos señalan una grave violación del derecho internacional mientras el Congreso exige cuentas en 48 horas. #Sociedad #PuntoCiego",
+      "copies": {
+        "facebook": "La Casa Blanca ha dado un paso sin retorno en la dinámica de seguridad del Caribe. El presidente Donald Trump confirmó una acción militar directa contra territorio cubano con el argumento de neutralizar drones, misiles y torpedos que presuntamente amenazaban el tráfico marítimo y la seguridad de su país. Según la versión oficial de Washington, la capacidad operativa de estos artefactos permitía un impacto en costas estadounidenses en cuestión de minutos.\n\nSin embargo, la narrativa de la defensa preventiva encubre un problema jurídico y estratégico mayor. Diversos expertos en derecho internacional ya señalan que la incursión violó flagrantemente el principio de soberanía y las normas globales sobre el uso de la fuerza. En el plano interno, el Ejecutivo dispone de apenas 48 horas para justificar ante el Congreso un acto de guerra ejecutado al margen de la supervisión legislativa tradicional.\n\n¿Representa este ataque el retorno definitivo a las intervenciones unilaterales desmedidas en la región caribeña?\n\n#Sociedad #PuntoCiego #Cuba",
+        "telegram": "<b>ESTADOS UNIDOS EJECUTA ATAQUE MILITAR CONTRA OBJETIVOS EN CUBA</b>\n\n• <b>Qué ocurrió:</b> El presidente Donald Trump confirmó que las fuerzas armadas estadounidenses atacaron objetivos en Cuba para destruir misiles, drones y torpedos que, según la Casa Blanca, podían alcanzar Estados Unidos en minutos.\n• <b>Por qué importa:</b> Juristas internacionales advierten que la acción carece de cobertura legal bajo el derecho internacional y la Carta de la ONU. La maniobra vulnera la soberanía regional y elude el control previo del Congreso norteamericano.\n• <b>Qué sigue:</b> El Ejecutivo estadounidense debe rendir cuentas al Congreso en un plazo de 48 horas, mientras la diplomacia internacional evalúa el impacto de este precedente en la estabilidad del Caribe.",
+        "bluesky": "Estados Unidos ataca Cuba argumentando que sus drones amenazaban el país en minutos. Expertos señalan una grave violación del derecho internacional mientras el Congreso exige cuentas en 48 horas. #Sociedad #PuntoCiego",
+        "linkedIn": "El reciente ataque de las fuerzas armadas de Estados Unidos contra infraestructura militar en Cuba abre una fase de severa incertidumbre para la estabilidad del hemisferio occidental. Más allá del argumento de la administración estadounidense sobre la neutralización de drones y torpedos con capacidad de alcance en minutos, el evento reconfigura las matrices de riesgo operacional y geopolítico en el Caribe.\n\nDesde la perspectiva del análisis estratégico, la incursión genera tres vectores de impacto crítico: en primer lugar, el estrés sobre los marcos normativos internacionales que regulan el uso de la fuerza; en segundo término, la fricción institucional en Washington provocada por el mandato de informe al Congreso en 48 horas bajo la ley de poderes de guerra; y finalmente, la alteración de las rutas de transporte marítimo y las primas de riesgo para el comercio transatlántico.\n\nLa respuesta de los mercados y de los actores multilaterales medirá si estamos ante un evento aislado o ante una recalibración doctrinaria del uso del poder militar en América Latina.\n\n#Sociedad #PuntoCiego #RelacionesInternacionales"
+      },
+      "article": {
+        "slug": "estados-unidos-ataca-objetivos-militares-cuba-ez9r",
+        "title": "Estados Unidos ataca objetivos militares en Cuba e ignora el derecho internacional",
+        "dek": "Las fuerzas armadas norteamericanas destruyeron drones y misiles alegando una amenaza inminente a sus costas. El ataque abre una crisis constitucional en Washington y quiebra el marco legal internacional en el Caribe.",
+        "keyFacts": [
+          "Donald Trump confirmó la ejecución de ataques militares en territorio cubano para neutralizar drones, misiles y torpedos.",
+          "La Casa Blanca sostuvo que la tecnología militar cubana amenazaba a buques e instalaciones estadounidenses en cuestión de minutos.",
+          "El presidente de Estados Unidos cuenta con 48 horas para justificar la legalidad del ataque ante el Congreso de su país.",
+          "Expertos internacionales y juristas sostienen que la incursión violó el principio de soberanía y la Carta de la ONU.",
+          "Líderes internacionales como el español Alberto Núñez Feijóo hicieron un llamado a la moderación y al respeto a la legalidad vigente."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "El presidente de Estados Unidos, Donald Trump, confirmó públicamente que las fuerzas armadas de su país ejecutaron una operación militar en Cuba para destruir infraestructura bélica que incluía drones, misiles y torpedos. De acuerdo con el mandatario, la incursión armada tuvo como objetivo neutralizar capacidades operativas que representaban una amenaza directa e inminente contra ciudadanos, embarcaciones y el territorio estadounidense.",
+              "La justificación oficial difundida por la Casa Blanca sostiene que la velocidad de despliegue de los drones detectados permitiría alcanzar suelo norteamericano en un margen de tiempo medido en minutos. No obstante, la acción se ejecutó sin una declaración formal de guerra previa y sin la autorización explícita del Poder Legislativo estadounidense, lo que desencadenó un tenso escenario político y legal."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "La operación armada se inserta en un clima de renovada polarización entre Washington y el régimen de La Habana. Según reportó la cadena de noticias WGCU y el diario La Nación, la retórica del gobierno estadounidense sobre la vulnerabilidad de sus fronteras marítimas ha servido de catalizador para justificar incursiones unilaterales en el área del Caribe.",
+              "Por su parte, el marco legal estadounidense impone barreras específicas para el uso de la fuerza en el extranjero. Como detalló el portal Demócrata, el presidente cuenta con un plazo estricto de 48 horas para remitir un informe pormenorizado al Congreso, especificando las razones de seguridad nacional y la fundamentación jurídica que sostienen el despliegue bélico. La falta de consenso legislativo previo reaviva discusiones históricas sobre los límites constitucionales del Poder Ejecutivo en materia de actos de guerra."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "Mientras la atención pública se concentra en la disputada legalidad del informe presidencial de 48 horas, la dimensión crítica que la cobertura convencional omite es la redefinición unilateral del derecho a la legítima defensa preventiva. Invocando la existencia de armamento capaz de golpear en minutos, la administración estadounidense establece un umbral de intervención donde la sola presunción de capacidad militar justifica el uso de la fuerza contra un Estado soberano.",
+              "Este viraje metodológico desmantela los filtros de verificación multilateral exigidos por las Naciones Unidas. Al actuar de forma unilateral en el Caribe, Washington no solo esquiva los contrapesos normativos globales, sino que también sienta un precedente según el cual cualquier desarrollo tecnológico en la región puede ser catalogado como amenaza inminente para validar acciones punitivas inmediatas."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "En la balanza del poder geopolítico, la administración en Washington obtiene una victoria táctica interna al mostrar determinación militar frente a la opinión pública conservadora y proyectar fuerza incondicional en su esfera de influencia histórica. Sin embargo, pierde la arquitectura diplomática multilateral, que ve resentida su legitimidad ante la incapacidad de frenar acciones armadas no provocadas.",
+              "Cuba asume el costo directo del ataque en su infraestructura y soberanía, quedando expuesta a un aislamiento aún mayor y al riesgo de una escalada militar desproporcionada. Entre los actores internacionales, figuras como el líder político español Alberto Núñez Feijóo han pedido contención y respeto al derecho internacional, subrayando la necesidad de una transición pacífica pero advirtiendo que los ataques unilaterales comprometen la estabilidad democrática global."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "Los próximos días serán determinantes en dos frentes clave. En primer lugar, la recepción del informe presidencial en el Congreso de Estados Unidos dirimirá si la oposición democrática y sectores conservadores moderados imponen restricciones presupuestarias o legales a futuras operaciones en el Caribe.",
+              "En segundo lugar, se debe monitorear el despliegue naval en las rutas marítimas circundantes y las eventuales respuestas diplomáticas de aliados estratégicos de La Habana, factores que determinarán si el ataque responde a una incursión puntual o al inicio de una campaña amplia de presión militar."
+            ]
+          }
+        ],
+        "tags": [
+          "Estados Unidos",
+          "Cuba",
+          "Donald Trump",
+          "Geopolítica",
+          "Derecho Internacional",
+          "Congreso"
+        ],
+        "sources": [
+          {
+            "name": "The Japan Times",
+            "title": "Is the U.S. attack on Cuba legal?",
+            "url": "https://www.japantimes.co.jp/news/2026/12/29/world/us-cuba-attack-legal/"
+          },
+          {
+            "name": "Demócrata",
+            "title": "Is the US attack on Cuba illegal? What Trump must explain to Congress in 48 hours",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ3IwbzhTVmV6VFFwc1I4MzZRTGg5OFlGZ0pSQ0xnVlNRQkFtUk1ST2VyODNXaXo2My1CdFFacGtLcWYtbkowcU05dDFQSFBXRjN2WVRGVXpuN1E2RHpZUWFGMG42Y05QN0hXVW5PQWttRWkzczhBazBqVkllSVhFUS1JekRvMDY1MHRLaFhCd1pZY1VyREF1OWYtVHhZNDY3cTRBX0Y0aFpuSGRLOXV3WlA0SjZSNWtsMjNLUDBmVHLSAcYBQVVfeXFMTjZiM2YxejM5d0tEZnRpd1I3REFwaXBESDlPdGJmbzM1b1BGYjJRQWUwWlp2QXdjc3A2czN1czVNTDRjdHg5X1Mzc2ZZSTh5N2xWeXQ4N1dObG1TRzBpSzJrX0FvMXlpYU05OUhwUlQ1THEwNGhiT21rYmRnbG5jMHlKUWZCYl9XQ3EtcWZUd0lyY2lQZ0QzdkRnd014S0psSVpSb2hmS09nYUQ5SnhET0hwNkZza3d6dkZoRGV0a3VMb2k4cC1B?oc=5"
+          },
+          {
+            "name": "WGCU",
+            "title": "Trump justifies strikes on Cuba, claiming its drones could reach the US in 'minutes'",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNUhHTVhQTlV1bV93Q0VxV1NEM192SVhUVWc3YUMyVkFQY0NWSEVUMHV6eFZVZk1jU0Y3LXlybFBRblpCaVVlcGNYRmh0THA3aXVPVVZadVNJRldBbFF4Z2VVUEVWNUFmTmV6NVRBcUp5c0U5eXVZelYwalFGV09VT1VPVDEySGFRQ1JybU9zRmZ4dXlfVllScDJpUDJKeHRGbzNVSDEwaURCc2Q3eEh4bXpfN0lJRXVlR0JybTcwbWN0Z3gtTXE1YjFXVQ?oc=5"
+          },
+          {
+            "name": "La Nación",
+            "title": "Experts see US attack on Cuba as a violation of international law",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWklSRnVCb0VBSzJhcVU4cVZNS3hpX0JTcjg2N1phSjBlb0RheFNKckVzTVBsTjdfQjA5cTJ3SkUtNk1HdkZmU1J2aFVneURKb3c3dUp0ajdPRTFSQU40NmdFVlJsWWwyekxBektJcE5yc1FpOHRuVUVzaGIxRExpT0VWd2xhbzlEQV9HWmVYQ1U1bHNRM1JBUUIzc2lrLXlBaW1MZnppa0hjMi0yd3lZ?oc=5"
+          },
+          {
+            "name": "El Constitucional",
+            "title": "Feijóo calls for \"restraint and respect for International Law\" after Trump's attack and defends a \"peaceful transition\" toward a full democracy in Cuba",
+            "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOTWxyY25JeXlReTVlSGx2SjBORjhhYmQ1YXY2aUN6OC03Y1JnQk9hcGN1ZlM4cHBTQU9iNmRwejJYVmc1dWFtWUdPMVlKaWMtRkc2OGNXWVhNbHRoMlhPbks4akpXTGRwWHh3LWJIRnFCbm4xaGZ6VzhTVTZ0X0poaXV1azI5dy1PZFRrdUFrMFR5VEVXdThtM2M3NFZoNlFTWFRFOXZ0d0swVzhCUUxsOHZjUXV3T1lzaHVlcmpPYk9JM2R1S3Nlb3NOd21HVlFJbUZWZVlEbWExN3hleXRRZm9DVnV4QWR1UUxmQm4xenZSbnhhUzFGMld1TUZCV0FOVUMzWlVlNERYbFZXQW9XVXhJWjRTdG9hd1BkMEVoNWt0THltam1Z?oc=5"
+          }
+        ],
+        "wordCount": 624
+      },
+      "videoScript": {
+        "hook": "En 48 horas Trump debe justificar ataque contra Cuba",
+        "beats": [
+          "Donald Trump ordenó un ataque militar contra Cuba para destruir supuestos misiles y drones.",
+          "Washington alegó legítima defensa, pero juristas advierten una violación del derecho internacional.",
+          "La incursión sienta un peligroso precedente de intervención unilateral en el hemisferio occidental."
+        ],
+        "close": "Síguenos: cada noche, una cifra que no te contaron."
+      },
+      "rawImageUrl": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581554.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "rAC4fa8_IpQ",
+        "title": "Was the US strike on Cuba legal? Breaking down the law",
+        "channel": "Al Jazeera English"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-29T01:07:04.021Z",
+      "cardImageUrl": "/news-cards/news-ikwdfk9wd-1798506424021.jpg",
+      "reelCoverUrl": "/news-cards/news-ikwdfk9wd-1798506424601-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-ikwdfk9wd-1798506425138-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/estados-unidos-ataca-objetivos-militares-cuba-ez9r/"
+    },
+    "channels": {
+      "facebook": false,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": false
+    },
+    "scheduledFor": "2026-12-29T23:00:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-29T11:13:15.369Z",
+    "igDeferred": true
   }
 ]

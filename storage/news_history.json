@@ -687,6 +687,29 @@
   ],
   "processedSignatures": [
     {
+      "title": "ESTADOS UNIDOS EJECUTA ATAQUE MILITAR CONTRA OBJETIVOS EN CUBA",
+      "normalizedTokens": [
+        "estados",
+        "unidos",
+        "ejecuta",
+        "ataque",
+        "militar",
+        "objetivos",
+        "cuba"
+      ],
+      "date": "2026-12-29T11:13:15.397Z"
+    },
+    {
+      "title": "Is the U.S. attack on Cuba legal?",
+      "normalizedTokens": [
+        "the",
+        "attack",
+        "cuba",
+        "legal"
+      ],
+      "date": "2026-12-29T11:13:15.390Z"
+    },
+    {
       "title": "BOMBA CICLÓNICA DEJA CUATRO MUERTOS EN EE.UU.",
       "normalizedTokens": [
         "bomba",
@@ -7573,31 +7596,6 @@
         "gobierno"
       ],
       "date": "2026-12-08T12:38:29.094Z"
-    },
-    {
-      "title": "LA INTELIGENCIA ARTIFICIAL ENTRA EN LA INDUSTRIA ARMAMENTÍSTICA GLOBAL",
-      "normalizedTokens": [
-        "inteligencia",
-        "artificial",
-        "entra",
-        "industria",
-        "armamentistica",
-        "global"
-      ],
-      "date": "2026-12-08T11:10:26.949Z"
-    },
-    {
-      "title": "La IA entra al ranking de las 100 mayores empresas armamentísticas del mundo",
-      "normalizedTokens": [
-        "entra",
-        "ranking",
-        "100",
-        "mayores",
-        "empresas",
-        "armamentisticas",
-        "mundo"
-      ],
-      "date": "2026-12-08T11:10:26.946Z"
     }
   ]
 }
