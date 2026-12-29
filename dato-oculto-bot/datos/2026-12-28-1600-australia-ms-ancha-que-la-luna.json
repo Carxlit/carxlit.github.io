@@ -1,0 +1,394 @@
+{
+ "id": "2026-12-28-1600-australia-ms-ancha-que-la-luna",
+ "titulo": "Australia más ancha que la Luna",
+ "tema": "australia más ancha que la luna",
+ "categoria": "Geografía y mapas",
+ "guion_numero": 7,
+ "cifra_heroe": "4.000 km vs. 3.475 km",
+ "horario_bogota": "16:00",
+ "escenas": [
+  {
+   "narracion": "Australia se extiende casi cuatro mil kilómetros de oeste a este.",
+   "cortes": [
+    {
+     "broll_query": "Australia outback aerial",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "ANCHO LUNAR",
+       "color": "ambar"
+      },
+      {
+       "texto": "DATO ESPACIAL",
+       "color": "blanco"
+      }
+     ],
+     "cifra": "4.000 km vs. 3.475 km"
+    },
+    {
+     "broll_query": "full moon",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "ANCHO LUNAR",
+       "color": "ambar"
+      },
+      {
+       "texto": "DATO ESPACIAL",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 4000.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "La Luna mide tres mil cuatrocientos setenta y cinco de diámetro.",
+   "cortes": [
+    {
+     "broll_query": "Australia landscape",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "DIÁMETRO LUNAR",
+       "color": "ambar"
+      },
+      {
+       "texto": "COMPARACIÓN PLANETARIA",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 4000.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "Australia outback aerial",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "DIÁMETRO LUNAR",
+       "color": "ambar"
+      },
+      {
+       "texto": "COMPARACIÓN PLANETARIA",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 3475.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 4000.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "En ancho, un país le gana a la Luna por quinientos veinticinco kilómetros.",
+   "cortes": [
+    {
+     "broll_query": "full moon",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "SUPERFICIE LUNAR",
+       "color": "ambar"
+      },
+      {
+       "texto": "ANCHO AUSTRALIANO",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 3475.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 4000.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "Australia landscape",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "SUPERFICIE LUNAR",
+       "color": "ambar"
+      },
+      {
+       "texto": "ANCHO AUSTRALIANO",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    }
+   ]
+  },
+  {
+   "narracion": "En superficie total, Australia pierde de lejos contra la Luna.",
+   "cortes": [
+    {
+     "broll_query": "Australia outback aerial",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "TAMAÑO RELATIVO",
+       "color": "ambar"
+      },
+      {
+       "texto": "GEOGRAFÍA LUNAR",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    },
+    {
+     "broll_query": "full moon",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "TAMAÑO RELATIVO",
+       "color": "ambar"
+      },
+      {
+       "texto": "GEOGRAFÍA LUNAR",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "El ancho de un país supera el diámetro de un satélite natural.",
+   "cortes": [
+    {
+     "broll_query": "Australia landscape",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "SATÉLITE NATURAL",
+       "color": "ambar"
+      },
+      {
+       "texto": "ANCHO PLANETARIO",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "Australia outback aerial",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "SATÉLITE NATURAL",
+       "color": "ambar"
+      },
+      {
+       "texto": "ANCHO PLANETARIO",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 3475.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 4000.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Australia es más ancha que la Luna, un dato que sorprende a todos.",
+   "cortes": [
+    {
+     "broll_query": "full moon",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "SORPRESA GEOGRÁFICA",
+       "color": "ambar"
+      },
+      {
+       "texto": "DATO INCREÍBLE",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 3475.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 4000.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "Australia landscape",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "SORPRESA GEOGRÁFICA",
+       "color": "ambar"
+      },
+      {
+       "texto": "DATO INCREÍBLE",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "La Luna es un astro de gran tamaño, pero no en ancho.",
+   "cortes": [
+    {
+     "broll_query": "Australia outback aerial",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "ASTRO GIGANTE",
+       "color": "ambar"
+      },
+      {
+       "texto": "ANCHO LIMITADO",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "full moon",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "ASTRO GIGANTE",
+       "color": "ambar"
+      },
+      {
+       "texto": "ANCHO LIMITADO",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Síguenos: mañana, otra cifra que no viste.",
+   "cortes": [
+    {
+     "broll_query": "Australia landscape",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "SÍGUENOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "MAÑANA",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "Australia outback aerial",
+     "chart": "cierre",
+     "titulo": [
+      {
+       "texto": "SÍGUENOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "MAÑANA",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption_ig": "Un dato que te dejará sin palabras. Australia es más ancha que la Luna. ¿Lo sabías?",
+ "caption_fb": "Australia es más ancha que la Luna. Un dato increíble que demuestra que la geografía tiene secretos asombrosos.",
+ "pregunta": "¿Sabías que Australia es más ancha que la Luna?",
+ "primer_comentario": "¿Sabías que Australia es más ancha que la Luna? 👁️ Mañana, otra cifra que no viste.",
+ "portada_titulo": [
+  {
+   "texto": "AUSTRALIA MÁS ANCHA QUE ",
+   "color": "blanco"
+  },
+  {
+   "texto": "UN DATO QUE CAMBIARÁ TU ",
+   "color": "ambar"
+  },
+  {
+   "texto": "SÍGUENOS PARA MÁS CURIOS",
+   "color": "blanco"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Tidumi",
+   "url": "https://tidumi.app/es/blog/es-australia-mas-ancha-que-la-luna/"
+  }
+ ],
+ "hashtags": [
+  "#DatoOculto",
+  "#DatosCuriosos",
+  "#SabiasQue",
+  "#Ciencia"
+ ]
+}

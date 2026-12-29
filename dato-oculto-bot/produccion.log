@@ -31,3 +31,7 @@
 2026-12-28T12:45:14-05:00 IG contenedor no rescatable intento 1: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
 2026-12-28T12:46:29-05:00 publicado 2026-12-28-0730-7-200-litros-al-da {"instagram": "https://www.instagram.com/reel/DhgEgYEBNH4/", "facebook": "https://www.facebook.com/reel/1546220394061668/"}
 2026-12-28T17:53:02-05:00 franja 07:30 ya publicada hoy: 2026-12-28-0730-7-200-litros-al-da
+2026-12-28T22:35:59-05:00 GLM glm-4.7-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-28T22:36:03-05:00 GLM glm-4.7-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-28T22:40:02-05:00 producido 2026-12-28-1600-australia-ms-ancha-que-la-luna modelo=glm-4.5-flash dur=36.5s
+2026-12-28T22:40:45-05:00 publicado 2026-12-28-1600-australia-ms-ancha-que-la-luna {"instagram": "https://www.instagram.com/reel/DhhIhaBtKmF/", "facebook": "https://www.facebook.com/reel/1365642338984300/"}

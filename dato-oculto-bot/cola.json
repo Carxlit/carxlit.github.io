@@ -246,6 +246,38 @@
     "fb_video_id": "1546220394061668"
    },
    "fecha_publicada": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-1600-australia-ms-ancha-que-la-luna",
+   "fecha": "2026-12-28",
+   "hora_bogota": "16:00",
+   "estado": "published",
+   "titulo": "Australia más ancha que la Luna",
+   "categoria": "Geografía y mapas",
+   "guion_numero": 7,
+   "cifra_heroe": "4.000 km vs. 3.475 km",
+   "duracion_s": 36.5,
+   "modelo": "glm-4.5-flash",
+   "huella": "b9aed509a6ab8a18",
+   "archivos": {
+    "video": "salida/2026-12-28-1600-australia-ms-ancha-que-la-luna/video.mp4",
+    "portada": "salida/2026-12-28-1600-australia-ms-ancha-que-la-luna/portada.jpg",
+    "caption_ig_publicar": "salida/2026-12-28-1600-australia-ms-ancha-que-la-luna/caption-ig-publicar.txt",
+    "caption_fb_publicar": "salida/2026-12-28-1600-australia-ms-ancha-que-la-luna/caption-fb-publicar.txt",
+    "primer_comentario_fb_publicar": "salida/2026-12-28-1600-australia-ms-ancha-que-la-luna/primer-comentario-fb-publicar.txt",
+    "registro_derechos": "salida/2026-12-28-1600-australia-ms-ancha-que-la-luna/registro-derechos.md"
+   },
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DhhIhaBtKmF/",
+    "facebook": "https://www.facebook.com/reel/1365642338984300/"
+   },
+   "progreso_graph": {
+    "ig_container": "18118892947992777",
+    "ig_media_id": "18100905242150474",
+    "ig_comentario": "",
+    "fb_video_id": "1365642338984300"
+   },
+   "fecha_publicada": "2026-12-28"
   }
  ]
 }
