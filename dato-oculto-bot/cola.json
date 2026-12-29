@@ -278,6 +278,38 @@
     "fb_video_id": "1365642338984300"
    },
    "fecha_publicada": "2026-12-28"
+  },
+  {
+   "id": "2026-12-29-1930-dos-metros-en-cada-clula",
+   "fecha": "2026-12-29",
+   "hora_bogota": "19:30",
+   "estado": "published",
+   "titulo": "Dos metros en cada célula",
+   "categoria": "Cuerpo humano",
+   "guion_numero": 3,
+   "cifra_heroe": "2 metros en 10 micrómetros",
+   "duracion_s": 36.8,
+   "modelo": "glm-4.5-flash",
+   "huella": "9b524df8ef480eb1",
+   "archivos": {
+    "video": "salida/2026-12-29-1930-dos-metros-en-cada-clula/video.mp4",
+    "portada": "salida/2026-12-29-1930-dos-metros-en-cada-clula/portada.jpg",
+    "caption_ig_publicar": "salida/2026-12-29-1930-dos-metros-en-cada-clula/caption-ig-publicar.txt",
+    "caption_fb_publicar": "salida/2026-12-29-1930-dos-metros-en-cada-clula/caption-fb-publicar.txt",
+    "primer_comentario_fb_publicar": "salida/2026-12-29-1930-dos-metros-en-cada-clula/primer-comentario-fb-publicar.txt",
+    "registro_derechos": "salida/2026-12-29-1930-dos-metros-en-cada-clula/registro-derechos.md"
+   },
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DhhkBRZhmxS/",
+    "facebook": "https://www.facebook.com/reel/1222229217416794/"
+   },
+   "progreso_graph": {
+    "ig_container": "18118934002992777",
+    "ig_media_id": "18126720748976893",
+    "ig_comentario": "",
+    "fb_video_id": "1222229217416794"
+   },
+   "fecha_publicada": "2026-12-29"
   }
  ]
 }

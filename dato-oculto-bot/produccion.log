@@ -35,3 +35,8 @@
 2026-12-28T22:36:03-05:00 GLM glm-4.7-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
 2026-12-28T22:40:02-05:00 producido 2026-12-28-1600-australia-ms-ancha-que-la-luna modelo=glm-4.5-flash dur=36.5s
 2026-12-28T22:40:45-05:00 publicado 2026-12-28-1600-australia-ms-ancha-que-la-luna {"instagram": "https://www.instagram.com/reel/DhhIhaBtKmF/", "facebook": "https://www.facebook.com/reel/1365642338984300/"}
+2026-12-29T02:36:32-05:00 GLM glm-4.7-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-29T02:36:37-05:00 GLM glm-4.7-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-29T02:36:41-05:00 GLM glm-4.5-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-29T02:40:19-05:00 producido 2026-12-29-1930-dos-metros-en-cada-clula modelo=glm-4.5-flash dur=36.8s
+2026-12-29T02:41:04-05:00 publicado 2026-12-29-1930-dos-metros-en-cada-clula {"instagram": "https://www.instagram.com/reel/DhhkBRZhmxS/", "facebook": "https://www.facebook.com/reel/1222229217416794/"}

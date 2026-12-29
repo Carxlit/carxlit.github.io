@@ -1,0 +1,394 @@
+{
+ "id": "2026-12-29-1930-dos-metros-en-cada-clula",
+ "titulo": "Dos metros en cada célula",
+ "tema": "dos metros en cada célula",
+ "categoria": "Cuerpo humano",
+ "guion_numero": 3,
+ "cifra_heroe": "2 metros en 10 micrómetros",
+ "horario_bogota": "19:30",
+ "escenas": [
+  {
+   "narracion": "¿Sabías que en cada célula de tu cuerpo hay dos metros de ADN?",
+   "cortes": [
+    {
+     "broll_query": "DNA double helix",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "ADN GIGANTE",
+       "color": "ambar"
+      },
+      {
+       "texto": "CÉLULA MINÚSCULA",
+       "color": "blanco"
+      }
+     ],
+     "cifra": "2 metros en 10 micrómetr"
+    },
+    {
+     "broll_query": "cell nucleus microscope",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "ADN GIGANTE",
+       "color": "ambar"
+      },
+      {
+       "texto": "CÉLULA MINÚSCULA",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 10.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Esa enorme longitud se guarda en un núcleo de solo diez micrómetros.",
+   "cortes": [
+    {
+     "broll_query": "chromosome",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "EMPAQUETADO GENÉTICO",
+       "color": "ambar"
+      },
+      {
+       "texto": "DOBLE HÉLICE",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 10.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "DNA double helix",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "EMPAQUETADO GENÉTICO",
+       "color": "ambar"
+      },
+      {
+       "texto": "DOBLE HÉLICE",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 2.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 10.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Si estiraras todo el ADN de tu cuerpo, llegaría a la luna y vuelta.",
+   "cortes": [
+    {
+     "broll_query": "cell nucleus microscope",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "VIAJE LUNAR",
+       "color": "ambar"
+      },
+      {
+       "texto": "CIFRA CÓSMICA",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 2.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 10.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "chromosome",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "VIAJE LUNAR",
+       "color": "ambar"
+      },
+      {
+       "texto": "CIFRA CÓSMICA",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    }
+   ]
+  },
+  {
+   "narracion": "El ADN se enrolla sobre sí mismo para caber en un espacio ínfimo.",
+   "cortes": [
+    {
+     "broll_query": "DNA double helix",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "ESTRUCTURA COMPACTA",
+       "color": "ambar"
+      },
+      {
+       "texto": "DOBLE ESPIRAL",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    },
+    {
+     "broll_query": "cell nucleus microscope",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "ESTRUCTURA COMPACTA",
+       "color": "ambar"
+      },
+      {
+       "texto": "DOBLE ESPIRAL",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Cada célula contiene información de dos metros de longitud genética.",
+   "cortes": [
+    {
+     "broll_query": "chromosome",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "BIBLIOTECA VIVA",
+       "color": "ambar"
+      },
+      {
+       "texto": "CÓDIGO GENÉTICO",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "DNA double helix",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "BIBLIOTECA VIVA",
+       "color": "ambar"
+      },
+      {
+       "texto": "CÓDIGO GENÉTICO",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 2.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 10.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Diez micrómetros es el diámetro de ese núcleo tan ordenado.",
+   "cortes": [
+    {
+     "broll_query": "cell nucleus microscope",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "NÚCLEO ORDENADO",
+       "color": "ambar"
+      },
+      {
+       "texto": "MICROCOSMOS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 2.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 10.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "chromosome",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "NÚCLEO ORDENADO",
+       "color": "ambar"
+      },
+      {
+       "texto": "MICROCOSMOS",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "La increíble longitud del ADN se debe a su estructura de doble hélice.",
+   "cortes": [
+    {
+     "broll_query": "DNA double helix",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "HÉLICE INFINITA",
+       "color": "ambar"
+      },
+      {
+       "texto": "MOLÉCULA VIVA",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "cell nucleus microscope",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "HÉLICE INFINITA",
+       "color": "ambar"
+      },
+      {
+       "texto": "MOLÉCULA VIVA",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Síguenos: mañana, otra cifra que no viste.",
+   "cortes": [
+    {
+     "broll_query": "chromosome",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "SÍGUENOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "MAÑANA",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "DNA double helix",
+     "chart": "cierre",
+     "titulo": [
+      {
+       "texto": "SÍGUENOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "MAÑANA",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption_ig": "Dos metros escondidos en cada célula tuya. Una cifra que redefine lo que significa pequeño.",
+ "caption_fb": "El ADN de una sola célula humana mide dos metros, pero se guarda en un núcleo de solo diez micrómetros. Descubre cómo es posible.",
+ "pregunta": "¿Sabías que el ADN de una célula humana mide dos metros?",
+ "primer_comentario": "¿Sabías que el ADN de una célula humana mide dos metros? 👁️ Mañana, otra cifra que no viste.",
+ "portada_titulo": [
+  {
+   "texto": "DOS METROS EN CADA CÉLUL",
+   "color": "blanco"
+  },
+  {
+   "texto": "EL ADN QUE NO VES",
+   "color": "ambar"
+  },
+  {
+   "texto": "CIENTÍFICO Y FASCINANTE",
+   "color": "blanco"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Ojo Científico",
+   "url": "https://Ojocientifico.Com/cuanto-mide-el-adn-de-una-celula/"
+  }
+ ],
+ "hashtags": [
+  "#DatoOculto",
+  "#DatosCuriosos",
+  "#SabiasQue",
+  "#Ciencia"
+ ]
+}
