@@ -65,5 +65,16 @@
     "license": "Dominio público (gobierno de EE. UU.)",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Wyoming_Red_Canyon_wildfire-_2025_Year_in_Review_(SVS5601_-_event001-RED_CANYON_Wildfire_Hot_Springs_Wyoming-FireMonitorGEOSAQ-20250824).webm",
     "query": "wildfire"
+  },
+  {
+    "key": "wikimedia:153470483",
+    "newsId": "v695aidjo",
+    "usedAt": "2026-12-29T06:33:55.273Z",
+    "provider": "wikimedia",
+    "title": "Water Cycle Extremes- Droughts and Pluvials (SVS5392)",
+    "author": "NASA's Scientific Visualization Studio - NASA/GSFC/Mark SubbaRao, NASA/GSFC/Greg",
+    "license": "Dominio público (gobierno de EE. UU.)",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Water_Cycle_Extremes-_Droughts_and_Pluvials_(SVS5392).webm",
+    "query": "drought"
   }
 ]
