@@ -1,5 +1,87 @@
 [
   {
+    "slug": "persona-muere-tras-tiroteo-gurdwara-california-kmsx",
+    "path": "noticias/persona-muere-tras-tiroteo-gurdwara-california-kmsx/",
+    "title": "Una persona muere tras tiroteo en gurdwara de California durante conmemoración",
+    "headline": "UN MUERTO Y HERIDOS EN TIROTEO EN GURDWARA DE CALIFORNIA",
+    "dek": "Un fallecido y varios heridos dejó un tiroteo en un templo sij en California, un suceso que las autoridades atribuyen a una disputa interna mientras descartan motivaciones de odio religioso.",
+    "category": "SEGURIDAD",
+    "sourceName": "The Hindu",
+    "image": "img/persona-muere-tras-tiroteo-gurdwara-california-kmsx.jpg",
+    "photo": "img/persona-muere-tras-tiroteo-gurdwara-california-kmsx-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "Ic60lPa5kkw",
+      "title": "Muere una víctima del tiroteo en el templo sij de California | Última hora",
+      "channel": "Noticias de Hoy en Español"
+    },
+    "publishedAt": "2026-12-29T03:11:35.989Z",
+    "article": {
+      "slug": "persona-muere-tras-tiroteo-gurdwara-california-kmsx",
+      "title": "Una persona muere tras tiroteo en gurdwara de California durante conmemoración",
+      "dek": "Un fallecido y varios heridos dejó un tiroteo en un templo sij en California, un suceso que las autoridades atribuyen a una disputa interna mientras descartan motivaciones de odio religioso.",
+      "keyFacts": [
+        "Una persona murió tras el tiroteo registrado el domingo en el gurdwara Sri Guru Hargobind Sahib Ji en French Camp, California.",
+        "Seis personas fueron hospitalizadas inicialmente tras el incidente ocurrido en el condado de San Joaquin.",
+        "La policía local confirmó que hubo una confrontación previa en el lugar que no fue reportada a las autoridades.",
+        "La portavoz de la Oficina del Sheriff, Heather Brent, indicó que no hay indicios de que se tratara de un acto de sesgo o de odio religioso."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Una persona hospitalizada tras un tiroteo en un gurdwara en el norte de California sucumbió a sus heridas, según confirmaron las autoridades policiales. El incidente ocurrió en el templo Gurdwara Sri Guru Hargobind Sahib Ji, situado en Manthey Road, en la localidad de French Camp, dentro del condado de San Joaquin.",
+            "El ataque se produjo el domingo durante el último día de una conmemoración de una semana conocida como la Semana Shaheedi, evento que congregaba a cientos de asistentes a 130 kilómetros al este de San Francisco."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Las autoridades informaron que seis personas ingresaron al hospital tras el tiroteo, de las cuales una falleció. Los investigadores señalaron que detectaron una altercatuación ocurrida horas antes en el mismo recinto, un enfrentamiento que no había sido reportado a la policía en el momento en que sucedió.",
+            "Heather Brent, portavoz de la Oficina del Sheriff del Condado de San Joaquin, declaró que no existen indicios de que el tiroteo constituya un acto de intolerancia o que la comunidad sij fuera deliberadamente atacada por motivos religiosos. Una persona detenida inicialmente en relación con los hechos fue puesta en libertad posteriormente, sin que las autoridades esclarecieran los motivos de su retención o liberación."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Si bien la policía insiste en catalogar el hecho como un incidente aislado sin tintes de odio, la narrativa oficial tiende a minimizar la persistencia de episodios violentos en torno a recintos religiosos de la región. En el Valle Central de California se han registrado incidentes previos en templos sijs, algunos de los cuales estuvieron vinculados a disputas entre bandas rivales en lugar de delitos de odio declarados.",
+            "La falta de detalles sobre las lesiones de los cinco hombres restantes y la opacidad en torno a la persona liberada dejan vacíos operativos sobre la seguridad real en estos espacios comunitarios, donde la proliferación de armas de fuego agrava cualquier disputa menor."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el plano institucional, las agencias de seguridad evitan escalar la tensión social al descartar rápidamente el móvil de odio, protegiendo la estabilidad local ante posibles reacciones comunitarias.",
+            "Por otro lado, la comunidad sij local y los feligreses pierden espacios seguros de congregación, enfrentando un clima de vulnerabilidad persistente que exige mayores inversiones en protección y protocolos de prevención de conflictos internos."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los avances en la investigación del Departamento del Sheriff del Condado de San Joaquin para esclarecer la identidad de los involucrados en la riña previa y el paradero de los responsables directos del tiroteo.",
+            "Las medidas adicionales que adopten las organizaciones de la diáspora sij en Estados Unidos para blindar sus centros de culto frente a episodios de violencia armada interna y externa."
+          ]
+        }
+      ],
+      "tags": [
+        "Seguridad",
+        "California",
+        "Tiroteo",
+        "Comunidad Sij",
+        "Punto Ciego"
+      ],
+      "sources": [
+        {
+          "name": "The Hindu",
+          "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
+          "url": "https://www.thehindu.com/news/international/california-sikh-gurudwara-shooting-death-police-updates/article71867279.ece"
+        }
+      ],
+      "wordCount": 464
+    },
+    "blindSpot": "La rápida catalogación oficial como un incidente aislado minimiza un trasfondo de violencia armada y tensiones comunitarias previas en el Valle Central de California, donde templos sij han sido escenarios recurrentes de disputas armadas y rivalidades locales."
+  },
+  {
     "slug": "estados-unidos-bombardea-cuba-cazas-f35-5q9l",
     "path": "noticias/estados-unidos-bombardea-cuba-cazas-f35-5q9l/",
     "title": "Estados Unidos bombardea Cuba con cazas F35 y rompe nexos diplomáticos",

@@ -678,9 +678,38 @@
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSloxRGwtUnRORlVFeUU0aXJKNkdzV3pDQVpuNm84Z18xSTlfQVRlb2Z2dzVxWmwzNVpZdEY5aUx2bDM1OFlIbEZ3THZjQ3Y1V0g5LThGMU9NQTRIMkF6cGlaRGdXaEh3QkxVdEU1ZXhQYklqdjVaQWJDejVaaXd4djJqdzI1bVM1ZHVpbGFPZ2Eyc094eFQ4SE1qcFB4Z1dndU5hd3JOVlhtck1rN0pycTItTnMzTE9hTGtON09uTWxNUdIBxwFBVV95cUxQVlNweWI4Q3VGcXRnVm56NU1kem9aUTRHY1NfVzdQS2h6WWxrM1Via2JnWVdmbm03UldQeFF6TDFNejVxenAyeWl1Q3FycVF5N29oRnF5eEpRWWpSbVBzRVMzMGMtWDNUZHZCNGs5QnJXS2liM0xpYUdFaXlPbU9ZOVFiM0taX1FWc0dfVjFaek5USjdoWTRlbndFcmlyMnVJeXY3cWNxaTUxU1RsRi13dEVDSThKUGVtdlh4ZkR0T1ZDa0pmeDU0?oc=5",
     "https://elpais.com/us/2026-12-28/las-actas-de-la-fed-las-ultimas-pistas-del-banco-de-cara-a-un-2027-bajo-la-persistente-presion-de-trump.html",
     "https://www.japantimes.co.jp/news/2026/12/29/world/us-cuba-attack-legal/",
-    "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+    "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+    "https://www.thehindu.com/news/international/california-sikh-gurudwara-shooting-death-police-updates/article71867279.ece"
   ],
   "processedSignatures": [
+    {
+      "title": "UN MUERTO Y HERIDOS EN TIROTEO EN GURDWARA DE CALIFORNIA",
+      "normalizedTokens": [
+        "muerto",
+        "heridos",
+        "tiroteo",
+        "gurdwara",
+        "california"
+      ],
+      "date": "2026-12-29T03:11:36.204Z"
+    },
+    {
+      "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
+      "normalizedTokens": [
+        "one",
+        "dead",
+        "california",
+        "gurdwara",
+        "shooting",
+        "police",
+        "say",
+        "altercation",
+        "hours",
+        "before",
+        "attack"
+      ],
+      "date": "2026-12-29T03:11:36.202Z"
+    },
     {
       "title": "ESTADOS UNIDOS BOMBARDEA CUBA Y AMENAZA CON CAMBIO DE RÉGIMEN",
       "normalizedTokens": [
@@ -7565,33 +7594,6 @@
         "dead"
       ],
       "date": "2026-12-08T07:16:55.677Z"
-    },
-    {
-      "title": "HERNÁNDEZ DE COS AFRONTA AUDIENCIA CLAVE PARA PRESIDIR EL BCE",
-      "normalizedTokens": [
-        "hernandez",
-        "cos",
-        "afronta",
-        "audiencia",
-        "clave",
-        "presidir",
-        "bce"
-      ],
-      "date": "2026-12-08T02:57:57.798Z"
-    },
-    {
-      "title": "Hernández de Cos afronta su primer examen para convertirse en presidente del BCE",
-      "normalizedTokens": [
-        "hernandez",
-        "cos",
-        "afronta",
-        "primer",
-        "examen",
-        "convertirse",
-        "presidente",
-        "bce"
-      ],
-      "date": "2026-12-08T02:57:57.796Z"
     }
   ]
 }
