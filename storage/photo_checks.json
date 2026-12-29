@@ -1,19 +1,4 @@
 {
-  "b172033dc79d29d5:gizif95gd": {
-    "relevant": true,
-    "reason": "La imagen muestra a Galia Borja, subgobernadora de Banxico, quien es la protagonista de la noticia sobre la postura de cautela monetaria.",
-    "at": "2026-11-17T19:05:28.679Z"
-  },
-  "26baa21a66d7f7c4:7hur51i3b": {
-    "relevant": true,
-    "reason": "La sudadera del hombre lleva impreso el logotipo de Hugging Face, la plataforma mencionada en el titular.",
-    "at": "2026-11-17T20:38:38.880Z"
-  },
-  "8e8caf257e2fdcea:0blryk6qh": {
-    "relevant": true,
-    "reason": "Muestra una pantalla de CNBC con la cotización bursátil de NVIDIA y una noticia sobre Jensen Huang.",
-    "at": "2026-11-17T22:20:30.314Z"
-  },
   "2b21c5a6ae2ce673:xih77fx0o": {
     "relevant": true,
     "reason": "La imagen de cámara de seguridad muestra el momento del impacto del avión en la región siberiana.",
@@ -2498,5 +2483,20 @@
     "relevant": true,
     "reason": "Muestra a Sheikh Hasina, la protagonista central de la noticia sobre su posible retorno.",
     "at": "2026-12-28T23:20:36.317Z"
+  },
+  "0d24bff6205305d0:xhduvdmoj": {
+    "relevant": false,
+    "reason": "La imagen no muestra a Donald Trump ni a un símbolo o figura principal reconocible de la Reserva Federal.",
+    "at": "2026-12-29T00:54:46.890Z"
+  },
+  "3c8d33d9090b4e45:xhduvdmoj": {
+    "relevant": false,
+    "reason": "La imagen no muestra a Donald Trump ni elementos representativos de la Reserva Federal (Fed).",
+    "at": "2026-12-29T00:55:09.933Z"
+  },
+  "ba0e102927bcdf85:xhduvdmoj": {
+    "relevant": true,
+    "reason": "Muestra a Donald Trump, el protagonista principal del titular, en un acto oficial junto a banderas de Estados Unidos.",
+    "at": "2026-12-29T00:55:30.695Z"
   }
 }

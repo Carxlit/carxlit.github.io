@@ -675,9 +675,36 @@
     "https://www.europapress.es/internacional/noticia-partido-sheij-hasina-denuncia-menos-muerto-marcha-apoyo-antes-regreso-bangladesh-20261228053640.html",
     "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSloxRGwtUnRORlVFeUU0aXJKNkdzV3pDQVpuNm84Z18xSTlfQVRlb2Z2dzVxWmwzNVpZdEY5aUx2bDM1OFlIbEZ3THZjQ3Y1V0g5LThGMU9NQTRIMkF6cGlaRGdXaEh3QkxVdEU1ZXhQYklqdjVaQWJDejVaaXd4djJqdzI1bVM1ZHVpbGFPZ2Eyc094eFQ4SE1qcFB4Z1dndU5hd3JOVlhtck1rN0pycTItTnMzTE9hTGtON09uTWxNUdIBxwFBVV95cUxQVlNweWI4Q3VGcXRnVm56NU1kem9aUTRHY1NfVzdQS2h6WWxrM1Via2JnWVdmbm03UldQeFF6TDFNejVxenAyeWl1Q3FycVF5N29oRnF5eEpRWWpSbVBzRVMzMGMtWDNUZHZCNGs5QnJXS2liM0xpYUdFaXlPbU9ZOVFiM0taX1FWc0dfVjFaek5USjdoWTRlbndFcmlyMnVJeXY3cWNxaTUxU1RsRi13dEVDSThKUGVtdlh4ZkR0T1ZDa0pmeDU0?oc=5"
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSloxRGwtUnRORlVFeUU0aXJKNkdzV3pDQVpuNm84Z18xSTlfQVRlb2Z2dzVxWmwzNVpZdEY5aUx2bDM1OFlIbEZ3THZjQ3Y1V0g5LThGMU9NQTRIMkF6cGlaRGdXaEh3QkxVdEU1ZXhQYklqdjVaQWJDejVaaXd4djJqdzI1bVM1ZHVpbGFPZ2Eyc094eFQ4SE1qcFB4Z1dndU5hd3JOVlhtck1rN0pycTItTnMzTE9hTGtON09uTWxNUdIBxwFBVV95cUxQVlNweWI4Q3VGcXRnVm56NU1kem9aUTRHY1NfVzdQS2h6WWxrM1Via2JnWVdmbm03UldQeFF6TDFNejVxenAyeWl1Q3FycVF5N29oRnF5eEpRWWpSbVBzRVMzMGMtWDNUZHZCNGs5QnJXS2liM0xpYUdFaXlPbU9ZOVFiM0taX1FWc0dfVjFaek5USjdoWTRlbndFcmlyMnVJeXY3cWNxaTUxU1RsRi13dEVDSThKUGVtdlh4ZkR0T1ZDa0pmeDU0?oc=5",
+    "https://elpais.com/us/2026-12-28/las-actas-de-la-fed-las-ultimas-pistas-del-banco-de-cara-a-un-2027-bajo-la-persistente-presion-de-trump.html"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP CALIFICA A LA FED COMO ENEMIGO DE ESTADOS UNIDOS",
+      "normalizedTokens": [
+        "trump",
+        "califica",
+        "fed",
+        "enemigo",
+        "estados",
+        "unidos"
+      ],
+      "date": "2026-12-29T00:55:34.345Z"
+    },
+    {
+      "title": "Trump arremete contra la Fed y la cataloga como el “enemigo más grande y peligroso” de EE UU",
+      "normalizedTokens": [
+        "trump",
+        "arremete",
+        "fed",
+        "cataloga",
+        "enemigo",
+        "mas",
+        "grande",
+        "peligroso"
+      ],
+      "date": "2026-12-29T00:55:34.343Z"
+    },
     {
       "title": "BANGLADÉS BLINDA FRONTERA ANTE EL RETORNO DE HASINA",
       "normalizedTokens": [
@@ -7565,39 +7592,6 @@
         "mundo"
       ],
       "date": "2026-12-08T00:53:43.815Z"
-    },
-    {
-      "title": "MEMORIA HISTÓRICA Y CONVIVENCIA EN LA ESPAÑA POLARIZADA",
-      "normalizedTokens": [
-        "memoria",
-        "historica",
-        "convivencia",
-        "espana",
-        "polarizada"
-      ],
-      "date": "2026-12-07T23:59:44.574Z"
-    },
-    {
-      "title": "Karra Elejalde: \"Mi padre era nacionalista y mi madre era republicana e internacionalista. Se quisieron, supieron convivir y yo entendí desde niño ambas cosas\"",
-      "normalizedTokens": [
-        "karra",
-        "elejalde",
-        "padre",
-        "era",
-        "nacionalista",
-        "madre",
-        "era",
-        "republicana",
-        "internacionalista",
-        "quisieron",
-        "supieron",
-        "convivir",
-        "entendi",
-        "nino",
-        "ambas",
-        "cosas"
-      ],
-      "date": "2026-12-07T23:59:44.572Z"
     }
   ]
 }
