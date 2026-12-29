@@ -687,6 +687,36 @@
   ],
   "processedSignatures": [
     {
+      "title": "ESTADOS UNIDOS BOMBARDEA CUBA Y AMENAZA CON CAMBIO DE RÉGIMEN",
+      "normalizedTokens": [
+        "estados",
+        "unidos",
+        "bombardea",
+        "cuba",
+        "amenaza",
+        "cambio",
+        "regimen"
+      ],
+      "date": "2026-12-29T12:58:45.689Z"
+    },
+    {
+      "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+      "normalizedTokens": [
+        "may",
+        "all",
+        "the",
+        "way",
+        "says",
+        "trump",
+        "world",
+        "leaders",
+        "condemn",
+        "strikes",
+        "cuba"
+      ],
+      "date": "2026-12-29T12:58:45.686Z"
+    },
+    {
       "title": "ESTADOS UNIDOS EJECUTA ATAQUE MILITAR CONTRA OBJETIVOS EN CUBA",
       "normalizedTokens": [
         "estados",
@@ -7566,36 +7596,6 @@
         "bce"
       ],
       "date": "2026-12-08T13:35:28.626Z"
-    },
-    {
-      "title": "TRUMP CONDICIONA LA PRESENCIA MILITAR GLOBAL AL PRESUPUESTO FEDERAL",
-      "normalizedTokens": [
-        "trump",
-        "condiciona",
-        "presencia",
-        "militar",
-        "global",
-        "presupuesto",
-        "federal"
-      ],
-      "date": "2026-12-08T12:38:29.096Z"
-    },
-    {
-      "title": "Trump amenaza con retirar tropas de Europa, Ucrania y la OTAN si los demócratas fuerzan el cierre del Gobierno",
-      "normalizedTokens": [
-        "trump",
-        "amenaza",
-        "retirar",
-        "tropas",
-        "europa",
-        "ucrania",
-        "otan",
-        "democratas",
-        "fuerzan",
-        "cierre",
-        "gobierno"
-      ],
-      "date": "2026-12-08T12:38:29.094Z"
     }
   ]
 }
