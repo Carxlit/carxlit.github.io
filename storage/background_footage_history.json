@@ -87,5 +87,16 @@
     "license": "Dominio público (gobierno de EE. UU.)",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Satellite_Movie_Sees_Record-Breaking_Hurricane_Patricia.webm",
     "query": "hurricane satellite"
+  },
+  {
+    "key": "wikimedia:60258374",
+    "newsId": "ikwdfk9wd",
+    "usedAt": "2026-12-29T23:00:17.842Z",
+    "provider": "wikimedia",
+    "title": "22 Sept 2014 - B-52 tests AGM-86B Air-Launched Cruise Missile",
+    "author": "Roidan Carlson",
+    "license": "Dominio público (gobierno de EE. UU.)",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:22_Sept_2014_-_B-52_tests_AGM-86B_Air-Launched_Cruise_Missile.ogv",
+    "query": "missile launch"
   }
 ]
