@@ -681,9 +681,35 @@
     "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
     "https://www.thehindu.com/news/international/california-sikh-gurudwara-shooting-death-police-updates/article71867279.ece",
     "https://www.dw.com/es/ataque-saudí-en-puerto-yemenita-de-mocha-deja-al-menos-10-muertos/a-80311175?maca=spa-rss-sp-all-1122-rdf",
-    "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+    "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+    "https://www.dw.com/es/al-menos-tres-muertos-por-tormenta-invernal-en-la-costa-este-de-ee-uu/a-80311445?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "TORMENTA INVERNAL EN LA COSTA ESTE DEJA TRES MUERTOS Y CAOS",
+      "normalizedTokens": [
+        "tormenta",
+        "invernal",
+        "costa",
+        "deja",
+        "tres",
+        "muertos",
+        "caos"
+      ],
+      "date": "2026-12-29T06:31:44.682Z"
+    },
+    {
+      "title": "Al menos tres muertos por tormenta invernal en la costa este de EE.UU.",
+      "normalizedTokens": [
+        "menos",
+        "tres",
+        "muertos",
+        "tormenta",
+        "invernal",
+        "costa"
+      ],
+      "date": "2026-12-29T06:31:44.674Z"
+    },
     {
       "title": "LA CIFRA DE MUERTES EN GAZA ALCANZA LOS 75.000",
       "normalizedTokens": [
@@ -7569,37 +7595,6 @@
         "strike"
       ],
       "date": "2026-12-08T10:19:20.132Z"
-    },
-    {
-      "title": "BOMBARDEO PAQUISTANÍ EN NIMROZ DEJA TRES AGENTES AFGANOS MUERTOS",
-      "normalizedTokens": [
-        "bombardeo",
-        "paquistani",
-        "nimroz",
-        "deja",
-        "tres",
-        "agentes",
-        "afganos",
-        "muertos"
-      ],
-      "date": "2026-12-08T09:03:29.046Z"
-    },
-    {
-      "title": "La fronteriza provincia afgana de Nimroz denuncia tres agentes muertos tras un bombardeo de \"aviones paquistaníes\"",
-      "normalizedTokens": [
-        "fronteriza",
-        "provincia",
-        "afgana",
-        "nimroz",
-        "denuncia",
-        "tres",
-        "agentes",
-        "muertos",
-        "bombardeo",
-        "aviones",
-        "paquistanies"
-      ],
-      "date": "2026-12-08T09:03:29.044Z"
     }
   ]
 }
