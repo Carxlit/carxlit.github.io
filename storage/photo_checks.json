@@ -1,14 +1,4 @@
 {
-  "b382ab1cf83e3566:xvnvldqbo": {
-    "relevant": true,
-    "reason": "La imagen muestra vías y catenarias ferroviarias, lo cual ilustra adecuadamente una noticia sobre huelgas y acuerdos relacionados con los maquinistas y sindicatos ferroviarios.",
-    "at": "2026-11-18T11:18:01.997Z"
-  },
-  "639a2dbb72d23a81:pdzkzertc": {
-    "relevant": true,
-    "reason": "Muestra a Donald Trump y Xi Jinping juntos en una recepción oficial, representando directamente a los protagonistas del titular.",
-    "at": "2026-11-18T11:32:42.894Z"
-  },
   "d5de62e85b0cfa2f:6bdxoho5f": {
     "relevant": true,
     "reason": "Muestra el hemiciclo de la Kneset (el parlamento israelí) durante una sesión plenaria, contexto directo de la elección mencionada.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "Muestra una imagen satelital de la gran tormenta invernal y bomba ciclónica sobre el noreste de Estados Unidos.",
     "at": "2026-12-29T07:17:14.048Z"
+  },
+  "ef45aa7565aecbd6:p8p1tfuv4": {
+    "relevant": false,
+    "reason": "La imagen muestra barcos de la armada china, lo cual no representa de manera directa el contenido principal del titular sobre Donald Trump, la ley de chips y las declaraciones sobr",
+    "at": "2026-12-29T14:07:04.706Z"
+  },
+  "b73ac6a833e2f919:p8p1tfuv4": {
+    "relevant": true,
+    "reason": "Muestra claramente a Donald Trump, quien es el protagonista principal del titular.",
+    "at": "2026-12-29T14:07:43.298Z"
   }
 }

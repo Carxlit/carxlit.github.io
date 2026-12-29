@@ -683,9 +683,33 @@
     "https://www.dw.com/es/ataque-saudí-en-puerto-yemenita-de-mocha-deja-al-menos-10-muertos/a-80311175?maca=spa-rss-sp-all-1122-rdf",
     "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
     "https://www.dw.com/es/al-menos-tres-muertos-por-tormenta-invernal-en-la-costa-este-de-ee-uu/a-80311445?maca=spa-rss-sp-all-1122-rdf",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQODFLQWhRYU02S196RmNLMjhvTWIyRTBvcU0zWlQzR2tZdTU0RXpLcXpPcXhNc1JCOTVITjhTbzhlTUIxNlZ6NUhkS2plUXR4bzZTVi1EeXBMMnRzTEpHOW9XaWRHNzNOQ0JUbS1SMF9PTzF3cFJYNWdQYTkzMHFSdkozWmgzbjlsSUF1d3g2WTNxRXZ2TV9SY1BLMHZDN0J2Um1VX3lHYw?oc=5"
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQODFLQWhRYU02S196RmNLMjhvTWIyRTBvcU0zWlQzR2tZdTU0RXpLcXpPcXhNc1JCOTVITjhTbzhlTUIxNlZ6NUhkS2plUXR4bzZTVi1EeXBMMnRzTEpHOW9XaWRHNzNOQ0JUbS1SMF9PTzF3cFJYNWdQYTkzMHFSdkozWmgzbjlsSUF1d3g2WTNxRXZ2TV9SY1BLMHZDN0J2Um1VX3lHYw?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTM2dXJ2c3NpNkZ1UURpLTNUdU1GV0F6aVZ0LWMtYXJCdnBXSW9rUTdLU3VOUGU0TnlKWXZpOVQ3S01sVW82TmtNY1NsdDJkcmo4YzdYNlFkUTBuV3BvUWZMZ3hFWWt0UDN6T3VmdFpZVzIyZUlmOVljb2RldVdURVFwalhkdm1YN2FMbF9sVk5rY1gwUGk1Y1ZB?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP FRENA LEY DE CHIPS Y ADVIERTE SOBRE TAIWÁN",
+      "normalizedTokens": [
+        "trump",
+        "frena",
+        "ley",
+        "chips",
+        "advierte",
+        "taiwan"
+      ],
+      "date": "2026-12-29T14:07:47.667Z"
+    },
+    {
+      "title": "Trump advierte de una invasión china a Taiwán",
+      "normalizedTokens": [
+        "trump",
+        "advierte",
+        "invasion",
+        "china",
+        "taiwan"
+      ],
+      "date": "2026-12-29T14:07:47.665Z"
+    },
     {
       "title": "ESTADOS UNIDOS BOMBARDEA CUBA Y AMENAZA CON CAMBIO DE RÉGIMEN",
       "normalizedTokens": [
@@ -7569,33 +7593,6 @@
         "rusia"
       ],
       "date": "2026-12-08T23:04:10.093Z"
-    },
-    {
-      "title": "HERNÁNDEZ DE COS AFRONTA AUDIENCIA CLAVE PARA PRESIDIR EL BCE",
-      "normalizedTokens": [
-        "hernandez",
-        "cos",
-        "afronta",
-        "audiencia",
-        "clave",
-        "presidir",
-        "bce"
-      ],
-      "date": "2026-12-08T13:35:28.628Z"
-    },
-    {
-      "title": "Hernández de Cos afronta su primer examen para convertirse en presidente del BCE",
-      "normalizedTokens": [
-        "hernandez",
-        "cos",
-        "afronta",
-        "primer",
-        "examen",
-        "convertirse",
-        "presidente",
-        "bce"
-      ],
-      "date": "2026-12-08T13:35:28.626Z"
     }
   ]
 }
