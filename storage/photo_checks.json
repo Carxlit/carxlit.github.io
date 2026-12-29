@@ -1,9 +1,4 @@
 {
-  "2b21c5a6ae2ce673:xih77fx0o": {
-    "relevant": true,
-    "reason": "La imagen de cámara de seguridad muestra el momento del impacto del avión en la región siberiana.",
-    "at": "2026-11-18T05:02:19.856Z"
-  },
   "07ec40ba4e1c188c:4nc188615": {
     "relevant": true,
     "reason": "la imagen muestra al Secretario de Estado Marco Rubio, protagonista central del titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a Donald Trump, el protagonista principal del titular, en un acto oficial junto a banderas de Estados Unidos.",
     "at": "2026-12-29T00:55:30.695Z"
+  },
+  "e5693f33b7a4a88a:ikwdfk9wd": {
+    "relevant": true,
+    "reason": "la imagen muestra la bandera de Estados Unidos y la de Cuba ondeando juntas, lo que representa visualmente el conflicto bilateral mencionado en el titular.",
+    "at": "2026-12-29T01:07:04.020Z"
   }
 }

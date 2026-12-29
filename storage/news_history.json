@@ -676,9 +676,33 @@
     "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSloxRGwtUnRORlVFeUU0aXJKNkdzV3pDQVpuNm84Z18xSTlfQVRlb2Z2dzVxWmwzNVpZdEY5aUx2bDM1OFlIbEZ3THZjQ3Y1V0g5LThGMU9NQTRIMkF6cGlaRGdXaEh3QkxVdEU1ZXhQYklqdjVaQWJDejVaaXd4djJqdzI1bVM1ZHVpbGFPZ2Eyc094eFQ4SE1qcFB4Z1dndU5hd3JOVlhtck1rN0pycTItTnMzTE9hTGtON09uTWxNUdIBxwFBVV95cUxQVlNweWI4Q3VGcXRnVm56NU1kem9aUTRHY1NfVzdQS2h6WWxrM1Via2JnWVdmbm03UldQeFF6TDFNejVxenAyeWl1Q3FycVF5N29oRnF5eEpRWWpSbVBzRVMzMGMtWDNUZHZCNGs5QnJXS2liM0xpYUdFaXlPbU9ZOVFiM0taX1FWc0dfVjFaek5USjdoWTRlbndFcmlyMnVJeXY3cWNxaTUxU1RsRi13dEVDSThKUGVtdlh4ZkR0T1ZDa0pmeDU0?oc=5",
-    "https://elpais.com/us/2026-12-28/las-actas-de-la-fed-las-ultimas-pistas-del-banco-de-cara-a-un-2027-bajo-la-persistente-presion-de-trump.html"
+    "https://elpais.com/us/2026-12-28/las-actas-de-la-fed-las-ultimas-pistas-del-banco-de-cara-a-un-2027-bajo-la-persistente-presion-de-trump.html",
+    "https://www.japantimes.co.jp/news/2026/12/29/world/us-cuba-attack-legal/"
   ],
   "processedSignatures": [
+    {
+      "title": "ESTADOS UNIDOS EJECUTA ATAQUE MILITAR CONTRA OBJETIVOS EN CUBA",
+      "normalizedTokens": [
+        "estados",
+        "unidos",
+        "ejecuta",
+        "ataque",
+        "militar",
+        "objetivos",
+        "cuba"
+      ],
+      "date": "2026-12-29T01:07:06.404Z"
+    },
+    {
+      "title": "Is the U.S. attack on Cuba legal?",
+      "normalizedTokens": [
+        "the",
+        "attack",
+        "cuba",
+        "legal"
+      ],
+      "date": "2026-12-29T01:07:06.402Z"
+    },
     {
       "title": "TRUMP CALIFICA A LA FED COMO ENEMIGO DE ESTADOS UNIDOS",
       "normalizedTokens": [
@@ -7567,31 +7591,6 @@
         "gobierno"
       ],
       "date": "2026-12-08T02:02:50.322Z"
-    },
-    {
-      "title": "LA INTELIGENCIA ARTIFICIAL ENTRA EN LA INDUSTRIA ARMAMENTÍSTICA GLOBAL",
-      "normalizedTokens": [
-        "inteligencia",
-        "artificial",
-        "entra",
-        "industria",
-        "armamentistica",
-        "global"
-      ],
-      "date": "2026-12-08T00:53:43.823Z"
-    },
-    {
-      "title": "La IA entra al ranking de las 100 mayores empresas armamentísticas del mundo",
-      "normalizedTokens": [
-        "entra",
-        "ranking",
-        "100",
-        "mayores",
-        "empresas",
-        "armamentisticas",
-        "mundo"
-      ],
-      "date": "2026-12-08T00:53:43.815Z"
     }
   ]
 }
