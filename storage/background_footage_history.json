@@ -76,5 +76,16 @@
     "license": "Dominio público (gobierno de EE. UU.)",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Water_Cycle_Extremes-_Droughts_and_Pluvials_(SVS5392).webm",
     "query": "drought"
+  },
+  {
+    "key": "wikimedia:44432307",
+    "newsId": "0dtlol9oe",
+    "usedAt": "2026-12-29T07:19:42.489Z",
+    "provider": "wikimedia",
+    "title": "Satellite Movie Sees Record-Breaking Hurricane Patricia",
+    "author": "NASAgovVideo",
+    "license": "Dominio público (gobierno de EE. UU.)",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Satellite_Movie_Sees_Record-Breaking_Hurricane_Patricia.webm",
+    "query": "hurricane satellite"
   }
 ]
