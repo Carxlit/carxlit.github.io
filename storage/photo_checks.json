@@ -1,9 +1,4 @@
 {
-  "bea362e82ba62549:9tgwa6r4q": {
-    "relevant": false,
-    "reason": "La imagen muestra a líderes de la cumbre QUAD (incluyendo a Donald Trump) y no a Vladimir Putin ni a Xi Jinping en el contexto descrito.",
-    "at": "2026-11-18T10:04:00.957Z"
-  },
   "8f8bf502d4a65af0:g8b7gz32g": {
     "relevant": true,
     "reason": "Muestra la Casa Blanca, sede del gobierno estadounidense y lugar central mencionado en el titular y el contexto sobre la alerta en la capital.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "la imagen muestra daños en el puerto de Mocha, el lugar central mencionado en el titular del ataque saudí.",
     "at": "2026-12-29T05:31:30.057Z"
+  },
+  "115be71e0330bcbe:yzz6mnqqd": {
+    "relevant": true,
+    "reason": "Muestra las consecuencias de la destrucción en la Franja de Gaza, contexto directo de las víctimas mortales mencionadas en el titular.",
+    "at": "2026-12-29T05:46:38.596Z"
   }
 }

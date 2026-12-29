@@ -680,9 +680,36 @@
     "https://www.japantimes.co.jp/news/2026/12/29/world/us-cuba-attack-legal/",
     "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
     "https://www.thehindu.com/news/international/california-sikh-gurudwara-shooting-death-police-updates/article71867279.ece",
-    "https://www.dw.com/es/ataque-saudí-en-puerto-yemenita-de-mocha-deja-al-menos-10-muertos/a-80311175?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/ataque-saudí-en-puerto-yemenita-de-mocha-deja-al-menos-10-muertos/a-80311175?maca=spa-rss-sp-all-1122-rdf",
+    "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
   ],
   "processedSignatures": [
+    {
+      "title": "LA CIFRA DE MUERTES EN GAZA ALCANZA LOS 75.000",
+      "normalizedTokens": [
+        "cifra",
+        "muertes",
+        "gaza",
+        "alcanza",
+        "000"
+      ],
+      "date": "2026-12-29T05:46:41.122Z"
+    },
+    {
+      "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+      "normalizedTokens": [
+        "death",
+        "toll",
+        "gaza",
+        "strip",
+        "reaches",
+        "000",
+        "health",
+        "ministry",
+        "says"
+      ],
+      "date": "2026-12-29T05:46:41.115Z"
+    },
     {
       "title": "ATAQUE SAUDÍ EN MOCHA DEJA DIEZ MUERTOS Y AMENAZA TREGUA",
       "normalizedTokens": [
@@ -7573,32 +7600,6 @@
         "paquistanies"
       ],
       "date": "2026-12-08T09:03:29.044Z"
-    },
-    {
-      "title": "TRUMP EXIGE REPRESALIAS TRAS BRUTAL CRIMEN EN NUEVA YORK",
-      "normalizedTokens": [
-        "trump",
-        "exige",
-        "represalias",
-        "brutal",
-        "crimen",
-        "nueva",
-        "york"
-      ],
-      "date": "2026-12-08T07:46:59.305Z"
-    },
-    {
-      "title": "Trump demands ‘retribution’ over fatal subway attack",
-      "normalizedTokens": [
-        "trump",
-        "demands",
-        "retribution",
-        "over",
-        "fatal",
-        "subway",
-        "attack"
-      ],
-      "date": "2026-12-08T07:46:59.303Z"
     }
   ]
 }
