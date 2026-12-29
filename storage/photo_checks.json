@@ -1,9 +1,4 @@
 {
-  "07ec40ba4e1c188c:4nc188615": {
-    "relevant": true,
-    "reason": "la imagen muestra al Secretario de Estado Marco Rubio, protagonista central del titular.",
-    "at": "2026-11-18T08:03:20.148Z"
-  },
   "2f01c4f2d9b33134:9tgwa6r4q": {
     "relevant": false,
     "reason": "La imagen muestra el logotipo de NPR con auriculares, lo cual no representa a los protagonistas ni al lugar central de la noticia sobre Putin, Trump y Xi.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "la imagen muestra la bandera de Estados Unidos y la de Cuba ondeando juntas, lo que representa visualmente el conflicto bilateral mencionado en el titular.",
     "at": "2026-12-29T01:07:04.020Z"
+  },
+  "c314aeb474b9ce21:logwyzbi1": {
+    "relevant": true,
+    "reason": "La imagen muestra a Donald Trump, protagonista central del titular sobre acciones militares y amenazas de Estados Unidos contra Cuba.",
+    "at": "2026-12-29T02:15:00.701Z"
   }
 }

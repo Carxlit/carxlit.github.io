@@ -1,5 +1,108 @@
 [
   {
+    "slug": "estados-unidos-bombardea-cuba-cazas-f35-5q9l",
+    "path": "noticias/estados-unidos-bombardea-cuba-cazas-f35-5q9l/",
+    "title": "Estados Unidos bombardea Cuba con cazas F35 y rompe nexos diplomáticos",
+    "headline": "ESTADOS UNIDOS BOMBARDEA CUBA Y AMENAZA CON CAMBIO DE RÉGIMEN",
+    "dek": "Cuatro aviones de combate estadounidenses atacaron territorio cubano este lunes en la mayor escalada bilateral desde 1961. Washington no descarta forzar la caída del gobierno mientras La Habana expulsa diplomáticos de la isla.",
+    "category": "POLÍTICA",
+    "sourceName": "The Guardian",
+    "image": "img/estados-unidos-bombardea-cuba-cazas-f35-5q9l.jpg",
+    "photo": "img/estados-unidos-bombardea-cuba-cazas-f35-5q9l-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "8hCdUyX8yxg",
+      "title": "Will Trump Strike Cuba Before January 3?",
+      "channel": "The Power Map",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-29T02:15:02.894Z",
+    "article": {
+      "slug": "estados-unidos-bombardea-cuba-cazas-f35-5q9l",
+      "title": "Estados Unidos bombardea Cuba con cazas F35 y rompe nexos diplomáticos",
+      "dek": "Cuatro aviones de combate estadounidenses atacaron territorio cubano este lunes en la mayor escalada bilateral desde 1961. Washington no descarta forzar la caída del gobierno mientras La Habana expulsa diplomáticos de la isla.",
+      "keyFacts": [
+        "Cuatro cazas F-35 de Estados Unidos bombardearon instalaciones militares en Cuba durante la madrugada del lunes.",
+        "El presidente Donald Trump afirmó que Washington podría ir hasta el final para lograr el colapso del gobierno cubano.",
+        "Cuba reportó una persona herida, rechazó la presencia de armamento ofensivo y ordenó la expulsión del personal diplomático estadounidense.",
+        "El secretario general de la ONU, António Guterres, declaró que los ataques violan el derecho internacional y la Carta de las Naciones Unidas."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "La madrugada del lunes, cuatro aviones de combate F-35 de la Fuerza Aérea de Estados Unidos ejecutaron un ataque bélico directo contra objetivos dentro de territorio cubano. Según declaraciones del presidente Donald Trump, la operación de precisión buscaba inutilizar instalaciones asociadas a un supuesto programa de drones y misiles ofensivos que amenazaba la seguridad estadounidense. Trump rehusó descartar mayores acciones militares y sugirió que su administración está preparada para impulsar un cambio de régimen en la isla.",
+            "Por su parte, el presidente cubano Miguel Díaz-Canel confirmó que una persona resultó herida durante los bombardeos. El mandatario negó de forma categórica que Cuba posea armamento estratégico orientado a atacar territorio estadounidense y calificó las acusaciones de calumniosas. En respuesta inmediata al ataque, el gobierno cubano ordenó la ruptura total de relaciones diplomáticas y exigió la salida del personal estadounidense acreditado en La Habana."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Esta agresión militar representa el choque más grave entre Washington y La Habana desde la incursión de Playa Girón en 1961. El ataque ocurre diez meses después del inicio de las operaciones militares conjuntas entre Estados Unidos e Israel contra Irán, y tras la reciente captura del presidente venezolano Nicolás Maduro por parte de fuerzas estadounidenses.",
+            "La acción bélica se produce en un contexto de vulnerabilidad extrema para Cuba, marcada por restricciones severas de suministro energético y desabastecimiento generalizado. La Secretaría General de la ONU, a través de António Guterres, subrayó que el uso desproporcionado de la fuerza armada vulnera la soberanía e integridad territorial garantizadas por la Carta de las Naciones Unidas."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Más allá de la justificación oficial basada en la neutralización de drones, la ofensiva revela una doctrina de intervención unilateral acelerada en el hemisferio. Washington busca aprovechar el desgaste institucional y económico de La Habana para provocar un colapso gubernamental sin necesidad de desplegar tropas terrestres de ocupación.",
+            "Al eludir de manera deliberada al Consejo de Seguridad de la ONU, la Casa Blanca impone una política de hechos consumados. Esta estrategia busca anular la capacidad de maniobra geopolítica de potencias alineadas con la isla, como Rusia y China, restringiendo sus márgenes de influencia defensiva en el espacio del Caribe."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "La administración estadounidense refuerza ante su electorado interno la narrativa de disuasión incondicional y control sobre América Latina. Sin embargo, asume un costo diplomático considerable al enfrentar la condena abierta del secretario general de la ONU y de múltiples gobiernos internacionales.",
+            "Cuba pierde de forma definitiva el espacio de diálogo bilateral y enfrenta el riesgo de mayores agresiones militares. La población civil de la isla queda sujeta a una mayor precarización producto de la inestabilidad política y el posible recrudecimiento de las restricciones de suministros."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Corresponderá monitorear la posibilidad de nuevas incursiones aéreas por parte de Estados Unidos si Washington considera insuficiente la respuesta diplomática cubana. Asimismo, resultará clave observar la reacción formal de bloques multilaterales y posibles mociones diplomáticas de emergencia impulsadas ante las Naciones Unidas."
+          ]
+        }
+      ],
+      "tags": [
+        "Cuba",
+        "Estados Unidos",
+        "Donald Trump",
+        "Miguel Díaz-Canel",
+        "ONU",
+        "F-35"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+        },
+        {
+          "name": "Just Security",
+          "title": "Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZajB0QWpIT3E5S2V5RnBnaVM3NjNXQU0xWlpVR0YxZURCVDBiZHFua0txdEVSbkNmbGxtX0Z2b1ZiUXU1OTNPOFZLZWhDWEtNNnpRZFlieTh1eU9PdXVROHByNmtLWi1FYTlubHR1NXJBV21BVUdhSm5IYw?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "title": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPWDJIMUdtaFdTME5MWDFCWUFhMXQ5ZW1JWXZJbDFHdFRtLUx6MDZTcVZEM1Y2M3FuVmFoZm9TTXkyMzlHNlViNXoteTZsaW5mSW9ZS3hGSU11dWNLUllyVWFqRk1LQllhUmktMHp3NTVpblNZbnhWTlhBUkY4c1lJRGIwU1hFd0VTM1RLWVdmQ3hoYXhBZmVBVHhEdkpwZzd3YTl2aFIwSE0yN1NSV3RNZVR6eEVyUVp5WDlCMWpCQjFBNTgydnNKbDJWcHNXOGhCUTltTE5mc3FVLTQ2NjVCWnBLX2pwRF9YTUNrOXRVQVlHaENRMmJRblRaVkU2cXdaZkVMTWRhQ05La3NtVU9qTW96SQ?oc=5"
+        },
+        {
+          "name": "Yahoo",
+          "title": "Only PM can advise King on dissolving Parliament, says Loke after Zahid’s GE16 remarks",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZVZLQ2poU3RNQzlMUmlaMnQ4c01kVFAzS0g4NXp1dm1YZjNGeVdDOThrcE1CUlJVbjdFMk5LcW5TRncyWF9kYXlMb1pfbW5iekhuSmFkUU5PV3JDdzlnZzlvbGxlRUd5YXBRX0d5RFMzbWIycGxFd2thU0Y5YXBmeHVzYw?oc=5"
+        },
+        {
+          "name": "Asociación Almendrón",
+          "title": "When Can We Say We Overreacted About Smartphones?",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLWw3V2pfQ0xGRGgtQjVob1d2QWJYR3lfQkE1Rm1RV2ZPZWFISTJiMGJXc2t5WWI5cnRQeXZtTkFEeHdCUGsxVDhYQkNwV2tQelY5dVlBMmxzTl80dGp6aHFQWWNoX0F1cFY5T0wyUUpBMF95UEttcURhb1IwMzB5WnBxX2JjQmF5TlI4?oc=5"
+        }
+      ],
+      "wordCount": 514
+    },
+    "blindSpot": "La Casa Blanca instrumentaliza la retórica del peligro inminente para ensayar una doctrina de presión militar unilateral en el Caribe. El objetivo estratégico busca precipitar un colapso institucional aprovechando la profunda vulnerabilidad económica y energética de la isla, mientras se desmantela el marco del derecho internacional."
+  },
+  {
     "slug": "estados-unidos-ataca-objetivos-militares-cuba-ez9r",
     "path": "noticias/estados-unidos-ataca-objetivos-militares-cuba-ez9r/",
     "title": "Estados Unidos ataca objetivos militares en Cuba e ignora el derecho internacional",
