@@ -1,19 +1,4 @@
 {
-  "d5de62e85b0cfa2f:6bdxoho5f": {
-    "relevant": true,
-    "reason": "Muestra el hemiciclo de la Kneset (el parlamento israelí) durante una sesión plenaria, contexto directo de la elección mencionada.",
-    "at": "2026-11-18T12:26:05.896Z"
-  },
-  "255bd0260cdc1854:ed30yt8bc": {
-    "relevant": true,
-    "reason": "La imagen muestra a Christopher Waller, gobernador de la Reserva Federal, quien es el protagonista del titular.",
-    "at": "2026-11-18T13:19:06.338Z"
-  },
-  "dd8f3902cc5cb838:p5d0fcgfw": {
-    "relevant": true,
-    "reason": "Simboliza claramente el conflicto geopolítico entre Estados Unidos y China.",
-    "at": "2026-11-18T14:11:00.625Z"
-  },
   "fcdda7557e260db9:xjmer5xyj": {
     "relevant": true,
     "reason": "La imagen muestra la sonda Voyager, que es el objeto central del titular y de la noticia.",
@@ -2498,5 +2483,20 @@
     "relevant": true,
     "reason": "Muestra claramente a Donald Trump, quien es el protagonista principal del titular.",
     "at": "2026-12-29T14:07:43.298Z"
+  },
+  "d18fc544cbbf25be:5t2ldtd66": {
+    "relevant": false,
+    "reason": "La imagen muestra a una persona mayor en una habitación con cajas de mudanza, lo cual no ilustra el repunte de inflación ni la crisis de vivienda o tarifas.",
+    "at": "2026-12-29T23:09:32.417Z"
+  },
+  "c5e349c716d95510:5t2ldtd66": {
+    "relevant": false,
+    "reason": "La imagen muestra un mercado local y precios en pesos mexicanos, mientras que el titular aborda un tema macroeconómico general de inflación.",
+    "at": "2026-12-29T23:09:37.637Z"
+  },
+  "8275d95bc804e983:5t2ldtd66": {
+    "relevant": true,
+    "reason": "La imagen combina elementos financieros abstractos como gráficos, rascacielos y tecnología, lo que resulta adecuado para ilustrar temas de inflación y economía.",
+    "at": "2026-12-29T23:09:47.047Z"
   }
 }

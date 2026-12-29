@@ -684,9 +684,39 @@
     "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
     "https://www.dw.com/es/al-menos-tres-muertos-por-tormenta-invernal-en-la-costa-este-de-ee-uu/a-80311445?maca=spa-rss-sp-all-1122-rdf",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQODFLQWhRYU02S196RmNLMjhvTWIyRTBvcU0zWlQzR2tZdTU0RXpLcXpPcXhNc1JCOTVITjhTbzhlTUIxNlZ6NUhkS2plUXR4bzZTVi1EeXBMMnRzTEpHOW9XaWRHNzNOQ0JUbS1SMF9PTzF3cFJYNWdQYTkzMHFSdkozWmgzbjlsSUF1d3g2WTNxRXZ2TV9SY1BLMHZDN0J2Um1VX3lHYw?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTM2dXJ2c3NpNkZ1UURpLTNUdU1GV0F6aVZ0LWMtYXJCdnBXSW9rUTdLU3VOUGU0TnlKWXZpOVQ3S01sVW82TmtNY1NsdDJkcmo4YzdYNlFkUTBuV3BvUWZMZ3hFWWt0UDN6T3VmdFpZVzIyZUlmOVljb2RldVdURVFwalhkdm1YN2FMbF9sVk5rY1gwUGk1Y1ZB?oc=5"
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTM2dXJ2c3NpNkZ1UURpLTNUdU1GV0F6aVZ0LWMtYXJCdnBXSW9rUTdLU3VOUGU0TnlKWXZpOVQ3S01sVW82TmtNY1NsdDJkcmo4YzdYNlFkUTBuV3BvUWZMZ3hFWWt0UDN6T3VmdFpZVzIyZUlmOVljb2RldVdURVFwalhkdm1YN2FMbF9sVk5rY1gwUGk1Y1ZB?oc=5",
+    "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html"
   ],
   "processedSignatures": [
+    {
+      "title": "EL REPUNTE DE INFLACIÓN MARCA EL CIERRE DE 2026",
+      "normalizedTokens": [
+        "repunte",
+        "inflacion",
+        "marca",
+        "cierre",
+        "2026"
+      ],
+      "date": "2026-12-29T23:09:51.716Z"
+    },
+    {
+      "title": "Así ha sido 2026: del repunte de inflación por la subida del petróleo al desahucio de Maricarmen en plena crisis de la vivienda",
+      "normalizedTokens": [
+        "asi",
+        "sido",
+        "2026",
+        "repunte",
+        "inflacion",
+        "subida",
+        "petroleo",
+        "desahucio",
+        "maricarmen",
+        "plena",
+        "crisis",
+        "vivienda"
+      ],
+      "date": "2026-12-29T23:09:51.708Z"
+    },
     {
       "title": "TRUMP FRENA LEY DE CHIPS Y ADVIERTE SOBRE TAIWÁN",
       "normalizedTokens": [
@@ -7566,33 +7596,6 @@
         "alemania"
       ],
       "date": "2026-12-09T00:17:04.260Z"
-    },
-    {
-      "title": "WASHINGTON REPARTE EL COSTO DE UCRANIA CON EUROPA EN BRUSELAS",
-      "normalizedTokens": [
-        "washington",
-        "reparte",
-        "costo",
-        "ucrania",
-        "europa",
-        "bruselas"
-      ],
-      "date": "2026-12-08T23:04:10.095Z"
-    },
-    {
-      "title": "EE. UU. anuncia conversaciones militares con Europa, Ucrania y la OTAN para abordar la guerra con Rusia",
-      "normalizedTokens": [
-        "anuncia",
-        "conversaciones",
-        "militares",
-        "europa",
-        "ucrania",
-        "otan",
-        "abordar",
-        "guerra",
-        "rusia"
-      ],
-      "date": "2026-12-08T23:04:10.093Z"
     }
   ]
 }

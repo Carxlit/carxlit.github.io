@@ -1,5 +1,101 @@
 [
   {
+    "slug": "balance-2026-repunte-inflacion-presion-petrolera-vdej",
+    "path": "noticias/balance-2026-repunte-inflacion-presion-petrolera-vdej/",
+    "title": "El balance de 2026: repunte de inflación, presión petrolera y crisis de vivienda",
+    "headline": "EL REPUNTE DE INFLACIÓN MARCA EL CIERRE DE 2026",
+    "dek": "El cierre del año combina récords bursátiles con un repunte inflacionario impulsado por el crudo y una creciente presión sobre los hogares por el costo de la vida.",
+    "category": "ECONOMÍA",
+    "sourceName": "El País Economía",
+    "image": "img/balance-2026-repunte-inflacion-presion-petrolera-vdej.jpg",
+    "photo": "img/balance-2026-repunte-inflacion-presion-petrolera-vdej-foto.jpg",
+    "publishedAt": "2026-12-29T23:09:51.400Z",
+    "article": {
+      "slug": "balance-2026-repunte-inflacion-presion-petrolera-vdej",
+      "title": "El balance de 2026: repunte de inflación, presión petrolera y crisis de vivienda",
+      "dek": "El cierre del año combina récords bursátiles con un repunte inflacionario impulsado por el crudo y una creciente presión sobre los hogares por el costo de la vida.",
+      "keyFacts": [
+        "La inflación registró un repunte al cierre de 2026 impulsado por la subida del precio del petróleo.",
+        "El sector de la vivienda acumuló episodios críticos como el desahucio de Maricarmen.",
+        "Los peajes y el sistema TAG se reajustarán un 4,8% para el año 2027 debido a la inflación.",
+        "El contexto anual también contempló episodios de alta tensión como una huelga general y accidentes ferroviarios."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El año 2026 llega a su fin dejando un balance económico complejo y polarizado. Según los registros de El País Economía, el ejercicio acumuló hitos históricos que van desde salidas a Bolsa estratosféricas y episodios de huelga general hasta graves incidencias en la infraestructura nacional, como dos accidentes ferroviarios que pusieron a prueba el transporte público.",
+            "En el frente de precios, el año cierra con un repunte de la inflación impulsado de manera directa por la subida internacional del petróleo. Esta presión alcista ha tenido eco en diversas regiones y mercados, reflejándose en ajustes inminentes como el incremento del 4,8% en los peajes y TAG previstos para 2027, tal como recogen los reportes especializados."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La evolución de los precios durante 2026 mostró una trayectoria accidentada. Tras tocar mínimos relativos en septiembre en algunas plazas, la inflación retomó una senda ascendente al compás del mercado energético. Este comportamiento no es un hecho aislado: economías de distintos tamaños han lidiado con presiones similares, donde el coste de la energía actúa como un multiplicador del costo de vida.",
+            "Paralelamente, la crisis de la vivienda se consolidó como una de las heridas abiertas más graves del periodo. La conjunción de alquileres elevados, hipotecas condicionadas por tipos de interés restrictivos y la escasez de parque público dejó postales dramáticas en las principales ciudades, personificadas en casos límite como el desahucio de Maricarmen."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras los balances financieros corporativos y las crónicas de mercado enfatizan la resiliencia de ciertos sectores bursátiles y las grandes operaciones de capital, el análisis de Punto Ciego revela la profunda asimetría en la distribución del coste de esta bonanza frágil.",
+            "La narrativa oficial tiende a aislar los indicadores macroeconómicos de la realidad social, omitiendo que cada repunte en el petróleo y cada ajuste en las tarifas reguladas se traduce inmediatamente en una pérdida neta de bienestar para los sectores con menores márgenes de ahorro, convirtiendo la estabilidad en un privilegio inaccesible para la mayoría."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este tablero económico, los ganadores netos continúan siendo aquellos actores corporativos e inversionistas con capacidad de beneficiarse de la volatilidad energética y de las altas valoraciones en mercados financieros selectos.",
+            "Por el contrario, los perdedores son inequívocos: los trabajadores y las familias que enfrentan la erosión de sus ingresos reales, el encarecimiento de los desplazamientos diarios por carretera y la constante amenaza de exclusión habitacional en un mercado inmobiliario desregulado."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "De cara a 2027, resulta indispensable monitorear la evolución de los precios del crudo y su capacidad para desatar espirales inflacionarias secundarias en cascada.",
+            "Asimismo, la efectividad de las políticas públicas frente a la emergencia habitacional y la reacción de los consumidores ante los nuevos incrementos en servicios básicos marcarán el pulso de la estabilidad social y económica en el corto plazo."
+          ]
+        }
+      ],
+      "tags": [
+        "Economía",
+        "Inflación",
+        "Petróleo",
+        "Vivienda",
+        "Mercados"
+      ],
+      "sources": [
+        {
+          "name": "El País Economía",
+          "title": "Así ha sido 2026: del repunte de inflación por la subida del petróleo al desahucio de Maricarmen en plena crisis de la vivienda",
+          "url": "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html"
+        },
+        {
+          "name": "EL PAÍS",
+          "title": "Así ha sido 2026: del repunte de inflación por la subida del petróleo al desahucio de Maricarmen en plena crisis de la vivienda",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNbTRBRzJVSEF0TXIxSlVaNzQwTXhBYzFwVms3ZmNFa0pteE9JanNCMGYxdU80Z3FlZUJmSFl2R29uTzROWUdhTE5NVzVEMWI1MWVKNHhrSTN4NHVxMTd3MzhSTkwyQzd6NmFnRmNROEVVaU11YUFsSmJDNUpGTXYyamxNRWh5UGNEMngzVjh4dHZYVHMwTTRhR3FHZTZrSVU2M1hEU29Sd3I0ZUlVZEpfMEtRVkJlb1Zmc01VQW04T1FxdXcwcXllLW5YdHNTWi1wNDRZeVNNcEFodHR2V2VybEN0d1FUNnctVVozaWw4WkNDVkhVQUZSbTFabEFGb0HSAZMCQVVfeXFMT3FlZnhvWXNqbkszZ0pDdUpZb1NxSGxGeVZCWEE4bFpYMFpWM1JaNGE1aHNnRkprMlBrekVhTjR6OVVieS0zWmpxVGthMDdpSjlSbTFWZURaNmtmMG9lS1R3djE4Z01IU1kwbWdibnFESUE5S1lmTXE3eklncmpNUHlhWDlTMkJoQ0ZBWGktMVlfOWxvaHJpamdIOW5DNVh2UlZMZUxJenkycERsMzJZZVN3cTVRcm92THlIWTVXaE9lbUpsWUwxNEF4VUNjMUcya0RSXzNpWFc2X1dwVWJLWXZIMkVKSXItZXM2X1d4akJfOFBZbzN5dWFiUGRCa1hpc1hsNGVEUzRfN195Ry13cnEySk0?oc=5"
+        },
+        {
+          "name": "MILENIO",
+          "title": "Inflación en La Laguna cierra 2026 con repunte tras tocar su nivel más bajo en septiembre",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM2RRaWF1QzNuTnZnSlJVVU1tcE1BZnppZlBpNlZrTE45cmdCd1cxNFMwUUpvNGpqTWM3eEw1WUhoMWNhUFNZN0xrX3U3SXBPS0RxbFRuQm9oWFFPMi0yM09KdGJBcnlvZ1VySzdLcTNCMml0MHdTRUk4cXBXcERNdXZwQ1Z0VU5iUFZIZXd2THgwcE9HRzVZdXl30gGaAUFVX3lxTFBWZllVc25IRm8yWE1wSW9aTTBqNlFDc2xaYkN4Y1NmeDhhTWdNSElTN3R4WTFrV0JiWEhGYnFyYXlWM1FLaU84OElKdXgzclhybEZsbm55MXZEMU03VVZEbENhWC1RUHpXdTFiTGZPR3JIRDIycmQtXzN3Mzlxb0VhQjFJQ2V1V3pGeWg1ZUVZNWZMWmF4ejQ2ckE?oc=5"
+        },
+        {
+          "name": "Bitcoin News",
+          "title": "El repunte del bitcoin se desvanece con inflación en EE. UU. al 3,4 %; Robinhood apunta a defensa cuántica en 2027",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSUswU19VNU14Yk5tY3FKT3hGdlRKNF90VnV2R2JLWW1BaEV3M25jRXZ0LVRUcG5RU3lNMC1tMWQ1Q3E0amVhTFlYNS1yRmhQcS1GTTNPeGt4ZnBCOERxSVFmS25MblBSMjNoUVVEV1FTTVU1NHphc3JrdVdfdUUxaHdKVXhHczVmUTFZSHM3RnhMSWk5blBYVlJVUkMyNnVrOTVmUG9SMHc2Q2JEeFozc0JrRmdOMWN5czBnVWlyYWNDcmw0dm5ZZ0lHWHBnV3JndlAzaVh4aVVDUXBZSjd3?oc=5"
+        },
+        {
+          "name": "BioBioChile",
+          "title": "Ante nuevo repunte de la inflación: los peajes y TAG se reajustarán un 4,8% en 2027",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRVgtMEx4Vmd0bVBPUzQyUUpqQ0UtYllOemtXMXhPWWNNUUp0WjZJc2I3TUI5cGd2akhCMVJnZjFPS0UwM2pJUmlNdWRoS1dGbVgxMWl6TzFQVnp3OGFaOHNJdlVoaHh3VmlYNEd2cHNVdmc5eVcxOElZMFVUQnh5cDQyNjZuWFZlUDBLLUFQQ0VKd0RLbGhPTm5KSDdPWkd3QmlaWnNwU2J2ZGoybngyQTFvYXdrR29qblJheVZsNDY2cHp1ekxBZC1YdWFidENlekNzeXBJaHlvTUNKOUxSbXhMbHYxWk1UTVhSTllKaGsxSnZFRmc?oc=5"
+        }
+      ],
+      "wordCount": 483
+    },
+    "blindSpot": "Mientras los resúmenes anuales celebran salidas a Bolsa estratosféricas, ignoran que el tejido social absorbe el costo real mediante desahucios y la pérdida sistemática de poder adquisitivo frente al encarecimiento energético y vial."
+  },
+  {
     "slug": "taiwan-rechaza-dichos-donald-trump-sobre-95pq",
     "path": "noticias/taiwan-rechaza-dichos-donald-trump-sobre-95pq/",
     "title": "Taiwán rechaza los dichos de Donald Trump sobre la exportación de chips",
