@@ -682,9 +682,39 @@
     "https://www.thehindu.com/news/international/california-sikh-gurudwara-shooting-death-police-updates/article71867279.ece",
     "https://www.dw.com/es/ataque-saudí-en-puerto-yemenita-de-mocha-deja-al-menos-10-muertos/a-80311175?maca=spa-rss-sp-all-1122-rdf",
     "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
-    "https://www.dw.com/es/al-menos-tres-muertos-por-tormenta-invernal-en-la-costa-este-de-ee-uu/a-80311445?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/al-menos-tres-muertos-por-tormenta-invernal-en-la-costa-este-de-ee-uu/a-80311445?maca=spa-rss-sp-all-1122-rdf",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQODFLQWhRYU02S196RmNLMjhvTWIyRTBvcU0zWlQzR2tZdTU0RXpLcXpPcXhNc1JCOTVITjhTbzhlTUIxNlZ6NUhkS2plUXR4bzZTVi1EeXBMMnRzTEpHOW9XaWRHNzNOQ0JUbS1SMF9PTzF3cFJYNWdQYTkzMHFSdkozWmgzbjlsSUF1d3g2WTNxRXZ2TV9SY1BLMHZDN0J2Um1VX3lHYw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "BOMBA CICLÓNICA DEJA CUATRO MUERTOS EN EE.UU.",
+      "normalizedTokens": [
+        "bomba",
+        "ciclonica",
+        "deja",
+        "cuatro",
+        "muertos"
+      ],
+      "date": "2026-12-29T07:17:17.645Z"
+    },
+    {
+      "title": "Bomba ciclónica deja al menos cuatro muertos en el noreste de EE.UU. y hay decenas de millones de personas bajo alerta",
+      "normalizedTokens": [
+        "bomba",
+        "ciclonica",
+        "deja",
+        "menos",
+        "cuatro",
+        "muertos",
+        "noreste",
+        "decenas",
+        "millones",
+        "personas",
+        "bajo",
+        "alerta"
+      ],
+      "date": "2026-12-29T07:17:17.641Z"
+    },
     {
       "title": "TORMENTA INVERNAL EN LA COSTA ESTE DEJA TRES MUERTOS Y CAOS",
       "normalizedTokens": [
@@ -7568,33 +7598,6 @@
         "mundo"
       ],
       "date": "2026-12-08T11:10:26.946Z"
-    },
-    {
-      "title": "TRES SOLDADOS AFGANOS MUERTOS EN ATAQUE AÉREO PAKISTANÍ",
-      "normalizedTokens": [
-        "tres",
-        "soldados",
-        "afganos",
-        "muertos",
-        "ataque",
-        "aereo",
-        "pakistani"
-      ],
-      "date": "2026-12-08T10:19:20.135Z"
-    },
-    {
-      "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
-      "normalizedTokens": [
-        "afghanistan",
-        "says",
-        "least",
-        "three",
-        "soldiers",
-        "killed",
-        "pakistani",
-        "strike"
-      ],
-      "date": "2026-12-08T10:19:20.132Z"
     }
   ]
 }

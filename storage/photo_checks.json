@@ -1,9 +1,4 @@
 {
-  "e1cec3f376d45887:umsepmz4l": {
-    "relevant": true,
-    "reason": "Muestra una escena del conflicto en Ucrania, vinculado al titular y resumen.",
-    "at": "2026-11-18T11:02:41.332Z"
-  },
   "b382ab1cf83e3566:xvnvldqbo": {
     "relevant": true,
     "reason": "La imagen muestra vías y catenarias ferroviarias, lo cual ilustra adecuadamente una noticia sobre huelgas y acuerdos relacionados con los maquinistas y sindicatos ferroviarios.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a un peatón cruzando una calle con mal clima e intenso vapor o neblina, lo cual ilustra visualmente las condiciones adversas de una tormenta invernal y el caos ur",
     "at": "2026-12-29T06:31:39.446Z"
+  },
+  "bd69576855bdbbfd:0dtlol9oe": {
+    "relevant": true,
+    "reason": "Muestra una imagen satelital de la gran tormenta invernal y bomba ciclónica sobre el noreste de Estados Unidos.",
+    "at": "2026-12-29T07:17:14.048Z"
   }
 }
