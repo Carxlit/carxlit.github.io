@@ -310,6 +310,38 @@
     "fb_video_id": "1222229217416794"
    },
    "fecha_publicada": "2026-12-29"
+  },
+  {
+   "id": "2026-12-29-0730-el-pulpo-piensa-con-los-brazos",
+   "fecha": "2026-12-29",
+   "hora_bogota": "07:30",
+   "estado": "published",
+   "titulo": "El pulpo piensa con los brazos",
+   "categoria": "Animales",
+   "guion_numero": 8,
+   "cifra_heroe": "3 corazones, 500 millones de neuronas",
+   "duracion_s": 40.5,
+   "modelo": "banco-verificado",
+   "huella": "010137758ad1adfc",
+   "archivos": {
+    "video": "salida/2026-12-29-0730-el-pulpo-piensa-con-los-brazos/video.mp4",
+    "portada": "salida/2026-12-29-0730-el-pulpo-piensa-con-los-brazos/portada.jpg",
+    "caption_ig_publicar": "salida/2026-12-29-0730-el-pulpo-piensa-con-los-brazos/caption-ig-publicar.txt",
+    "caption_fb_publicar": "salida/2026-12-29-0730-el-pulpo-piensa-con-los-brazos/caption-fb-publicar.txt",
+    "primer_comentario_fb_publicar": "salida/2026-12-29-0730-el-pulpo-piensa-con-los-brazos/primer-comentario-fb-publicar.txt",
+    "registro_derechos": "salida/2026-12-29-0730-el-pulpo-piensa-con-los-brazos/registro-derechos.md"
+   },
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/Dhi7OhxPJ2h/",
+    "facebook": "https://www.facebook.com/reel/1510910200382077/"
+   },
+   "progreso_graph": {
+    "ig_container": "18119123164992777",
+    "ig_media_id": "17987980197131928",
+    "ig_comentario": "18186523978435766",
+    "fb_video_id": "1510910200382077"
+   },
+   "fecha_publicada": "2026-12-29"
   }
  ]
 }
