@@ -679,9 +679,38 @@
     "https://elpais.com/us/2026-12-28/las-actas-de-la-fed-las-ultimas-pistas-del-banco-de-cara-a-un-2027-bajo-la-persistente-presion-de-trump.html",
     "https://www.japantimes.co.jp/news/2026/12/29/world/us-cuba-attack-legal/",
     "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-    "https://www.thehindu.com/news/international/california-sikh-gurudwara-shooting-death-police-updates/article71867279.ece"
+    "https://www.thehindu.com/news/international/california-sikh-gurudwara-shooting-death-police-updates/article71867279.ece",
+    "https://www.dw.com/es/ataque-saudí-en-puerto-yemenita-de-mocha-deja-al-menos-10-muertos/a-80311175?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "ATAQUE SAUDÍ EN MOCHA DEJA DIEZ MUERTOS Y AMENAZA TREGUA",
+      "normalizedTokens": [
+        "ataque",
+        "saudi",
+        "mocha",
+        "deja",
+        "diez",
+        "muertos",
+        "amenaza",
+        "tregua"
+      ],
+      "date": "2026-12-29T05:31:34.121Z"
+    },
+    {
+      "title": "Ataque saudí en puerto yemenita de Mocha deja al menos 10 muertos",
+      "normalizedTokens": [
+        "ataque",
+        "saudi",
+        "puerto",
+        "yemenita",
+        "mocha",
+        "deja",
+        "menos",
+        "muertos"
+      ],
+      "date": "2026-12-29T05:31:34.118Z"
+    },
     {
       "title": "UN MUERTO Y HERIDOS EN TIROTEO EN GURDWARA DE CALIFORNIA",
       "normalizedTokens": [
@@ -7570,30 +7599,6 @@
         "attack"
       ],
       "date": "2026-12-08T07:46:59.303Z"
-    },
-    {
-      "title": "ASESINATO DE ATLETA ETÍOPE EXPONE VIOLENCIA SISTÉMICA",
-      "normalizedTokens": [
-        "asesinato",
-        "atleta",
-        "etiope",
-        "expone",
-        "violencia",
-        "sistemica"
-      ],
-      "date": "2026-12-08T07:16:55.680Z"
-    },
-    {
-      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
-      "normalizedTokens": [
-        "ethiopian",
-        "athlete",
-        "frehiwot",
-        "gesese",
-        "found",
-        "dead"
-      ],
-      "date": "2026-12-08T07:16:55.677Z"
     }
   ]
 }
