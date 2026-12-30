@@ -1,9 +1,4 @@
 {
-  "2618cff43684e32d:oa487tokb": {
-    "relevant": true,
-    "reason": "La imagen muestra a Vladimir Putin, máximo líder del Kremlin y protagonista central de la noticia.",
-    "at": "2026-11-18T17:47:43.818Z"
-  },
   "2cf97e44d8ada2d5:yfsdwgf0a": {
     "relevant": true,
     "reason": "Muestra al secretario del Pentágono Pete Hegseth reunido con la vicepresidenta venezolana Delcy Rodríguez en Caracas.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra una pantalla de ordenador con código informático y el texto DATA TRANSFER COMPLETE, ilustrando conceptualmente la filtración de código fuente.",
     "at": "2026-12-30T00:09:10.768Z"
+  },
+  "680d4fe1a3af05ca:6hin60avq": {
+    "relevant": true,
+    "reason": "Muestra a Alberto Núñez Feijóo en el Congreso de los Diputados, el protagonista principal de la noticia sobre la formación de gobierno en España.",
+    "at": "2026-12-30T01:07:19.395Z"
   }
 }

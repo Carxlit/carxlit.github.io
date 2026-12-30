@@ -686,9 +686,36 @@
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQODFLQWhRYU02S196RmNLMjhvTWIyRTBvcU0zWlQzR2tZdTU0RXpLcXpPcXhNc1JCOTVITjhTbzhlTUIxNlZ6NUhkS2plUXR4bzZTVi1EeXBMMnRzTEpHOW9XaWRHNzNOQ0JUbS1SMF9PTzF3cFJYNWdQYTkzMHFSdkozWmgzbjlsSUF1d3g2WTNxRXZ2TV9SY1BLMHZDN0J2Um1VX3lHYw?oc=5",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTM2dXJ2c3NpNkZ1UURpLTNUdU1GV0F6aVZ0LWMtYXJCdnBXSW9rUTdLU3VOUGU0TnlKWXZpOVQ3S01sVW82TmtNY1NsdDJkcmo4YzdYNlFkUTBuV3BvUWZMZ3hFWWt0UDN6T3VmdFpZVzIyZUlmOVljb2RldVdURVFwalhkdm1YN2FMbF9sVk5rY1gwUGk1Y1ZB?oc=5",
     "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html",
-    "https://www.xataka.com.mx/robotica-e-ia/google-confirmo-que-hackers-obtuvieron-copias-codigo-gemini-ciberataque"
+    "https://www.xataka.com.mx/robotica-e-ia/google-confirmo-que-hackers-obtuvieron-copias-codigo-gemini-ciberataque",
+    "https://www.france24.com/es/video/20261229-espa%C3%B1a-el-rey-felipe-vi-encarga-a-feij%C3%B3o-formar-gobierno-tras-las-elecciones"
   ],
   "processedSignatures": [
+    {
+      "title": "FELIPE VI ENCARGA A FEIJÓO LA FORMACIÓN DE GOBIERNO EN ESPAÑA",
+      "normalizedTokens": [
+        "felipe",
+        "encarga",
+        "feijoo",
+        "formacion",
+        "gobierno",
+        "espana"
+      ],
+      "date": "2026-12-30T01:07:22.068Z"
+    },
+    {
+      "title": "España: el rey Felipe VI encarga a Feijóo formar Gobierno tras las elecciones",
+      "normalizedTokens": [
+        "espana",
+        "rey",
+        "felipe",
+        "encarga",
+        "feijoo",
+        "formar",
+        "gobierno",
+        "elecciones"
+      ],
+      "date": "2026-12-30T01:07:22.067Z"
+    },
     {
       "title": "GOOGLE CONFIRMA FILTRACIÓN DE CÓDIGO FUENTE DE GEMINI 4",
       "normalizedTokens": [
@@ -7566,37 +7593,6 @@
         "presupuesto"
       ],
       "date": "2026-12-09T02:20:11.111Z"
-    },
-    {
-      "title": "MICROSOFT EXIGE PROHIBIR POR LEY CAPACIDADES AVANZADAS DE INTELIGENCIA ARTIFICIAL",
-      "normalizedTokens": [
-        "microsoft",
-        "exige",
-        "prohibir",
-        "ley",
-        "capacidades",
-        "avanzadas",
-        "inteligencia",
-        "artificial"
-      ],
-      "date": "2026-12-09T01:22:26.130Z"
-    },
-    {
-      "title": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
-      "normalizedTokens": [
-        "microsoft",
-        "pide",
-        "prohibir",
-        "ley",
-        "usos",
-        "mas",
-        "peligrosos",
-        "alerta",
-        "riesgo",
-        "esperar",
-        "crisis"
-      ],
-      "date": "2026-12-09T01:22:26.128Z"
     }
   ]
 }
