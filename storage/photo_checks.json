@@ -1,19 +1,4 @@
 {
-  "9396d0d1c107f1f9:8085llh2w": {
-    "relevant": true,
-    "reason": "Muestra imágenes de desinformación sobre el puente de Kerch en un programa de verificación.",
-    "at": "2026-11-19T05:17:06.431Z"
-  },
-  "3841afb51ca13728:sipf9i7io": {
-    "relevant": true,
-    "reason": "la imagen muestra las secuelas del ataque en Odesa mencionado en el titular.",
-    "at": "2026-11-19T08:04:07.212Z"
-  },
-  "0177206ab2688084:sp404vp4f": {
-    "relevant": true,
-    "reason": "Muestra a la creadora de MarinaTex sosteniendo el material bioplástico en un entorno relacionado con la pesca.",
-    "at": "2026-11-19T11:07:25.379Z"
-  },
   "9898fef2e19b703a:tcrb40fwk": {
     "relevant": false,
     "reason": "La imagen es una creación sintética (falsa/deepfake) que muestra a líderes que nunca se han reunido en ese formato.",
@@ -2498,5 +2483,20 @@
     "relevant": true,
     "reason": "La imagen muestra un retrato de Philomena Lee, la protagonista de la noticia.",
     "at": "2026-12-30T05:35:03.616Z"
+  },
+  "84b759567113c7db:45dyoylxb": {
+    "relevant": false,
+    "reason": "la imagen muestra carteles en coreano contra Estados Unidos en Corea del Sur, lo cual no es el lugar central de los ataques a Cuba ni muestra a Trump.",
+    "at": "2026-12-30T05:50:40.226Z"
+  },
+  "9825a3ae1dc0f6d2:45dyoylxb": {
+    "relevant": false,
+    "reason": "La imagen muestra a un presentador de noticias y no a los protagonistas o el lugar central del conflicto mencionado en el titular.",
+    "at": "2026-12-30T05:50:44.230Z"
+  },
+  "2883f1e527c421e7:45dyoylxb": {
+    "relevant": true,
+    "reason": "La imagen muestra a Miguel Díaz-Canel y a Donald Trump, los dos líderes políticos centrales involucrados en las relaciones y tensiones entre Cuba y Estados Unidos mencionadas en el",
+    "at": "2026-12-30T05:50:50.621Z"
   }
 }

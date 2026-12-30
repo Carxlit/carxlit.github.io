@@ -692,9 +692,38 @@
     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRzVsNmlOY3FuVnZablRhSmhPY3Z4RlBReG9vTHFpMzNTUUZSUFlCM2pJci1TRHZuaDVtcDh4dTN5ci1uTHZvRUF4dWc1c0t0VEVpckxHY3dsM3dFeDdSMk10SFV5VjQ3N01CTnRGSEFMdUo3SDBKQTVVNnhaZDBfb0UxMzNPZkoyaWc4c3liNmtVdHBkeTl2dDh5MndVZXZ2V1hYTFZQQk5aWHRLVlRScENQZzZxeXFDYkZ5WWpaSjJDQVpoR2gwTjdJMGJ6TExObkNHVXdXR3gzYWgtZHc?oc=5",
     "https://theconversation.com/escenarios-para-cuba-tras-el-bombardeo-de-la-habana-299675",
     "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
-    "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP DEFIENDE ATAQUES A CUBA EN MEDIO DE PRESIÓN INTERNACIONAL",
+      "normalizedTokens": [
+        "trump",
+        "defiende",
+        "ataques",
+        "cuba",
+        "medio",
+        "presion",
+        "internacional"
+      ],
+      "date": "2026-12-30T05:50:54.368Z"
+    },
+    {
+      "title": "Trump pressured to justify Cuba attack as US vows to drive out communism",
+      "normalizedTokens": [
+        "trump",
+        "pressured",
+        "justify",
+        "cuba",
+        "attack",
+        "vows",
+        "drive",
+        "out",
+        "communism"
+      ],
+      "date": "2026-12-30T05:50:54.366Z"
+    },
     {
       "title": "MUERE PHILOMENA LEE, ICONO DE LOS DERECHOS DE ADOPCIÓN",
       "normalizedTokens": [
@@ -7559,36 +7588,6 @@
         "crisis"
       ],
       "date": "2026-12-09T11:06:32.970Z"
-    },
-    {
-      "title": "BOMBARDEO RUSO CONTRA REFUGIO CIVIL EN KOMYSHUVAKHA DEJA 72 MUERTOS",
-      "normalizedTokens": [
-        "bombardeo",
-        "ruso",
-        "refugio",
-        "civil",
-        "komyshuvakha",
-        "deja",
-        "muertos"
-      ],
-      "date": "2026-12-09T07:46:27.277Z"
-    },
-    {
-      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-      "normalizedTokens": [
-        "nurses",
-        "rescuers",
-        "and",
-        "librarian",
-        "tracing",
-        "the",
-        "dozens",
-        "killed",
-        "russian",
-        "attack",
-        "ukraine"
-      ],
-      "date": "2026-12-09T07:46:27.275Z"
     }
   ]
 }
