@@ -342,6 +342,38 @@
     "fb_video_id": "1510910200382077"
    },
    "fecha_publicada": "2026-12-29"
+  },
+  {
+   "id": "2026-12-30-1930-el-cerebro-cobra-caro",
+   "fecha": "2026-12-30",
+   "hora_bogota": "19:30",
+   "estado": "published",
+   "titulo": "El cerebro cobra caro",
+   "categoria": "Cuerpo humano",
+   "guion_numero": 4,
+   "cifra_heroe": "2% del peso, 20% de la energía",
+   "duracion_s": 42.4,
+   "modelo": "banco-verificado",
+   "huella": "46f39349963b0837",
+   "archivos": {
+    "video": "salida/2026-12-30-1930-el-cerebro-cobra-caro/video.mp4",
+    "portada": "salida/2026-12-30-1930-el-cerebro-cobra-caro/portada.jpg",
+    "caption_ig_publicar": "salida/2026-12-30-1930-el-cerebro-cobra-caro/caption-ig-publicar.txt",
+    "caption_fb_publicar": "salida/2026-12-30-1930-el-cerebro-cobra-caro/caption-fb-publicar.txt",
+    "primer_comentario_fb_publicar": "salida/2026-12-30-1930-el-cerebro-cobra-caro/primer-comentario-fb-publicar.txt",
+    "registro_derechos": "salida/2026-12-30-1930-el-cerebro-cobra-caro/registro-derechos.md"
+   },
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DhkHdy0gTQ-/",
+    "facebook": "https://www.facebook.com/reel/1447635754113109/"
+   },
+   "progreso_graph": {
+    "ig_container": "18119251543992777",
+    "ig_media_id": "18108951254458876",
+    "ig_comentario": "",
+    "fb_video_id": "1447635754113109"
+   },
+   "fecha_publicada": "2026-12-30"
   }
  ]
 }

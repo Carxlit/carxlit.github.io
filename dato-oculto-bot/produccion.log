@@ -47,3 +47,12 @@
 2026-12-29T15:19:03-05:00 fallback banco guion 8
 2026-12-29T15:22:18-05:00 producido 2026-12-29-0730-el-pulpo-piensa-con-los-brazos modelo=banco-verificado dur=40.5s
 2026-12-29T15:23:15-05:00 publicado 2026-12-29-0730-el-pulpo-piensa-con-los-brazos {"instagram": "https://www.instagram.com/reel/Dhi7OhxPJ2h/", "facebook": "https://www.facebook.com/reel/1510910200382077/"}
+2026-12-30T02:04:58-05:00 GLM glm-4.7-flash guion rechazado: palabras=78 fuera de 85-145
+2026-12-30T02:04:58-05:00 GLM glm-4.7-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-30T02:05:03-05:00 GLM glm-4.5-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-30T02:05:07-05:00 GLM glm-4.5-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-30T02:05:11-05:00 fallback banco guion 4
+2026-12-30T02:28:31-05:00 producido 2026-12-30-1930-el-cerebro-cobra-caro modelo=banco-verificado dur=42.4s
+2026-12-30T02:29:06-05:00 IG subida intento 1 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
+2026-12-30T02:29:17-05:00 IG contenedor rescatado tras ProcessingFailedError intento 1
+2026-12-30T02:29:38-05:00 publicado 2026-12-30-1930-el-cerebro-cobra-caro {"instagram": "https://www.instagram.com/reel/DhkHdy0gTQ-/", "facebook": "https://www.facebook.com/reel/1447635754113109/"}
