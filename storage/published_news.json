@@ -1,5 +1,127 @@
 [
   {
+    "id": "vbd2li3s8",
+    "originalUrl": "https://www.xataka.com.mx/robotica-e-ia/google-confirmo-que-hackers-obtuvieron-copias-codigo-gemini-ciberataque",
+    "originalTitle": "Google confirmó que hackers obtuvieron copias del código de Gemini tras un ciberataque",
+    "sourceName": "Xataka México",
+    "category": "GEOPOLÍTICA",
+    "urgencyScore": 84,
+    "headline": "GOOGLE CONFIRMA FILTRACIÓN DE CÓDIGO FUENTE DE GEMINI 4",
+    "subHeadline": "La intrusión ocurrió los días 24 y 25 de diciembre de 2026 en un entorno de pruebas en la nube tras comprometerse la credencial de un empleado. Las acciones de Alphabet cayeron un 1,4 % tras divulgarse el hecho ante la SEC.",
+    "blindSpotAngle": "Mientras el comunicado oficial de Google enfatiza que no hubo acceso a datos de clientes ni manipulación de los sistemas, la empresa evitó precisar si los atacantes obtuvieron los pesos numéricos del modelo. Si los pesos fueron sustraídos, los cibercriminales podrían ejecutar copias independientes de Gemini 4 Hydrogen y Carbon eliminando todas las salvaguardas de seguridad desarrolladas por la compañía.",
+    "facebookPost": "Google confirmó una intrusión cibernética registrada los días 24 y 25 de diciembre de 2026 en su entorno de pruebas en la nube. Según el informe presentado ante la Comisión de Bolsa y Valores de Estados Unidos, los atacantes explotaron la credencial de un empleado para obtener copias del código de Gemini 4 Hydrogen y Gemini 4 Carbon, dos de sus modelos de inteligencia artificial más avanzados.\n\nLa narrativa corporativa insiste en que no existió acceso no autorizado a información de usuarios ni alteración de las herramientas. Sin embargo, el análisis técnico revela una omisión estratégica: Google no ha aclarado si la extracción incluyó los pesos o parámetros entrenados. Sin esos datos, el código robado es inoperativo; con ellos, cualquier entidad con suficiente capacidad del cálculo puede clonar el modelo sin los filtros éticos impuestos por Silicon Valley.\n\n¿Representa este incidente el inicio de una era de exfiltración sistemática de modelos de inteligencia artificial entre potencias tecnológicas?\n\nFuente: Xataka México\n\n#Geopolítica #Ciberseguridad #PuntoCiego",
+    "telegramPost": "<b>GOOGLE CONFIRMA FILTRACIÓN DE CÓDIGO DE GEMINI 4</b>\n\n• <b>Qué ocurrió:</b> Hackers vulneraron la credencial de un empleado de Google entre el 24 y 25 de diciembre de 2026 para sustraer el código de los modelos Gemini 4 Hydrogen y Carbon.\n• <b>Por qué importa:</b> La empresa omitió declarar si los atacantes obtuvieron los pesos entrenados del modelo, elemento imprescindible para ejecutar copias funcionales y remover salvaguardas de seguridad de la IA.\n• <b>Qué sigue:</b> El incidente abre la puerta a auditorías regulatorias sobre el resguardo de propiedad intelectual crítica e incrementa la presión del mercado, reflejada en una caída inicial del 1,4 % en Alphabet.\n\n#Geopolítica #PuntoCiego",
+    "linkedInPost": "La confirmación por parte de Alphabet sobre la sustracción de código fuente de sus modelos Gemini 4 Hydrogen y Gemini 4 Carbon expone una vulnerabilidad operativa de alto impacto para la industria tecnológica. La intrusión, concretada en diciembre de 2026 a través de credenciales corporativas comprometidas, representa un antecedente crítico en la protección de activos intangibles de alto valor estratégico.\n\nDesde la perspectiva del riesgo corporativo y de gobernanza, la ambigüedad sobre la extracción de los pesos del modelo deja abierta la posibilidad de réplicas no autorizadas fuera del ecosistema controlado de Google. Este escenario no solo amenaza la ventaja competitiva de la firma, sino que altera la valuación de activos tecnológicos e incrementa la exigencia regulatoria sobre las salvaguardas defensivas en entornos en la nube.\n\nFuente: Xataka México\n\n#Geopolítica #Ciberseguridad #PuntoCiego",
+    "blueskyPost": "Google confirmó el robo de código de sus modelos Gemini 4 tras un ciberataque. El punto ciego: la firma calla si sustrajeron los pesos, dato que permitiría clonar la IA sin filtros. #Geopolítica #PuntoCiego",
+    "copies": {
+      "facebook": "Google confirmó una intrusión cibernética registrada los días 24 y 25 de diciembre de 2026 en su entorno de pruebas en la nube. Según el informe presentado ante la Comisión de Bolsa y Valores de Estados Unidos, los atacantes explotaron la credencial de un empleado para obtener copias del código de Gemini 4 Hydrogen y Gemini 4 Carbon, dos de sus modelos de inteligencia artificial más avanzados.\n\nLa narrativa corporativa insiste en que no existió acceso no autorizado a información de usuarios ni alteración de las herramientas. Sin embargo, el análisis técnico revela una omisión estratégica: Google no ha aclarado si la extracción incluyó los pesos o parámetros entrenados. Sin esos datos, el código robado es inoperativo; con ellos, cualquier entidad con suficiente capacidad del cálculo puede clonar el modelo sin los filtros éticos impuestos por Silicon Valley.\n\n¿Representa este incidente el inicio de una era de exfiltración sistemática de modelos de inteligencia artificial entre potencias tecnológicas?\n\n#Geopolítica #Ciberseguridad #PuntoCiego",
+      "telegram": "<b>GOOGLE CONFIRMA FILTRACIÓN DE CÓDIGO DE GEMINI 4</b>\n\n• <b>Qué ocurrió:</b> Hackers vulneraron la credencial de un empleado de Google entre el 24 y 25 de diciembre de 2026 para sustraer el código de los modelos Gemini 4 Hydrogen y Carbon.\n• <b>Por qué importa:</b> La empresa omitió declarar si los atacantes obtuvieron los pesos entrenados del modelo, elemento imprescindible para ejecutar copias funcionales y remover salvaguardas de seguridad de la IA.\n• <b>Qué sigue:</b> El incidente abre la puerta a auditorías regulatorias sobre el resguardo de propiedad intelectual crítica e incrementa la presión del mercado, reflejada en una caída inicial del 1,4 % en Alphabet.\n\n#Geopolítica #PuntoCiego",
+      "bluesky": "Google confirmó el robo de código de sus modelos Gemini 4 tras un ciberataque. El punto ciego: la firma calla si sustrajeron los pesos, dato que permitiría clonar la IA sin filtros. #Geopolítica #PuntoCiego",
+      "linkedIn": "La confirmación por parte de Alphabet sobre la sustracción de código fuente de sus modelos Gemini 4 Hydrogen y Gemini 4 Carbon expone una vulnerabilidad operativa de alto impacto para la industria tecnológica. La intrusión, concretada en diciembre de 2026 a través de credenciales corporativas comprometidas, representa un antecedente crítico en la protección de activos intangibles de alto valor estratégico.\n\nDesde la perspectiva del riesgo corporativo y de gobernanza, la ambigüedad sobre la extracción de los pesos del modelo deja abierta la posibilidad de réplicas no autorizadas fuera del ecosistema controlado de Google. Este escenario no solo amenaza la ventaja competitiva de la firma, sino que altera la valuación de activos tecnológicos e incrementa la exigencia regulatoria sobre las salvaguardas defensivas en entornos en la nube.\n\n#Geopolítica #Ciberseguridad #PuntoCiego"
+    },
+    "article": {
+      "slug": "google-admite-extraccion-codigo-fuente-modelos-02sc",
+      "title": "Google admite la extracción de código fuente de sus modelos Gemini 4 tras un ciberataque",
+      "dek": "Una brecha cibernética compromete datos de los modelos más avanzados de la compañía en un entorno de pruebas. El análisis de Punto Ciego examina el impacto real del robo de propiedad intelectual y las omisiones corporativas.",
+      "keyFacts": [
+        "El ataque informático se produjo entre el 24 y el 25 de diciembre de 2026 contra un entorno de pruebas en la nube.",
+        "Los atacantes extrajeron código fuente de los modelos Gemini 4 Hydrogen y Gemini 4 Carbon usando la credencial de un empleado.",
+        "Google reportó el hecho ante la Comisión de Bolsa y Valores de Estados Unidos y las acciones de Alphabet cayeron un 1,4 %.",
+        "La compañía sostuvo que no hay evidencia de acceso a datos de clientes ni manipulación interna de los modelos."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Google, propiedad del conglomerado Alphabet, hizo oficial una intrusión cibernética ocurrida los días 24 y 25 de diciembre de 2026. Según expuso la compañía en su blog corporativo y en la documentación entregada a la Comisión de Bolsa y Valores de Estados Unidos (SEC), un atacante vulneró las credenciales de acceso de un empleado para ingresar a un entorno aislado de pruebas en la nube.",
+            "Durante la incursión, el cibercriminal obtuvo copias del código correspondiente a dos de las arquitecturas de inteligencia artificial más avanzadas de la firma: Gemini 4 Hydrogen y Gemini 4 Carbon, diseñadas para tareas de razonamiento complejo e investigación técnica. Los equipos de respuesta a incidentes de la tecnológica bloquearon el acceso tras detectar la brecha. Tras divulgarse el reporte, el valor de las acciones de Alphabet registró una baja de 1,4 % en la jornada bursátil."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El sector de la inteligencia artificial atraviesa un periodo de acelerada competencia comercial y tensiones por el dominio de la infraestructura computacional. Reuters calificó este evento como uno de los primeros casos admitidos de forma pública por una corporación de Silicon Valley en el que el objetivo deliberado de la intrusión fue la sustracción de tecnología de IA.",
+            "Analistas de firmas especializadas en ciberseguridad señalan que la obtención de código fuente de este calibre se alinea con tácticas de espionaje industrial a escala global. Consultada por el Financial Times, la exsubdirectora adjunta de la división cibernética del FBI, Cynthia Kaiser, indicó que actores vinculados a gobiernos extranjeros figuran entre los principales beneficiarios potenciales de este tipo de activos, al evitar la inversión de miles de millones de dólares en desarrollo propio."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El aspecto central que desentraña Punto Ciego reside en la distinción técnica entre la estructura del código y los parámetros entrenados del modelo, conocidos en la industria como pesos. En sus declaraciones oficiales, Google enfatizó que no hubo acceso no autorizado a bases de datos de clientes ni manipulación directa del sistema. No obstante, la corporación no aclaró si la extracción alcanzó también a los pesos numéricos del sistema.",
+            "Expertos de la firma SentinelOne coinciden en que el código por sí mismo solo ejecuta las instrucciones del programa. En cambio, si los atacantes se apoderaron de los pesos, dispondrían del conocimiento fundamental que permite replicar el modelo en infraestructuras independientes. Adicionalmente, investigaciones de Google DeepMind advierten que el acceso directo a los pesos permite desactivar los filtros de seguridad y restricciones éticas previamente integrados por los desarrolladores."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el corto plazo, Google asume el impacto en su reputación de seguridad y enfrenta el escepticismo de los inversores ante el resguardo de su propiedad intelectual clave. La pérdida de exclusividad sobre aspectos de diseño de Gemini 4 debilita la posición de mercado de Alphabet frente a competidores directos en el segmento corporativo de la inteligencia artificial.",
+            "En el extremo opuesto, los beneficiarios directos son las organizaciones criminales o grupos respaldados por Estados que obtengan dicho material. Contar con acceso al diseño interno del software acorta de forma drástica la brecha de innovación técnica y permite el análisis de vulnerabilidades estructurales para futuros ciberataques."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Corresponderá dar seguimiento a las futuras actualizaciones de Google ante la SEC respecto a los hallazgos forenses definitivos sobre el alcance de la exfiltración. Asimismo, resulta clave observar si el código sustraído comienza a circular en foros especializados o repositorios no autorizados.",
+            "En el ámbito regulatorio, la admisión de esta falla intensificará los requerimientos de auditoría y controles de seguridad cibernética sobre los entornos en la nube destinados al desarrollo de sistemas de inteligencia artificial de uso masivo."
+          ]
+        }
+      ],
+      "tags": [
+        "Tecnología",
+        "Inteligencia Artificial",
+        "Google",
+        "Ciberseguridad",
+        "Alphabet",
+        "Gemini"
+      ],
+      "sources": [
+        {
+          "name": "Xataka México",
+          "title": "Google confirmó que hackers obtuvieron copias del código de Gemini tras un ciberataque",
+          "url": "https://www.xataka.com.mx/robotica-e-ia/google-confirmo-que-hackers-obtuvieron-copias-codigo-gemini-ciberataque"
+        },
+        {
+          "name": "Página|12",
+          "title": "Hackearon la IA Gemini de Google",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93WGduQ25JUGt5SjNHUm5PZTdRNnVuV2pMU1RaLTc2Tm0yNXA0dGFPejhaUGQ0UEpleTU0cFNMYnZ5VE1kOGFXNm1wc3FlMkxyMTF0QVFYRjBicUM1RFJSTlAybmtqbW4tNmdIV0pmLUV6QXFSY2NtZ1VQTTk?oc=5"
+        },
+        {
+          "name": "Sin Embargo",
+          "title": "Hackers roban código fuente de dos modelos Gemini de Google en ciberataque navideño",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXVhbUNPN19GVzEzTDFaYVpiZFF6aTViLXE3SUJZTXVzS25uUzMwUi1YZFA3S29LMWJzR2J0cFB1S0lBeFcxU29Ra1FZaTRQNTJSNHh1Y3lxeXJ4RV9wYnZQc3kyQWdoWEJmamJDX0t2LUFkSlBxRkl4S1U2emtPVkRsSldTZ1h0aHNjYk5iV1ROWHltaDV4NmNnRDB0MF9MY0x3V3lRc1d6THZ4S0w0dkRUSkxFLW1hbGc?oc=5"
+        },
+        {
+          "name": "El Planeta",
+          "title": "Google confirma que un hacker robó código de dos modelos de Gemini",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcjRYbjR5NHhncnZFM1VoLWVPdVNyd3ZsVW1Ec194LUxOSHpsUzRSdXN6OEg1Q2Roc25pQzJORmdLQVVIakhqdG9MSGlycEVlcTBqLTVOeGRqMVd4dXBhUm1hUEVHRXJYQmMyU2duRTdaQ1hOdGEwUTc5VVlVYmJuYlE1TkhDN2xrZ1MzNkdsN3pVcW94cmo0RnNBOEJGRHdxM242ck4zRkM2UDZ4Smc?oc=5"
+        },
+        {
+          "name": "El Tiempo Latino",
+          "title": "Google confirma que un hacker robó código de dos modelos de Gemini",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2RJMlNLUjJ3c0prd0NlV0JjakZVUWs1Z19qVHAwd2FmTHJKTmRuSm1tRlNPQk5veTJvSjUtQzlkRGV1MzltcHdhYTlxRWJjem1zNmVNckpCSnFYTlV5eFdwNE1vZF9kOXlraU1ac2I5cUpYSWZnVHFGZk5YcmdkUVk4cmFqSGdNdHp4aERwbHdCcGpyOVZrTU5oT2VpcnVQSGc?oc=5"
+        }
+      ],
+      "wordCount": 628
+    },
+    "videoScript": {
+      "hook": "1,4 % cayeron las acciones tras el ciberataque a Google.",
+      "beats": [
+        "Hackers vulneraron credenciales internas y robaron el código fuente de dos modelos Gemini 4.",
+        "Google aseguró que los usuarios están a salvo pero eludió aclarar si robaron los pesos.",
+        "Sin esos parámetros protegidos cualquiera con potencia de cálculo podría clonar el sistema sin restricciones."
+      ],
+      "close": "Síguenos: cada noche, una cifra que no te contaron."
+    },
+    "rawImageUrl": "https://i.blogs.es/b82201/pexels-thales13-37755432/1366_2000.jpeg",
+    "status": "published",
+    "createdAt": "2026-12-30T00:09:12.113Z",
+    "cardImageUrl": "/news-cards/news-vbd2li3s8-1798589352114.jpg",
+    "reelCoverUrl": "/news-cards/news-vbd2li3s8-1798589352826-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-vbd2li3s8-1798589353327-ig.jpg",
+    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/google-admite-extraccion-codigo-fuente-modelos-02sc/",
+    "publishedAt": "2026-12-30T03:10:15.337Z"
+  },
+  {
     "id": "5t2ldtd66",
     "originalUrl": "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html",
     "originalTitle": "Así ha sido 2026: del repunte de inflación por la subida del petróleo al desahucio de Maricarmen en plena crisis de la vivienda",
@@ -23184,106 +23306,5 @@
     "instagramCardUrl": "/news-cards/news-0l1xcmp74-1796725158740-ig.jpg",
     "articleUrl": "https://puntociegoglobal.pages.dev/noticias/ataque-aereo-pakistani-nimroz-deja-tres-maip/",
     "publishedAt": "2026-12-08T10:22:44.261Z"
-  },
-  {
-    "id": "7d8xgaw2t",
-    "originalUrl": "https://www.europapress.es/internacional/noticia-fronteriza-provincia-afgana-nimroz-denuncia-tres-agentes-muertos-bombardeo-aviones-paquistanies-20261208062702.html",
-    "originalTitle": "La fronteriza provincia afgana de Nimroz denuncia tres agentes muertos tras un bombardeo de \"aviones paquistaníes\"",
-    "sourceName": "Europa Press",
-    "category": "GEOPOLÍTICA",
-    "urgencyScore": 82,
-    "headline": "BOMBARDEO PAQUISTANÍ EN NIMROZ DEJA TRES AGENTES AFGANOS MUERTOS",
-    "subHeadline": "Las autoridades afganas en la provincia de Nimroz denuncian la muerte de tres guardias de seguridad y cuatro heridos tras un ataque aéreo atribuido a aviones paquistaníes en la frontera con Baluchistán.",
-    "blindSpotAngle": "El trasfondo de este ataque transfronterizo expone la erosión sistemática de los entendimientos informales entre Islamabad y el régimen de Kabul. Más allá de las denuncias inmediatas, la incursión en Nimroz refleja cómo la inestabilidad en la franja fronteriza con Baluchistán está empujando a Pakistán a adoptar una doctrina de represalias aéreas unilaterales sobre territorio afgano.",
-    "facebookPost": "Las autoridades afganas en Nimroz han denunciado la muerte de tres agentes de las fuerzas de seguridad y cuatro heridos en un bombardeo aéreo atribuido a cazas paquistaníes. El incidente ocurrió en una provincia clave que comparte frontera con la convulsa región de Baluchistán. La narrativa oficial afgana apunta directamente a una violación directa de su espacio territorial por parte del país vecino. El verdadero punto ciego radica en la consolidación de un patrón de incursiones unilaterales donde Pakistán opera militarmente sobre suelo afgano para gestionar su propia crisis de seguridad fronteriza. ¿Estamos ante la consolidación de una doctrina de intervención directa de Islamabad en las provincias periféricas de Afganistán?\n\nFuente: Europa Press\n\n#Geopolítica #Fronteras #PuntoCiego",
-    "telegramPost": "<b>BOMBARDEO PAQUISTANÍ EN NIMROZ DEJA TRES AGENTES AFGANOS MUERTOS</b>\n\n• <b>Qué ocurrió:</b> La provincia afgana de Nimroz denunció un ataque aéreo atribuido a aviación paquistaní en la frontera con Baluchistán, dejando 3 agentes muertos y 4 heridos.\n• <b>Por qué importa:</b> El bombardeo evidencia que la brecha de seguridad fronteriza entre Kabul e Islamabad se traduce ya en ataques aéreos directos contra posiciones afganas.\n• <b>Qué sigue:</b> Se anticipa un endurecimiento en el despliegue de las fuerzas de seguridad locales y una fricción diplomática creciente en la demarcación meridional.",
-    "linkedInPost": "La denuncia formal emitida por las autoridades de la provincia afgana de Nimroz sobre un bombardeo paquistaní que dejó tres agentes muertos y cuatro heridos subraya la volatilidad persistente en las cadenas de seguridad de Asia Central. Nimroz representa un nodo estratégico al limitar directamente con la región paquistaní de Baluchistán. Desde la perspectiva del riesgo macroestratégico, el recurrente uso del poder aéreo transfronterizo por parte de Pakistán compromete la estabilidad institucional de las áreas limítrofes e incrementa la incertidumbre para los flujos comerciales terrestres regionales. Las empresas de análisis geopolítico deben evaluar la probabilidad de que las tensiones entre Kabul e Islamabad alteren los corredores logísticos que conectan el sur de Asia con el espacio centroasiático.\n\nFuente: Europa Press\n\n#RiesgoGeopolítico #AsiaCentral #PuntoCiego",
-    "blueskyPost": "Ataque aéreo paquistaní en la provincia afgana de Nimroz deja tres agentes muertos en la frontera con Baluchistán. Islamabad escala sus intervenciones directas sobre suelo afgano. #Geopolítica #PuntoCiego",
-    "copies": {
-      "facebook": "Las autoridades afganas en Nimroz han denunciado la muerte de tres agentes de las fuerzas de seguridad y cuatro heridos en un bombardeo aéreo atribuido a cazas paquistaníes. El incidente ocurrió en una provincia clave que comparte frontera con la convulsa región de Baluchistán. La narrativa oficial afgana apunta directamente a una violación directa de su espacio territorial por parte del país vecino. El verdadero punto ciego radica en la consolidación de un patrón de incursiones unilaterales donde Pakistán opera militarmente sobre suelo afgano para gestionar su propia crisis de seguridad fronteriza. ¿Estamos ante la consolidación de una doctrina de intervención directa de Islamabad en las provincias periféricas de Afganistán? #Geopolítica #Fronteras #PuntoCiego",
-      "telegram": "<b>BOMBARDEO PAQUISTANÍ EN NIMROZ DEJA TRES AGENTES AFGANOS MUERTOS</b>\n\n• <b>Qué ocurrió:</b> La provincia afgana de Nimroz denunció un ataque aéreo atribuido a aviación paquistaní en la frontera con Baluchistán, dejando 3 agentes muertos y 4 heridos.\n• <b>Por qué importa:</b> El bombardeo evidencia que la brecha de seguridad fronteriza entre Kabul e Islamabad se traduce ya en ataques aéreos directos contra posiciones afganas.\n• <b>Qué sigue:</b> Se anticipa un endurecimiento en el despliegue de las fuerzas de seguridad locales y una fricción diplomática creciente en la demarcación meridional.",
-      "bluesky": "Ataque aéreo paquistaní en la provincia afgana de Nimroz deja tres agentes muertos en la frontera con Baluchistán. Islamabad escala sus intervenciones directas sobre suelo afgano. #Geopolítica #PuntoCiego",
-      "linkedIn": "La denuncia formal emitida por las autoridades de la provincia afgana de Nimroz sobre un bombardeo paquistaní que dejó tres agentes muertos y cuatro heridos subraya la volatilidad persistente en las cadenas de seguridad de Asia Central. Nimroz representa un nodo estratégico al limitar directamente con la región paquistaní de Baluchistán. Desde la perspectiva del riesgo macroestratégico, el recurrente uso del poder aéreo transfronterizo por parte de Pakistán compromete la estabilidad institucional de las áreas limítrofes e incrementa la incertidumbre para los flujos comerciales terrestres regionales. Las empresas de análisis geopolítico deben evaluar la probabilidad de que las tensiones entre Kabul e Islamabad alteren los corredores logísticos que conectan el sur de Asia con el espacio centroasiático. #RiesgoGeopolítico #AsiaCentral #PuntoCiego"
-    },
-    "article": {
-      "slug": "ataque-aereo-provincia-afgana-nimroz-expone-x75t",
-      "title": "Ataque aéreo en la provincia afgana de Nimroz expone la fractura fronteriza con Pakistán",
-      "dek": "Las autoridades locales afganas denuncian la muerte de tres guardias tras un bombardeo atribuido a cazas paquistaníes. La incursión militar evidencia el creciente deterioro de la seguridad en el límite con Baluchistán.",
-      "keyFacts": [
-        "Tres agentes de las fuerzas de seguridad afganas resultaron muertos en la provincia de Nimroz.",
-        "Otros cuatro guardias sufrieron heridas de diversa consideración durante el bombardeo.",
-        "Las autoridades locales de Nimroz atribuyeron la autoría del ataque aéreo a la aviación militar de Pakistán.",
-        "La agresión tuvo lugar en la franja meridional afgana, colindante con la provincia paquistaní de Baluchistán.",
-        "La información fue difundida inicialmente por la agencia Europa Press tras las denuncias del gobierno provincial afgano."
-      ],
-      "sections": [
-        {
-          "heading": "Qué pasó",
-          "paragraphs": [
-            "Según reportó la agencia Europa Press, la administración de la provincia afgana de Nimroz denunció públicamente un ataque aéreo ejecutado por aviones militares procedentes de Pakistán. El balance confirmado por los portavoces de las fuerzas de seguridad de la provincia señala la muerte de tres agentes en el acto y heridas graves en otros cuatro guardias que se encontraban destacados en la franja limítrofe.",
-            "El ataque tuvo como objetivo posiciones situadas en la región sur de Nimroz, una provincia caracterizada por su geografía desértica y su extensa frontera con la convulsa región paquistaní de Baluchistán. Hasta el momento de la denuncia, las autoridades locales afganas han responsabilizado de forma directa a las fuerzas armadas de Islamabad por el lanzamiento de proyectiles aéreos contra sus puestos de control operacional."
-          ]
-        },
-        {
-          "heading": "El contexto",
-          "paragraphs": [
-            "La franja fronteriza entre Afganistán y Pakistán ha sido históricamente un territorio de fricción constante. En los últimos dos años, la recurrencia de choques armados y denuncias sobre fuego de artillería transfronterizo ha ido en aumento a lo largo de los cientos de kilómetros de línea divisoria. La provincia afgana de Nimroz, por su posición meridional, comparte dinámica directa con Baluchistán, una zona históricamente marcada por la presencia de grupos insurgentes y operaciones de contrainsurgencia paquistaníes.",
-            "Las autoridades de Islamabad han reprochado en múltiples ocasiones a Kabul la falta de control efectivo sobre sus regiones periféricas, sosteniendo que grupos armados utilizan el suelo afgano como refugio logístico. Por su parte, las administraciones provinciales afganas rechazan de manera sistemática cualquier incursión o bombardeo que viole lo que consideran la integridad de su espacio territorial."
-          ]
-        },
-        {
-          "heading": "El punto ciego",
-          "paragraphs": [
-            "El análisis de Punto Ciego revela que esta incursión en Nimroz representa algo más profundo que una disputa fronteriza convencional: señala la consolidación de una doctrina de penetración aérea por parte de Pakistán que prescinde de los canales de interlocución diplomática con las autoridades de facto afganas. La elección de objetivos en la zona fronteriza con Baluchistán sugiere que la aviación paquistaní está dispuesta a asumir el costo político de abatir efectivos de seguridad afganos para asentar una zona de exclusión tácita.",
-            "Asimismo, el incidente expone la seria limitación táctica de los contingentes afganos en las zonas fronterizas periféricas. Al carecer de cobertura antiaérea eficaz y de aviación de combate capaz de disputar el espacio aéreo a los cazas paquistaníes, las fuerzas desplegadas en Nimroz quedan expuestas a ataques unilaterales, lo que resquebraja la percepción de control estatal en el sur del país."
-          ]
-        },
-        {
-          "heading": "Quién gana y quién pierde",
-          "paragraphs": [
-            "En este escenario de fuerzas asimétricas, el estamento militar paquistaní proyecta una postura de fuerza ante sus audiencias internas y demuestra su capacidad de proyección de poder táctico al interior del territorio vecino. Islamabad utiliza el recurso aéreo para presionar militarmente a la estructura de seguridad afgana en las áreas donde detecta vulnerabilidad.",
-            "Por otro lado, el régimen afgano y las fuerzas locales de Nimroz asumen el costo humano y la pérdida de legitimidad defensiva. La imposibilidad de responder de forma simétrica a los bombardeos extranjeros mina la autoridad de los mandos de seguridad fronterizos frente a la población local y agrava la inestabilidad en las comunidades limítrofes."
-          ]
-        },
-        {
-          "heading": "Qué vigilar",
-          "paragraphs": [
-            "En las próximas semanas será determinante observar si el ministerio de defensa afgano despliega refuerzos terrestres adicionales o sistemas defensivos hacia la provincia de Nimroz para disuadir nuevos bombardeos. También habrá que monitorear la reacción oficial del gobierno central de Islamabad, así como el posible impacto de esta escalada aérea en el tránsito de mercancías a través de los pasos fronterizos del sur."
-          ]
-        }
-      ],
-      "tags": [
-        "Afganistán",
-        "Pakistán",
-        "Nimroz",
-        "Baluchistán",
-        "FuerzasArmadas",
-        "ConflictoFronterizo"
-      ],
-      "sources": [
-        {
-          "name": "Europa Press",
-          "title": "La fronteriza provincia afgana de Nimroz denuncia tres agentes muertos tras un bombardeo de \"aviones paquistaníes\"",
-          "url": "https://www.europapress.es/internacional/noticia-fronteriza-provincia-afgana-nimroz-denuncia-tres-agentes-muertos-bombardeo-aviones-paquistanies-20261208062702.html"
-        }
-      ],
-      "wordCount": 607
-    },
-    "videoScript": {
-      "hook": "Un bombardeo aéreo paquistaní en la provincia afgana de Nimroz vuelve a encender la frontera.",
-      "beats": [
-        "Las autoridades afganas en Nimroz denunciaron un ataque aéreo de aviación paquistaní cerca de Baluchistán.",
-        "El ataque provocó la muerte de 3 agentes de seguridad afganos y dejó a 4 guardias heridos.",
-        "Y aquí viene lo interesante porque demuestra que Pakistán ya aplica incursiones aéreas unilaterales sobre suelo afgano."
-      ],
-      "close": "Lee el análisis detallado sobre esta tensión fronteriza en el enlace del perfil."
-    },
-    "status": "published",
-    "createdAt": "2026-12-08T09:03:24.194Z",
-    "cardImageUrl": "/news-cards/news-7d8xgaw2t-1796720604194.jpg",
-    "reelCoverUrl": "/news-cards/news-7d8xgaw2t-1796720607986-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-7d8xgaw2t-1796720608441-ig.jpg",
-    "articleUrl": "https://puntociegoglobal.pages.dev/noticias/ataque-aereo-provincia-afgana-nimroz-expone-x75t/",
-    "publishedAt": "2026-12-08T09:06:34.450Z"
   }
 ]
