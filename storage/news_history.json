@@ -687,9 +687,38 @@
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTM2dXJ2c3NpNkZ1UURpLTNUdU1GV0F6aVZ0LWMtYXJCdnBXSW9rUTdLU3VOUGU0TnlKWXZpOVQ3S01sVW82TmtNY1NsdDJkcmo4YzdYNlFkUTBuV3BvUWZMZ3hFWWt0UDN6T3VmdFpZVzIyZUlmOVljb2RldVdURVFwalhkdm1YN2FMbF9sVk5rY1gwUGk1Y1ZB?oc=5",
     "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html",
     "https://www.xataka.com.mx/robotica-e-ia/google-confirmo-que-hackers-obtuvieron-copias-codigo-gemini-ciberataque",
-    "https://www.france24.com/es/video/20261229-espa%C3%B1a-el-rey-felipe-vi-encarga-a-feij%C3%B3o-formar-gobierno-tras-las-elecciones"
+    "https://www.france24.com/es/video/20261229-espa%C3%B1a-el-rey-felipe-vi-encarga-a-feij%C3%B3o-formar-gobierno-tras-las-elecciones",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPanJwQ2tTS1RDN21sUWh3eEkzNEEyTFQ0a1JfWkt3c2dlZjVMTlppUkNkYWw2ZEY2YU14bzdENXBkZ2NkbGpsTTNJS2d4NHprandxcGxvOTNBMTJyNDZ0MlhrdnQxMkpKYjJ0bDhSY0FlTVpUVlNlM0NZWGpQZGotY00wbW5Tb3RPbXlJcE4tdlpuWTNNRnBTR3FTZjlsWWNRWGZ5ak40dkFMWWRmSFV1RkkwTmlOWTB6dHZIeUphby1ybFVuaDlWM1hISy1wamNIc1E?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "INCENDIO FORESTAL EN HAWÁI OBLIGA A EVACUAR LA ISLA GRANDE",
+      "normalizedTokens": [
+        "incendio",
+        "forestal",
+        "hawai",
+        "obliga",
+        "evacuar",
+        "isla",
+        "grande"
+      ],
+      "date": "2026-12-30T02:10:19.615Z"
+    },
+    {
+      "title": "Un incendio forestal amenaza viviendas y obliga a evacuar la isla grande de Hawái",
+      "normalizedTokens": [
+        "incendio",
+        "forestal",
+        "amenaza",
+        "viviendas",
+        "obliga",
+        "evacuar",
+        "isla",
+        "grande",
+        "hawai"
+      ],
+      "date": "2026-12-30T02:10:19.612Z"
+    },
     {
       "title": "FELIPE VI ENCARGA A FEIJÓO LA FORMACIÓN DE GOBIERNO EN ESPAÑA",
       "normalizedTokens": [
@@ -7566,33 +7595,6 @@
         "injures"
       ],
       "date": "2026-12-09T03:54:42.457Z"
-    },
-    {
-      "title": "FRANCIA APRUEBA EL PRESUPUESTO POR DECRETO Y ARRIESGA SU GOBIERNO",
-      "normalizedTokens": [
-        "francia",
-        "aprueba",
-        "presupuesto",
-        "decreto",
-        "arriesga",
-        "gobierno"
-      ],
-      "date": "2026-12-09T02:20:11.113Z"
-    },
-    {
-      "title": "El Gobierno francés se expone a una moción de censura al aprobar sin voto parte del presupuesto",
-      "normalizedTokens": [
-        "gobierno",
-        "frances",
-        "expone",
-        "mocion",
-        "censura",
-        "aprobar",
-        "voto",
-        "parte",
-        "presupuesto"
-      ],
-      "date": "2026-12-09T02:20:11.111Z"
     }
   ]
 }

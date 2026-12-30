@@ -1,5 +1,106 @@
 [
   {
+    "slug": "incendio-400-acres-obliga-evacuar-sectores-fffl",
+    "path": "noticias/incendio-400-acres-obliga-evacuar-sectores-fffl/",
+    "title": "Incendio de 400 acres obliga a evacuar sectores de la Isla Grande en Hawái",
+    "headline": "INCENDIO FORESTAL EN HAWÁI OBLIGA A EVACUAR LA ISLA GRANDE",
+    "dek": "Un fuego fuera de control cerca de Kailua-Kona movilizó a la Guardia Nacional y forzó el corte preventivo de energía eléctrica. La emergencia reaviva el trauma del desastre de Lahaina en medio de condiciones meteorológicas secas.",
+    "category": "CLIMA",
+    "sourceName": "Univision",
+    "image": "img/incendio-400-acres-obliga-evacuar-sectores-fffl.jpg",
+    "photo": "img/incendio-400-acres-obliga-evacuar-sectores-fffl-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "FM71-JWeZGg",
+      "title": "Brush fire threatening homes and forcing evacuations on Hawaii’s Big Island",
+      "channel": "WPRI"
+    },
+    "publishedAt": "2026-12-30T02:10:18.423Z",
+    "article": {
+      "slug": "incendio-400-acres-obliga-evacuar-sectores-fffl",
+      "title": "Incendio de 400 acres obliga a evacuar sectores de la Isla Grande en Hawái",
+      "dek": "Un fuego fuera de control cerca de Kailua-Kona movilizó a la Guardia Nacional y forzó el corte preventivo de energía eléctrica. La emergencia reaviva el trauma del desastre de Lahaina en medio de condiciones meteorológicas secas.",
+      "keyFacts": [
+        "El incendio forestal consumió más de 400 acres a 11 kilómetros al norte de Kailua-Kona.",
+        "La Guardia Nacional colaboró en las evacuaciones obligatorias y la apertura de dos refugios.",
+        "Las autoridades cortaron la energía eléctrica de forma preventiva en el área afectada.",
+        "El antecedente de Lahaina en 2023 provocó la muerte de 102 personas y destruyó 2200 estructuras."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Un incendio forestal desatado durante la tarde del lunes a unos 11 kilómetros al norte de Kailua-Kona, en la costa oeste de la Isla Grande de Hawái, se extendió a más de 400 acres en pocas horas. El avance de las llamas llevó a las autoridades a emitir órdenes de evacuación obligatoria para las calles adyacentes y a habilitar dos centros de refugio temporal.",
+            "Efectivos de la Guardia Nacional se sumaron a los cuerpos de rescate locales para evacuar a las familias amenazadas, mientras cuadrillas de emergencia emplearon excavadoras para trazar zanjas cortafuegos a metros de inmuebles residenciales. Como medida de mitigación del riesgo, las autoridades interrumpieron el suministro eléctrico en la zona. Al amanecer del martes no se informaron personas lesionadas ni edificios incendiados, según datos de la prensa local."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El combate al fuego se produjo bajo condiciones climáticas complicadas, con presencia de una masa de aire seco y vientos moderados del noreste de hasta 16 km/h, factores que colocaron el índice de riesgo de incendio cerca de los niveles críticos en el sector oeste de la isla.",
+            "La alarma entre los residentes y gobernantes locales estuvo profundamente influida por la tragedia de agosto de 2023 en Lahaina, Maui. Aquel evento dejó un saldo de 102 muertos y 2200 estructuras destruidas, fijando un estado de alerta constante en el archipiélago ante cualquier brote de fuego forestal."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La rápida ejecución de evacuaciones y el corte preventivo del fluido eléctrico reflejan la efectividad de los protocolos de contingencia inmediatos, pero revelan el carácter marcadamente reactivo de las políticas ambientales en el territorio.",
+            "El crecimiento urbano junto a extensiones de vegetación altamente inflamable, combinado con la ausencia de franjas de protección estructurales, expone de forma recurrente a las comunidades insulares. Mientras la gestión de crisis prioriza evitar pérdidas humanas inmediatas, se posponen las reformas de fondo en materia de ordenamiento territorial y mantenimiento de servicios."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el plano inmediato, las decisiones gubernamentales de evacuación temprana con apoyo de las fuerzas armadas previenen desenlaces fatales, protegiendo la integridad física de los habitantes.",
+            "En contrapartida, los residentes sufren el desgaste de desplazamientos forzados, mientras los sectores asegurador e inmobiliario enfrentan una presión continua por la desvalorización de predios y el alza sostenida de las pólizas contra riesgos climáticos."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Corresponderá dar seguimiento al comportamiento del clima durante las próximas horas, en particular a la humedad relativa y la velocidad de las rachas de viento. Asimismo, será relevante observar las investigaciones oficiales sobre las causas del siniestro y la eventual asignación de presupuesto condal para obras de mitigación de incendios."
+          ]
+        }
+      ],
+      "tags": [
+        "Hawái",
+        "Incendios Forestales",
+        "Clima",
+        "Guardia Nacional",
+        "Evacuaciones"
+      ],
+      "sources": [
+        {
+          "name": "Univision",
+          "title": "Un incendio forestal amenaza viviendas y obliga a evacuar la isla grande de Hawái",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPanJwQ2tTS1RDN21sUWh3eEkzNEEyTFQ0a1JfWkt3c2dlZjVMTlppUkNkYWw2ZEY2YU14bzdENXBkZ2NkbGpsTTNJS2d4NHprandxcGxvOTNBMTJyNDZ0MlhrdnQxMkpKYjJ0bDhSY0FlTVpUVlNlM0NZWGpQZGotY00wbW5Tb3RPbXlJcE4tdlpuWTNNRnBTR3FTZjlsWWNRWGZ5ak40dkFMWWRmSFV1RkkwTmlOWTB6dHZIeUphby1ybFVuaDlWM1hISy1wamNIc1E?oc=5"
+        },
+        {
+          "name": "AP News",
+          "title": "Incendio forestal amenaza viviendas y obliga a realizar evacuaciones en la Isla Grande de Hawai",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDVwRHlhMXQ3MGlCX09nUHR1X1dtUHpMcDN4Q3gwMGQ0YjdhWUYzV1ItQ1k2Ty1aZWxrem8wa2NTYWlHUDRGcXRwdjB6MFNsUmxLdUxYOE83WkxhWHl0U21NOW93NW0tRHNMc09pVjVYVDh5LXVKVU9qRE1wdGZ2WkYxUDZweEdKSldpdTlaVUJQQmUtSTM0U2U2c19GR1FoNVpVZ3Zob00?oc=5"
+        },
+        {
+          "name": "Seattle Post-Intelligencer",
+          "title": "Incendio forestal amenaza viviendas y obliga a realizar evacuaciones en la Isla Grande de Hawai",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVFVOVVByS0hQM2R6akt4SmlHcE5PcHgtOHhYM2RuOTROQWFlSUlOVUJ5R3NiQjZoZWQ4VjVBdjBJZHlGdl94b1prcnNoN20zbVVvMjJCWV9zUWhvY3NDcldvU1lxbjZJWWtpZU4xS3BmLTRwczJpaTQteHdKSnBYQXIzRHAtVmpvSlJMZzJTcExrVVc1alFaeQ?oc=5"
+        },
+        {
+          "name": "América TeVé",
+          "title": "Incendio amenaza viviendas y obliga a realizar evacuaciones en la Isla Grande de Hawai",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTV9DV1FvYjRXeXRPUFJjeGxPdC1PeFFVY3N4ZzhjS3N4ejNkRkF0SWtpZDE1VTVSRnNTSVpreXI4UHk0QlNSWkhnZndnR2hTMU4yTkI2ZUxLS2pHQk9hbTY4NngwWTFFWUlsM1BDT0tYQkluYndxbU5IV1R1X1k1S3hveGpteHl0YXVKY1k4cENsd3hyV3RzSHFWV1JGT1NVZWxfWXNBNzFZWFVhczJHX2Y0dklNUdIBuwFBVV95cUxPU2k2MXh3ME05RTJEaFdnZXQ0Rm05SDg1bU85ZXhkdGxHdTR2VWdJWWVGS3c1WnZSaldhVHEtcUZXZ1kzQXNHcGJZM215NW5OZ2pJYTJiSUI2cTc0VEV6a0Q1Mk5XVEpOaGtRTnJvejg5ajlmcHBkTFYzb01yVE5YaVRraXI4ZnEtVExFckQ4c2NvV2o4UjhpMFBUa19DVG1yUnJYb3F5dTZuTWtfd1BPczh4MjFodFlfUG1r?oc=5"
+        },
+        {
+          "name": "Diario de Yucatán",
+          "title": "Un incendio forestal amenaza viviendas y obliga a desalojos en la Isla Grande de Hawái",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU0ItaG1oYkMwTFNMOE5zNzRjcFVUTmtpMnNGaW11TzYyckdscDV0WFhEY21xWmpIQlBCLV9OSllZLWRkdDF1TGJYRTZfLXNmc2pIZ1hRWTAwZF8zMHVha21TV3c4WFB1Y25BRWpldUJrVm9nUzhKc1lrZ1ZQTExDc05mOF9TZ0IyajZvMmdQVUh3cFBVZXpQRWVJRlpTQWZDQzVDNjBUV01pTTRoc2kwSW45ZWI5M0lXdllxZkNxcWc5WHhrQXhJRU1lek1NZ0Yy?oc=5"
+        }
+      ],
+      "wordCount": 460
+    },
+    "blindSpot": "Más allá de la movilización de excavadoras y el corte preventivo de electricidad, la emergencia evidencia la falta de barreras estructurales permanentes en zonas de matorral seco. La política oficial sigue centrada en la evacuación reactiva sin resolver la vulnerabilidad del ordenamiento territorial ante eventos climáticos extremos."
+  },
+  {
     "slug": "rey-felipe-vi-encarga-alberto-nunez-1w9w",
     "path": "noticias/rey-felipe-vi-encarga-alberto-nunez-1w9w/",
     "title": "El rey Felipe VI encarga a Alberto Núñez Feijóo formar Gobierno en España",
