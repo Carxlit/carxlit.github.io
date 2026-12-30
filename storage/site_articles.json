@@ -1,5 +1,102 @@
 [
   {
+    "slug": "google-admite-extraccion-codigo-fuente-modelos-02sc",
+    "path": "noticias/google-admite-extraccion-codigo-fuente-modelos-02sc/",
+    "title": "Google admite la extracción de código fuente de sus modelos Gemini 4 tras un ciberataque",
+    "headline": "GOOGLE CONFIRMA FILTRACIÓN DE CÓDIGO FUENTE DE GEMINI 4",
+    "dek": "Una brecha cibernética compromete datos de los modelos más avanzados de la compañía en un entorno de pruebas. El análisis de Punto Ciego examina el impacto real del robo de propiedad intelectual y las omisiones corporativas.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "Xataka México",
+    "image": "img/google-admite-extraccion-codigo-fuente-modelos-02sc.jpg",
+    "photo": "img/google-admite-extraccion-codigo-fuente-modelos-02sc-foto.jpg",
+    "publishedAt": "2026-12-30T00:09:14.332Z",
+    "article": {
+      "slug": "google-admite-extraccion-codigo-fuente-modelos-02sc",
+      "title": "Google admite la extracción de código fuente de sus modelos Gemini 4 tras un ciberataque",
+      "dek": "Una brecha cibernética compromete datos de los modelos más avanzados de la compañía en un entorno de pruebas. El análisis de Punto Ciego examina el impacto real del robo de propiedad intelectual y las omisiones corporativas.",
+      "keyFacts": [
+        "El ataque informático se produjo entre el 24 y el 25 de diciembre de 2026 contra un entorno de pruebas en la nube.",
+        "Los atacantes extrajeron código fuente de los modelos Gemini 4 Hydrogen y Gemini 4 Carbon usando la credencial de un empleado.",
+        "Google reportó el hecho ante la Comisión de Bolsa y Valores de Estados Unidos y las acciones de Alphabet cayeron un 1,4 %.",
+        "La compañía sostuvo que no hay evidencia de acceso a datos de clientes ni manipulación interna de los modelos."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Google, propiedad del conglomerado Alphabet, hizo oficial una intrusión cibernética ocurrida los días 24 y 25 de diciembre de 2026. Según expuso la compañía en su blog corporativo y en la documentación entregada a la Comisión de Bolsa y Valores de Estados Unidos (SEC), un atacante vulneró las credenciales de acceso de un empleado para ingresar a un entorno aislado de pruebas en la nube.",
+            "Durante la incursión, el cibercriminal obtuvo copias del código correspondiente a dos de las arquitecturas de inteligencia artificial más avanzadas de la firma: Gemini 4 Hydrogen y Gemini 4 Carbon, diseñadas para tareas de razonamiento complejo e investigación técnica. Los equipos de respuesta a incidentes de la tecnológica bloquearon el acceso tras detectar la brecha. Tras divulgarse el reporte, el valor de las acciones de Alphabet registró una baja de 1,4 % en la jornada bursátil."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El sector de la inteligencia artificial atraviesa un periodo de acelerada competencia comercial y tensiones por el dominio de la infraestructura computacional. Reuters calificó este evento como uno de los primeros casos admitidos de forma pública por una corporación de Silicon Valley en el que el objetivo deliberado de la intrusión fue la sustracción de tecnología de IA.",
+            "Analistas de firmas especializadas en ciberseguridad señalan que la obtención de código fuente de este calibre se alinea con tácticas de espionaje industrial a escala global. Consultada por el Financial Times, la exsubdirectora adjunta de la división cibernética del FBI, Cynthia Kaiser, indicó que actores vinculados a gobiernos extranjeros figuran entre los principales beneficiarios potenciales de este tipo de activos, al evitar la inversión de miles de millones de dólares en desarrollo propio."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El aspecto central que desentraña Punto Ciego reside en la distinción técnica entre la estructura del código y los parámetros entrenados del modelo, conocidos en la industria como pesos. En sus declaraciones oficiales, Google enfatizó que no hubo acceso no autorizado a bases de datos de clientes ni manipulación directa del sistema. No obstante, la corporación no aclaró si la extracción alcanzó también a los pesos numéricos del sistema.",
+            "Expertos de la firma SentinelOne coinciden en que el código por sí mismo solo ejecuta las instrucciones del programa. En cambio, si los atacantes se apoderaron de los pesos, dispondrían del conocimiento fundamental que permite replicar el modelo en infraestructuras independientes. Adicionalmente, investigaciones de Google DeepMind advierten que el acceso directo a los pesos permite desactivar los filtros de seguridad y restricciones éticas previamente integrados por los desarrolladores."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el corto plazo, Google asume el impacto en su reputación de seguridad y enfrenta el escepticismo de los inversores ante el resguardo de su propiedad intelectual clave. La pérdida de exclusividad sobre aspectos de diseño de Gemini 4 debilita la posición de mercado de Alphabet frente a competidores directos en el segmento corporativo de la inteligencia artificial.",
+            "En el extremo opuesto, los beneficiarios directos son las organizaciones criminales o grupos respaldados por Estados que obtengan dicho material. Contar con acceso al diseño interno del software acorta de forma drástica la brecha de innovación técnica y permite el análisis de vulnerabilidades estructurales para futuros ciberataques."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Corresponderá dar seguimiento a las futuras actualizaciones de Google ante la SEC respecto a los hallazgos forenses definitivos sobre el alcance de la exfiltración. Asimismo, resulta clave observar si el código sustraído comienza a circular en foros especializados o repositorios no autorizados.",
+            "En el ámbito regulatorio, la admisión de esta falla intensificará los requerimientos de auditoría y controles de seguridad cibernética sobre los entornos en la nube destinados al desarrollo de sistemas de inteligencia artificial de uso masivo."
+          ]
+        }
+      ],
+      "tags": [
+        "Tecnología",
+        "Inteligencia Artificial",
+        "Google",
+        "Ciberseguridad",
+        "Alphabet",
+        "Gemini"
+      ],
+      "sources": [
+        {
+          "name": "Xataka México",
+          "title": "Google confirmó que hackers obtuvieron copias del código de Gemini tras un ciberataque",
+          "url": "https://www.xataka.com.mx/robotica-e-ia/google-confirmo-que-hackers-obtuvieron-copias-codigo-gemini-ciberataque"
+        },
+        {
+          "name": "Página|12",
+          "title": "Hackearon la IA Gemini de Google",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93WGduQ25JUGt5SjNHUm5PZTdRNnVuV2pMU1RaLTc2Tm0yNXA0dGFPejhaUGQ0UEpleTU0cFNMYnZ5VE1kOGFXNm1wc3FlMkxyMTF0QVFYRjBicUM1RFJSTlAybmtqbW4tNmdIV0pmLUV6QXFSY2NtZ1VQTTk?oc=5"
+        },
+        {
+          "name": "Sin Embargo",
+          "title": "Hackers roban código fuente de dos modelos Gemini de Google en ciberataque navideño",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXVhbUNPN19GVzEzTDFaYVpiZFF6aTViLXE3SUJZTXVzS25uUzMwUi1YZFA3S29LMWJzR2J0cFB1S0lBeFcxU29Ra1FZaTRQNTJSNHh1Y3lxeXJ4RV9wYnZQc3kyQWdoWEJmamJDX0t2LUFkSlBxRkl4S1U2emtPVkRsSldTZ1h0aHNjYk5iV1ROWHltaDV4NmNnRDB0MF9MY0x3V3lRc1d6THZ4S0w0dkRUSkxFLW1hbGc?oc=5"
+        },
+        {
+          "name": "El Planeta",
+          "title": "Google confirma que un hacker robó código de dos modelos de Gemini",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcjRYbjR5NHhncnZFM1VoLWVPdVNyd3ZsVW1Ec194LUxOSHpsUzRSdXN6OEg1Q2Roc25pQzJORmdLQVVIakhqdG9MSGlycEVlcTBqLTVOeGRqMVd4dXBhUm1hUEVHRXJYQmMyU2duRTdaQ1hOdGEwUTc5VVlVYmJuYlE1TkhDN2xrZ1MzNkdsN3pVcW94cmo0RnNBOEJGRHdxM242ck4zRkM2UDZ4Smc?oc=5"
+        },
+        {
+          "name": "El Tiempo Latino",
+          "title": "Google confirma que un hacker robó código de dos modelos de Gemini",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2RJMlNLUjJ3c0prd0NlV0JjakZVUWs1Z19qVHAwd2FmTHJKTmRuSm1tRlNPQk5veTJvSjUtQzlkRGV1MzltcHdhYTlxRWJjem1zNmVNckpCSnFYTlV5eFdwNE1vZF9kOXlraU1ac2I5cUpYSWZnVHFGZk5YcmdkUVk4cmFqSGdNdHp4aERwbHdCcGpyOVZrTU5oT2VpcnVQSGc?oc=5"
+        }
+      ],
+      "wordCount": 628
+    },
+    "blindSpot": "Mientras el comunicado oficial de Google enfatiza que no hubo acceso a datos de clientes ni manipulación de los sistemas, la empresa evitó precisar si los atacantes obtuvieron los pesos numéricos del modelo. Si los pesos fueron sustraídos, los cibercriminales podrían ejecutar copias independientes de Gemini 4 Hydrogen y Carbon eliminando todas las salvaguardas de seguridad desarrolladas por la compañía."
+  },
+  {
     "slug": "balance-2026-repunte-inflacion-presion-petrolera-vdej",
     "path": "noticias/balance-2026-repunte-inflacion-presion-petrolera-vdej/",
     "title": "El balance de 2026: repunte de inflación, presión petrolera y crisis de vivienda",

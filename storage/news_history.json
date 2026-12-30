@@ -685,9 +685,36 @@
     "https://www.dw.com/es/al-menos-tres-muertos-por-tormenta-invernal-en-la-costa-este-de-ee-uu/a-80311445?maca=spa-rss-sp-all-1122-rdf",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQODFLQWhRYU02S196RmNLMjhvTWIyRTBvcU0zWlQzR2tZdTU0RXpLcXpPcXhNc1JCOTVITjhTbzhlTUIxNlZ6NUhkS2plUXR4bzZTVi1EeXBMMnRzTEpHOW9XaWRHNzNOQ0JUbS1SMF9PTzF3cFJYNWdQYTkzMHFSdkozWmgzbjlsSUF1d3g2WTNxRXZ2TV9SY1BLMHZDN0J2Um1VX3lHYw?oc=5",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTM2dXJ2c3NpNkZ1UURpLTNUdU1GV0F6aVZ0LWMtYXJCdnBXSW9rUTdLU3VOUGU0TnlKWXZpOVQ3S01sVW82TmtNY1NsdDJkcmo4YzdYNlFkUTBuV3BvUWZMZ3hFWWt0UDN6T3VmdFpZVzIyZUlmOVljb2RldVdURVFwalhkdm1YN2FMbF9sVk5rY1gwUGk1Y1ZB?oc=5",
-    "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html"
+    "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html",
+    "https://www.xataka.com.mx/robotica-e-ia/google-confirmo-que-hackers-obtuvieron-copias-codigo-gemini-ciberataque"
   ],
   "processedSignatures": [
+    {
+      "title": "GOOGLE CONFIRMA FILTRACIÓN DE CÓDIGO FUENTE DE GEMINI 4",
+      "normalizedTokens": [
+        "google",
+        "confirma",
+        "filtracion",
+        "codigo",
+        "fuente",
+        "gemini"
+      ],
+      "date": "2026-12-30T00:09:14.549Z"
+    },
+    {
+      "title": "Google confirmó que hackers obtuvieron copias del código de Gemini tras un ciberataque",
+      "normalizedTokens": [
+        "google",
+        "confirmo",
+        "hackers",
+        "obtuvieron",
+        "copias",
+        "codigo",
+        "gemini",
+        "ciberataque"
+      ],
+      "date": "2026-12-30T00:09:14.547Z"
+    },
     {
       "title": "EL REPUNTE DE INFLACIÓN MARCA EL CIERRE DE 2026",
       "normalizedTokens": [
@@ -7570,32 +7597,6 @@
         "crisis"
       ],
       "date": "2026-12-09T01:22:26.128Z"
-    },
-    {
-      "title": "AFD ROMPE EL CORDÓN SANITARIO Y ASUME SAJONIA-ANHALT",
-      "normalizedTokens": [
-        "afd",
-        "rompe",
-        "cordon",
-        "sanitario",
-        "asume",
-        "sajonia",
-        "anhalt"
-      ],
-      "date": "2026-12-09T00:17:04.262Z"
-    },
-    {
-      "title": "La ultraderecha de AfD logra su primer Gobierno regional en Alemania",
-      "normalizedTokens": [
-        "ultraderecha",
-        "afd",
-        "logra",
-        "primer",
-        "gobierno",
-        "regional",
-        "alemania"
-      ],
-      "date": "2026-12-09T00:17:04.260Z"
     }
   ]
 }

@@ -1,9 +1,4 @@
 {
-  "fcdda7557e260db9:xjmer5xyj": {
-    "relevant": true,
-    "reason": "La imagen muestra la sonda Voyager, que es el objeto central del titular y de la noticia.",
-    "at": "2026-11-18T15:04:11.445Z"
-  },
   "2618cff43684e32d:oa487tokb": {
     "relevant": true,
     "reason": "La imagen muestra a Vladimir Putin, máximo líder del Kremlin y protagonista central de la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen combina elementos financieros abstractos como gráficos, rascacielos y tecnología, lo que resulta adecuado para ilustrar temas de inflación y economía.",
     "at": "2026-12-29T23:09:47.047Z"
+  },
+  "1782f281ef7b94dd:vbd2li3s8": {
+    "relevant": true,
+    "reason": "Muestra una pantalla de ordenador con código informático y el texto DATA TRANSFER COMPLETE, ilustrando conceptualmente la filtración de código fuente.",
+    "at": "2026-12-30T00:09:10.768Z"
   }
 }
