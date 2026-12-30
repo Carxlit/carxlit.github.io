@@ -690,9 +690,40 @@
     "https://www.france24.com/es/video/20261229-espa%C3%B1a-el-rey-felipe-vi-encarga-a-feij%C3%B3o-formar-gobierno-tras-las-elecciones",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPanJwQ2tTS1RDN21sUWh3eEkzNEEyTFQ0a1JfWkt3c2dlZjVMTlppUkNkYWw2ZEY2YU14bzdENXBkZ2NkbGpsTTNJS2d4NHprandxcGxvOTNBMTJyNDZ0MlhrdnQxMkpKYjJ0bDhSY0FlTVpUVlNlM0NZWGpQZGotY00wbW5Tb3RPbXlJcE4tdlpuWTNNRnBTR3FTZjlsWWNRWGZ5ak40dkFMWWRmSFV1RkkwTmlOWTB6dHZIeUphby1ybFVuaDlWM1hISy1wamNIc1E?oc=5",
     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRzVsNmlOY3FuVnZablRhSmhPY3Z4RlBReG9vTHFpMzNTUUZSUFlCM2pJci1TRHZuaDVtcDh4dTN5ci1uTHZvRUF4dWc1c0t0VEVpckxHY3dsM3dFeDdSMk10SFV5VjQ3N01CTnRGSEFMdUo3SDBKQTVVNnhaZDBfb0UxMzNPZkoyaWc4c3liNmtVdHBkeTl2dDh5MndVZXZ2V1hYTFZQQk5aWHRLVlRScENQZzZxeXFDYkZ5WWpaSjJDQVpoR2gwTjdJMGJ6TExObkNHVXdXR3gzYWgtZHc?oc=5",
-    "https://theconversation.com/escenarios-para-cuba-tras-el-bombardeo-de-la-habana-299675"
+    "https://theconversation.com/escenarios-para-cuba-tras-el-bombardeo-de-la-habana-299675",
+    "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
   ],
   "processedSignatures": [
+    {
+      "title": "MISILES RUSOS GOLPEAN KIEV HORAS ANTES DEL ALTO EL FUEGO",
+      "normalizedTokens": [
+        "misiles",
+        "rusos",
+        "golpean",
+        "kiev",
+        "horas",
+        "antes",
+        "alto",
+        "fuego"
+      ],
+      "date": "2026-12-30T05:16:45.177Z"
+    },
+    {
+      "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+      "normalizedTokens": [
+        "russian",
+        "missile",
+        "attack",
+        "hits",
+        "kyiv",
+        "hours",
+        "before",
+        "new",
+        "year",
+        "ceasefire"
+      ],
+      "date": "2026-12-30T05:16:45.174Z"
+    },
     {
       "title": "BOMBARDEO ESTADOUNIDENSE A LA HABANA ROMPE RELACIONES DIPLOMÁTICAS",
       "normalizedTokens": [
@@ -7562,32 +7593,6 @@
         "wounded"
       ],
       "date": "2026-12-09T06:52:01.196Z"
-    },
-    {
-      "title": "VÍCTIMAS DE MASACRE EN NIGERIA ACUSAN INACCIÓN MILITAR",
-      "normalizedTokens": [
-        "victimas",
-        "masacre",
-        "nigeria",
-        "acusan",
-        "inaccion",
-        "militar"
-      ],
-      "date": "2026-12-09T05:16:20.758Z"
-    },
-    {
-      "title": "Plateau attack victims say security forces didn't help",
-      "normalizedTokens": [
-        "plateau",
-        "attack",
-        "victims",
-        "say",
-        "security",
-        "forces",
-        "didn",
-        "help"
-      ],
-      "date": "2026-12-09T05:16:20.755Z"
     }
   ]
 }
