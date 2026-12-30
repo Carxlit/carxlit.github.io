@@ -688,9 +688,37 @@
     "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html",
     "https://www.xataka.com.mx/robotica-e-ia/google-confirmo-que-hackers-obtuvieron-copias-codigo-gemini-ciberataque",
     "https://www.france24.com/es/video/20261229-espa%C3%B1a-el-rey-felipe-vi-encarga-a-feij%C3%B3o-formar-gobierno-tras-las-elecciones",
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPanJwQ2tTS1RDN21sUWh3eEkzNEEyTFQ0a1JfWkt3c2dlZjVMTlppUkNkYWw2ZEY2YU14bzdENXBkZ2NkbGpsTTNJS2d4NHprandxcGxvOTNBMTJyNDZ0MlhrdnQxMkpKYjJ0bDhSY0FlTVpUVlNlM0NZWGpQZGotY00wbW5Tb3RPbXlJcE4tdlpuWTNNRnBTR3FTZjlsWWNRWGZ5ak40dkFMWWRmSFV1RkkwTmlOWTB6dHZIeUphby1ybFVuaDlWM1hISy1wamNIc1E?oc=5"
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPanJwQ2tTS1RDN21sUWh3eEkzNEEyTFQ0a1JfWkt3c2dlZjVMTlppUkNkYWw2ZEY2YU14bzdENXBkZ2NkbGpsTTNJS2d4NHprandxcGxvOTNBMTJyNDZ0MlhrdnQxMkpKYjJ0bDhSY0FlTVpUVlNlM0NZWGpQZGotY00wbW5Tb3RPbXlJcE4tdlpuWTNNRnBTR3FTZjlsWWNRWGZ5ak40dkFMWWRmSFV1RkkwTmlOWTB6dHZIeUphby1ybFVuaDlWM1hISy1wamNIc1E?oc=5",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRzVsNmlOY3FuVnZablRhSmhPY3Z4RlBReG9vTHFpMzNTUUZSUFlCM2pJci1TRHZuaDVtcDh4dTN5ci1uTHZvRUF4dWc1c0t0VEVpckxHY3dsM3dFeDdSMk10SFV5VjQ3N01CTnRGSEFMdUo3SDBKQTVVNnhaZDBfb0UxMzNPZkoyaWc4c3liNmtVdHBkeTl2dDh5MndVZXZ2V1hYTFZQQk5aWHRLVlRScENQZzZxeXFDYkZ5WWpaSjJDQVpoR2gwTjdJMGJ6TExObkNHVXdXR3gzYWgtZHc?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ISRAEL IMPONE NUEVAS RESTRICCIONES A LA INTELIGENCIA ARTIFICIAL",
+      "normalizedTokens": [
+        "israel",
+        "impone",
+        "nuevas",
+        "restricciones",
+        "inteligencia",
+        "artificial"
+      ],
+      "date": "2026-12-30T03:12:43.883Z"
+    },
+    {
+      "title": "Más hebreo y límites a la inteligencia artificial en las reglas de Israel para Eurovisión 2027",
+      "normalizedTokens": [
+        "mas",
+        "hebreo",
+        "limites",
+        "inteligencia",
+        "artificial",
+        "reglas",
+        "israel",
+        "eurovision",
+        "2027"
+      ],
+      "date": "2026-12-30T03:12:43.872Z"
+    },
     {
       "title": "INCENDIO FORESTAL EN HAWÁI OBLIGA A EVACUAR LA ISLA GRANDE",
       "normalizedTokens": [
@@ -7568,33 +7596,6 @@
         "kyiv"
       ],
       "date": "2026-12-09T05:01:45.042Z"
-    },
-    {
-      "title": "MISIL HOUTHI GOLPEA LA TORRE KINGDOM EN RIAL",
-      "normalizedTokens": [
-        "misil",
-        "houthi",
-        "golpea",
-        "torre",
-        "kingdom",
-        "rial"
-      ],
-      "date": "2026-12-09T03:54:42.460Z"
-    },
-    {
-      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-      "normalizedTokens": [
-        "houthi",
-        "missile",
-        "attack",
-        "riyadh",
-        "kingdom",
-        "tower",
-        "saudi",
-        "arabia",
-        "injures"
-      ],
-      "date": "2026-12-09T03:54:42.457Z"
     }
   ]
 }

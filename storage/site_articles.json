@@ -1,5 +1,76 @@
 [
   {
+    "slug": "israel-impone-restricciones-inteligencia-artificial-eurovision-q2ey",
+    "path": "noticias/israel-impone-restricciones-inteligencia-artificial-eurovision-q2ey/",
+    "title": "Israel impone restricciones a la inteligencia artificial en Eurovisión 2027",
+    "headline": "ISRAEL IMPONE NUEVAS RESTRICCIONES A LA INTELIGENCIA ARTIFICIAL",
+    "dek": "La corporación Kan establece multas de 15 mil dólares y exige mayor uso del hebreo ante el auge de la automatización musical.",
+    "category": "TECNOLOGÍA",
+    "sourceName": "JNS",
+    "image": "img/israel-impone-restricciones-inteligencia-artificial-eurovision-q2ey.jpg",
+    "photo": "img/israel-impone-restricciones-inteligencia-artificial-eurovision-q2ey-foto.jpg",
+    "publishedAt": "2026-12-30T03:12:43.581Z",
+    "article": {
+      "slug": "israel-impone-restricciones-inteligencia-artificial-eurovision-q2ey",
+      "title": "Israel impone restricciones a la inteligencia artificial en Eurovisión 2027",
+      "dek": "La corporación Kan establece multas de 15 mil dólares y exige mayor uso del hebreo ante el auge de la automatización musical.",
+      "keyFacts": [
+        "Las canciones deben incluir al menos cuatro oraciones en hebreo.",
+        "Se prohíbe la composición íntegra mediante inteligencia artificial.",
+        "El incumplimiento de las normas conlleva una multa de 50 mil shekels (15 mil dólares).",
+        "El plazo de presentación de candidaturas finaliza el 1 de febrero de 2027."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "La corporación pública de radiodifusión de Israel, Kan, anunció el pasado lunes una actualización en las reglas para los compositores que aspiran a representar al país en el festival de Eurovisión 2027. Las nuevas directrices imponen límites estrictos al uso de inteligencia artificial y refuerzan la obligatoriedad del hebreo en las letras."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Tras obtener el segundo lugar en la edición de 2026, Israel se prepara para el certamen que tendrá lugar en Burgas, Bulgaria, en mayo de 2027. La normativa anterior exigía dos oraciones en hebreo; la nueva disposición duplica esta cifra, exigiendo al menos cuatro oraciones completas en dicho idioma para cualquier tema presentado."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Más allá de la estética, la decisión de Kan introduce una barrera económica y técnica. La prohibición de canciones creadas totalmente por inteligencia artificial, sumada a la multa de 50 mil shekels (aproximadamente 15 mil dólares) para quienes no cumplan las reglas, busca centralizar el control sobre la autoría. Además, se añade una restricción de movilidad profesional: quienes hayan compuesto canciones para Israel en años anteriores deberán aguardar dos años para volver a postularse, limitando la rotación de talento."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Los compositores establecidos y aquellos que dominan el hebreo tradicional ganan terreno frente a los productores que dependen exclusivamente de herramientas de automatización. Los creadores emergentes que utilizan IA como motor de composición enfrentan un riesgo financiero elevado si deciden participar, lo que podría reducir la diversidad de propuestas tecnológicas en la competencia."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "El plazo límite para la entrega de las canciones es el 1 de febrero de 2027. La efectividad de estas multas y la capacidad de Kan para auditar el uso de IA en las composiciones determinarán si este modelo de regulación se extiende a otros países participantes en el futuro."
+          ]
+        }
+      ],
+      "tags": [
+        "Tecnología",
+        "IA",
+        "Israel",
+        "Eurovisión",
+        "Música"
+      ],
+      "sources": [
+        {
+          "name": "JNS",
+          "title": "Más hebreo y límites a la inteligencia artificial en las reglas de Israel para Eurovisión 2027",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRzVsNmlOY3FuVnZablRhSmhPY3Z4RlBReG9vTHFpMzNTUUZSUFlCM2pJci1TRHZuaDVtcDh4dTN5ci1uTHZvRUF4dWc1c0t0VEVpckxHY3dsM3dFeDdSMk10SFV5VjQ3N01CTnRGSEFMdUo3SDBKQTVVNnhaZDBfb0UxMzNPZkoyaWc4c3liNmtVdHBkeTl2dDh5MndVZXZ2V1hYTFZQQk5aWHRLVlRScENQZzZxeXFDYkZ5WWpaSjJDQVpoR2gwTjdJMGJ6TExObkNHVXdXR3gzYWgtZHc?oc=5"
+        }
+      ],
+      "wordCount": 309
+    },
+    "blindSpot": "Más allá de la estética musical, la medida refleja un intento deliberado por preservar la identidad lingüística y la autoría humana en un entorno digitalizado. La penalización económica de 15 mil dólares impone una barrera de entrada que favorece a compositores establecidos frente a creadores emergentes que utilizan herramientas de automatización."
+  },
+  {
     "slug": "incendio-400-acres-obliga-evacuar-sectores-fffl",
     "path": "noticias/incendio-400-acres-obliga-evacuar-sectores-fffl/",
     "title": "Incendio de 400 acres obliga a evacuar sectores de la Isla Grande en Hawái",

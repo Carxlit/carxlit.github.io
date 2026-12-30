@@ -1,9 +1,4 @@
 {
-  "fd45b7ed27c5b907:u72kf726o": {
-    "relevant": false,
-    "reason": "La imagen muestra a un hombre calvo con barba blanca que no es el chef José Andrés.",
-    "at": "2026-11-18T20:19:43.187Z"
-  },
   "96efe21da360f95e:u72kf726o": {
     "relevant": true,
     "reason": "La imagen muestra al chef José Andrés, el protagonista de la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra un incendio forestal activo en un terreno seco con el océano de fondo, lo cual ilustra directamente el fuego en Hawái mencionado en el titular.",
     "at": "2026-12-30T02:10:15.185Z"
+  },
+  "6bb46a9614d1050b:2pkbw38au": {
+    "relevant": true,
+    "reason": "La imagen muestra a un representante de la televisión israelí (Kan) relacionado directamente con el contexto de las candidaturas a Eurovisión.",
+    "at": "2026-12-30T03:12:40.229Z"
   }
 }
