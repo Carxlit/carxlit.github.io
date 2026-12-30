@@ -109,5 +109,17 @@
     "license": "Dominio público (gobierno de EE. UU.)",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:DOD_Conducts_Ground-launched_Cruise_Missile_Test_(190818-O-PZ834-724).webm",
     "query": "missile launch"
+  },
+  {
+    "key": "wikimedia:116422226",
+    "newsId": "attcgsy4o",
+    "usedAt": "2026-12-30T05:18:51.744Z",
+    "provider": "wikimedia",
+    "title": "21631 Buyan-M-class corvette launched sea-based cruise missiles",
+    "author": "Mil.ru",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:21631_Buyan-M-class_corvette_launched_sea-based_cruise_missiles.webm",
+    "query": "missile launch"
   }
 ]
