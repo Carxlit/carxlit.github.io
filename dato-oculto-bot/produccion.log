@@ -56,3 +56,10 @@
 2026-12-30T02:29:06-05:00 IG subida intento 1 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
 2026-12-30T02:29:17-05:00 IG contenedor rescatado tras ProcessingFailedError intento 1
 2026-12-30T02:29:38-05:00 publicado 2026-12-30-1930-el-cerebro-cobra-caro {"instagram": "https://www.instagram.com/reel/DhkHdy0gTQ-/", "facebook": "https://www.facebook.com/reel/1447635754113109/"}
+2026-12-30T14:50:46-05:00 GLM glm-4.7-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-30T14:50:50-05:00 GLM glm-4.7-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-30T14:50:55-05:00 GLM glm-4.5-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-30T14:50:59-05:00 GLM glm-4.5-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-30T14:51:03-05:00 fallback banco guion 9
+2026-12-30T15:05:10-05:00 producido 2026-12-30-0730-el-tiburn-de-casi-4-siglos modelo=banco-verificado dur=43.4s
+2026-12-30T15:05:53-05:00 publicado 2026-12-30-0730-el-tiburn-de-casi-4-siglos {"instagram": "https://www.instagram.com/reel/DhleDmbSoVb/", "facebook": "https://www.facebook.com/reel/1187385034260000/"}

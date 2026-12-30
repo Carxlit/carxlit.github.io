@@ -1,0 +1,394 @@
+{
+ "id": "2026-12-30-0730-el-tiburn-de-casi-4-siglos",
+ "titulo": "El tiburón de casi 4 siglos",
+ "tema": "el tiburón de casi 4 siglos",
+ "categoria": "Animales",
+ "guion_numero": 9,
+ "cifra_heroe": "~392 años",
+ "horario_bogota": "07:30",
+ "escenas": [
+  {
+   "narracion": "Este tiburón nació hace casi cuatro siglos.",
+   "cortes": [
+    {
+     "broll_query": "Greenland shark",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "TIBURÓN",
+       "color": "blanco"
+      }
+     ],
+     "cifra": "~392 años"
+    },
+    {
+     "broll_query": "arctic ocean ice",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "TIBURÓN",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 392.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Un tiburón de Groenlandia de 5 metros tenía una edad estimada de 392 años, medida con carbono 14 en el ojo.",
+   "cortes": [
+    {
+     "broll_query": "shark underwater",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "TIBURÓN",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 392.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "Greenland shark",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "TIBURÓN",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 150.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 392.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Crece un centímetro por año y madura hacia los 150.",
+   "cortes": [
+    {
+     "broll_query": "arctic ocean ice",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "TIBURÓN",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 150.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 392.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "shark underwater",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "TIBURÓN",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    }
+   ]
+  },
+  {
+   "narracion": "Cuando nació, ni existía el país donde vives.",
+   "cortes": [
+    {
+     "broll_query": "Greenland shark",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "TIBURÓN",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    },
+    {
+     "broll_query": "arctic ocean ice",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "TIBURÓN",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Detente un segundo y piensa en lo que esa cifra significa para ti, en tu vida de todos los días.",
+   "cortes": [
+    {
+     "broll_query": "shark underwater",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "Greenland shark",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 150.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 392.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "No es un truco de pantalla ni una exageración: es un dato verificado que casi nadie se detiene a mirar.",
+   "cortes": [
+    {
+     "broll_query": "arctic ocean ice",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 150.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 392.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "shark underwater",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "La próxima vez que lo veas, ya no va a parecerte un número más entre tantos otros números sueltos.",
+   "cortes": [
+    {
+     "broll_query": "Greenland shark",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "arctic ocean ice",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Síguenos: mañana, otra cifra que no viste.",
+   "cortes": [
+    {
+     "broll_query": "shark underwater",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "Greenland shark",
+     "chart": "cierre",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption_ig": "Este tiburón nació hace casi cuatro siglos. Un tiburón de Groenlandia de 5 metros tenía una edad estimada de 392 años, medida con carbono 14 en el ojo. Crece un centímetro por año y madura hacia los 150. Cuando nació, ni existía el país donde vives. Síguenos: mañana, otra cifra que no viste.",
+ "caption_fb": "Este tiburón nació hace casi cuatro siglos. Un tiburón de Groenlandia de 5 metros tenía una edad estimada de 392 años, medida con carbono 14 en el ojo. Crece un centímetro por año y madura hacia los 150. Cuando nació, ni existía el país donde vives. ¿Te lo imaginabas? Sí o no, te leemos. Síguenos: mañana, otra cifra que no viste.",
+ "pregunta": "¿Te lo imaginabas? Sí o no.",
+ "primer_comentario": "¿Te lo imaginabas? Sí o no. 👁️ Mañana, otra cifra que no viste.",
+ "portada_titulo": [
+  {
+   "texto": "EL",
+   "color": "blanco"
+  },
+  {
+   "texto": "TIBURÓN",
+   "color": "ambar"
+  },
+  {
+   "texto": "DE",
+   "color": "blanco"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "El Tiempo",
+   "url": "https://www.eltiempo.com/archivo/documento/CMS-16675012"
+  }
+ ],
+ "hashtags": [
+  "#DatoOculto",
+  "#DatosCuriosos",
+  "#SabiasQue",
+  "#Ciencia"
+ ]
+}
