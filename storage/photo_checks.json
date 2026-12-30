@@ -1,14 +1,4 @@
 {
-  "96efe21da360f95e:u72kf726o": {
-    "relevant": true,
-    "reason": "La imagen muestra al chef José Andrés, el protagonista de la noticia.",
-    "at": "2026-11-18T20:19:47.947Z"
-  },
-  "747ce4e922680be8:beqxgh3jg": {
-    "relevant": true,
-    "reason": "Muestra a una familia palestina desplazada en la Franja de Gaza, lo cual ilustra adecuadamente la situación humanitaria y el contexto de las operaciones militares en la zona.",
-    "at": "2026-11-18T21:55:55.712Z"
-  },
   "ec2f16f87d92624e:tof6k2s9f": {
     "relevant": false,
     "reason": "La imagen muestra a manifestantes en Haití sosteniendo un cartel de Nayib Bukele, pero no ilustra un ataque aéreo real.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "La imagen muestra a un representante de la televisión israelí (Kan) relacionado directamente con el contexto de las candidaturas a Eurovisión.",
     "at": "2026-12-30T03:12:40.229Z"
+  },
+  "281a6723e4741af0:1tfak4n0e": {
+    "relevant": false,
+    "reason": "La imagen muestra el Parque Central en La Habana (Cuba) y no representa el ataque aéreo ficticio mencionado en el titular.",
+    "at": "2026-12-30T05:01:29.523Z"
+  },
+  "310349124c36e166:1tfak4n0e": {
+    "relevant": true,
+    "reason": "Muestra a funcionarios cubanos en uniforme militar agitando banderas, lo cual ilustra visualmente a los líderes de la nación implicada en el conflicto diplomático.",
+    "at": "2026-12-30T05:01:53.189Z"
   }
 }

@@ -689,9 +689,32 @@
     "https://www.xataka.com.mx/robotica-e-ia/google-confirmo-que-hackers-obtuvieron-copias-codigo-gemini-ciberataque",
     "https://www.france24.com/es/video/20261229-espa%C3%B1a-el-rey-felipe-vi-encarga-a-feij%C3%B3o-formar-gobierno-tras-las-elecciones",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPanJwQ2tTS1RDN21sUWh3eEkzNEEyTFQ0a1JfWkt3c2dlZjVMTlppUkNkYWw2ZEY2YU14bzdENXBkZ2NkbGpsTTNJS2d4NHprandxcGxvOTNBMTJyNDZ0MlhrdnQxMkpKYjJ0bDhSY0FlTVpUVlNlM0NZWGpQZGotY00wbW5Tb3RPbXlJcE4tdlpuWTNNRnBTR3FTZjlsWWNRWGZ5ak40dkFMWWRmSFV1RkkwTmlOWTB6dHZIeUphby1ybFVuaDlWM1hISy1wamNIc1E?oc=5",
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRzVsNmlOY3FuVnZablRhSmhPY3Z4RlBReG9vTHFpMzNTUUZSUFlCM2pJci1TRHZuaDVtcDh4dTN5ci1uTHZvRUF4dWc1c0t0VEVpckxHY3dsM3dFeDdSMk10SFV5VjQ3N01CTnRGSEFMdUo3SDBKQTVVNnhaZDBfb0UxMzNPZkoyaWc4c3liNmtVdHBkeTl2dDh5MndVZXZ2V1hYTFZQQk5aWHRLVlRScENQZzZxeXFDYkZ5WWpaSjJDQVpoR2gwTjdJMGJ6TExObkNHVXdXR3gzYWgtZHc?oc=5"
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRzVsNmlOY3FuVnZablRhSmhPY3Z4RlBReG9vTHFpMzNTUUZSUFlCM2pJci1TRHZuaDVtcDh4dTN5ci1uTHZvRUF4dWc1c0t0VEVpckxHY3dsM3dFeDdSMk10SFV5VjQ3N01CTnRGSEFMdUo3SDBKQTVVNnhaZDBfb0UxMzNPZkoyaWc4c3liNmtVdHBkeTl2dDh5MndVZXZ2V1hYTFZQQk5aWHRLVlRScENQZzZxeXFDYkZ5WWpaSjJDQVpoR2gwTjdJMGJ6TExObkNHVXdXR3gzYWgtZHc?oc=5",
+    "https://theconversation.com/escenarios-para-cuba-tras-el-bombardeo-de-la-habana-299675"
   ],
   "processedSignatures": [
+    {
+      "title": "BOMBARDEO ESTADOUNIDENSE A LA HABANA ROMPE RELACIONES DIPLOMÁTICAS",
+      "normalizedTokens": [
+        "bombardeo",
+        "estadounidense",
+        "habana",
+        "rompe",
+        "relaciones",
+        "diplomaticas"
+      ],
+      "date": "2026-12-30T05:01:55.994Z"
+    },
+    {
+      "title": "Escenarios para Cuba tras el bombardeo de La Habana",
+      "normalizedTokens": [
+        "escenarios",
+        "cuba",
+        "bombardeo",
+        "habana"
+      ],
+      "date": "2026-12-30T05:01:55.991Z"
+    },
     {
       "title": "ISRAEL IMPONE NUEVAS RESTRICCIONES A LA INTELIGENCIA ARTIFICIAL",
       "normalizedTokens": [
@@ -7565,37 +7588,6 @@
         "help"
       ],
       "date": "2026-12-09T05:16:20.755Z"
-    },
-    {
-      "title": "NUEVAS TÁCTICAS RUSAS ALTERAN LA VIDA Y LA SEGURIDAD EN KIEV",
-      "normalizedTokens": [
-        "nuevas",
-        "tacticas",
-        "rusas",
-        "alteran",
-        "vida",
-        "seguridad",
-        "kiev"
-      ],
-      "date": "2026-12-09T05:01:45.045Z"
-    },
-    {
-      "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
-      "normalizedTokens": [
-        "new",
-        "russian",
-        "tactics",
-        "have",
-        "killed",
-        "ukrainians",
-        "damaged",
-        "buildings",
-        "and",
-        "changed",
-        "life",
-        "kyiv"
-      ],
-      "date": "2026-12-09T05:01:45.042Z"
     }
   ]
 }
