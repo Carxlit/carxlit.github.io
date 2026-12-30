@@ -1,19 +1,4 @@
 {
-  "9898fef2e19b703a:tcrb40fwk": {
-    "relevant": false,
-    "reason": "La imagen es una creación sintética (falsa/deepfake) que muestra a líderes que nunca se han reunido en ese formato.",
-    "at": "2026-11-19T11:37:35.493Z"
-  },
-  "495968afd55b1bbd:tcrb40fwk": {
-    "relevant": false,
-    "reason": "La imagen es una creación sintética o manipulada digitalmente que muestra a tres líderes internacionales en un contexto improbable, no una fotografía real que ilustre una cumbre tr",
-    "at": "2026-11-19T11:38:06.876Z"
-  },
-  "54a617da8eb826a1:tcrb40fwk": {
-    "relevant": true,
-    "reason": "La imagen muestra a Vladimir Putin, Xi Jinping y Donald Trump frente a las banderas de sus respectivos países, lo cual ilustra adecuadamente una cumbre trilateral entre los tres lí",
-    "at": "2026-11-19T11:38:50.228Z"
-  },
   "c39cc30edf8b281d:tjabljdgb": {
     "relevant": true,
     "reason": "La imagen muestra a un funcionario junto a diplomáticos en un contexto militar y aeroportuario coherente con la noticia.",
@@ -2498,5 +2483,20 @@
     "relevant": true,
     "reason": "La imagen muestra a Miguel Díaz-Canel y a Donald Trump, los dos líderes políticos centrales involucrados en las relaciones y tensiones entre Cuba y Estados Unidos mencionadas en el",
     "at": "2026-12-30T05:50:50.621Z"
+  },
+  "ea2b9b23e2c0e30f:10x9ldc42": {
+    "relevant": false,
+    "reason": "La imagen muestra la sede de la Reserva Federal de Estados Unidos y no el Banco Central de Chile.",
+    "at": "2026-12-30T12:17:49.563Z"
+  },
+  "15eb32afe5f678b0:10x9ldc42": {
+    "relevant": false,
+    "reason": "La imagen muestra a políticos estadounidenses y no tiene relación con el Banco Central de Chile ni con su tasa de interés.",
+    "at": "2026-12-30T12:18:00.740Z"
+  },
+  "d3c813411ea030a1:10x9ldc42": {
+    "relevant": false,
+    "reason": "La imagen muestra al presidente de Argentina, Javier Milei, lo cual no tiene relación con el Banco Central de Chile ni con su tasa de interés.",
+    "at": "2026-12-30T12:18:04.943Z"
   }
 }
