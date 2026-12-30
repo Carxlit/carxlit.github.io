@@ -694,9 +694,39 @@
     "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
     "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVERFNXEycGx0Y2RYcTVuclRzZ29VcUwwWGc1N3hoOTZQR1RtZHdsZVBmSWJCbklwcDZBZmVmR3JjeGJRazlMcUpRQTc5T0ppMDd2VW94cTQ2eE1JZTJDcmxVQ29QRUhVcGFobkw4RGgxMUdNSEVoSGRmTm14UEN6d0x0NDBHczlGRHFiTkN6NE91VUMzR1pfVXNJeDc0MENrZ0o4T05iUnRJcjNHSEpORGg2c0RhNUpsbUhCRmN3RnJMSy00SzNvcl93QmUxckl5cWhRM0Z3?oc=5"
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVERFNXEycGx0Y2RYcTVuclRzZ29VcUwwWGc1N3hoOTZQR1RtZHdsZVBmSWJCbklwcDZBZmVmR3JjeGJRazlMcUpRQTc5T0ppMDd2VW94cTQ2eE1JZTJDcmxVQ29QRUhVcGFobkw4RGgxMUdNSEVoSGRmTm14UEN6d0x0NDBHczlGRHFiTkN6NE91VUMzR1pfVXNJeDc0MENrZ0o4T05iUnRJcjNHSEpORGg2c0RhNUpsbUhCRmN3RnJMSy00SzNvcl93QmUxckl5cWhRM0Z3?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "INDIA ORDENA A BANCOS SIMULAR CIBERATAQUES ANTE AMENAZAS DE IA",
+      "normalizedTokens": [
+        "india",
+        "ordena",
+        "bancos",
+        "simular",
+        "ciberataques",
+        "amenazas"
+      ],
+      "date": "2026-12-30T13:18:48.758Z"
+    },
+    {
+      "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+      "normalizedTokens": [
+        "exclusive",
+        "india",
+        "asks",
+        "banks",
+        "simulate",
+        "cyberattacks",
+        "powered",
+        "threats",
+        "mount",
+        "sources",
+        "say"
+      ],
+      "date": "2026-12-30T13:18:48.756Z"
+    },
     {
       "title": "BANCO CENTRAL DE CHILE ELEVARÁ TASA DE INTERÉS AL 5%",
       "normalizedTokens": [
@@ -7558,33 +7588,6 @@
         "militares"
       ],
       "date": "2026-12-09T23:04:56.947Z"
-    },
-    {
-      "title": "MISIL HOUTHI GOLPEA LA TORRE KINGDOM EN RIAL",
-      "normalizedTokens": [
-        "misil",
-        "houthi",
-        "golpea",
-        "torre",
-        "kingdom",
-        "rial"
-      ],
-      "date": "2026-12-09T13:39:25.205Z"
-    },
-    {
-      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-      "normalizedTokens": [
-        "houthi",
-        "missile",
-        "attack",
-        "riyadh",
-        "kingdom",
-        "tower",
-        "saudi",
-        "arabia",
-        "injures"
-      ],
-      "date": "2026-12-09T13:39:25.203Z"
     }
   ]
 }

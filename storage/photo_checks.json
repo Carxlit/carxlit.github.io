@@ -1,9 +1,4 @@
 {
-  "c39cc30edf8b281d:tjabljdgb": {
-    "relevant": true,
-    "reason": "La imagen muestra a un funcionario junto a diplomáticos en un contexto militar y aeroportuario coherente con la noticia.",
-    "at": "2026-11-19T11:47:47.654Z"
-  },
   "23dd522083a29fe1:oimpei015": {
     "relevant": false,
     "reason": "La imagen muestra a una persona hablando en un atril ante una bandera, lo cual no ilustra un incendio forestal en Cusco.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "La imagen muestra al presidente de Argentina, Javier Milei, lo cual no tiene relación con el Banco Central de Chile ni con su tasa de interés.",
     "at": "2026-12-30T12:18:04.943Z"
+  },
+  "1768392106ed9386:0fjwg2lsh": {
+    "relevant": false,
+    "reason": "Es una captura de pantalla de un titular de texto en lugar de una fotografía o ilustración relevante.",
+    "at": "2026-12-30T13:18:44.472Z"
   }
 }

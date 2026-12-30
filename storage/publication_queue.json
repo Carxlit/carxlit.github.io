@@ -24861,5 +24861,121 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-30T12:18:08.343Z"
+  },
+  {
+    "id": "queue-1798636728737-158bs",
+    "news": {
+      "id": "0fjwg2lsh",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
+      "originalTitle": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+      "sourceName": "Reuters",
+      "category": "TECNOLOGÍA",
+      "urgencyScore": 82,
+      "headline": "INDIA ORDENA A BANCOS SIMULAR CIBERATAQUES ANTE AMENAZAS DE IA",
+      "subHeadline": "El gobierno indio incrementa la presión sobre el sector financiero para blindar su infraestructura ante la sofisticación de ataques automatizados.",
+      "blindSpotAngle": "Detrás de la directiva oficial se esconde la vulnerabilidad crítica de los sistemas legados en la banca mediana y la falta de estándares unificados, un flanco abierto que los reguladores prefieren mitigar mediante simulacros antes de admitir brechas estructurales.",
+      "facebookPost": "El sistema financiero indio enfrenta una presión inédita ante la proliferación de amenazas impulsadas por inteligencia artificial. Las autoridades bancarias han ordenado simulacros obligatorios para medir la resistencia operativa de las instituciones.\n\nLa narrativa oficial presume un ejercicio preventivo de vanguardia. El punto ciego radica en la profunda brecha tecnológica entre los gigantes bancarios y las entidades regionales, cuyos sistemas obsoletos podrían colapsar ante un ataque coordinado.\n\n¿Está el sistema financiero global preparado para asumir que la automatización ofensiva ya superó los cortafuegos tradicionales?\n\nFuente: Reuters\n\n#Tecnología #Ciberseguridad #PuntoCiego",
+      "telegramPost": "<b>INDIA BLINDA SU BANCA ANTE EL RIESGO DE CIBERATAQUES CON IA</b>\n\n• <b>Qué ocurrió:</b> Fuentes financieras revelan que el gobierno de India exigió a los bancos comerciales simular ciberataques de manera obligatoria.\n• <b>Por qué importa:</b> La escalada de amenazas automatizadas mediante inteligencia artificial pone a prueba la infraestructura crítica de una de las economías de mayor crecimiento digital.\n• <b>Qué sigue:</b> Se espera que los reguladores endurezcan las auditorías técnicas y impongan sanciones a las entidades que no alcancen los estándares de resistencia.",
+      "linkedInPost": "La directiva del gobierno de India exigiendo simulacros de ciberataques a sus bancos expone un cambio en la gestión de riesgos financieros. La inteligencia artificial no solo optimiza operaciones, sino que eleva exponencialmente la superficie de ataque.\n\nPara los directores de tecnología y riesgo, la prioridad deja de ser el cumplimiento normativo superficial para centrarse en la resiliencia operativa frente a vectores de ataque automatizados.\n\nFuente: Reuters\n\n#Tecnología #Ciberseguridad #PuntoCiego",
+      "blueskyPost": "India ordena a la banca simular ciberataques por amenazas de IA. El simulacro oculta la debilidad de los sistemas regionales frente a ataques automatizados. #Tecnología #PuntoCiego",
+      "copies": {
+        "facebook": "El sistema financiero indio enfrenta una presión inédita ante la proliferación de amenazas impulsadas por inteligencia artificial. Las autoridades bancarias han ordenado simulacros obligatorios para medir la resistencia operativa de las instituciones.\n\nLa narrativa oficial presume un ejercicio preventivo de vanguardia. El punto ciego radica en la profunda brecha tecnológica entre los gigantes bancarios y las entidades regionales, cuyos sistemas obsoletos podrían colapsar ante un ataque coordinado.\n\n¿Está el sistema financiero global preparado para asumir que la automatización ofensiva ya superó los cortafuegos tradicionales? #Tecnología #Ciberseguridad #PuntoCiego",
+        "telegram": "<b>INDIA BLINDA SU BANCA ANTE EL RIESGO DE CIBERATAQUES CON IA</b>\n\n• <b>Qué ocurrió:</b> Fuentes financieras revelan que el gobierno de India exigió a los bancos comerciales simular ciberataques de manera obligatoria.\n• <b>Por qué importa:</b> La escalada de amenazas automatizadas mediante inteligencia artificial pone a prueba la infraestructura crítica de una de las economías de mayor crecimiento digital.\n• <b>Qué sigue:</b> Se espera que los reguladores endurezcan las auditorías técnicas y impongan sanciones a las entidades que no alcancen los estándares de resistencia.",
+        "bluesky": "India ordena a la banca simular ciberataques por amenazas de IA. El simulacro oculta la debilidad de los sistemas regionales frente a ataques automatizados. #Tecnología #PuntoCiego",
+        "linkedIn": "La directiva del gobierno de India exigiendo simulacros de ciberataques a sus bancos expone un cambio en la gestión de riesgos financieros. La inteligencia artificial no solo optimiza operaciones, sino que eleva exponencialmente la superficie de ataque.\n\nPara los directores de tecnología y riesgo, la prioridad deja de ser el cumplimiento normativo superficial para centrarse en la resiliencia operativa frente a vectores de ataque automatizados. #Tecnología #Ciberseguridad #PuntoCiego"
+      },
+      "article": {
+        "slug": "india-exige-bancos-simular-ciberataques-ante-4gv6",
+        "title": "India exige a los bancos simular ciberataques ante el aumento de amenazas con inteligencia artificial",
+        "dek": "El gobierno indio obliga al sector financiero a realizar simulacros para contener brechas tecnológicas, exponiendo la vulnerabilidad de la infraestructura bancaria ante la automatización ofensiva.",
+        "keyFacts": [
+          "La iniciativa fue revelada por fuentes a la agencia Reuters.",
+          "La medida responde al incremento de amenazas impulsadas por inteligencia artificial.",
+          "El objetivo principal es evaluar la capacidad de respuesta y resistencia de las instituciones bancarias."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "El gobierno de India ha solicitado a las entidades bancarias del país que ejecuten simulacros de ciberataques, según informaron fuentes con conocimiento directo de la directiva a Reuters. La instrucción responde a una preocupación creciente por el incremento de operaciones maliciosas apoyadas en inteligencia artificial.",
+              "La orden busca forzar a la banca a comprobar la robustez de sus defensas digitales ante escenarios de crisis simulados, una medida que busca anticiparse a la interrupción de servicios financieros esenciales."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "La digitalización acelerada de la economía india ha ampliado exponencialmente la superficie de exposición ante ciberdelincuentes y actores estatales sofisticados. Con millones de usuarios integrados al ecosistema de pagos digitales, la estabilidad del sector financiero se ha convertido en una cuestión de seguridad nacional.",
+              "Hasta ahora, las políticas de ciberseguridad dependían en gran medida de los estándares internos de cada entidad, lo que generaba asimetrías significativas entre los grandes conglomerados bancarios y las instituciones de menor tamaño."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "Aunque los comunicados oficiales enmarcan la directiva como una muestra de previsión tecnológica, el trasfondo técnico revela debilidades más profundas. Detrás de los simulacros se esconde la constatación de que muchos bancos medianos operan con arquitecturas informáticas heredadas que no están diseñadas para resistir ataques automatizados y dinámicos.",
+              "La falta de estandarización en las respuestas sectoriales y la escasez de talento especializado en ciberdefensas de nivel superior representan riesgos que los ejercicios obligatorios apenas alcanzan a mitigar temporalmente."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "En este escenario, los proveedores de ciberseguridad avanzada y consultoría tecnológica ganan relevancia presupuestaria y peso estratégico frente a los consejos de administración.",
+              "Por otro lado, las entidades bancarias con menor margen de inversión tecnológica asumen el costo financiero y operativo de cumplir con los nuevos requerimientos regulatorios sin garantías de inmunidad."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "Los próximos movimientos regulatorios en Nueva Delhi y la posible introducción de sanciones vinculadas a los resultados de estos simulacros marcarán el ritmo de la consolidación tecnológica en la banca asiática."
+            ]
+          }
+        ],
+        "tags": [
+          "Tecnologia",
+          "Ciberseguridad",
+          "Banca",
+          "India",
+          "InteligenciaArtificial"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5"
+          }
+        ],
+        "wordCount": 340
+      },
+      "videoScript": {
+        "hook": "Amenazas con inteligencia artificial obligan a India.",
+        "beats": [
+          "El gobierno indio exigió a los bancos simular ciberataques.",
+          "La narrativa oficial habla de prevención, pero expone sistemas vulnerables.",
+          "La automatización ofensiva supera las defensas tradicionales de la banca."
+        ],
+        "close": "Síguenos: cada noche, una cifra que no te contaron."
+      },
+      "status": "pending",
+      "createdAt": "2026-12-30T13:18:47.010Z",
+      "cardImageUrl": "/news-cards/news-0fjwg2lsh-1798636727010.jpg",
+      "reelCoverUrl": "/news-cards/news-0fjwg2lsh-1798636727536-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-0fjwg2lsh-1798636728023-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/india-exige-bancos-simular-ciberataques-ante-4gv6/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-31T00:55:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-30T13:18:48.737Z"
   }
 ]

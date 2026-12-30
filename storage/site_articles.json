@@ -1,5 +1,78 @@
 [
   {
+    "slug": "india-exige-bancos-simular-ciberataques-ante-4gv6",
+    "path": "noticias/india-exige-bancos-simular-ciberataques-ante-4gv6/",
+    "title": "India exige a los bancos simular ciberataques ante el aumento de amenazas con inteligencia artificial",
+    "headline": "INDIA ORDENA A BANCOS SIMULAR CIBERATAQUES ANTE AMENAZAS DE IA",
+    "dek": "El gobierno indio obliga al sector financiero a realizar simulacros para contener brechas tecnológicas, exponiendo la vulnerabilidad de la infraestructura bancaria ante la automatización ofensiva.",
+    "category": "TECNOLOGÍA",
+    "sourceName": "Reuters",
+    "image": "img/india-exige-bancos-simular-ciberataques-ante-4gv6.jpg",
+    "publishedAt": "2026-12-30T13:18:48.495Z",
+    "article": {
+      "slug": "india-exige-bancos-simular-ciberataques-ante-4gv6",
+      "title": "India exige a los bancos simular ciberataques ante el aumento de amenazas con inteligencia artificial",
+      "dek": "El gobierno indio obliga al sector financiero a realizar simulacros para contener brechas tecnológicas, exponiendo la vulnerabilidad de la infraestructura bancaria ante la automatización ofensiva.",
+      "keyFacts": [
+        "La iniciativa fue revelada por fuentes a la agencia Reuters.",
+        "La medida responde al incremento de amenazas impulsadas por inteligencia artificial.",
+        "El objetivo principal es evaluar la capacidad de respuesta y resistencia de las instituciones bancarias."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "El gobierno de India ha solicitado a las entidades bancarias del país que ejecuten simulacros de ciberataques, según informaron fuentes con conocimiento directo de la directiva a Reuters. La instrucción responde a una preocupación creciente por el incremento de operaciones maliciosas apoyadas en inteligencia artificial.",
+            "La orden busca forzar a la banca a comprobar la robustez de sus defensas digitales ante escenarios de crisis simulados, una medida que busca anticiparse a la interrupción de servicios financieros esenciales."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La digitalización acelerada de la economía india ha ampliado exponencialmente la superficie de exposición ante ciberdelincuentes y actores estatales sofisticados. Con millones de usuarios integrados al ecosistema de pagos digitales, la estabilidad del sector financiero se ha convertido en una cuestión de seguridad nacional.",
+            "Hasta ahora, las políticas de ciberseguridad dependían en gran medida de los estándares internos de cada entidad, lo que generaba asimetrías significativas entre los grandes conglomerados bancarios y las instituciones de menor tamaño."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Aunque los comunicados oficiales enmarcan la directiva como una muestra de previsión tecnológica, el trasfondo técnico revela debilidades más profundas. Detrás de los simulacros se esconde la constatación de que muchos bancos medianos operan con arquitecturas informáticas heredadas que no están diseñadas para resistir ataques automatizados y dinámicos.",
+            "La falta de estandarización en las respuestas sectoriales y la escasez de talento especializado en ciberdefensas de nivel superior representan riesgos que los ejercicios obligatorios apenas alcanzan a mitigar temporalmente."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este escenario, los proveedores de ciberseguridad avanzada y consultoría tecnológica ganan relevancia presupuestaria y peso estratégico frente a los consejos de administración.",
+            "Por otro lado, las entidades bancarias con menor margen de inversión tecnológica asumen el costo financiero y operativo de cumplir con los nuevos requerimientos regulatorios sin garantías de inmunidad."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los próximos movimientos regulatorios en Nueva Delhi y la posible introducción de sanciones vinculadas a los resultados de estos simulacros marcarán el ritmo de la consolidación tecnológica en la banca asiática."
+          ]
+        }
+      ],
+      "tags": [
+        "Tecnologia",
+        "Ciberseguridad",
+        "Banca",
+        "India",
+        "InteligenciaArtificial"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5"
+        }
+      ],
+      "wordCount": 340
+    },
+    "blindSpot": "Detrás de la directiva oficial se esconde la vulnerabilidad crítica de los sistemas legados en la banca mediana y la falta de estándares unificados, un flanco abierto que los reguladores prefieren mitigar mediante simulacros antes de admitir brechas estructurales."
+  },
+  {
     "slug": "banco-central-chile-elevara-tasa-clave-71op",
     "path": "noticias/banco-central-chile-elevara-tasa-clave-71op/",
     "title": "El Banco Central de Chile elevará la tasa clave de interés al 5% en enero",
