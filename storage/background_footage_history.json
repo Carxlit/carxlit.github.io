@@ -98,5 +98,16 @@
     "license": "Dominio público (gobierno de EE. UU.)",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:22_Sept_2014_-_B-52_tests_AGM-86B_Air-Launched_Cruise_Missile.ogv",
     "query": "missile launch"
+  },
+  {
+    "key": "wikimedia:105699306",
+    "newsId": "1tfak4n0e",
+    "usedAt": "2026-12-30T05:03:48.503Z",
+    "provider": "wikimedia",
+    "title": "DOD Conducts Ground-launched Cruise Missile Test (190818-O-PZ834-724)",
+    "author": "U.S. Department of Defense/Scott Howe",
+    "license": "Dominio público (gobierno de EE. UU.)",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:DOD_Conducts_Ground-launched_Cruise_Missile_Test_(190818-O-PZ834-724).webm",
+    "query": "missile launch"
   }
 ]
