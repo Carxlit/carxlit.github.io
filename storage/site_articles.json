@@ -1,5 +1,87 @@
 [
   {
+    "slug": "muere-93-anos-philomena-lee-activista-2j0l",
+    "path": "noticias/muere-93-anos-philomena-lee-activista-2j0l/",
+    "title": "Muere a los 93 años Philomena Lee, la activista que destapó los abusos en los conventos de Irlanda",
+    "headline": "MUERE PHILOMENA LEE, ICONO DE LOS DERECHOS DE ADOPCIÓN",
+    "dek": "Su lucha de cincuenta años por encontrar al hijo que le arrebataron al nacer inspiró el libro y la película homónima, sacando a la luz la realidad de las casas de acogida.",
+    "category": "SOCIEDAD",
+    "sourceName": "BBC News",
+    "image": "img/muere-93-anos-philomena-lee-activista-2j0l.jpg",
+    "photo": "img/muere-93-anos-philomena-lee-activista-2j0l-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "H7FwWYMyyX0",
+      "title": "Philomena Lee Dies at 93 #Shorts",
+      "channel": "Final Farewell USA"
+    },
+    "publishedAt": "2026-12-30T05:35:06.390Z",
+    "article": {
+      "slug": "muere-93-anos-philomena-lee-activista-2j0l",
+      "title": "Muere a los 93 años Philomena Lee, la activista que destapó los abusos en los conventos de Irlanda",
+      "dek": "Su lucha de cincuenta años por encontrar al hijo que le arrebataron al nacer inspiró el libro y la película homónima, sacando a la luz la realidad de las casas de acogida.",
+      "keyFacts": [
+        "Philomena Lee falleció a los 93 años en St Albans, Inglaterra, tras una breve enfermedad.",
+        "En 1952 dio a luz a su hijo Anthony en un convento en Roscrea, County Tipperary, siendo obligada a entregarlo en adopción a los tres años.",
+        "Su hijo fue rebautizado como Michael Hess y se convirtió en abogado asesor de presidentes estadounidenses antes de morir de VIH en 1995.",
+        "La historia de su búsqueda fue documentada por el ex periodista de la BBC Martin Sixsmith y llevada al cine con una nominación al Óscar."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Philomena Lee, la activista irlandesa que impulsó la revisión de las adopciones forzadas y cuya historia inspiró la película nominada al Óscar protagonizada por Judi Dench, falleció a los 93 años en St Albans, Inglaterra.",
+            "Según la información confirmada por su familia, Lee murió en las primeras horas del martes tras enfrentar una corta enfermedad. Su vida quedó marcada por el episodio vivido en la década de 1950, cuando dio a luz a un niño llamado Anthony en un centro gestionado por órdenes religiosas en la zona rural de Irlanda."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Durante los años cincuenta y sesenta, miles de mujeres y niñas irlandesas consideradas madres solteras fueron enviadas a conventos católicos. Estos establecimientos funcionaban como instituciones donde las mujeres eran recluidas para ocultarlas de la sociedad y obligadas a realizar trabajos forzados en condiciones de encierro.",
+            "En el caso de Lee, tras dar a luz en el convento de Roscrea, County Tipperary, se le permitió ver a su hijo una hora al día mientras trabajaba en la lavandería. Sin embargo, cuando el niño cumplió tres años, fue entregado en adopción contra la voluntad de su madre a una pareja estadounidense, siendo rebautizado como Michael Hess y llegando a convertirse en asesor legal de altos cargos republicanos en Estados Unidos."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "A pesar de la repercusión internacional que alcanzó la investigación del ex corresponsal de la BBC Martin Sixsmith y el posterior filme dirigido por Stephen Frears, el caso de Lee simboliza las limitaciones estructurales que enfrentan las víctimas de las instituciones religiosas en Irlanda.",
+            "Madre e hijo nunca pudieron reencontrarse en vida, ya que Hess falleció en 1995 a causa del VIH tras décadas de búsqueda infructuosa. La narrativa pública tiende a centrarse en la emotividad de la reconciliación cinematográfica, dejando en segundo plano la lentitud del Estado irlandés para garantizar compensaciones efectivas y acceso ilimitado a los archivos eclesiásticos para miles de familias afectadas."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el plano social, la visibilidad obtenida por la historia de Lee empoderó a los colectivos de sobrevivientes para exigir investigaciones formales sobre las casas de madre y bebé.",
+            "Sin embargo, las instituciones religiosas y el aparato estatal mantienen un control histórico sobre la documentación oficial, mientras que las víctimas y sus descendientes continúan cargando con el costo emocional y la falta de una reparación judicial plena."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "El movimiento de derechos civiles en Irlanda vigila de cerca la implementación de las recomendaciones gubernamentales sobre los archivos de adopción.",
+            "La persistencia de los colectivos de sobrevivientes será determinante para medir si la presión pública logra obligar al Estado a asumir responsabilidades financieras y legales directas por el funcionamiento de estas instituciones."
+          ]
+        }
+      ],
+      "tags": [
+        "Philomena Lee",
+        "Irlanda",
+        "Adopciones",
+        "Iglesia Catolica",
+        "Derechos Humanos"
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Adoption rights campaigner Philomena Lee dies",
+          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "wordCount": 465
+    },
+    "blindSpot": "Más allá del relato cinematográfico y el homenaje mediático, la muerte de Lee deja en evidencia la lentitud institucional y las reparaciones económicas pendientes para los miles de sobrevivientes y familiares de las víctimas de los conventos católicos en Irlanda."
+  },
+  {
     "slug": "ataque-misiles-rusos-golpea-kiev-horas-cggy",
     "path": "noticias/ataque-misiles-rusos-golpea-kiev-horas-cggy/",
     "title": "Ataque con misiles rusos golpea Kiev horas antes del alto el fuego de 48 horas",

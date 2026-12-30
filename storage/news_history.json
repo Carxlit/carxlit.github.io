@@ -691,9 +691,34 @@
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPanJwQ2tTS1RDN21sUWh3eEkzNEEyTFQ0a1JfWkt3c2dlZjVMTlppUkNkYWw2ZEY2YU14bzdENXBkZ2NkbGpsTTNJS2d4NHprandxcGxvOTNBMTJyNDZ0MlhrdnQxMkpKYjJ0bDhSY0FlTVpUVlNlM0NZWGpQZGotY00wbW5Tb3RPbXlJcE4tdlpuWTNNRnBTR3FTZjlsWWNRWGZ5ak40dkFMWWRmSFV1RkkwTmlOWTB6dHZIeUphby1ybFVuaDlWM1hISy1wamNIc1E?oc=5",
     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRzVsNmlOY3FuVnZablRhSmhPY3Z4RlBReG9vTHFpMzNTUUZSUFlCM2pJci1TRHZuaDVtcDh4dTN5ci1uTHZvRUF4dWc1c0t0VEVpckxHY3dsM3dFeDdSMk10SFV5VjQ3N01CTnRGSEFMdUo3SDBKQTVVNnhaZDBfb0UxMzNPZkoyaWc4c3liNmtVdHBkeTl2dDh5MndVZXZ2V1hYTFZQQk5aWHRLVlRScENQZzZxeXFDYkZ5WWpaSjJDQVpoR2gwTjdJMGJ6TExObkNHVXdXR3gzYWgtZHc?oc=5",
     "https://theconversation.com/escenarios-para-cuba-tras-el-bombardeo-de-la-habana-299675",
-    "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
+    "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+    "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "MUERE PHILOMENA LEE, ICONO DE LOS DERECHOS DE ADOPCIÓN",
+      "normalizedTokens": [
+        "muere",
+        "philomena",
+        "lee",
+        "icono",
+        "derechos",
+        "adopcion"
+      ],
+      "date": "2026-12-30T05:35:06.653Z"
+    },
+    {
+      "title": "Adoption rights campaigner Philomena Lee dies",
+      "normalizedTokens": [
+        "adoption",
+        "rights",
+        "campaigner",
+        "philomena",
+        "lee",
+        "dies"
+      ],
+      "date": "2026-12-30T05:35:06.650Z"
+    },
     {
       "title": "MISILES RUSOS GOLPEAN KIEV HORAS ANTES DEL ALTO EL FUEGO",
       "normalizedTokens": [
@@ -7564,35 +7589,6 @@
         "ukraine"
       ],
       "date": "2026-12-09T07:46:27.275Z"
-    },
-    {
-      "title": "ACTUALIZACIÓN: KABUL GOLPEA BASE DE INTELIGENCIA PAKISTANÍ EN RESPUESTA A BOMBARDEOS",
-      "normalizedTokens": [
-        "actualizacion",
-        "kabul",
-        "golpea",
-        "base",
-        "inteligencia",
-        "pakistani",
-        "respuesta",
-        "bombardeos"
-      ],
-      "date": "2026-12-09T06:52:01.198Z"
-    },
-    {
-      "title": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24",
-      "normalizedTokens": [
-        "afghanistan",
-        "says",
-        "retaliatory",
-        "strikes",
-        "pakistan",
-        "intelligence",
-        "site",
-        "killed",
-        "wounded"
-      ],
-      "date": "2026-12-09T06:52:01.196Z"
     }
   ]
 }
