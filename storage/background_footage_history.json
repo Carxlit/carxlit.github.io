@@ -133,5 +133,17 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Oni_Williams_speaks_to_crowd_at_Vestavia_Hills_City_Hall.webm",
     "query": "city crowd"
+  },
+  {
+    "key": "wikimedia:116348623",
+    "newsId": "45dyoylxb",
+    "usedAt": "2026-12-30T05:52:59.745Z",
+    "provider": "wikimedia",
+    "title": "Onyx cruise missiles launch",
+    "author": "Mil.ru",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Onyx_cruise_missiles_launch.webm",
+    "query": "missile launch"
   }
 ]
