@@ -1,5 +1,86 @@
 [
   {
+    "slug": "china-condena-ataque-estados-unidos-cuba-st2u",
+    "path": "noticias/china-condena-ataque-estados-unidos-cuba-st2u/",
+    "title": "China condena el ataque de Estados Unidos a Cuba mientras Trump exige un cambio político",
+    "headline": "CHINA CONDENA ATAQUE DE ESTADOS UNIDOS Y TRUMP PROMETE CUBA LIBRE",
+    "dek": "Pekín encabeza la repulsa internacional contra la postura de Washington hacia La Habana. Detrás de la confrontación ideológica opera la pugna por la presencia estratégica de China a pocas millas del territorio estadounidense.",
+    "category": "SOCIEDAD",
+    "sourceName": "Reuters",
+    "image": "img/china-condena-ataque-estados-unidos-cuba-st2u.jpg",
+    "photo": "img/china-condena-ataque-estados-unidos-cuba-st2u-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "615wlurOaqU",
+      "title": "Will China Shield Cuba From Donald Trump? | A03",
+      "channel": "Cross World News"
+    },
+    "publishedAt": "2026-12-31T05:32:28.288Z",
+    "article": {
+      "slug": "china-condena-ataque-estados-unidos-cuba-st2u",
+      "title": "China condena el ataque de Estados Unidos a Cuba mientras Trump exige un cambio político",
+      "dek": "Pekín encabeza la repulsa internacional contra la postura de Washington hacia La Habana. Detrás de la confrontación ideológica opera la pugna por la presencia estratégica de China a pocas millas del territorio estadounidense.",
+      "keyFacts": [
+        "China emitió una condena formal contra las recientes acciones y presiones de Estados Unidos sobre Cuba.",
+        "Donald Trump reafirmó públicamente el compromiso de su administración con el fin del régimen actual para forzar una Cuba libre.",
+        "Reuters confirmó el posicionamiento de Pekín dentro del bloque de condena multilateral contra Washington."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "China formalizó su adhesión a la condena internacional impulsada contra las recientes maniobras y presiones de Estados Unidos sobre Cuba. La postura adoptada por Pekín responde a las declaraciones en las que Donald Trump aseguró que su gobierno facilitará un escenario político de cambio profundo para alcanzar una Cuba libre.",
+            "Según reportó la agencia Reuters, la respuesta de la cancillería china califica la actitud de Washington como una injerencia directa en la soberanía del Estado cubano y un quebrantamiento del derecho internacional en la región del Caribe."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Las relaciones bilaterales entre Washington y La Habana permanecen marcadas por el endurecimiento del embargo económico, restricciones comerciales severas y una continua vigilancia militar. Sin embargo, en la última década el factor determinante de la fricción ha sido la creciente presencia de capitales e infraestructura asiática en la isla.",
+            "China ha consolidado su rol como socio comercial clave de Cuba mediante proyectos de telecomunicaciones y acuerdos de cooperación bilateral que, según agencias de seguridad occidentales, involucran instalaciones de monitoreo electrónico en zonas limítrofes con el espacio aéreo y marítimo norteamericano."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras los discursos de la Casa Blanca colocan el foco en las libertades civiles y la gobernanza democratizadora, el verdadero cálculo de la administración estadounidense es de carácter estrictamente defensivo: expulsar el enclave estratégico chino del Caribe.",
+            "Pekín no respalda a La Habana por razones estrictamente doctrinales, sino para resguardar una plataforma geográfica privilegiada que le permite contrarrestar la hegemonía histórica de Estados Unidos en su zona de influencia directa."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "El aparato de defensa de Estados Unidos capitaliza la tensión para justificar un despliegue operativo más severo sobre el área marítima caribeña y presionar a sus aliados diplomáticos en Latinoamérica.",
+            "En contraparte, el pueblo cubano y el gobierno de la isla asumen la carga del aislamiento económico, dependiendo cada vez más de la asistencia financiera y el soporte político brindado por el eje Beijing-Moscú."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Corresponderá dar seguimiento a los debates dentro de la Asamblea General de las Naciones Unidas y a eventuales sanciones secundarias impuestas por Estados Unidos a empresas internacionales que utilicen infraestructura portuaria cubana."
+          ]
+        }
+      ],
+      "tags": [
+        "China",
+        "Estados Unidos",
+        "Cuba",
+        "Donald Trump",
+        "Geopolítica",
+        "Caribe"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5"
+        }
+      ],
+      "wordCount": 376
+    },
+    "blindSpot": "Tras las proclamas de democratización se esconde el verdadero objetivo defensivo de Washington: forzar la desconexión militar e informática entre Cuba y Pekín. Para China, mantener el estatus político en La Habana es vital para sostener sus activos de inteligencia y presencia logística en las rutas marítimas del hemisferio occidental."
+  },
+  {
     "slug": "derrumbe-edificio-leverkusen-deja-ocho-muertos-g2rq",
     "path": "noticias/derrumbe-edificio-leverkusen-deja-ocho-muertos-g2rq/",
     "title": "El derrumbe de un edificio en Leverkusen deja ocho muertos y tres hospitalizados",

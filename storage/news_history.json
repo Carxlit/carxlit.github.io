@@ -702,9 +702,40 @@
     "https://theconversation.com/economia-2026-incertidumbre-inteligencia-artificial-guerra-y-energia-299604",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTaHEyTWVCQklKN2laVkpOOVhjLWpQQWhJQUxxSGgwRWltOFkwMlRCVlMxMm4tUVlZbU0ybUdoN0YyaElYZmphVXNnM0hCdXA0cHNHVENibnFTai1EcWctX0FHaXkya1hDMnVUVUFXR0otR1BPSlE?oc=5",
     "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-    "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros"
+    "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "CHINA CONDENA ATAQUE DE ESTADOS UNIDOS Y TRUMP PROMETE CUBA LIBRE",
+      "normalizedTokens": [
+        "china",
+        "condena",
+        "ataque",
+        "estados",
+        "unidos",
+        "trump",
+        "promete",
+        "cuba",
+        "libre"
+      ],
+      "date": "2026-12-31T05:32:28.486Z"
+    },
+    {
+      "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
+      "normalizedTokens": [
+        "china",
+        "joins",
+        "global",
+        "condemnation",
+        "attack",
+        "trump",
+        "vows",
+        "free",
+        "cuba"
+      ],
+      "date": "2026-12-31T05:32:28.484Z"
+    },
     {
       "title": "DERRUMBE DE EDIFICIO EN LEVERKUSEN DEJA OCHO MUERTOS TRAS EXPLOSIÓN",
       "normalizedTokens": [
@@ -7558,34 +7589,6 @@
         "destructivo"
       ],
       "date": "2026-12-10T11:25:28.102Z"
-    },
-    {
-      "title": "ATAQUES RUSOS EN CHERNIHIV EROSIONAN LAS OPCIONES DIPLOMÁTICAS EN UCRANIA",
-      "normalizedTokens": [
-        "ataques",
-        "rusos",
-        "chernihiv",
-        "erosionan",
-        "opciones",
-        "diplomaticas",
-        "ucrania"
-      ],
-      "date": "2026-12-10T08:46:46.748Z"
-    },
-    {
-      "title": "Ukraine: Woman found dead under rubble of Chernihiv shopping centre",
-      "normalizedTokens": [
-        "ukraine",
-        "woman",
-        "found",
-        "dead",
-        "under",
-        "rubble",
-        "chernihiv",
-        "shopping",
-        "centre"
-      ],
-      "date": "2026-12-10T08:46:46.746Z"
     }
   ]
 }

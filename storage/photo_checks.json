@@ -1,9 +1,4 @@
 {
-  "f4935922d78d337f:o4l0ne7wp": {
-    "relevant": false,
-    "reason": "La imagen muestra una detención callejera y activistas de Greenpeace, lo cual no ilustra de forma directa la valoración bursátil de Anthropic en el Nasdaq mencionada en el titular.",
-    "at": "2026-11-19T20:31:47.170Z"
-  },
   "b93dc19491f653d6:o4l0ne7wp": {
     "relevant": true,
     "reason": "la imagen muestra el logotipo de Anthropic en la pantalla de un teléfono móvil, que es la empresa protagonista del titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a bomberos y maquinaria de rescate trabajando en los escombros tras la explosión y derrumbe en Leverkusen.",
     "at": "2026-12-31T05:17:26.312Z"
+  },
+  "fe422f2183c615e0:bfryao67v": {
+    "relevant": true,
+    "reason": "La imagen muestra a Donald Trump, uno de los protagonistas centrales del titular.",
+    "at": "2026-12-31T05:32:26.231Z"
   }
 }
