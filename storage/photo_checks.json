@@ -1,19 +1,4 @@
 {
-  "4768654194b6ba81:hoq4nz43d": {
-    "relevant": true,
-    "reason": "Muestra a Ursula von der Leyen, presidenta de la Comisión Europea, representando adecuadamente a las instituciones de la Unión Europea mencionadas en la noticia.",
-    "at": "2026-11-19T15:36:13.898Z"
-  },
-  "c6348ca87d59ba76:uu6h1uq17": {
-    "relevant": true,
-    "reason": "Muestra claramente el incendio forestal mencionado en el titular principal ocurrido en Cala Morell, Menorca.",
-    "at": "2026-11-19T16:08:15.927Z"
-  },
-  "847702ff3cb9306d:a1pyegymp": {
-    "relevant": false,
-    "reason": "Es un gráfico de proyecciones de ingresos y no representa la salida a bolsa ni la valuación de mercado de la empresa.",
-    "at": "2026-11-19T17:05:21.011Z"
-  },
   "4e91e14f902349f2:a1pyegymp": {
     "relevant": false,
     "reason": "La imagen es una infografía sobre el mercado del gas natural en Colombia y no tiene relación con la empresa de inteligencia artificial Anthropic ni con su salida a bolsa.",
@@ -2498,5 +2483,20 @@
     "relevant": true,
     "reason": "Muestra a una persona expuesta al sol intenso al aire libre soportando las altas temperaturas, lo que representa adecuadamente el fenómeno de una ola de calor extrema.",
     "at": "2026-12-31T01:00:21.362Z"
+  },
+  "6ffac263e74530f7:1qgwkuza3": {
+    "relevant": false,
+    "reason": "La imagen muestra pozos de extracción de petróleo y no elementos relacionados con la inteligencia artificial.",
+    "at": "2026-12-31T01:51:24.911Z"
+  },
+  "d0f2d2345d05d99e:1qgwkuza3": {
+    "relevant": false,
+    "reason": "La imagen muestra el titular de otra noticia sobre las actas de la Fed y el S&P 500, no sobre la burbuja de inteligencia artificial.",
+    "at": "2026-12-31T01:51:51.586Z"
+  },
+  "9d2087f44f43192f:1qgwkuza3": {
+    "relevant": true,
+    "reason": "La imagen muestra de forma metafórica la relación entre el auge de la inteligencia artificial y los riesgos financieros de mercado mencionados en la noticia.",
+    "at": "2026-12-31T01:51:54.469Z"
   }
 }
