@@ -1,9 +1,4 @@
 {
-  "1fbda99fd2903f94:9esbr8fyk": {
-    "relevant": false,
-    "reason": "El gráfico muestra las tasas de interés de la Reserva Federal y no guarda relación con la sanción a un exempleado de First Security.",
-    "at": "2026-11-19T18:59:49.764Z"
-  },
   "f4935922d78d337f:o4l0ne7wp": {
     "relevant": false,
     "reason": "La imagen muestra una detención callejera y activistas de Greenpeace, lo cual no ilustra de forma directa la valoración bursátil de Anthropic en el Nasdaq mencionada en el titular.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "La imagen muestra a palestinos de luto en Gaza, mientras el titular trata sobre un camarógrafo de Al Jazeera muerto en Sudán.",
     "at": "2026-12-31T05:04:56.882Z"
+  },
+  "36418db23d4d9b7e:iysimbquw": {
+    "relevant": true,
+    "reason": "Muestra a bomberos y maquinaria de rescate trabajando en los escombros tras la explosión y derrumbe en Leverkusen.",
+    "at": "2026-12-31T05:17:26.312Z"
   }
 }

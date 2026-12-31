@@ -701,9 +701,37 @@
     "https://es.euronews.com/2026/12/30/una-ola-de-calor-con-sensacion-termica-de-hasta-55-grados-deja-al-menos-37-muertos-en-arge",
     "https://theconversation.com/economia-2026-incertidumbre-inteligencia-artificial-guerra-y-energia-299604",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTaHEyTWVCQklKN2laVkpOOVhjLWpQQWhJQUxxSGgwRWltOFkwMlRCVlMxMm4tUVlZbU0ybUdoN0YyaElYZmphVXNnM0hCdXA0cHNHVENibnFTai1EcWctX0FHaXkya1hDMnVUVUFXR0otR1BPSlE?oc=5",
-    "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros"
   ],
   "processedSignatures": [
+    {
+      "title": "DERRUMBE DE EDIFICIO EN LEVERKUSEN DEJA OCHO MUERTOS TRAS EXPLOSIÓN",
+      "normalizedTokens": [
+        "derrumbe",
+        "edificio",
+        "leverkusen",
+        "deja",
+        "ocho",
+        "muertos",
+        "explosion"
+      ],
+      "date": "2026-12-31T05:17:29.003Z"
+    },
+    {
+      "title": "Derrumbe de edificio en Leverkusen deja 8 muertos mientras retiran los escombros",
+      "normalizedTokens": [
+        "derrumbe",
+        "edificio",
+        "leverkusen",
+        "deja",
+        "muertos",
+        "mientras",
+        "retiran",
+        "escombros"
+      ],
+      "date": "2026-12-31T05:17:29.001Z"
+    },
     {
       "title": "DRONE STRIKE KILLS AL JAZEERA CAMERAMAN IN SUDAN HOTEL",
       "normalizedTokens": [
@@ -7558,35 +7586,6 @@
         "centre"
       ],
       "date": "2026-12-10T08:46:46.746Z"
-    },
-    {
-      "title": "DRONES TÁCTICOS EN EL CATATUMBO CAMBIAN EL CONFLICTO COLOMBIANO",
-      "normalizedTokens": [
-        "drones",
-        "tacticos",
-        "catatumbo",
-        "cambian",
-        "conflicto",
-        "colombiano"
-      ],
-      "date": "2026-12-10T08:31:54.146Z"
-    },
-    {
-      "title": "Al menos tres muertos, incluido un menor, y doce heridos en un ataque con drones en el noreste de Colombia",
-      "normalizedTokens": [
-        "menos",
-        "tres",
-        "muertos",
-        "incluido",
-        "menor",
-        "doce",
-        "heridos",
-        "ataque",
-        "drones",
-        "noreste",
-        "colombia"
-      ],
-      "date": "2026-12-10T08:31:54.143Z"
     }
   ]
 }
