@@ -156,5 +156,17 @@
     "license": "Dominio público (gobierno de EE. UU.)",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:IFPC_Inc_2-I_launch_of_an_AIM-9X_Sidewinder_Missile.ogv",
     "query": "missile launch"
+  },
+  {
+    "key": "wikimedia:181111065",
+    "newsId": "iysimbquw",
+    "usedAt": "2026-12-31T05:19:40.035Z",
+    "provider": "wikimedia",
+    "title": "Fire, Police & Ambulance Responding (2 Car Motor Vehicle Crash)",
+    "author": "NZ Emergency Group",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Fire,_Police_%26_Ambulance_Responding_(2_Car_Motor_Vehicle_Crash).webm",
+    "query": "police car"
   }
 ]
