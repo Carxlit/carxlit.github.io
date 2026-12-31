@@ -1,0 +1,341 @@
+{
+ "id": "2026-12-31-1930-la-huella-casi-humana",
+ "titulo": "La huella casi humana",
+ "tema": "la huella casi humana",
+ "categoria": "Animales",
+ "guion_numero": 10,
+ "cifra_heroe": "70 millones de años de separación",
+ "horario_bogota": "19:30",
+ "escenas": [
+  {
+   "narracion": "La huella del koala casi es humana.",
+   "cortes": [
+    {
+     "broll_query": "koala tree",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "LA",
+       "color": "ambar"
+      },
+      {
+       "texto": "HUELLA",
+       "color": "blanco"
+      }
+     ],
+     "cifra": "70 millones de años de s"
+    },
+    {
+     "broll_query": "koala close up",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "LA",
+       "color": "ambar"
+      },
+      {
+       "texto": "HUELLA",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 70.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Koalas y humanos se separaron hace 70 millones de años, pero sus huellas dactilares se parecen tanto que cuesta diferenciarlas bajo microscopio.",
+   "cortes": [
+    {
+     "broll_query": "eucalyptus forest",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "LA",
+       "color": "ambar"
+      },
+      {
+       "texto": "HUELLA",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 70.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "koala tree",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "LA",
+       "color": "ambar"
+      },
+      {
+       "texto": "HUELLA",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 70.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "No son idénticas: es la misma solución para agarrar con precisión, inventada dos veces.",
+   "cortes": [
+    {
+     "broll_query": "koala close up",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "LA",
+       "color": "ambar"
+      },
+      {
+       "texto": "HUELLA",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 70.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "eucalyptus forest",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "LA",
+       "color": "ambar"
+      },
+      {
+       "texto": "HUELLA",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    }
+   ]
+  },
+  {
+   "narracion": "Detente un segundo y piensa en lo que esa cifra significa para ti, en tu vida de todos los días.",
+   "cortes": [
+    {
+     "broll_query": "koala tree",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    },
+    {
+     "broll_query": "koala close up",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "No es un truco de pantalla ni una exageración: es un dato verificado que casi nadie se detiene a mirar.",
+   "cortes": [
+    {
+     "broll_query": "eucalyptus forest",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "koala tree",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 70.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "La próxima vez que lo veas, ya no va a parecerte un número más entre tantos otros números sueltos.",
+   "cortes": [
+    {
+     "broll_query": "koala close up",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 70.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "eucalyptus forest",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Síguenos: mañana, otra cifra que no viste.",
+   "cortes": [
+    {
+     "broll_query": "koala tree",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "koala close up",
+     "chart": "cierre",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption_ig": "La huella del koala casi es humana. Koalas y humanos se separaron hace 70 millones de años, pero sus huellas dactilares se parecen tanto que cuesta diferenciarlas bajo microscopio. No son idénticas: es la misma solución para agarrar con precisión, inventada dos veces. Síguenos: mañana, otra cifra que no viste.",
+ "caption_fb": "La huella del koala casi es humana. Koalas y humanos se separaron hace 70 millones de años, pero sus huellas dactilares se parecen tanto que cuesta diferenciarlas bajo microscopio. No son idénticas: es la misma solución para agarrar con precisión, inventada dos veces. ¿Te lo imaginabas? Sí o no, te leemos. Síguenos: mañana, otra cifra que no viste.",
+ "pregunta": "¿Te lo imaginabas? Sí o no.",
+ "primer_comentario": "¿Te lo imaginabas? Sí o no. 👁️ Mañana, otra cifra que no viste.",
+ "portada_titulo": [
+  {
+   "texto": "LA",
+   "color": "blanco"
+  },
+  {
+   "texto": "HUELLA",
+   "color": "ambar"
+  },
+  {
+   "texto": "CASI",
+   "color": "blanco"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Infobae",
+   "url": "https://www.infobae.com/espana/2024/12/12/cual-es-el-animal-cuyas-huellas-dactilares-podrian-confundirse-con-las-de-un-humano/?outputType=amp-type"
+  }
+ ],
+ "hashtags": [
+  "#DatoOculto",
+  "#DatosCuriosos",
+  "#SabiasQue",
+  "#Ciencia"
+ ]
+}

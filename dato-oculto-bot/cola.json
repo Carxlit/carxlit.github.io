@@ -438,6 +438,38 @@
     "fb_video_id": "4462507210678232"
    },
    "fecha_publicada": "2026-12-30"
+  },
+  {
+   "id": "2026-12-31-1930-la-huella-casi-humana",
+   "fecha": "2026-12-31",
+   "hora_bogota": "19:30",
+   "estado": "published",
+   "titulo": "La huella casi humana",
+   "categoria": "Animales",
+   "guion_numero": 10,
+   "cifra_heroe": "70 millones de años de separación",
+   "duracion_s": 41.3,
+   "modelo": "banco-verificado",
+   "huella": "c45a59b933d48ce0",
+   "archivos": {
+    "video": "salida/2026-12-31-1930-la-huella-casi-humana/video.mp4",
+    "portada": "salida/2026-12-31-1930-la-huella-casi-humana/portada.jpg",
+    "caption_ig_publicar": "salida/2026-12-31-1930-la-huella-casi-humana/caption-ig-publicar.txt",
+    "caption_fb_publicar": "salida/2026-12-31-1930-la-huella-casi-humana/caption-fb-publicar.txt",
+    "primer_comentario_fb_publicar": "salida/2026-12-31-1930-la-huella-casi-humana/primer-comentario-fb-publicar.txt",
+    "registro_derechos": "salida/2026-12-31-1930-la-huella-casi-humana/registro-derechos.md"
+   },
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DhmqW9upZQn/",
+    "facebook": "https://www.facebook.com/reel/1020746637345766/"
+   },
+   "progreso_graph": {
+    "ig_container": "18119580097992777",
+    "ig_media_id": "18660230113024537",
+    "ig_comentario": "18447487201199442",
+    "fb_video_id": "1020746637345766"
+   },
+   "fecha_publicada": "2026-12-31"
   }
  ]
 }

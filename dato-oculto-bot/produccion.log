@@ -76,3 +76,10 @@
 2026-12-30T20:47:12-05:00 IG subida intento 3 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
 2026-12-30T20:47:23-05:00 IG contenedor rescatado tras ProcessingFailedError intento 3
 2026-12-30T20:47:43-05:00 publicado 2026-12-30-1600-oxford-antes-que-tenochtitlan {"instagram": "https://www.instagram.com/reel/DhmFIf4tq3v/", "facebook": "https://www.facebook.com/reel/4462507210678232/"}
+2026-12-31T02:09:11-05:00 GLM glm-4.7-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-31T02:09:15-05:00 GLM glm-4.7-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-31T02:09:19-05:00 GLM glm-4.5-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-31T02:09:24-05:00 GLM glm-4.5-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-31T02:09:28-05:00 fallback banco guion 10
+2026-12-31T02:11:54-05:00 producido 2026-12-31-1930-la-huella-casi-humana modelo=banco-verificado dur=41.3s
+2026-12-31T02:12:44-05:00 publicado 2026-12-31-1930-la-huella-casi-humana {"instagram": "https://www.instagram.com/reel/DhmqW9upZQn/", "facebook": "https://www.facebook.com/reel/1020746637345766/"}
