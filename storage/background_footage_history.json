@@ -145,5 +145,16 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Onyx_cruise_missiles_launch.webm",
     "query": "missile launch"
+  },
+  {
+    "key": "wikimedia:61325270",
+    "newsId": "g03d0vnat",
+    "usedAt": "2026-12-31T05:07:01.628Z",
+    "provider": "wikimedia",
+    "title": "IFPC Inc 2-I launch of an AIM-9X Sidewinder Missile",
+    "author": "White Sands Missile Range",
+    "license": "Dominio público (gobierno de EE. UU.)",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:IFPC_Inc_2-I_launch_of_an_AIM-9X_Sidewinder_Missile.ogv",
+    "query": "missile launch"
   }
 ]
