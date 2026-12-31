@@ -470,6 +470,29 @@
     "fb_video_id": "1020746637345766"
    },
    "fecha_publicada": "2026-12-31"
+  },
+  {
+   "id": "2026-12-31-0730-mamuts-y-pirmides",
+   "fecha": "2026-12-31",
+   "hora_bogota": "07:30",
+   "estado": "ready",
+   "titulo": "Mamuts y pirámides",
+   "categoria": "Historia",
+   "guion_numero": 13,
+   "cifra_heroe": "mamuts hasta hace ~3.700 años",
+   "duracion_s": 43.9,
+   "modelo": "banco-verificado",
+   "huella": "e9afcdff02151726",
+   "archivos": {
+    "video": "salida/2026-12-31-0730-mamuts-y-pirmides/video.mp4",
+    "portada": "salida/2026-12-31-0730-mamuts-y-pirmides/portada.jpg",
+    "caption_ig_publicar": "salida/2026-12-31-0730-mamuts-y-pirmides/caption-ig-publicar.txt",
+    "caption_fb_publicar": "salida/2026-12-31-0730-mamuts-y-pirmides/caption-fb-publicar.txt",
+    "primer_comentario_fb_publicar": "salida/2026-12-31-0730-mamuts-y-pirmides/primer-comentario-fb-publicar.txt",
+    "registro_derechos": "salida/2026-12-31-0730-mamuts-y-pirmides/registro-derechos.md"
+   },
+   "enlaces": {},
+   "progreso_graph": {}
   }
  ]
 }

@@ -1,0 +1,341 @@
+{
+ "id": "2026-12-31-0730-mamuts-y-pirmides",
+ "titulo": "Mamuts y pirámides",
+ "tema": "mamuts y pirámides",
+ "categoria": "Historia",
+ "guion_numero": 13,
+ "cifra_heroe": "mamuts hasta hace ~3.700 años",
+ "horario_bogota": "07:30",
+ "escenas": [
+  {
+   "narracion": "Mamuts y pirámides coincidieron en el tiempo.",
+   "cortes": [
+    {
+     "broll_query": "woolly mammoth",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "MAMUTS",
+       "color": "ambar"
+      },
+      {
+       "texto": "Y",
+       "color": "blanco"
+      }
+     ],
+     "cifra": "mamuts hasta hace ~3.700"
+    },
+    {
+     "broll_query": "pyramids of Giza",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "MAMUTS",
+       "color": "ambar"
+      },
+      {
+       "texto": "Y",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 3700.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Los mamuts no desaparecieron en la prehistoria remota: un grupo sobrevivió en la isla de Wrangel hasta hace unos 3.700 años, siglos después de construidas las pirámides de Guiza.",
+   "cortes": [
+    {
+     "broll_query": "Wrangel island",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "MAMUTS",
+       "color": "ambar"
+      },
+      {
+       "texto": "Y",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 3700.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "woolly mammoth",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "MAMUTS",
+       "color": "ambar"
+      },
+      {
+       "texto": "Y",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 3700.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Coincidieron en el tiempo, no en el lugar: no había mamuts en Egipto.",
+   "cortes": [
+    {
+     "broll_query": "pyramids of Giza",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "MAMUTS",
+       "color": "ambar"
+      },
+      {
+       "texto": "Y",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 3700.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "Wrangel island",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "MAMUTS",
+       "color": "ambar"
+      },
+      {
+       "texto": "Y",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    }
+   ]
+  },
+  {
+   "narracion": "Detente un segundo y piensa en lo que esa cifra significa para ti, en tu vida de todos los días.",
+   "cortes": [
+    {
+     "broll_query": "woolly mammoth",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    },
+    {
+     "broll_query": "pyramids of Giza",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "No es un truco de pantalla ni una exageración: es un dato verificado que casi nadie se detiene a mirar.",
+   "cortes": [
+    {
+     "broll_query": "Wrangel island",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "woolly mammoth",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 3700.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "La próxima vez que lo veas, ya no va a parecerte un número más entre tantos otros números sueltos.",
+   "cortes": [
+    {
+     "broll_query": "pyramids of Giza",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 3700.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "Wrangel island",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Síguenos: mañana, otra cifra que no viste.",
+   "cortes": [
+    {
+     "broll_query": "woolly mammoth",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "pyramids of Giza",
+     "chart": "cierre",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption_ig": "Mamuts y pirámides coincidieron en el tiempo. Los mamuts no desaparecieron en la prehistoria remota: un grupo sobrevivió en la isla de Wrangel hasta hace unos 3.700 años, siglos después de construidas las pirámides de Guiza. Coincidieron en el tiempo, no en el lugar: no había mamuts en Egipto. Síguenos: mañana, otra cifra que no viste.",
+ "caption_fb": "Mamuts y pirámides coincidieron en el tiempo. Los mamuts no desaparecieron en la prehistoria remota: un grupo sobrevivió en la isla de Wrangel hasta hace unos 3.700 años, siglos después de construidas las pirámides de Guiza. Coincidieron en el tiempo, no en el lugar: no había mamuts en Egipto. ¿Te lo imaginabas? Sí o no, te leemos. Síguenos: mañana, otra cifra que no viste.",
+ "pregunta": "¿Te lo imaginabas? Sí o no.",
+ "primer_comentario": "¿Te lo imaginabas? Sí o no. 👁️ Mañana, otra cifra que no viste.",
+ "portada_titulo": [
+  {
+   "texto": "MAMUTS",
+   "color": "blanco"
+  },
+  {
+   "texto": "Y",
+   "color": "ambar"
+  },
+  {
+   "texto": "PIRÁMIDES",
+   "color": "blanco"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "La Nación",
+   "url": "https://www.lanacion.com.ar/lifestyle/en-las-redes/star-wars-en-la-epoca-de-la-guillotina-y-otros-ocho-datos-historicos-que-te-pueden-parecer-mentira-nid27042024/"
+  }
+ ],
+ "hashtags": [
+  "#DatoOculto",
+  "#DatosCuriosos",
+  "#SabiasQue",
+  "#Ciencia"
+ ]
+}

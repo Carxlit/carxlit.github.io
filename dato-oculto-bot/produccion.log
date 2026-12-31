@@ -83,3 +83,19 @@
 2026-12-31T02:09:28-05:00 fallback banco guion 10
 2026-12-31T02:11:54-05:00 producido 2026-12-31-1930-la-huella-casi-humana modelo=banco-verificado dur=41.3s
 2026-12-31T02:12:44-05:00 publicado 2026-12-31-1930-la-huella-casi-humana {"instagram": "https://www.instagram.com/reel/DhmqW9upZQn/", "facebook": "https://www.facebook.com/reel/1020746637345766/"}
+2026-12-31T15:05:20-05:00 GLM glm-4.7-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-31T15:05:29-05:00 GLM glm-4.7-flash guion rechazado: falta cierre Síguenos
+2026-12-31T15:05:30-05:00 GLM glm-4.5-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-31T15:05:52-05:00 GLM glm-4.5-flash JSON inválido: Expecting value: line 21 column 27 (char 650)
+2026-12-31T15:05:56-05:00 fallback banco guion 13
+2026-12-31T15:07:57-05:00 producido 2026-12-31-0730-mamuts-y-pirmides modelo=banco-verificado dur=43.9s
+2026-12-31T15:08:33-05:00 IG subida intento 1 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
+2026-12-31T15:10:37-05:00 IG contenedor no rescatable intento 1: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
+2026-12-31T15:11:41-05:00 IG subida intento 2 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
+2026-12-31T15:13:45-05:00 IG contenedor no rescatable intento 2: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
+2026-12-31T15:15:18-05:00 IG subida intento 3 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
+2026-12-31T15:17:23-05:00 IG contenedor no rescatable intento 3: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
+2026-12-31T15:19:26-05:00 IG subida intento 4 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
+2026-12-31T15:21:30-05:00 IG contenedor no rescatable intento 4: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
+2026-12-31T15:24:04-05:00 IG subida intento 5 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
+2026-12-31T15:26:08-05:00 IG contenedor no rescatable intento 5: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
