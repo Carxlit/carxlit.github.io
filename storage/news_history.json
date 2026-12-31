@@ -704,9 +704,36 @@
     "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
     "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
-    "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html"
   ],
   "processedSignatures": [
+    {
+      "title": "EL IBEX 35 CIERRA 2026 CON SUBIDA DEL 12,8 POR CIENTO",
+      "normalizedTokens": [
+        "ibex",
+        "cierra",
+        "2026",
+        "subida",
+        "ciento"
+      ],
+      "date": "2026-12-31T23:11:47.191Z"
+    },
+    {
+      "title": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+      "normalizedTokens": [
+        "ibex",
+        "cierra",
+        "subida",
+        "ano",
+        "marcado",
+        "crisis",
+        "petrolera",
+        "inflacion",
+        "dudas"
+      ],
+      "date": "2026-12-31T23:11:47.189Z"
+    },
     {
       "title": "PUTIN Y TRUMP NEGOCIAN UCRANIA Y CUBA EN LLAMADA",
       "normalizedTokens": [
@@ -7551,33 +7578,6 @@
         "ano"
       ],
       "date": "2026-12-11T01:24:24.612Z"
-    },
-    {
-      "title": "MILEI PROMULGA LA REFORMA DEL BANCO CENTRAL ARGENTINO",
-      "normalizedTokens": [
-        "milei",
-        "promulga",
-        "reforma",
-        "banco",
-        "central",
-        "argentino"
-      ],
-      "date": "2026-12-11T00:11:26.280Z"
-    },
-    {
-      "title": "Javier Milei promulga en un acto la reforma del Banco Central de la República Argentina",
-      "normalizedTokens": [
-        "javier",
-        "milei",
-        "promulga",
-        "acto",
-        "reforma",
-        "banco",
-        "central",
-        "republica",
-        "argentina"
-      ],
-      "date": "2026-12-11T00:11:26.277Z"
     }
   ]
 }

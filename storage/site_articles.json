@@ -1,5 +1,103 @@
 [
   {
+    "slug": "ibex-35-sube-12-8-ciento-ni3a",
+    "path": "noticias/ibex-35-sube-12-8-ciento-ni3a/",
+    "title": "El Ibex 35 sube un 12,8 por ciento en 2026 pese a la inflación",
+    "headline": "EL IBEX 35 CIERRA 2026 CON SUBIDA DEL 12,8 POR CIENTO",
+    "dek": "El parqué español completa cuatro ejercicios al alza y firma el segundo mejor resultado de Europa. El análisis de Punto Ciego revela las grietas en el sector bancario y la brecha con la economía real.",
+    "category": "ECONOMÍA",
+    "sourceName": "El País Economía",
+    "image": "img/ibex-35-sube-12-8-ciento-ni3a.jpg",
+    "photo": "img/ibex-35-sube-12-8-ciento-ni3a-foto.jpg",
+    "publishedAt": "2026-12-31T23:11:46.885Z",
+    "article": {
+      "slug": "ibex-35-sube-12-8-ciento-ni3a",
+      "title": "El Ibex 35 sube un 12,8 por ciento en 2026 pese a la inflación",
+      "dek": "El parqué español completa cuatro ejercicios al alza y firma el segundo mejor resultado de Europa. El análisis de Punto Ciego revela las grietas en el sector bancario y la brecha con la economía real.",
+      "keyFacts": [
+        "El Ibex 35 registró una subida acumulada del 12,8 % al cierre del ejercicio 2026.",
+        "Es la segunda mayor alza anual entre los principales índices bursátiles de Europa.",
+        "El mercado español encadena cuatro años consecutivos en terreno positivo.",
+        "El ejercicio estuvo condicionado por la crisis del petróleo, la inflación y la pérdida de tracción de los bancos.",
+        "Información corroborada por El País Economía, TradingView, Infobae, EFE y La Vanguardia."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "La Bolsa española concluyó el año 2026 con un balance positivo, al registrar una subida del 12,8 % en el Ibex 35. De acuerdo con las cifras publicadas por El País Economía y confirmadas por agencias como EFE, el selectivo español se posicionó como el segundo mercado con mejor rendimiento de todo el continente europeo.",
+            "Con este resultado, la renta variable española encadena cuatro ejercicios consecutivos de crecimiento. El repunte se logró a pesar de un entorno caracterizado por la volatilidad en las cotizaciones, sacudidas en los mercados de materias primas y dudas sobre el recorrido bursátil de la tecnología vinculada a la inteligencia artificial."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El ejercicio 2026 se desarrolló bajo un escenario macroeconómico complejo. El alza en los precios del petróleo ejerció una presión continuada sobre los costes operativos de la industria, mientras que los índices de inflación mantuvieron en alerta a los bancos centrales y a los inversores.",
+            "Asimismo, el sector bancario, que había liderado los avances en trimestres anteriores impulsado por los elevados tipos de interés, mostró signos claros de agotamiento y pérdida de fuelle hacia la última mitad del año. Pese a estos condicionantes, la rotación de carteras hacia valores de corte defensivo permitió al índice español esquivar el terreno negativo."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El titular del 12,8 % proyecta una imagen de solidez que oculta la fragilidad del entramado productivo subyacente. La subida del Ibex 35 responde en gran medida a la concentración de capitales en unas pocas corporaciones de gran capitalización y al reparto generoso de dividendos, más que a una expansión real de la capacidad industrial o a un aumento de la contratación.",
+            "Desde la perspectiva analítica de Punto Ciego, el comportamiento de la bolsa en 2026 enmascara el deterioro del poder adquisitivo de los hogares y el encarecimiento sostenido del crédito para pequeñas y medianas empresas. El parqué celebra la liquidez mientras la economía productiva encaja el impacto de costes energéticos persistentemente elevados."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Entre los ganadores del periodo se encuentran los fondos institucionales y los grandes tenedores de renta variable, que han logrado capitalizar la búsqueda global de rendimientos en sectores tradicionales frente a las correcciones en el ámbito tecnológico.",
+            "Por el contrario, pierden los consumidores y el tejido empresarial no cotizado, resentidos por la persistencia de la inflación y por el endurecimiento de las condiciones crediticias que no se traduce en una mejora paralela del entorno económico general."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "De cara a los próximos meses, será determinante observar la capacidad de margen del sector bancario ante posibles recortes en el precio del dinero y el repunte de la morosidad crediticia.",
+            "Asimismo, habrá que fiscalizar la evolución de los precios de la energía y si los flujos internacionales mantienen su apuesta por el mercado español o si se produce una fuga hacia plazas financieras con mayor componente de innovación."
+          ]
+        }
+      ],
+      "tags": [
+        "Ibex35",
+        "Bolsa",
+        "Economía",
+        "Mercados",
+        "España",
+        "Finanzas"
+      ],
+      "sources": [
+        {
+          "name": "El País Economía",
+          "title": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html"
+        },
+        {
+          "name": "TradingView",
+          "title": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwdkNVQlhhMkhhZmY1aXJtYTFaSHd0ZVM4Q0FvSnhTTFBfeXJSLXBLLW1kYTN5LWxBbVBxdTZ0Z1QzQnFWX2VYeGp5bENHdTNiV2RPU3hGM0lIVXBFNTRxWkVQTGRLakE?oc=5"
+        },
+        {
+          "name": "Infobae",
+          "title": "La Bolsa española cierra 2026 con una subida del 12,8 %, la segunda mayor de Europa",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR3hLTXIwVTVULXh6QVZLNzFWLVAtbUlUQTNIRnUycUZfMnZfVGdOQ0hBd1hvR3N1UWZvakh6djVOeHFMZk9LV1R3dXNjcUN4aXNiY3FZOGFkSWpLM1Y2R1VDRU5GTFIwVGpkbmRJbkgtMXdFME45a2xVQWhqMEszcDhEYlJwN1BjUmNyVGNReTNEM2JyanBHZWZYNG5HblM1SGhTM3pKZUk4UW9fZC00VzB6aWk1ZFYzd3lzcUQ5VlVKY3VUR1NGbGN6bW3SAecBQVVfeXFMTnFtaTFOd3JBRHBxOXZCRlp4WFFBa1g3QjlMdkpLaW9SQnVRZGc3bV9VdE55WG9GcGlidFlfei1YZlVkOV9QRW0xb2s5YlYzYzBGbGJCVFh5a1Zta18xOHZaNjFQcVBPaFlIN2hPUnZKVEVpN1JuaG5zWWRBQXNldE44VFVvRVBYRk1YYlhlblQxRlVHYl91RjNuREl1WWVsWG8xaXdIVE5aRjYwTFduaFNqVVVmUXBJMzlpZGNocjBzWlpCcXlSMmNqRkRzODhjNGRwM0lwdmY1Ny11d3d3TFdkUkRjMDVz?oc=5"
+        },
+        {
+          "name": "Agencia de noticias",
+          "title": "El IBEX 35 cierra 2026 con una subida del 12,8 %, la segunda mayor de Europa - EFE",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IYVlRejlldkhrY01tQl9zTV9RR1gxR0xuMnFLMmgycWVGLTNDWmw3SWRqYVF0c29ib1B0QUFTZzVUTmt4b3A0bGJrVk9YOHBtcXQ5aG0xZ0FtcG02YU5CeEdJTEMxalJkRVI0TmJ3T2llWGVDczZ1VQ?oc=5"
+        },
+        {
+          "name": "La Vanguardia",
+          "title": "El Ibex cierra 2026 con subida anual del 12,8%",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVkR4YlBUd2VTd3F3YzlFdEpqb0Q5QkxrWlpIeHlHZFU0WlJLU1ZuUUhwbWFpTTZ3NFYxamNzd1I2UWNlQTU0SUlremZ1X2hTLW1uaGRnMFpUc2tZN2JZU0tseHBkdmhud216bXJrakFzaGNNZmVQV0d6blJ6SFUzZTEwNEtEV05Qd3FVNk1RUGZnbTN6TmlCdUpYbVFmc0QtNHFFaGw3V1piYS13S2ZB0gG0AUFVX3lxTE5sWlY3WE0tZWtCRjJGdFJRbGJveXhRdmI4T2JTX2poNzVNeURSZTVvRUJ2bFVEOE9NR3VKcTVaMmR6QkZNMHVrRFRBQXZFOVh6Q1lMWFptWUxTY19GSTVjd3pqMkpSVmd3TjA3UndsdzFmNmMzY1BCVzhKSTI4RUVNRzQ4VzVKMDgyNGpTd1gyNjdrbERRVktGaE9GYnVDRFZsTzV5MXJ2OUZvZkIwTkpTSEF5eQ?oc=5"
+        }
+      ],
+      "wordCount": 498
+    },
+    "blindSpot": "Mientras los grandes índices celebran el rebote bursátil impulsado por la rotación de activos y valores refugio, el balance oculta la pérdida de tracción del sector bancario y el impacto real del encarecimiento energético sobre los márgenes empresariales de mediano plazo. La euforia del parqué contrasta con un estancamiento en la inversión productiva real y el aumento sostenido del coste de financiación para la economía real."
+  },
+  {
     "slug": "ciberataque-woolworths-causa-perdidas-647-millones-ej0y",
     "path": "noticias/ciberataque-woolworths-causa-perdidas-647-millones-ej0y/",
     "title": "Ciberataque a Woolworths causa pérdidas de 647 millones de dólares en Australia",

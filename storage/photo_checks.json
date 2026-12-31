@@ -1,19 +1,4 @@
 {
-  "9e3945331d6ade48:7oi3pab54": {
-    "relevant": true,
-    "reason": "La imagen muestra una manifestación pública con banderas, lo cual ilustra el clima político y social previo a unas elecciones generales.",
-    "at": "2026-11-19T22:19:59.946Z"
-  },
-  "5cf0e3198d9f4700:wrfvw7hvg": {
-    "relevant": true,
-    "reason": "Muestra al hipopótamo Fiona con un pastel de cumpleaños.",
-    "at": "2026-11-20T05:01:25.677Z"
-  },
-  "df6c6b9e57152097:085snc8rq": {
-    "relevant": true,
-    "reason": "La imagen muestra un puente gravemente dañado con orificios en la calzada, lo que representa directamente la destrucción de la infraestructura logística descrita en el titular.",
-    "at": "2026-11-20T07:01:45.095Z"
-  },
   "fe04a746ff1aa5a9:w4iignbka": {
     "relevant": true,
     "reason": "Muestra un automóvil destruido por ataques en Kiev, ilustrando los daños materiales mencionados en el contexto de la noticia.",
@@ -2498,5 +2483,20 @@
     "relevant": true,
     "reason": "Muestra el exterior de una tienda Woolworths, la institución central mencionada en el titular.",
     "at": "2026-12-31T05:46:33.109Z"
+  },
+  "1f8c96cc019d8723:aws0l342l": {
+    "relevant": false,
+    "reason": "La imagen muestra una escena en Times Square (Nueva York) con carteles de Anthropic y Nasdaq, mientras que la noticia trata sobre el cierre bursátil anual del IBEX 35 en España.",
+    "at": "2026-12-31T23:10:58.031Z"
+  },
+  "ddb8b65c31a9c806:aws0l342l": {
+    "relevant": false,
+    "reason": "La imagen muestra una escena en Times Square (Nueva York) relacionada con una empresa y no ilustra el IBEX 35 ni la bolsa española.",
+    "at": "2026-12-31T23:11:00.306Z"
+  },
+  "7347343d33db7044:aws0l342l": {
+    "relevant": true,
+    "reason": "La imagen muestra el parqué de la Bolsa española (BME) y un calendario que marca el último día del año, lo cual ilustra adecuadamente el cierre anual del IBEX 35.",
+    "at": "2026-12-31T23:11:42.863Z"
   }
 }
