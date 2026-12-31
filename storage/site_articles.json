@@ -1,5 +1,80 @@
 [
   {
+    "slug": "fiscalia-emiratos-imputa-terrorismo-copiloto-intentar-vdf2",
+    "path": "noticias/fiscalia-emiratos-imputa-terrorismo-copiloto-intentar-vdf2/",
+    "title": "Fiscalía de Emiratos imputa terrorismo a copiloto por intentar secuestrar avión con 172 pasajeros",
+    "headline": "EMIRATOS ACUSA DE TERRORISMO A COPILOTO POR INTENTO DE SECUESTRO",
+    "dek": "El copiloto omaní Hamam al-Hammami fue sometido por los pasajeros tras atacar al capitán en un vuelo de Flydubai. La acusación formal revela fisuras en la seguridad de la aviación comercial en zonas de alto riesgo.",
+    "category": "SEGURIDAD",
+    "sourceName": "El Tiempo",
+    "image": "img/fiscalia-emiratos-imputa-terrorismo-copiloto-intentar-vdf2.jpg",
+    "photo": "img/fiscalia-emiratos-imputa-terrorismo-copiloto-intentar-vdf2-foto.jpg",
+    "publishedAt": "2026-12-31T00:02:34.474Z",
+    "article": {
+      "slug": "fiscalia-emiratos-imputa-terrorismo-copiloto-intentar-vdf2",
+      "title": "Fiscalía de Emiratos imputa terrorismo a copiloto por intentar secuestrar avión con 172 pasajeros",
+      "dek": "El copiloto omaní Hamam al-Hammami fue sometido por los pasajeros tras atacar al capitán en un vuelo de Flydubai. La acusación formal revela fisuras en la seguridad de la aviación comercial en zonas de alto riesgo.",
+      "keyFacts": [
+        "El copiloto omaní Hamam al-Hammami intentó tomar el control de la aeronave en pleno vuelo.",
+        "El avión de la aerolínea Flydubai transportaba 172 pasajeros con destino a Israel.",
+        "Varios pasajeros e integrantes de la tripulación intervinieron físicamente para someter al agresor.",
+        "La Fiscalía de Emiratos Árabes Unidos formalizó la acusación por delitos vinculados al terrorismo."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "La Fiscalía de Emiratos Árabes Unidos formalizó cargos de terrorismo contra el copiloto de la aerolínea Flydubai, Hamam al-Hammami, de nacionalidad omaní, tras un intento de secuestro aéreo en pleno trayecto hacia Israel.",
+            "Según la información difundida por las autoridades y medios locales como El Tiempo, el copiloto atacó al capitán de la aeronave con la intención de tomar el mando e intentar estrellar el avión. La intervención coordinada de varios de los 172 pasajeros a bordo permitió neutralizar al agresor antes de que lograra su cometido, forzando un aterrizaje de emergencia."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Las operaciones aéreas comerciales entre los países del Golfo Pérsico e Israel han crecido de manera sostenida en los últimos años, convirtiéndose en rutas de alta relevancia logística y política.",
+            "Este incidente pone a prueba los acuerdos de aviación regional y exige revisiones inmediatas en los protocolos de control y acceso a cabina de las aerolíneas que operan estos trayectos sensibles."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El verdadero punto crítico de este evento no radica únicamente en la respuesta física en cabina, sino en el colapso de los filtros preventivos de la aviación comercial. La presencia de un oficial radicalizado con acceso a los controles de la aeronave evidencia que las evaluaciones de seguridad interna sobre el personal no están alineadas con las tensiones geopolíticas de la región.",
+            "El hecho de que la tragedia fuera evitada por la reacción espontánea de los usuarios expone la vulnerabilidad de los sistemas automáticos de protección en caso de sabotaje interno por parte de la tripulación."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Las autoridades de aviación civil de Emiratos Árabes Unidos asumen el costo de reputación respecto a la rigurosidad de sus filtros de contratación, sufriendo un impacto directo en la confianza de los pasajeros de rutas internacionales.",
+            "En contraste, las agencias de inteligencia aéreas y las aseguradoras internacionales ganan peso para exigir la implementación de controles biométricos y psicológicos continuos para todo el personal de cabina en Medio Oriente."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Corresponderá dar seguimiento a la evolución del juicio contra Hamam al-Hammami en los tribunales de Emiratos Árabes Unidos y a las posibles modificaciones en las normativas regulatorias de vuelo sobre el espacio aéreo del Golfo Pérsico."
+          ]
+        }
+      ],
+      "tags": [
+        "Emiratos Árabes Unidos",
+        "Flydubai",
+        "Terrorismo",
+        "Seguridad Aérea",
+        "Israel"
+      ],
+      "sources": [
+        {
+          "name": "El Tiempo",
+          "title": "Fiscalía de Emiratos Árabes Unidos acusa de terrorismo a copiloto de Flydubai por intento de secuestro de avión con destino a Israel",
+          "url": "https://www.eltiempo.com/mundo/medio-oriente/fiscalia-de-emiratos-arabes-unidos-acusa-de-terrorismo-a-copiloto-de-flydubai-por-intento-de-secuestro-de-avion-con-destino-a-israel-3612848"
+        }
+      ],
+      "wordCount": 389
+    },
+    "blindSpot": "Más allá del acto individual, el incidente expone fallos críticos en los protocolos de contrainteligencia y evaluación psicológica de las aerolíneas de Medio Oriente en rutas políticamente sensibles. La rápida intervención de los pasajeros evitó una catástrofe geopolítica que habría desestabilizado aún más los acuerdos aéreos en la región."
+  },
+  {
     "slug": "diaz-canel-rechaza-negociaciones-estados-unidos-tras-q6x2",
     "path": "noticias/diaz-canel-rechaza-negociaciones-estados-unidos-tras-q6x2/",
     "title": "Díaz-Canel rechaza negociaciones con Estados Unidos tras ataque militar en La Habana",

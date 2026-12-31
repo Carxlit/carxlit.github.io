@@ -696,9 +696,41 @@
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVERFNXEycGx0Y2RYcTVuclRzZ29VcUwwWGc1N3hoOTZQR1RtZHdsZVBmSWJCbklwcDZBZmVmR3JjeGJRazlMcUpRQTc5T0ppMDd2VW94cTQ2eE1JZTJDcmxVQ29QRUhVcGFobkw4RGgxMUdNSEVoSGRmTm14UEN6d0x0NDBHczlGRHFiTkN6NE91VUMzR1pfVXNJeDc0MENrZ0o4T05iUnRJcjNHSEpORGg2c0RhNUpsbUhCRmN3RnJMSy00SzNvcl93QmUxckl5cWhRM0Z3?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
-    "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss",
+    "https://www.eltiempo.com/mundo/medio-oriente/fiscalia-de-emiratos-arabes-unidos-acusa-de-terrorismo-a-copiloto-de-flydubai-por-intento-de-secuestro-de-avion-con-destino-a-israel-3612848"
   ],
   "processedSignatures": [
+    {
+      "title": "EMIRATOS ACUSA DE TERRORISMO A COPILOTO POR INTENTO DE SECUESTRO",
+      "normalizedTokens": [
+        "emiratos",
+        "acusa",
+        "terrorismo",
+        "copiloto",
+        "intento",
+        "secuestro"
+      ],
+      "date": "2026-12-31T00:02:34.785Z"
+    },
+    {
+      "title": "Fiscalía de Emiratos Árabes Unidos acusa de terrorismo a copiloto de Flydubai por intento de secuestro de avión con destino a Israel",
+      "normalizedTokens": [
+        "fiscalia",
+        "emiratos",
+        "arabes",
+        "unidos",
+        "acusa",
+        "terrorismo",
+        "copiloto",
+        "flydubai",
+        "intento",
+        "secuestro",
+        "avion",
+        "destino",
+        "israel"
+      ],
+      "date": "2026-12-31T00:02:34.782Z"
+    },
     {
       "title": "DÍAZ-CANEL RECHAZA RENDICIÓN TRAS ATAQUE MILITAR DE ESTADOS UNIDOS",
       "normalizedTokens": [
@@ -7558,39 +7590,6 @@
         "colombia"
       ],
       "date": "2026-12-10T01:28:52.726Z"
-    },
-    {
-      "title": "RUBIO RECHAZA QUE MACHADO REVISE CONTRATOS PETROLEROS VENEZOLANOS",
-      "normalizedTokens": [
-        "rubio",
-        "rechaza",
-        "machado",
-        "revise",
-        "contratos",
-        "petroleros",
-        "venezolanos"
-      ],
-      "date": "2026-12-10T00:13:28.375Z"
-    },
-    {
-      "title": "Marco Rubio rechazó que un eventual gobierno de María Corina Machado revise los acuerdos petroleros entre Venezuela y EE. UU.: 'Sumamente destructivo'",
-      "normalizedTokens": [
-        "marco",
-        "rubio",
-        "rechazo",
-        "eventual",
-        "gobierno",
-        "maria",
-        "corina",
-        "machado",
-        "revise",
-        "acuerdos",
-        "petroleros",
-        "venezuela",
-        "sumamente",
-        "destructivo"
-      ],
-      "date": "2026-12-10T00:13:28.373Z"
     }
   ]
 }
