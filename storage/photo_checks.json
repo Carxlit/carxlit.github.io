@@ -1,9 +1,4 @@
 {
-  "b93dc19491f653d6:o4l0ne7wp": {
-    "relevant": true,
-    "reason": "la imagen muestra el logotipo de Anthropic en la pantalla de un teléfono móvil, que es la empresa protagonista del titular.",
-    "at": "2026-11-19T20:32:14.732Z"
-  },
   "9e3945331d6ade48:7oi3pab54": {
     "relevant": true,
     "reason": "La imagen muestra una manifestación pública con banderas, lo cual ilustra el clima político y social previo a unas elecciones generales.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a Donald Trump, uno de los protagonistas centrales del titular.",
     "at": "2026-12-31T05:32:26.231Z"
+  },
+  "35a3001daf2c7352:t34s0hm3l": {
+    "relevant": true,
+    "reason": "Muestra el exterior de una tienda Woolworths, la institución central mencionada en el titular.",
+    "at": "2026-12-31T05:46:33.109Z"
   }
 }

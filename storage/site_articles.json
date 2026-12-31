@@ -1,5 +1,86 @@
 [
   {
+    "slug": "ciberataque-woolworths-causa-perdidas-647-millones-ej0y",
+    "path": "noticias/ciberataque-woolworths-causa-perdidas-647-millones-ej0y/",
+    "title": "Ciberataque a Woolworths causa pérdidas de 647 millones de dólares en Australia",
+    "headline": "WOOLWORTHS PIERDE 647 MILLONES DE DÓLARES POR CIBERATAQUE",
+    "dek": "La cadena de supermercados más grande de Australia confirma el impacto financiero de una brecha que expuso datos de 14 millones de clientes. El suceso revela una aceleración sin precedentes en la efectividad de las amenazas cibernéticas.",
+    "category": "SEGURIDAD",
+    "sourceName": "BBC News",
+    "image": "img/ciberataque-woolworths-causa-perdidas-647-millones-ej0y.jpg",
+    "photo": "img/ciberataque-woolworths-causa-perdidas-647-millones-ej0y-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "DgcKpgM1CNc",
+      "title": "$1 billion sales loss for Woolworths after cyber attacks | 9 News Australia",
+      "channel": "9 News Australia"
+    },
+    "publishedAt": "2026-12-31T05:46:36.122Z",
+    "article": {
+      "slug": "ciberataque-woolworths-causa-perdidas-647-millones-ej0y",
+      "title": "Ciberataque a Woolworths causa pérdidas de 647 millones de dólares en Australia",
+      "dek": "La cadena de supermercados más grande de Australia confirma el impacto financiero de una brecha que expuso datos de 14 millones de clientes. El suceso revela una aceleración sin precedentes en la efectividad de las amenazas cibernéticas.",
+      "keyFacts": [
+        "La pérdida total reportada asciende a 647 millones de dólares (A$1.000 millones).",
+        "El ataque comprometió datos de 14 millones de clientes, incluyendo nombres y direcciones.",
+        "El ministro de Asuntos Internos, Tony Burke, confirmó que ataques que antes tomaban años ahora pueden ejecutarse en 31 minutos.",
+        "El incidente afectó a Woolworths, Big W, Milkrun y también a otras entidades como Australia Post y el Departamento de Asuntos Internos."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Woolworths, la cadena minorista más grande de Australia, anunció pérdidas operativas de 647 millones de dólares tras una serie de incidentes cibernéticos ocurridos en diciembre. La compañía se vio forzada a cerrar sus operaciones en línea en plena temporada alta navideña, el periodo de mayor demanda del año.",
+            "La brecha afectó a 14 millones de clientes. Según reportes de la cadena pública ABC, los datos personales extraídos, incluyendo fechas de nacimiento y correos electrónicos, fueron puestos a la venta en la dark web."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El incidente no es aislado. Australia atraviesa una oleada de ataques que han golpeado a múltiples sectores, desde la cadena de bricolaje Bunnings y el retailer David Jones hasta instituciones gubernamentales como el Departamento de Asuntos Internos y la oficina del Fiscal General.",
+            "La interrupción en Woolworths no solo afectó las ventas digitales, sino que causó problemas logísticos en su red de distribución, provocando estanterías vacías en tiendas físicas, especialmente en zonas regionales."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El verdadero riesgo no es la cifra contable, sino la asimetría tecnológica. El ministro Tony Burke advirtió que la adopción de herramientas de inteligencia artificial por parte de los ciberdelincuentes ha reducido drásticamente el tiempo necesario para vulnerar sistemas complejos.",
+            "Esta nueva realidad pone en jaque la seguridad de las infraestructuras críticas del país, como los proveedores de energía y agua, que ahora enfrentan una amenaza automatizada capaz de superar los protocolos de defensa tradicionales en cuestión de minutos."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Los grandes perdedores son los consumidores, cuya privacidad ha quedado expuesta, y los accionistas de la cadena, que asumen un golpe financiero directo de cientos de millones. Asimismo, el Estado australiano pierde credibilidad al no poder contener la ola de ataques contra sus propias dependencias.",
+            "Los ganadores son los grupos criminales organizados, que han encontrado en la IA una herramienta de escala para monetizar la vulnerabilidad de las redes corporativas y estatales."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "La restauración de los servicios en línea, prevista para finales de enero, será solo el primer paso. El foco debe ponerse en la capacidad del gobierno australiano para implementar medidas de ciberseguridad que igualen la velocidad de los ataques actuales, antes de que el sector de servicios públicos sea el próximo objetivo principal."
+          ]
+        }
+      ],
+      "tags": [
+        "Ciberseguridad",
+        "Australia",
+        "Retail",
+        "IA",
+        "Delincuencia"
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "wordCount": 397
+    },
+    "blindSpot": "Más allá de la pérdida financiera, el ataque revela una vulnerabilidad sistémica en la infraestructura crítica de Australia. La capacidad de los atacantes para reducir los tiempos de intrusión de años a minutos sugiere una asimetría de poder donde las corporaciones están perdiendo la guerra contra el cibercrimen automatizado."
+  },
+  {
     "slug": "china-condena-ataque-estados-unidos-cuba-st2u",
     "path": "noticias/china-condena-ataque-estados-unidos-cuba-st2u/",
     "title": "China condena el ataque de Estados Unidos a Cuba mientras Trump exige un cambio político",

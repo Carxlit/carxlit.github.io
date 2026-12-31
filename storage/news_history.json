@@ -703,9 +703,37 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTaHEyTWVCQklKN2laVkpOOVhjLWpQQWhJQUxxSGgwRWltOFkwMlRCVlMxMm4tUVlZbU0ybUdoN0YyaElYZmphVXNnM0hCdXA0cHNHVENibnFTai1EcWctX0FHaXkya1hDMnVUVUFXR0otR1BPSlE?oc=5",
     "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
     "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5"
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
+    "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "WOOLWORTHS PIERDE 647 MILLONES DE DÓLARES POR CIBERATAQUE",
+      "normalizedTokens": [
+        "woolworths",
+        "pierde",
+        "647",
+        "millones",
+        "dolares",
+        "ciberataque"
+      ],
+      "date": "2026-12-31T05:46:36.430Z"
+    },
+    {
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "normalizedTokens": [
+        "australian",
+        "supermarket",
+        "giant",
+        "woolworths",
+        "says",
+        "cyber",
+        "attack",
+        "cost",
+        "647m"
+      ],
+      "date": "2026-12-31T05:46:36.427Z"
+    },
     {
       "title": "CHINA CONDENA ATAQUE DE ESTADOS UNIDOS Y TRUMP PROMETE CUBA LIBRE",
       "normalizedTokens": [
@@ -7556,39 +7584,6 @@
         "colombia"
       ],
       "date": "2026-12-10T12:26:28.369Z"
-    },
-    {
-      "title": "RUBIO RECHAZA QUE MACHADO REVISE CONTRATOS PETROLEROS VENEZOLANOS",
-      "normalizedTokens": [
-        "rubio",
-        "rechaza",
-        "machado",
-        "revise",
-        "contratos",
-        "petroleros",
-        "venezolanos"
-      ],
-      "date": "2026-12-10T11:25:28.105Z"
-    },
-    {
-      "title": "Marco Rubio rechazó que un eventual gobierno de María Corina Machado revise los acuerdos petroleros entre Venezuela y EE. UU.: 'Sumamente destructivo'",
-      "normalizedTokens": [
-        "marco",
-        "rubio",
-        "rechazo",
-        "eventual",
-        "gobierno",
-        "maria",
-        "corina",
-        "machado",
-        "revise",
-        "acuerdos",
-        "petroleros",
-        "venezuela",
-        "sumamente",
-        "destructivo"
-      ],
-      "date": "2026-12-10T11:25:28.102Z"
     }
   ]
 }
