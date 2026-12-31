@@ -1,9 +1,4 @@
 {
-  "4e91e14f902349f2:a1pyegymp": {
-    "relevant": false,
-    "reason": "La imagen es una infografía sobre el mercado del gas natural en Colombia y no tiene relación con la empresa de inteligencia artificial Anthropic ni con su salida a bolsa.",
-    "at": "2026-11-19T17:06:12.456Z"
-  },
   "3f58500f11f20abd:fa9gjnbpp": {
     "relevant": true,
     "reason": "Muestra a líderes europeos reunidos en una cumbre para tratar el apoyo a Ucrania.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra de forma metafórica la relación entre el auge de la inteligencia artificial y los riesgos financieros de mercado mencionados en la noticia.",
     "at": "2026-12-31T01:51:54.469Z"
+  },
+  "d45bb2c75ddfb047:yero3yvjx": {
+    "relevant": true,
+    "reason": "Muestra a los dos protagonistas principales (Putin y Trump) junto con la bandera de Cuba, representando visualmente los temas centrales de la llamada telefónica.",
+    "at": "2026-12-31T03:02:18.509Z"
   }
 }

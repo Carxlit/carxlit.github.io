@@ -699,9 +699,37 @@
     "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss",
     "https://www.eltiempo.com/mundo/medio-oriente/fiscalia-de-emiratos-arabes-unidos-acusa-de-terrorismo-a-copiloto-de-flydubai-por-intento-de-secuestro-de-avion-con-destino-a-israel-3612848",
     "https://es.euronews.com/2026/12/30/una-ola-de-calor-con-sensacion-termica-de-hasta-55-grados-deja-al-menos-37-muertos-en-arge",
-    "https://theconversation.com/economia-2026-incertidumbre-inteligencia-artificial-guerra-y-energia-299604"
+    "https://theconversation.com/economia-2026-incertidumbre-inteligencia-artificial-guerra-y-energia-299604",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTaHEyTWVCQklKN2laVkpOOVhjLWpQQWhJQUxxSGgwRWltOFkwMlRCVlMxMm4tUVlZbU0ybUdoN0YyaElYZmphVXNnM0hCdXA0cHNHVENibnFTai1EcWctX0FHaXkya1hDMnVUVUFXR0otR1BPSlE?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "PUTIN Y TRUMP NEGOCIAN UCRANIA Y CUBA EN LLAMADA",
+      "normalizedTokens": [
+        "putin",
+        "trump",
+        "negocian",
+        "ucrania",
+        "cuba",
+        "llamada"
+      ],
+      "date": "2026-12-31T03:02:21.771Z"
+    },
+    {
+      "title": "Putin y Trump conversan por teléfono sobre crisis de Ucrania y Cuba, informa el Kremlin",
+      "normalizedTokens": [
+        "putin",
+        "trump",
+        "conversan",
+        "telefono",
+        "crisis",
+        "ucrania",
+        "cuba",
+        "informa",
+        "kremlin"
+      ],
+      "date": "2026-12-31T03:02:21.770Z"
+    },
     {
       "title": "BURBUJA DE INTELIGENCIA ARTIFICIAL IMPULSA RECORD BURSÁTIL HISTÓRICO",
       "normalizedTokens": [
@@ -7558,34 +7586,6 @@
         "farc"
       ],
       "date": "2026-12-10T07:17:11.782Z"
-    },
-    {
-      "title": "ATAQUE CON DRON CONTRA HELICÓPTERO PRESIDENCIAL EN COLOMBIA DEJA UN MUERTO",
-      "normalizedTokens": [
-        "ataque",
-        "dron",
-        "helicoptero",
-        "presidencial",
-        "colombia",
-        "deja",
-        "muerto"
-      ],
-      "date": "2026-12-10T05:16:42.031Z"
-    },
-    {
-      "title": "Colombia’s president says drone missed him but killed a woman",
-      "normalizedTokens": [
-        "colombia",
-        "president",
-        "says",
-        "drone",
-        "missed",
-        "him",
-        "but",
-        "killed",
-        "woman"
-      ],
-      "date": "2026-12-10T05:16:42.028Z"
     }
   ]
 }
