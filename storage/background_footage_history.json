@@ -168,5 +168,16 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Fire,_Police_%26_Ambulance_Responding_(2_Car_Motor_Vehicle_Crash).webm",
     "query": "police car"
+  },
+  {
+    "key": "wikimedia:197851369",
+    "newsId": "l5194leii",
+    "usedAt": "2026-12-31T23:00:17.729Z",
+    "provider": "wikimedia",
+    "title": "Mapping Snow Drought in the Pacific Northwest (SVS5671 - WaterVapor)",
+    "author": "NASA's Scientific Visualization Studio - Navteca, LLC./Zoey N. Armstrong, Emily ",
+    "license": "Dominio público (gobierno de EE. UU.)",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Mapping_Snow_Drought_in_the_Pacific_Northwest_(SVS5671_-_WaterVapor).webm",
+    "query": "drought"
   }
 ]
