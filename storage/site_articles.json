@@ -1,5 +1,86 @@
 [
   {
+    "slug": "ataque-drones-gedaref-mata-camarografo-jazeera-oozx",
+    "path": "noticias/ataque-drones-gedaref-mata-camarografo-jazeera-oozx/",
+    "title": "Ataque con drones en Gedaref mata a camarógrafo de Al Jazeera y enciende alarmas en la frontera sudanesa",
+    "headline": "DRONE STRIKE KILLS AL JAZEERA CAMERAMAN IN SUDAN HOTEL",
+    "dek": "La muerte de Al-Tayeb Hassan en un hotel del este de Sudán evidencia la peligrosa expansión de la guerra civil hacia zonas humanitarias clave.",
+    "category": "SOCIEDAD",
+    "sourceName": "BBC News",
+    "image": "img/ataque-drones-gedaref-mata-camarografo-jazeera-oozx.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "1JNyzHo4XvQ",
+      "title": "Al Jazeera journalist killed in drone strike on hotel in eastern Sudan",
+      "channel": "Al Jazeera English"
+    },
+    "publishedAt": "2026-12-31T05:04:58.643Z",
+    "article": {
+      "slug": "ataque-drones-gedaref-mata-camarografo-jazeera-oozx",
+      "title": "Ataque con drones en Gedaref mata a camarógrafo de Al Jazeera y enciende alarmas en la frontera sudanesa",
+      "dek": "La muerte de Al-Tayeb Hassan en un hotel del este de Sudán evidencia la peligrosa expansión de la guerra civil hacia zonas humanitarias clave.",
+      "keyFacts": [
+        "Al-Tayeb Hassan, camarógrafo de Al Jazeera, murió en un ataque con drones contra el hotel Al-Rabwa en Gedaref.",
+        "El conflicto civil en Sudán comenzó en abril de 2023 y ha dejado al menos 150.000 muertos y millones de desplazados.",
+        "El ejército sudanés combate a las Fuerzas de Apoyo Rápido (RSF), a las que acusa de ingresar desde Etiopía.",
+        "Gedaref se encontraba a unos 350 kilómetros de Jartum y albergaba a cientos de miles de refugiados antes de esta escalada."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Un camarógrafo de la cadena Al Jazeera murió este mes tras un ataque con drones dirigido contra el hotel Al-Rabwa en la ciudad de Gedaref, situada en el este de Sudán y cerca de la frontera con Etiopía. El trabajador de prensa fue identificado como Al-Tayeb Hassan.",
+            "Según el relato de la corresponsal Hiba Morgan, un primer impacto de dron alcanzó directamente la habitación de Hassan. A pesar de los intentos de sus colegas por evacuarlo, un segundo aparato no tripulado impactó nuevamente en el mismo espacio, causándole la muerte. Fuentes de seguridad y testigos en la zona reportaron múltiples explosiones y el sobrevuelo de drones en distintos puntos de la ciudad."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Sudán se encuentra sumido en una guerra civil desde abril de 2023 que ha cobrado la vida de al menos 150.000 personas y ha desplazado a millones. El enfrentamiento principal enfrenta al ejército sudanés con las paramilitares Fuerzas de Apoyo Rápido (RSF). El ejército acusa a las RSF de haber ingresado al territorio sudanés desde Etiopía, mientras que el gobierno etíope niega haber permitido el uso de su territorio para dichos ataques.",
+            "Hasta hace poco, Gedaref había permanecido mayoritariamente al margen de los combates activos, convirtiéndose en un centro de acogida para cientos de miles de refugiados que huían de la violencia en otras regiones como Jartum."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "La cobertura mediática inmediata se ha centrado en el trágico fallecimiento del periodista y en el balance de los daños materiales en el hotel. Sin embargo, el verdadero trasfondo radica en el colapso de las zonas de contención humanitaria en el este del país.",
+            "El jefe humanitario de la ONU, Tom Fletcher, advirtió recientemente sobre el potencial de un conflicto regional más amplio y señaló que la respuesta humanitaria en el este de Sudán se encuentra al límite de su capacidad, un aspecto crítico que amenaza con desatar una nueva crisis masiva de desplazamientos hacia territorio etíope."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el tablero militar, las facciones armadas que buscan expandir su control territorial mediante tácticas de drones ganan capacidad de proyección sobre zonas anteriormente neutrales. Por el contrario, la población civil y las agencias humanitarias asumen todo el costo de la escalada.",
+            "Los refugiados que dependían de Gedaref como un santuario seguro pierden su única alternativa de protección inmediata en el este sudanés, mientras que la infraestructura de ayuda internacional queda severamente comprometida."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Es imperativo monitorear la evolución de los enfrentamientos en el estado de Gedaref y las posibles reacciones diplomáticas entre Jartum y Adís Abeba ante las acusaciones de cruce fronterizo. Asimismo, el estado de las operaciones de la ONU en la frontera oriental marcará el pulso de una crisis humanitaria que amenaza con desbordarse hacia todo el Cuerno de África."
+          ]
+        }
+      ],
+      "tags": [
+        "Sudán",
+        "Al Jazeera",
+        "Gedaref",
+        "Etiopía",
+        "Guerra Civil",
+        "ONU"
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "wordCount": 472
+    },
+    "blindSpot": "The expansion of the conflict toward Gedaref, near the Ethiopian border, points to a dangerous geographical escalation of the Sudanese civil war that risks pulling neighboring states into a broader regional proxy confrontation."
+  },
+  {
     "slug": "putin-trump-discuten-llamada-telefonica-40-6g4w",
     "path": "noticias/putin-trump-discuten-llamada-telefonica-40-6g4w/",
     "title": "Putin y Trump discuten en llamada telefónica de 40 minutos la guerra en Ucrania y la situación en Cuba",

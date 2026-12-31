@@ -1,14 +1,4 @@
 {
-  "3f58500f11f20abd:fa9gjnbpp": {
-    "relevant": true,
-    "reason": "Muestra a líderes europeos reunidos en una cumbre para tratar el apoyo a Ucrania.",
-    "at": "2026-11-19T18:06:14.674Z"
-  },
-  "41c9f6b010a29c5a:9esbr8fyk": {
-    "relevant": false,
-    "reason": "La imagen muestra un comunicado de prensa sobre un caso de Goldman Sachs, mientras que el titular habla de una orden contra un exempleado de First Security.",
-    "at": "2026-11-19T18:59:41.642Z"
-  },
   "1fbda99fd2903f94:9esbr8fyk": {
     "relevant": false,
     "reason": "El gráfico muestra las tasas de interés de la Reserva Federal y no guarda relación con la sanción a un exempleado de First Security.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "Muestra a los dos protagonistas principales (Putin y Trump) junto con la bandera de Cuba, representando visualmente los temas centrales de la llamada telefónica.",
     "at": "2026-12-31T03:02:18.509Z"
+  },
+  "5c14d6ce2a7da060:g03d0vnat": {
+    "relevant": false,
+    "reason": "La imagen muestra combatientes en vehículos en Sudán, pero no ilustra específicamente al camarógrafo de Al Jazeera fallecido en el ataque con drones.",
+    "at": "2026-12-31T05:04:22.608Z"
+  },
+  "5209f687a87e1e31:g03d0vnat": {
+    "relevant": false,
+    "reason": "La imagen muestra a palestinos de luto en Gaza, mientras el titular trata sobre un camarógrafo de Al Jazeera muerto en Sudán.",
+    "at": "2026-12-31T05:04:56.882Z"
   }
 }

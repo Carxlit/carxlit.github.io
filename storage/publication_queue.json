@@ -24863,5 +24863,130 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-31T03:02:21.761Z"
+  },
+  {
+    "id": "queue-1798693498915-apli2",
+    "news": {
+      "id": "g03d0vnat",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "originalTitle": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "sourceName": "BBC News",
+      "category": "SOCIEDAD",
+      "urgencyScore": 88,
+      "headline": "DRONE STRIKE KILLS AL JAZEERA CAMERAMAN IN SUDAN HOTEL",
+      "subHeadline": "Al-Tayeb Hassan died in a coordinated drone attack in Gedaref as fighting reaches regions previously spared from the civil war.",
+      "blindSpotAngle": "The expansion of the conflict toward Gedaref, near the Ethiopian border, points to a dangerous geographical escalation of the Sudanese civil war that risks pulling neighboring states into a broader regional proxy confrontation.",
+      "facebookPost": "El asesinato del camarógrafo de Al Jazeera Al-Tayeb Hassan en un ataque con drones en Gedaref confirma que la guerra civil en Sudán ya no respeta las últimas zonas de refugio humanitario del país. La narrativa oficial se centra en la incursión de las Fuerzas de Apoyo Rápido y los desmentidos desde Etiopía, pero omite cómo esta expansión militar fractura irreversiblemente la frágil estabilidad fronteriza del este sudanés.\n\nMientras la ONU advierte sobre un colapso humanitario total en una región que albergaba a cientos de miles de desplazados, el conflicto adquiere una peligrosa dimensión regional con actores cruzando líneas rojas preexistentes.\n\n¿Hasta qué punto la comunidad internacional tolerará la transformación de los santuarios humanitarios en nuevos teatros de operaciones militares?\n\nFuente: BBC News\n\n#Sociedad #Sudán #PuntoCiego",
+      "telegramPost": "<b>ASESINATO DE CAMARÓGRAFO EN SUDÁN EVIDENCIA EXPANSIÓN BÉLICA</b>\n\n• <b>Qué ocurrió:</b> Un ataque coordinado con drones contra el hotel Al-Rabwa en Gedaref mató al camarógrafo de Al Jazeera Al-Tayeb Hassan y dejó varios heridos.\n• <b>Por qué importa:</b> Gedaref funcionaba como refugio seguro para cientos de miles de desplazados; su caída en el conflicto marca una escalada peligrosa hacia la frontera con Etiopía.\n• <b>Qué sigue:</b> La tensión diplomática entre Jartum y Adís Abeba aumentará mientras la ONU advierte sobre un colapso en la respuesta humanitaria en el este del país.",
+      "linkedInPost": "La expansión del conflicto armado en Sudán hacia el estado oriental de Gedaref altera los cálculos de riesgo en la región del cuerno de África. El ataque con drones que costó la vida a un camarógrafo de Al Jazeera refleja no solo un deterioro en la protección de los trabajadores de prensa, sino la vulnerabilidad de las últimas rutas de suministro y refugio humanitario.\n\nLas implicaciones macroestratégicas apuntan a un potencial desbordamiento fronterizo que involucra de manera indirecta a Etiopía, incrementando la presión sobre los mercados humanitarios locales y transformando zonas previamente estables en nuevos focos de inestabilidad geopolítica.\n\nFuente: BBC News\n\n#Sociedad #Sudán #RiesgoGlobal #PuntoCiego",
+      "blueskyPost": "El ataque con drones que mató a un camarógrafo de Al Jazeera en Gedaref rompe el último refugio seguro en Sudán y acelera el riesgo de un conflicto regional. #Sociedad #PuntoCiego",
+      "copies": {
+        "facebook": "El asesinato del camarógrafo de Al Jazeera Al-Tayeb Hassan en un ataque con drones en Gedaref confirma que la guerra civil en Sudán ya no respeta las últimas zonas de refugio humanitario del país. La narrativa oficial se centra en la incursión de las Fuerzas de Apoyo Rápido y los desmentidos desde Etiopía, pero omite cómo esta expansión militar fractura irreversiblemente la frágil estabilidad fronteriza del este sudanés.\n\nMientras la ONU advierte sobre un colapso humanitario total en una región que albergaba a cientos de miles de desplazados, el conflicto adquiere una peligrosa dimensión regional con actores cruzando líneas rojas preexistentes.\n\n¿Hasta qué punto la comunidad internacional tolerará la transformación de los santuarios humanitarios en nuevos teatros de operaciones militares? #Sociedad #Sudán #PuntoCiego",
+        "telegram": "<b>ASESINATO DE CAMARÓGRAFO EN SUDÁN EVIDENCIA EXPANSIÓN BÉLICA</b>\n\n• <b>Qué ocurrió:</b> Un ataque coordinado con drones contra el hotel Al-Rabwa en Gedaref mató al camarógrafo de Al Jazeera Al-Tayeb Hassan y dejó varios heridos.\n• <b>Por qué importa:</b> Gedaref funcionaba como refugio seguro para cientos de miles de desplazados; su caída en el conflicto marca una escalada peligrosa hacia la frontera con Etiopía.\n• <b>Qué sigue:</b> La tensión diplomática entre Jartum y Adís Abeba aumentará mientras la ONU advierte sobre un colapso en la respuesta humanitaria en el este del país.",
+        "bluesky": "El ataque con drones que mató a un camarógrafo de Al Jazeera en Gedaref rompe el último refugio seguro en Sudán y acelera el riesgo de un conflicto regional. #Sociedad #PuntoCiego",
+        "linkedIn": "La expansión del conflicto armado en Sudán hacia el estado oriental de Gedaref altera los cálculos de riesgo en la región del cuerno de África. El ataque con drones que costó la vida a un camarógrafo de Al Jazeera refleja no solo un deterioro en la protección de los trabajadores de prensa, sino la vulnerabilidad de las últimas rutas de suministro y refugio humanitario.\n\nLas implicaciones macroestratégicas apuntan a un potencial desbordamiento fronterizo que involucra de manera indirecta a Etiopía, incrementando la presión sobre los mercados humanitarios locales y transformando zonas previamente estables en nuevos focos de inestabilidad geopolítica. #Sociedad #Sudán #RiesgoGlobal #PuntoCiego"
+      },
+      "article": {
+        "slug": "ataque-drones-gedaref-mata-camarografo-jazeera-oozx",
+        "title": "Ataque con drones en Gedaref mata a camarógrafo de Al Jazeera y enciende alarmas en la frontera sudanesa",
+        "dek": "La muerte de Al-Tayeb Hassan en un hotel del este de Sudán evidencia la peligrosa expansión de la guerra civil hacia zonas humanitarias clave.",
+        "keyFacts": [
+          "Al-Tayeb Hassan, camarógrafo de Al Jazeera, murió en un ataque con drones contra el hotel Al-Rabwa en Gedaref.",
+          "El conflicto civil en Sudán comenzó en abril de 2023 y ha dejado al menos 150.000 muertos y millones de desplazados.",
+          "El ejército sudanés combate a las Fuerzas de Apoyo Rápido (RSF), a las que acusa de ingresar desde Etiopía.",
+          "Gedaref se encontraba a unos 350 kilómetros de Jartum y albergaba a cientos de miles de refugiados antes de esta escalada."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "Un camarógrafo de la cadena Al Jazeera murió este mes tras un ataque con drones dirigido contra el hotel Al-Rabwa en la ciudad de Gedaref, situada en el este de Sudán y cerca de la frontera con Etiopía. El trabajador de prensa fue identificado como Al-Tayeb Hassan.",
+              "Según el relato de la corresponsal Hiba Morgan, un primer impacto de dron alcanzó directamente la habitación de Hassan. A pesar de los intentos de sus colegas por evacuarlo, un segundo aparato no tripulado impactó nuevamente en el mismo espacio, causándole la muerte. Fuentes de seguridad y testigos en la zona reportaron múltiples explosiones y el sobrevuelo de drones en distintos puntos de la ciudad."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "Sudán se encuentra sumido en una guerra civil desde abril de 2023 que ha cobrado la vida de al menos 150.000 personas y ha desplazado a millones. El enfrentamiento principal enfrenta al ejército sudanés con las paramilitares Fuerzas de Apoyo Rápido (RSF). El ejército acusa a las RSF de haber ingresado al territorio sudanés desde Etiopía, mientras que el gobierno etíope niega haber permitido el uso de su territorio para dichos ataques.",
+              "Hasta hace poco, Gedaref había permanecido mayoritariamente al margen de los combates activos, convirtiéndose en un centro de acogida para cientos de miles de refugiados que huían de la violencia en otras regiones como Jartum."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "La cobertura mediática inmediata se ha centrado en el trágico fallecimiento del periodista y en el balance de los daños materiales en el hotel. Sin embargo, el verdadero trasfondo radica en el colapso de las zonas de contención humanitaria en el este del país.",
+              "El jefe humanitario de la ONU, Tom Fletcher, advirtió recientemente sobre el potencial de un conflicto regional más amplio y señaló que la respuesta humanitaria en el este de Sudán se encuentra al límite de su capacidad, un aspecto crítico que amenaza con desatar una nueva crisis masiva de desplazamientos hacia territorio etíope."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "En el tablero militar, las facciones armadas que buscan expandir su control territorial mediante tácticas de drones ganan capacidad de proyección sobre zonas anteriormente neutrales. Por el contrario, la población civil y las agencias humanitarias asumen todo el costo de la escalada.",
+              "Los refugiados que dependían de Gedaref como un santuario seguro pierden su única alternativa de protección inmediata en el este sudanés, mientras que la infraestructura de ayuda internacional queda severamente comprometida."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "Es imperativo monitorear la evolución de los enfrentamientos en el estado de Gedaref y las posibles reacciones diplomáticas entre Jartum y Adís Abeba ante las acusaciones de cruce fronterizo. Asimismo, el estado de las operaciones de la ONU en la frontera oriental marcará el pulso de una crisis humanitaria que amenaza con desbordarse hacia todo el Cuerno de África."
+            ]
+          }
+        ],
+        "tags": [
+          "Sudán",
+          "Al Jazeera",
+          "Gedaref",
+          "Etiopía",
+          "Guerra Civil",
+          "ONU"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+            "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "wordCount": 472
+      },
+      "videoScript": {
+        "hook": "150 mil muertos y los drones ya alcanzaron Gedaref",
+        "beats": [
+          "Un ataque selectivo con drones mató a un camarógrafo de Al Jazeera en el este de Sudán.",
+          "La narrativa oficial habla de combates fronterizos mientras Etiopía niega permitir operaciones paramilitares.",
+          "El punto ciego es que el último refugio humanitario seguro colapsa hacia una guerra regional."
+        ],
+        "close": "Síguenos: cada noche, una cifra que no te contaron."
+      },
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "1JNyzHo4XvQ",
+        "title": "Al Jazeera journalist killed in drone strike on hotel in eastern Sudan",
+        "channel": "Al Jazeera English"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-31T05:04:56.884Z",
+      "cardImageUrl": "/news-cards/news-g03d0vnat-1798693496884.jpg",
+      "reelCoverUrl": "/news-cards/news-g03d0vnat-1798693497643-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-g03d0vnat-1798693498146-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/ataque-drones-gedaref-mata-camarografo-jazeera-oozx/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": true,
+      "bluesky": true,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": true,
+      "threads": true,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-31T05:04:58.915Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-31T05:04:58.915Z",
+    "isBreaking": true
   }
 ]

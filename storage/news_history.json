@@ -700,9 +700,36 @@
     "https://www.eltiempo.com/mundo/medio-oriente/fiscalia-de-emiratos-arabes-unidos-acusa-de-terrorismo-a-copiloto-de-flydubai-por-intento-de-secuestro-de-avion-con-destino-a-israel-3612848",
     "https://es.euronews.com/2026/12/30/una-ola-de-calor-con-sensacion-termica-de-hasta-55-grados-deja-al-menos-37-muertos-en-arge",
     "https://theconversation.com/economia-2026-incertidumbre-inteligencia-artificial-guerra-y-energia-299604",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTaHEyTWVCQklKN2laVkpOOVhjLWpQQWhJQUxxSGgwRWltOFkwMlRCVlMxMm4tUVlZbU0ybUdoN0YyaElYZmphVXNnM0hCdXA0cHNHVENibnFTai1EcWctX0FHaXkya1hDMnVUVUFXR0otR1BPSlE?oc=5"
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTaHEyTWVCQklKN2laVkpOOVhjLWpQQWhJQUxxSGgwRWltOFkwMlRCVlMxMm4tUVlZbU0ybUdoN0YyaElYZmphVXNnM0hCdXA0cHNHVENibnFTai1EcWctX0FHaXkya1hDMnVUVUFXR0otR1BPSlE?oc=5",
+    "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "DRONE STRIKE KILLS AL JAZEERA CAMERAMAN IN SUDAN HOTEL",
+      "normalizedTokens": [
+        "drone",
+        "strike",
+        "kills",
+        "jazeera",
+        "cameraman",
+        "sudan",
+        "hotel"
+      ],
+      "date": "2026-12-31T05:04:58.947Z"
+    },
+    {
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "normalizedTokens": [
+        "jazeera",
+        "cameraman",
+        "killed",
+        "drone",
+        "strike",
+        "hotel",
+        "sudan"
+      ],
+      "date": "2026-12-31T05:04:58.936Z"
+    },
     {
       "title": "PUTIN Y TRUMP NEGOCIAN UCRANIA Y CUBA EN LLAMADA",
       "normalizedTokens": [
@@ -7560,32 +7587,6 @@
         "colombia"
       ],
       "date": "2026-12-10T08:31:54.143Z"
-    },
-    {
-      "title": "ATAQUE CON DRONES EN PASTO EVOLUCIONA LA GUERRA ASIMÉTRICA COLOMBIANA",
-      "normalizedTokens": [
-        "ataque",
-        "drones",
-        "pasto",
-        "evoluciona",
-        "guerra",
-        "asimetrica",
-        "colombiana"
-      ],
-      "date": "2026-12-10T07:17:11.785Z"
-    },
-    {
-      "title": "De la Espriella denuncia un intento de atentado con drones por disidencias de las FARC",
-      "normalizedTokens": [
-        "espriella",
-        "denuncia",
-        "intento",
-        "atentado",
-        "drones",
-        "disidencias",
-        "farc"
-      ],
-      "date": "2026-12-10T07:17:11.782Z"
     }
   ]
 }
