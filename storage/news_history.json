@@ -697,9 +697,37 @@
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVERFNXEycGx0Y2RYcTVuclRzZ29VcUwwWGc1N3hoOTZQR1RtZHdsZVBmSWJCbklwcDZBZmVmR3JjeGJRazlMcUpRQTc5T0ppMDd2VW94cTQ2eE1JZTJDcmxVQ29QRUhVcGFobkw4RGgxMUdNSEVoSGRmTm14UEN6d0x0NDBHczlGRHFiTkN6NE91VUMzR1pfVXNJeDc0MENrZ0o4T05iUnRJcjNHSEpORGg2c0RhNUpsbUhCRmN3RnJMSy00SzNvcl93QmUxckl5cWhRM0Z3?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
     "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss",
-    "https://www.eltiempo.com/mundo/medio-oriente/fiscalia-de-emiratos-arabes-unidos-acusa-de-terrorismo-a-copiloto-de-flydubai-por-intento-de-secuestro-de-avion-con-destino-a-israel-3612848"
+    "https://www.eltiempo.com/mundo/medio-oriente/fiscalia-de-emiratos-arabes-unidos-acusa-de-terrorismo-a-copiloto-de-flydubai-por-intento-de-secuestro-de-avion-con-destino-a-israel-3612848",
+    "https://es.euronews.com/2026/12/30/una-ola-de-calor-con-sensacion-termica-de-hasta-55-grados-deja-al-menos-37-muertos-en-arge"
   ],
   "processedSignatures": [
+    {
+      "title": "OLA DE CALOR EXTREMA DEJA 37 MUERTOS EN EL NORTE ARGENTINO",
+      "normalizedTokens": [
+        "ola",
+        "calor",
+        "extrema",
+        "deja",
+        "muertos",
+        "norte",
+        "argentino"
+      ],
+      "date": "2026-12-31T01:00:25.623Z"
+    },
+    {
+      "title": "Una ola de calor con sensación térmica de hasta 55ºC deja al menos 37 muertos en Argentina",
+      "normalizedTokens": [
+        "ola",
+        "calor",
+        "sensacion",
+        "termica",
+        "deja",
+        "menos",
+        "muertos",
+        "argentina"
+      ],
+      "date": "2026-12-31T01:00:25.620Z"
+    },
     {
       "title": "EMIRATOS ACUSA DE TERRORISMO A COPILOTO POR INTENTO DE SECUESTRO",
       "normalizedTokens": [
@@ -7562,34 +7590,6 @@
         "ministro"
       ],
       "date": "2026-12-10T02:35:30.796Z"
-    },
-    {
-      "title": "ATENTADO CON DRON EN NARIÑO CONTRA EL PRESIDENTE COLOMBIANO",
-      "normalizedTokens": [
-        "atentado",
-        "dron",
-        "narino",
-        "presidente",
-        "colombiano"
-      ],
-      "date": "2026-12-10T01:28:52.729Z"
-    },
-    {
-      "title": "\"Les espera una cárcel o una tumba\": la dura advertencia de Abelardo de la Espriella tras sufrir un atentado con dron en Colombia",
-      "normalizedTokens": [
-        "espera",
-        "carcel",
-        "tumba",
-        "dura",
-        "advertencia",
-        "abelardo",
-        "espriella",
-        "sufrir",
-        "atentado",
-        "dron",
-        "colombia"
-      ],
-      "date": "2026-12-10T01:28:52.726Z"
     }
   ]
 }
