@@ -63,3 +63,16 @@
 2026-12-30T14:51:03-05:00 fallback banco guion 9
 2026-12-30T15:05:10-05:00 producido 2026-12-30-0730-el-tiburn-de-casi-4-siglos modelo=banco-verificado dur=43.4s
 2026-12-30T15:05:53-05:00 publicado 2026-12-30-0730-el-tiburn-de-casi-4-siglos {"instagram": "https://www.instagram.com/reel/DhleDmbSoVb/", "facebook": "https://www.facebook.com/reel/1187385034260000/"}
+2026-12-30T20:37:03-05:00 GLM glm-4.7-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-30T20:37:07-05:00 GLM glm-4.7-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-30T20:37:12-05:00 GLM glm-4.5-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-30T20:37:16-05:00 GLM glm-4.5-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-30T20:37:20-05:00 fallback banco guion 12
+2026-12-30T20:39:52-05:00 producido 2026-12-30-1600-oxford-antes-que-tenochtitlan modelo=banco-verificado dur=46.3s
+2026-12-30T20:40:27-05:00 IG subida intento 1 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
+2026-12-30T20:42:32-05:00 IG contenedor no rescatable intento 1: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
+2026-12-30T20:43:36-05:00 IG subida intento 2 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
+2026-12-30T20:45:39-05:00 IG contenedor no rescatable intento 2: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
+2026-12-30T20:47:12-05:00 IG subida intento 3 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
+2026-12-30T20:47:23-05:00 IG contenedor rescatado tras ProcessingFailedError intento 3
+2026-12-30T20:47:43-05:00 publicado 2026-12-30-1600-oxford-antes-que-tenochtitlan {"instagram": "https://www.instagram.com/reel/DhmFIf4tq3v/", "facebook": "https://www.facebook.com/reel/4462507210678232/"}

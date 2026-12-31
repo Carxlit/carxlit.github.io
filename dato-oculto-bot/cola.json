@@ -406,6 +406,38 @@
     "fb_video_id": "1187385034260000"
    },
    "fecha_publicada": "2026-12-30"
+  },
+  {
+   "id": "2026-12-30-1600-oxford-antes-que-tenochtitlan",
+   "fecha": "2026-12-30",
+   "hora_bogota": "16:00",
+   "estado": "published",
+   "titulo": "Oxford antes que Tenochtitlan",
+   "categoria": "Historia",
+   "guion_numero": 12,
+   "cifra_heroe": "1096 vs. 1325",
+   "duracion_s": 46.3,
+   "modelo": "banco-verificado",
+   "huella": "b9c05de2b1f0d240",
+   "archivos": {
+    "video": "salida/2026-12-30-1600-oxford-antes-que-tenochtitlan/video.mp4",
+    "portada": "salida/2026-12-30-1600-oxford-antes-que-tenochtitlan/portada.jpg",
+    "caption_ig_publicar": "salida/2026-12-30-1600-oxford-antes-que-tenochtitlan/caption-ig-publicar.txt",
+    "caption_fb_publicar": "salida/2026-12-30-1600-oxford-antes-que-tenochtitlan/caption-fb-publicar.txt",
+    "primer_comentario_fb_publicar": "salida/2026-12-30-1600-oxford-antes-que-tenochtitlan/primer-comentario-fb-publicar.txt",
+    "registro_derechos": "salida/2026-12-30-1600-oxford-antes-que-tenochtitlan/registro-derechos.md"
+   },
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DhmFIf4tq3v/",
+    "facebook": "https://www.facebook.com/reel/4462507210678232/"
+   },
+   "progreso_graph": {
+    "ig_container": "18119513206992777",
+    "ig_media_id": "17953867362385730",
+    "ig_comentario": "",
+    "fb_video_id": "4462507210678232"
+   },
+   "fecha_publicada": "2026-12-30"
   }
  ]
 }

@@ -1,0 +1,434 @@
+{
+ "id": "2026-12-30-1600-oxford-antes-que-tenochtitlan",
+ "titulo": "Oxford antes que Tenochtitlan",
+ "tema": "oxford antes que tenochtitlan",
+ "categoria": "Historia",
+ "guion_numero": 12,
+ "cifra_heroe": "1096 vs. 1325",
+ "horario_bogota": "16:00",
+ "escenas": [
+  {
+   "narracion": "Oxford enseñaba antes de existir Tenochtitlan.",
+   "cortes": [
+    {
+     "broll_query": "Oxford university building",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "OXFORD",
+       "color": "ambar"
+      },
+      {
+       "texto": "ANTES",
+       "color": "blanco"
+      }
+     ],
+     "cifra": "1096 vs. 1325"
+    },
+    {
+     "broll_query": "ancient university",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "OXFORD",
+       "color": "ambar"
+      },
+      {
+       "texto": "ANTES",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1325.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Hay clases documentadas en Oxford desde 1096.",
+   "cortes": [
+    {
+     "broll_query": "Mexico city ruins",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "OXFORD",
+       "color": "ambar"
+      },
+      {
+       "texto": "ANTES",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1325.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "Oxford university building",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "OXFORD",
+       "color": "ambar"
+      },
+      {
+       "texto": "ANTES",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1096.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 1325.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "México-Tenochtitlan se fundó en 1325, 229 años después.",
+   "cortes": [
+    {
+     "broll_query": "ancient university",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "OXFORD",
+       "color": "ambar"
+      },
+      {
+       "texto": "ANTES",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1096.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 1325.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "Mexico city ruins",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "OXFORD",
+       "color": "ambar"
+      },
+      {
+       "texto": "ANTES",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    }
+   ]
+  },
+  {
+   "narracion": "Una universidad europea ya enseñaba cuando la capital mexica ni existía.",
+   "cortes": [
+    {
+     "broll_query": "Oxford university building",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "OXFORD",
+       "color": "ambar"
+      },
+      {
+       "texto": "ANTES",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    },
+    {
+     "broll_query": "ancient university",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "OXFORD",
+       "color": "ambar"
+      },
+      {
+       "texto": "ANTES",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "La historia no va en el orden que crees.",
+   "cortes": [
+    {
+     "broll_query": "Mexico city ruins",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "OXFORD",
+       "color": "ambar"
+      },
+      {
+       "texto": "ANTES",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "Oxford university building",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "OXFORD",
+       "color": "ambar"
+      },
+      {
+       "texto": "ANTES",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1096.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 1325.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Detente un segundo y piensa en lo que esa cifra significa para ti, en tu vida de todos los días.",
+   "cortes": [
+    {
+     "broll_query": "ancient university",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1096.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 1325.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "Mexico city ruins",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "No es un truco de pantalla ni una exageración: es un dato verificado que casi nadie se detiene a mirar.",
+   "cortes": [
+    {
+     "broll_query": "Oxford university building",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "ancient university",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "La próxima vez que lo veas, ya no va a parecerte un número más entre tantos otros números sueltos.",
+   "cortes": [
+    {
+     "broll_query": "Mexico city ruins",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "Oxford university building",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1325.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Síguenos: mañana, otra cifra que no viste.",
+   "cortes": [
+    {
+     "broll_query": "ancient university",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "Mexico city ruins",
+     "chart": "cierre",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption_ig": "Oxford enseñaba antes de existir Tenochtitlan. Hay clases documentadas en Oxford desde 1096. México-Tenochtitlan se fundó en 1325, 229 años después. Una universidad europea ya enseñaba cuando la capital mexica ni existía. La historia no va en el orden que crees. Síguenos: mañana, otra cifra que no viste.",
+ "caption_fb": "Oxford enseñaba antes de existir Tenochtitlan. Hay clases documentadas en Oxford desde 1096. México-Tenochtitlan se fundó en 1325, 229 años después. Una universidad europea ya enseñaba cuando la capital mexica ni existía. La historia no va en el orden que crees. ¿Te lo imaginabas? Sí o no, te leemos. Síguenos: mañana, otra cifra que no viste.",
+ "pregunta": "¿Te lo imaginabas? Sí o no.",
+ "primer_comentario": "¿Te lo imaginabas? Sí o no. 👁️ Mañana, otra cifra que no viste.",
+ "portada_titulo": [
+  {
+   "texto": "OXFORD",
+   "color": "blanco"
+  },
+  {
+   "texto": "ANTES",
+   "color": "ambar"
+  },
+  {
+   "texto": "QUE",
+   "color": "blanco"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Universidad de Oxford",
+   "url": "https://www.ox.ac.uk/about/the-university/history"
+  }
+ ],
+ "hashtags": [
+  "#DatoOculto",
+  "#DatosCuriosos",
+  "#SabiasQue",
+  "#Ciencia"
+ ]
+}
