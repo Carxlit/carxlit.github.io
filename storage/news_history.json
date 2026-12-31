@@ -708,6 +708,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "OLA DE CALOR EXTREMA DEJA 37 MUERTOS EN EL NORTE ARGENTINO",
+      "normalizedTokens": [
+        "ola",
+        "calor",
+        "extrema",
+        "deja",
+        "muertos",
+        "norte",
+        "argentino"
+      ],
+      "date": "2026-12-31T11:14:15.318Z"
+    },
+    {
+      "title": "Una ola de calor con sensación térmica de hasta 55ºC deja al menos 37 muertos en Argentina",
+      "normalizedTokens": [
+        "ola",
+        "calor",
+        "sensacion",
+        "termica",
+        "deja",
+        "menos",
+        "muertos",
+        "argentina"
+      ],
+      "date": "2026-12-31T11:14:15.310Z"
+    },
+    {
       "title": "WOOLWORTHS PIERDE 647 MILLONES DE DÓLARES POR CIBERATAQUE",
       "normalizedTokens": [
         "woolworths",
@@ -7556,34 +7583,6 @@
         "ministro"
       ],
       "date": "2026-12-10T13:27:27.075Z"
-    },
-    {
-      "title": "ATENTADO CON DRON EN NARIÑO CONTRA EL PRESIDENTE COLOMBIANO",
-      "normalizedTokens": [
-        "atentado",
-        "dron",
-        "narino",
-        "presidente",
-        "colombiano"
-      ],
-      "date": "2026-12-10T12:26:28.371Z"
-    },
-    {
-      "title": "\"Les espera una cárcel o una tumba\": la dura advertencia de Abelardo de la Espriella tras sufrir un atentado con dron en Colombia",
-      "normalizedTokens": [
-        "espera",
-        "carcel",
-        "tumba",
-        "dura",
-        "advertencia",
-        "abelardo",
-        "espriella",
-        "sufrir",
-        "atentado",
-        "dron",
-        "colombia"
-      ],
-      "date": "2026-12-10T12:26:28.369Z"
     }
   ]
 }
