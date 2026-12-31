@@ -708,6 +708,32 @@
   ],
   "processedSignatures": [
     {
+      "title": "BURBUJA DE INTELIGENCIA ARTIFICIAL IMPULSA RECORD BURSÁTIL HISTÓRICO",
+      "normalizedTokens": [
+        "burbuja",
+        "inteligencia",
+        "artificial",
+        "impulsa",
+        "record",
+        "bursatil",
+        "historico"
+      ],
+      "date": "2026-12-31T12:40:15.391Z"
+    },
+    {
+      "title": "Economía 2026: incertidumbre, inteligencia artificial, guerra y energía",
+      "normalizedTokens": [
+        "economia",
+        "2026",
+        "incertidumbre",
+        "inteligencia",
+        "artificial",
+        "guerra",
+        "energia"
+      ],
+      "date": "2026-12-31T12:40:15.388Z"
+    },
+    {
       "title": "OLA DE CALOR EXTREMA DEJA 37 MUERTOS EN EL NORTE ARGENTINO",
       "normalizedTokens": [
         "ola",
@@ -7552,37 +7578,6 @@
         "seguridad"
       ],
       "date": "2026-12-10T23:04:18.594Z"
-    },
-    {
-      "title": "LA ULTRADERECHA CONQUISTA UN GOBIERNO REGIONAL EN ALEMANIA",
-      "normalizedTokens": [
-        "ultraderecha",
-        "conquista",
-        "gobierno",
-        "regional",
-        "alemania"
-      ],
-      "date": "2026-12-10T13:27:27.077Z"
-    },
-    {
-      "title": "Terremoto político en Alemania: la llegada de la ultraderecha al poder en Sajonia-Anhalt desata una fuerte crisis en el partido del primer ministro",
-      "normalizedTokens": [
-        "terremoto",
-        "politico",
-        "alemania",
-        "llegada",
-        "ultraderecha",
-        "poder",
-        "sajonia",
-        "anhalt",
-        "desata",
-        "fuerte",
-        "crisis",
-        "partido",
-        "primer",
-        "ministro"
-      ],
-      "date": "2026-12-10T13:27:27.075Z"
     }
   ]
 }

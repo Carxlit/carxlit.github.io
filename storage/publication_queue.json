@@ -1,187 +1,5 @@
 [
   {
-    "id": "queue-1797635214503-agi8d",
-    "news": {
-      "id": "ussqw2ptu",
-      "originalUrl": "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes",
-      "originalTitle": "Renfe confirma el robo de datos de usuarios tras detectar un ciberataque el pasado lunes",
-      "sourceName": "Xataka",
-      "category": "TECNOLOGÍA & IA",
-      "urgencyScore": 84,
-      "headline": "RENFE CONFIRMA ROBO DE DATOS TRAS CIBERATAQUE EN DICIEMBRE",
-      "subHeadline": "La operadora ferroviaria sufrió una extracción de información personal tras un acceso no autorizado detectado el pasado 14 de diciembre.",
-      "blindSpotAngle": "Más allá de la filtración de credenciales en Renfe, el trasfondo apunta a una vulnerabilidad sistémica en infraestructuras críticas españolas, evidenciada por los incidentes paralelos en Aena y Redsys. La opacidad sobre el número exacto de afectados oculta la falta de resiliencia real en la digitalización del sector público y semipúblico.",
-      "facebookPost": "La brecha de seguridad en Renfe destapa una realidad incómoda: nuestra información personal sigue dependiendo de la frágil muralla digital de operadores públicos que acumulan incidentes en cadena.\n\nMientras la compañía insiste en que no hay constancia de robo en tarjetas de crédito, los datos sustraídos alimentan un mercado negro de suplantación de identidad que ya golpea también a Aena y Redsys en una misma semana crítica.\n\n¿Hasta qué punto las infraestructuras estratégicas del Estado están delegando la ciberseguridad en protocolos reactivos en lugar de blindaje preventivo?\n\nFuente: Xataka\n\n#Ciberseguridad #Privacidad #PuntoCiego",
-      "telegramPost": "<b>RENFE CONFIRMA ROBO DE DATOS TRAS CIBERATAQUE</b>\n\n• <b>Qué ocurrió:</b> La operadora ferroviaria sufrió el pasado 11 de diciembre un ciberataque que derivó en la extracción de datos de usuarios detectada el lunes 14.\n• <b>Por qué importa:</b> El incidente se suma a los ataques sufridos por Aena y Redsys esta misma semana, exponiendo la vulnerabilidad sistémica de las infraestructuras críticas del Estado frente al cibercrimen.\n• <b>Qué sigue:</b> Renfe ha notificado a la AEPD y denunciado ante la Guardia Civil mientras urge a los usuarios a cambiar contraseñas y extremar la cautela ante posibles estafas.",
-      "linkedInPost": "El reciente ciberataque a Renfe trasciende un simple incidente de filtración de datos corporativos. La concatenación de brechas de seguridad sufridas esta misma semana por actores clave como Aena y Redsys evidencia un riesgo sistémico en la infraestructura crítica española.\n\nPara los comités de dirección y los responsables de cumplimiento, el desafío ya no es únicamente la respuesta forense o la notificación a la AEPD, sino la gestión integral de proveedores y la dependencia de credenciales hashes vulnerables a ataques de fuerza bruta.\n\nLa seguridad de la cadena de valor digital exige un cambio urgente de paradigma normativo y técnico.\n\nFuente: Xataka\n\n#Ciberseguridad #RiesgoTecnológico #PuntoCiego",
-      "blueskyPost": "El robo de datos en Renfe no es un caso aislado. Las brechas simultáneas en Aena y Redsys exponen la fragilidad de las infraestructuras críticas del Estado ante el cibercrimen. #PuntoCiego #Ciberseguridad",
-      "copies": {
-        "facebook": "La brecha de seguridad en Renfe destapa una realidad incómoda: nuestra información personal sigue dependiendo de la frágil muralla digital de operadores públicos que acumulan incidentes en cadena.\n\nMientras la compañía insiste en que no hay constancia de robo en tarjetas de crédito, los datos sustraídos alimentan un mercado negro de suplantación de identidad que ya golpea también a Aena y Redsys en una misma semana crítica.\n\n¿Hasta qué punto las infraestructuras estratégicas del Estado están delegando la ciberseguridad en protocolos reactivos en lugar de blindaje preventivo?\n\n#Ciberseguridad #Privacidad #PuntoCiego",
-        "telegram": "<b>RENFE CONFIRMA ROBO DE DATOS TRAS CIBERATAQUE</b>\n\n• <b>Qué ocurrió:</b> La operadora ferroviaria sufrió el pasado 11 de diciembre un ciberataque que derivó en la extracción de datos de usuarios detectada el lunes 14.\n• <b>Por qué importa:</b> El incidente se suma a los ataques sufridos por Aena y Redsys esta misma semana, exponiendo la vulnerabilidad sistémica de las infraestructuras críticas del Estado frente al cibercrimen.\n• <b>Qué sigue:</b> Renfe ha notificado a la AEPD y denunciado ante la Guardia Civil mientras urge a los usuarios a cambiar contraseñas y extremar la cautela ante posibles estafas.",
-        "bluesky": "El robo de datos en Renfe no es un caso aislado. Las brechas simultáneas en Aena y Redsys exponen la fragilidad de las infraestructuras críticas del Estado ante el cibercrimen. #PuntoCiego #Ciberseguridad",
-        "linkedIn": "El reciente ciberataque a Renfe trasciende un simple incidente de filtración de datos corporativos. La concatenación de brechas de seguridad sufridas esta misma semana por actores clave como Aena y Redsys evidencia un riesgo sistémico en la infraestructura crítica española.\n\nPara los comités de dirección y los responsables de cumplimiento, el desafío ya no es únicamente la respuesta forense o la notificación a la AEPD, sino la gestión integral de proveedores y la dependencia de credenciales hashes vulnerables a ataques de fuerza bruta.\n\nLa seguridad de la cadena de valor digital exige un cambio urgente de paradigma normativo y técnico.\n\n#Ciberseguridad #RiesgoTecnológico #PuntoCiego"
-      },
-      "article": {
-        "slug": "brecha-seguridad-renfe-expone-vulnerabilidad-infraestructuras-m2ch",
-        "title": "La brecha de seguridad en Renfe expone la vulnerabilidad de las infraestructuras críticas",
-        "dek": "La operadora ferroviaria confirmó la extracción de datos personales tras un ciberataque perpetrado en diciembre. El incidente coincide con brechas en Aena y Redsys, encendiendo las alarmas sobre la seguridad digital en sectores estratégicos.",
-        "keyFacts": [
-          "El ciberataque a Renfe comenzó el viernes 11 de diciembre de acuerdo con las primeras investigaciones.",
-          "La extracción efectiva de los datos se produjo el domingo 13 de diciembre.",
-          "Renfe Viajeros detectó el acceso no autorizado a sus sistemas corporativos el lunes 14 de diciembre.",
-          "La compañía presentó una denuncia ante la Guardia Civil y notificó el incidente a la Agencia Española de Protección de Datos (AEPD)."
-        ],
-        "sections": [
-          {
-            "heading": "Qué pasó",
-            "paragraphs": [
-              "Según la información facilitada por la operadora ferroviaria y recogida por Xataka, Renfe confirmó el robo de información personal de usuarios registrados en su página web tras sufrir un ciberataque. Las primeras conclusiones de la investigación interna sitúan el inicio de la intrusión el viernes 11 de diciembre, mientras que la extracción de los datos se materializó el domingo 13.",
-              "El acceso no autorizado no fue detectado por los sistemas de control hasta el lunes 14 de diciembre por parte de Renfe Viajeros. La compañía mantiene abierta una investigación forense con el apoyo de especialistas externos para acotar el alcance total del incidente, sin que hasta el momento se haya precisado el número exacto de usuarios afectados por la brecha."
-            ]
-          },
-          {
-            "heading": "El contexto de las infraestructuras críticas",
-            "paragraphs": [
-              "Lo ocurrido en la operadora ferroviaria se enmarca en una semana especialmente compleja para la seguridad digital de grandes entidades en España. En paralelo al caso de Renfe, Aena comunicó un incidente de seguridad cuyas primeras indagaciones apuntan a una filtración de información, al tiempo que el Banco de España emitió recomendaciones específicas para el sector financiero tras el ataque sufrido por Redsys.",
-              "La reutilización de credenciales y la vulnerabilidad en la protección de claves mediante funciones hash continúan siendo flancos abiertos. Aunque una función hash transforma las contraseñas en huellas digitales para evitar su almacenamiento en texto plano, los atacantes disponen de métodos para intentar descifrar claves débiles mediante la comparación masiva de combinaciones."
-            ]
-          },
-          {
-            "heading": "El punto ciego",
-            "paragraphs": [
-              "El foco mediático suele detenerse en la recomendación rutinaria al usuario para que modifique su contraseña o desconfíe de comunicaciones sospechosas. Sin embargo, el verdadero punto ciego radica en la incapacidad estructural de las grandes corporaciones públicas y estratégicas para blindar sus perímetros frente a ataques en cadena.",
-              "La sucesión de incidentes en Renfe, Aena y Redsys en un breve espacio temporal sugiere que los sistemas de prevención y detección temprana operan con retrasos críticos, trasladando de forma sistemática el coste de la mitigación y el riesgo de suplantación de identidad al consumidor final."
-            ]
-          },
-          {
-            "heading": "Quién gana y quién pierde",
-            "paragraphs": [
-              "En este escenario, los principales perjudicados son los usuarios, cuyos datos de contacto pasan a engrosar bases de datos comercializadas en mercados negros de internet, facilitando campañas de suplantación mediante phising o llamadas fraudulentas. Aunque Renfe aseguró que no consta el uso fraudulento de la información ni el compromiso de tarjetas bancarias, el riesgo latente es elevado.",
-              "Por el contrario, los actores beneficiados de manera indirecta son las redes de ciberdelincuencia especializadas en ingeniería social, que capitalizan la información sustraída. Las firmas de ciberseguridad y consultoría forense externa asumen un rol protagónico en la gestión de la crisis, mientras el Estado y sus empresas adscritas absorben el desgaste reputacional."
-            ]
-          },
-          {
-            "heading": "Qué vigilar",
-            "paragraphs": [
-              "Las próximas semanas exigirán un escrutinio riguroso sobre las conclusiones definitivas de la investigación forense que lidera Renfe junto a la Guardia Civil y la AEPD. Será determinante comprobar si la Agencia Española de Protección de Datos abre expedientes sancionadores y qué medidas correctoras se implementan en el sector del transporte.",
-              "Asimismo, conviene vigilar la evolución de las recomendaciones del Banco de España y los protocolos en Aena para determinar si el tejido de infraestructuras críticas de España acelera una verdadera transformación hacia arquitecturas de seguridad de confianza cero."
-            ]
-          }
-        ],
-        "tags": [
-          "Renfe",
-          "Ciberseguridad",
-          "Privacidad",
-          "AEPD",
-          "Tecnología"
-        ],
-        "sources": [
-          {
-            "name": "Xataka",
-            "title": "Renfe confirma el robo de datos de usuarios tras detectar un ciberataque el pasado lunes",
-            "url": "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes"
-          },
-          {
-            "name": "El Ecosistema Startup",
-            "title": "Renfe confirma robo de datos de usuarios tras ciberataque",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX1IzZjFZVWZCbXQwVGpERnl2aGk5NmJLOHNsbXlib0N1bk9RS3VZMFJsMGJPbUtjdk5vMkp0YkE3U3Jlb3RSTzkycTFJajZOaVFrbzRORXRpWFVzckQ3NWJySnVoWDN2WHoyQTJZb3NPSHkybGltTkVWUmxFbTg3WHVEOHRUYVUxVEd6NXJxeEJiZw?oc=5"
-          },
-          {
-            "name": "Libertad Digital",
-            "title": "Renfe sufre un segundo ciberataque y confirma el robo de datos de usuarios",
-            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU1ZxMG4wd3hOQzdPLU9ldmt6YUdRVlduQ3hQampEYVRCVEI0SC00RGp4SzFMLVlhbm9HVjB0bG9JLXJ4M1psNXdMSUhnQW5DVGdxTVVDYkVySDhuNWNCNE9yNW1NUEZnejNoc1g0WmxlVnNCVFdLTDVWMWd5M052VnFDY2tvankzRTl3MzhrT1lUbzN2RnVLMDNKN0dTejNENlVLSWZieE8xX2xJZlE5NkhUcVc2aFZwazhZaGpqTnlqbjkzQnVpSXRuWkZ3WmVJcy1jeFVn?oc=5"
-          },
-          {
-            "name": "El Conciso",
-            "title": "Renfe confirma un ciberataque y el robo de datos de usuarios",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdjQ2QVhRM1ItaEd5U29jVXBpMXZSNkhNaXQ0SldFcDNyaEwzV09QZHBXeHBudE9EbGZiNy1haUlWU1V5X041QUpmOWVNRWVfMFFjeGg1TGRlNllOSU1MMkFYdEtTYmZwNFlVU1RtamZKS0JDWkZUcHY3eG9FdTlpZUlxTURacHlZdEZ3S01VMlRhaXhVbkNOZlBaSWVPd1HSAaQBQVVfeXFMUDlEOXNEZWQ0c3IyRmdmZ252RWxMRzNjZ016UkxBR3hMYy1zRXAtcmpzZnVZSGNuMS1hUmExc3VBVlFZdDBRcFlzQVUtbVdUVTBoRjFjTGg4Vy0zc3ZqVDNLT3ZtOXhsdFRWNDlRaTdvR0NhcEFDU2ZxQjBzcExfejVONlRJaTdZZnMzeVFLWTNNR3pUSWVKbWE2aXI1ck1ReEp4bEQ?oc=5"
-          },
-          {
-            "name": "El Mundo",
-            "title": "Renfe reconoce que sufrió un nuevo ciberataque el pasado viernes y confirma el robo de datos y contraseñas de usuarios",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSHdUeVVlbTV3U0lGRFp0RVZodXdhMmtBSU90NzdsN2hxR3ZUM1RYU01tQ2t2YkFrSm45MjJSbXFRdmV2Y2pHOFAxVmxGZTNxZldFekNxQkc5Xzg1c1VUSUZjU1A5SXpSS2R5UERENEVQZWIyMUtpLTlSdGRSZHNGMlpKUk5nUm110gGIAUFVX3lxTE1nS3JERDlTTFliSW1VZEpnY0g1d005cExzNVpTUndRTlN5SE5tNXJpQnh0S2VTUFpYaDFkSG44OUs4blhkdlJEUnhUbEQ3Y3RUU3Q2NGs0Y1NyOFBTMERndWw3UG5YZGhST3NrYnRveGxlWEl3MmVvLXJCM1RWcXQ2WnRFTWpFc0Q?oc=5"
-          }
-        ],
-        "wordCount": 561
-      },
-      "videoScript": {
-        "hook": "¿Sabes realmente quién protege los datos que dejas en las webs de transporte público?",
-        "beats": [
-          "Renfe confirmó un ciberataque detectado el pasado 14 de diciembre que permitió el robo de datos de usuarios.",
-          "El ataque ocurrió en paralelo a incidentes similares en Aena y Redsys en la misma semana.",
-          "La compañía asegura que no hay tarjetas robadas pero el punto ciego es la fragilidad de nuestras infraestructuras críticas."
-        ],
-        "close": "Lee el análisis completo y sin filtros en el enlace del perfil."
-      },
-      "rawImageUrl": "https://i.blogs.es/efdae2/renfe/840_560.jpeg",
-      "status": "published",
-      "createdAt": "2026-12-18T23:06:51.841Z",
-      "cardImageUrl": "/news-cards/news-ussqw2ptu-1797635211842.jpg",
-      "reelCoverUrl": "/news-cards/news-ussqw2ptu-1797635212663-cover.jpg",
-      "instagramCardUrl": "/news-cards/news-ussqw2ptu-1797635213187-ig.jpg",
-      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/brecha-seguridad-renfe-expone-vulnerabilidad-infraestructuras-m2ch/",
-      "publishedAt": "2026-12-19T02:18:42.950Z"
-    },
-    "channels": {
-      "facebook": true,
-      "telegram": true,
-      "bluesky": true,
-      "linkedIn": false,
-      "instagram": true,
-      "facebookReel": true,
-      "mastodon": true,
-      "threads": true,
-      "youtube": true
-    },
-    "scheduledFor": "2026-12-19T02:18:00.000Z",
-    "status": "published",
-    "attempts": 1,
-    "maxAttempts": 3,
-    "createdAt": "2026-12-18T23:06:54.503Z",
-    "lastAttemptAt": "2026-12-19T02:18:15.351Z",
-    "results": {
-      "facebook": {
-        "success": true,
-        "postId": "122120944749532441",
-        "simulated": false
-      },
-      "telegram": {
-        "success": true,
-        "messageId": "606",
-        "simulated": false
-      },
-      "bluesky": {
-        "success": true,
-        "simulated": false,
-        "uri": "at://did:plc:yuuycuqoj4oddtxoqs7qprnq/app.bsky.feed.post/3n4ygypzsg42c"
-      },
-      "instagram": {
-        "success": false,
-        "skipped": true,
-        "error": "Estrategia IG: límite diario de 5 Reels alcanzado"
-      },
-      "facebookReel": {
-        "success": false,
-        "skipped": true,
-        "error": "Noticia sin video libre: solo post con imagen"
-      },
-      "mastodon": {
-        "success": true,
-        "url": "https://mastodon.social/@PuntoCiego/117810574719447691"
-      },
-      "threads": {
-        "success": true,
-        "postId": "17960220633322963"
-      },
-      "youtube": {
-        "success": false,
-        "skipped": true,
-        "error": "Noticia sin video libre: no se sube a YouTube"
-      }
-    },
-    "publishedAt": "2026-12-19T02:18:42.950Z"
-  },
-  {
     "id": "queue-1797639192340-5yodv",
     "news": {
       "id": "ntl68tjxm",
@@ -23869,12 +23687,13 @@
         "close": "Síguenos: cada noche, una cifra que no te contaron."
       },
       "rawImageUrl": "https://estaticos-cdn.prensaiberica.es/clip/d1f9ff4a-2ef4-4334-b44a-24688ae8c791_16-9-discover-aspect-ratio_default_0_x600y225.jpg",
-      "status": "pending",
+      "status": "published",
       "createdAt": "2026-12-31T01:51:55.878Z",
       "cardImageUrl": "/news-cards/news-1qgwkuza3-1798681915879.jpg",
       "reelCoverUrl": "/news-cards/news-1qgwkuza3-1798681916473-cover.jpg",
       "instagramCardUrl": "/news-cards/news-1qgwkuza3-1798681917003-ig.jpg",
-      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/megapublicas-salidas-bolsa-spacex-anthropic-alcanzan-e0r7/"
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/megapublicas-salidas-bolsa-spacex-anthropic-alcanzan-e0r7/",
+      "publishedAt": "2026-12-31T12:40:15.423Z"
     },
     "channels": {
       "facebook": true,
@@ -23888,10 +23707,24 @@
       "youtube": true
     },
     "scheduledFor": "2026-12-31T12:40:00.000Z",
-    "status": "queued",
-    "attempts": 0,
+    "status": "published",
+    "attempts": 1,
     "maxAttempts": 3,
-    "createdAt": "2026-12-31T01:51:58.355Z"
+    "createdAt": "2026-12-31T01:51:58.355Z",
+    "lastAttemptAt": "2026-12-31T12:40:15.325Z",
+    "results": {
+      "instagram": {
+        "success": false,
+        "skipped": true,
+        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Espejo FB: Instagram no publicó (puerta IG)"
+      }
+    },
+    "publishedAt": "2026-12-31T12:40:15.423Z"
   },
   {
     "id": "queue-1798686141761-vqh8o",
@@ -24765,6 +24598,145 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-31T11:14:15.292Z",
+    "igDeferred": true
+  },
+  {
+    "id": "queue-1798720815370-zmj3q",
+    "news": {
+      "id": "1qgwkuza3",
+      "originalUrl": "https://theconversation.com/economia-2026-incertidumbre-inteligencia-artificial-guerra-y-energia-299604",
+      "originalTitle": "Economía 2026: incertidumbre, inteligencia artificial, guerra y energía",
+      "sourceName": "The Conversation",
+      "category": "GEOPOLÍTICA",
+      "urgencyScore": 82,
+      "headline": "BURBUJA DE INTELIGENCIA ARTIFICIAL IMPULSA RECORD BURSÁTIL HISTÓRICO",
+      "subHeadline": "Las salidas a bolsa de SpaceX y Anthropic recaudaron hasta 81 300 millones de dólares en 2026, sosteniendo valoraciones récord a pesar de las advertencias explícitas de riesgo publicadas en sus propios folletos financieros.",
+      "blindSpotAngle": "Mientras los mercados financieros premian valoraciones astronómicas en la carrera tecnológica, la creciente automatización del desarrollo de modelos de inteligencia artificial plantea riesgos sistémicos de supervisión. El capital especulativo financia una aceleración algorítmica cuya capacidad de verificación humana disminuye progresivamente ante la exigencia de retornos corporativos inmediatos.",
+      "facebookPost": "El mercado bursátil de 2026 ha tocado techos históricos impulsado por la irrupción de la inteligencia artificial, destacando las salidas a bolsa de SpaceX y Anthropic. Anthropic captó 81 300 millones de dólares en su primer día en el parqué, superando los 75 000 millones de dólares alcanzados por SpaceX en junio, en un contexto donde la división SpaceXAI generó más de la mitad de las ganancias operativas de la firma en el tercer trimestre. El quiebre crítico de esta euforia financiera reside en las propias advertencias corporativas. Anthropic admitió en su prospecto bursátil que su modelo Claude participa activamente en la creación de sus futuras versiones, abriendo la posibilidad de que cada nueva generación supere la capacidad humana para verificarla. A pesar de estos riesgos, el capital especulativo premia un modelo de eficiencia que promete elevar las ventas corporativas en más de un 50%. ¿Se está incubation una crisis de sobrevaloración financiera apoyada en tecnologías cuyo margen de control humano es cada vez más estrecho?\n\nFuente: The Conversation\n\n📖 Análisis completo y fuentes en el primer comentario 👇\n\n#Geopolítica #Geopolítica #PuntoCiego",
+      "telegramPost": "<b>BURBUJA DE INTELIGENCIA ARTIFICIAL IMPULSA RECORD BURSÁTIL HISTÓRICO</b> • <b>Qué ocurrió:</b> Las salidas a bolsa de SpaceX y Anthropic registraron recaudaciones récord de 75 000 y 81 300 millones de dólares respectivamente en 2026, empujadas por la integración de servicios de inteligencia artificial en sus modelos de negocio. • <b>Por qué importa:</b> Los prospectos financieros entregados a los inversores admiten que la automatización en el entrenamiento de nuevos modelos reduce la capacidad de auditoría humana, exponiendo al mercado a riesgos operativos no calculados en favor de rentabilidades de corto plazo. • <b>Qué sigue:</b> La concentración de capital en estas plataformas profundizará la brecha entre empresas capaces de elevar sus ventas mediante eficiencias de software y una economía real vulnerable a eventuales ajustes de valoración bursátil.",
+      "linkedInPost": "Análisis de riesgo financiero y gobernanza tecnológica: Las ofertas públicas iniciales de SpaceX y Anthropic en 2026 marcaron hitos de recaudación al captar 75 000 y 81 300 millones de dólares, apoyadas en el despliegue acelerado de soluciones de inteligencia artificial. En el caso de SpaceX, la división SpaceXAI aportó más de la mitad de los beneficios operativos en el tercer trimestre, reflejando la reconfiguración de los flujos de capital hacia activos de alto crecimiento. No obstante, la dimensión macroestratégica exige examinar las cláusulas de riesgo contenidas en los folletos de emisión. La propia gerencia de Anthropic señala que la aceleración algorítmica automatizada puede restringir la efectividad de la verificación humana sobre modelos sucesivos. Aunque la adopción corporativa de esta tecnología se asocia con un incremento superior al 50% en ventas según mediciones en 62 525 empresas españolas, los comités de riesgos deben evaluar el impacto de la concentración bursátil y los requerimientos energéticos asociados antes de dar por sentada la sostenibilidad de estos retornos.\n\nFuente: The Conversation\n\nAnálisis completo: https://puntociegoglobal.pages.dev/noticias/megapublicas-salidas-bolsa-spacex-anthropic-alcanzan-e0r7/\n\n#Geopolítica #Geopolítica #PuntoCiego",
+      "blueskyPost": "Anthropic recaudó 81 300 millones de dólares tras admitir que la IA ya desarrolla a su propia sucesión. La especulación financiera acelera una tecnología que escapa al control humano. #Geopolítica #PuntoCiego",
+      "copies": {
+        "facebook": "El mercado bursátil de 2026 ha tocado techos históricos impulsado por la irrupción de la inteligencia artificial, destacando las salidas a bolsa de SpaceX y Anthropic. Anthropic captó 81 300 millones de dólares en su primer día en el parqué, superando los 75 000 millones de dólares alcanzados por SpaceX en junio, en un contexto donde la división SpaceXAI generó más de la mitad de las ganancias operativas de la firma en el tercer trimestre. El quiebre crítico de esta euforia financiera reside en las propias advertencias corporativas. Anthropic admitió en su prospecto bursátil que su modelo Claude participa activamente en la creación de sus futuras versiones, abriendo la posibilidad de que cada nueva generación supere la capacidad humana para verificarla. A pesar de estos riesgos, el capital especulativo premia un modelo de eficiencia que promete elevar las ventas corporativas en más de un 50%. ¿Se está incubation una crisis de sobrevaloración financiera apoyada en tecnologías cuyo margen de control humano es cada vez más estrecho? #Geopolítica #Geopolítica #PuntoCiego",
+        "telegram": "<b>BURBUJA DE INTELIGENCIA ARTIFICIAL IMPULSA RECORD BURSÁTIL HISTÓRICO</b> • <b>Qué ocurrió:</b> Las salidas a bolsa de SpaceX y Anthropic registraron recaudaciones récord de 75 000 y 81 300 millones de dólares respectivamente en 2026, empujadas por la integración de servicios de inteligencia artificial en sus modelos de negocio. • <b>Por qué importa:</b> Los prospectos financieros entregados a los inversores admiten que la automatización en el entrenamiento de nuevos modelos reduce la capacidad de auditoría humana, exponiendo al mercado a riesgos operativos no calculados en favor de rentabilidades de corto plazo. • <b>Qué sigue:</b> La concentración de capital en estas plataformas profundizará la brecha entre empresas capaces de elevar sus ventas mediante eficiencias de software y una economía real vulnerable a eventuales ajustes de valoración bursátil.",
+        "bluesky": "Anthropic recaudó 81 300 millones de dólares tras admitir que la IA ya desarrolla a su propia sucesión. La especulación financiera acelera una tecnología que escapa al control humano. #Geopolítica #PuntoCiego",
+        "linkedIn": "Análisis de riesgo financiero y gobernanza tecnológica: Las ofertas públicas iniciales de SpaceX y Anthropic en 2026 marcaron hitos de recaudación al captar 75 000 y 81 300 millones de dólares, apoyadas en el despliegue acelerado de soluciones de inteligencia artificial. En el caso de SpaceX, la división SpaceXAI aportó más de la mitad de los beneficios operativos en el tercer trimestre, reflejando la reconfiguración de los flujos de capital hacia activos de alto crecimiento. No obstante, la dimensión macroestratégica exige examinar las cláusulas de riesgo contenidas en los folletos de emisión. La propia gerencia de Anthropic señala que la aceleración algorítmica automatizada puede restringir la efectividad de la verificación humana sobre modelos sucesivos. Aunque la adopción corporativa de esta tecnología se asocia con un incremento superior al 50% en ventas según mediciones en 62 525 empresas españolas, los comités de riesgos deben evaluar el impacto de la concentración bursátil y los requerimientos energéticos asociados antes de dar por sentada la sostenibilidad de estos retornos. #Geopolítica #Geopolítica #PuntoCiego"
+      },
+      "article": {
+        "slug": "megapublicas-salidas-bolsa-spacex-anthropic-alcanzan-e0r7",
+        "title": "Las megapúblicas salidas a bolsa de SpaceX y Anthropic alcanzan 81 300 millones de dólares",
+        "dek": "Las cotizaciones récord impulsadas por la inteligencia artificial ocultan severas advertencias de riesgo en los prospectos bursátiles. Mientras la eficiencia operativa eleva las ventas corporativas, la capacidad de verificación humana queda rezagada.",
+        "keyFacts": [
+          "Anthropic recaudó 81 300 millones de dólares en su primer día de cotización en bolsa a finales de noviembre de 2026.",
+          "SpaceX recaudó 75 000 millones de dólares en junio de 2026 y su división SpaceXAI generó más de la mitad de las ganancias de la empresa en el tercer trimestre.",
+          "Un estudio sobre 62 525 empresas españolas vincula el uso de inteligencia artificial con incrementos en ventas superiores al 50%.",
+          "El folleto financiero de Anthropic advierte de que el asistente virtual Claude ayuda a desarrollar su propia versión sucesora, limitando la auditoría humana."
+        ],
+        "sections": [
+          {
+            "heading": "Qué pasó",
+            "paragraphs": [
+              "El mercado bursátil global registró en 2026 dos de las mayores operaciones públicas iniciales de los últimos años, impulsadas por el auge de la inteligencia artificial. A finales de primavera, la salida a bolsa de SpaceX elevó la valoración de la compañía y convirtió a Elon Musk en la primera persona en alcanzar una fortuna de un millón de millones de dólares. El rendimiento financiero de la firma estuvo respaldado por la absorción del negocio de inteligencia artificial dentro de la división SpaceXAI, la cual generó más de la mitad de las ganancias totales de la empresa en el tercer trimestre del año.",
+              "Posteriormente, a finales de noviembre, la compañía Anthropic completó su debut en el parqué financiero recaudando 81 300 millones de dólares en su primera jornada, superando los 75 000 millones de dólares registrados por SpaceX en junio. Según las fuentes de mercado reportadas por The Conversation, el interés de los inversores se mantuvo elevado a pesar de las explícitas advertencias sobre riesgos técnicos expuestas en la documentación oficial entregada a las autoridades reguladoras."
+            ]
+          },
+          {
+            "heading": "El contexto",
+            "paragraphs": [
+              "El comportamiento de los mercados en 2026 consolida una tendencia de acumulación de capital iniciada tras los informes de análisis financiero de 2020, los cuales anticipaban un periodo prolongado de incertidumbre geopolítica, tensiones comerciales entre Estados Unidos y China y volatilidad en los precios de la energía. En ese escenario, las inversiones masivas se han desplazado hacia infraestructuras de cómputo y modelos de lenguaje de gran escala.",
+              "La velocidad de esta transición se evidencia en la cobertura y análisis del sector. Mientras que en años anteriores la investigación académica y periodística se centraba en marcos éticos teóricos, el volumen de publicaciones y aplicaciones comerciales de inteligencia artificial se ha multiplicado de forma exponencial. La integración de estas herramientas en la gestión empresarial ha dejado de ser una prueba piloto para convertirse en un requisito de competitividad bursátil."
+            ]
+          },
+          {
+            "heading": "El punto ciego",
+            "paragraphs": [
+              "El elemento crítico ignorado por la ola de entusiasmo comprador radica en la estructura de desarrollo de los propios algoritmos. En el folleto de salida a bolsa de Anthropic, la empresa detalló que su asistente virtual Claude participa de forma activa en la investigación y diseño de la siguiente generación del sistema. Este proceso de automatización en la investigación plantea la posibilidad de que cada nueva iteración de software se desarrolle a una velocidad superior a la capacidad humana para auditar y verificar sus parámetros operativos.",
+              "El análisis de Punto Ciego señala que la urgencia de los fondos de inversión por obtener rendimientos inmediatos está provocando que los mercados financieros pasen por alto estos avisos explícitos. La carrera por liderar la comercialización de la inteligencia artificial fomenta la inyección de capital en proyectos cuyo margen de control directivo y regulatorio disminuye a medida que los modelos adquieren mayor autonomía funcional."
+            ]
+          },
+          {
+            "heading": "Quién gana y quién pierde",
+            "paragraphs": [
+              "Los principales beneficiarios de este ciclo expansivo son las grandes corporaciones tecnológicas y los fondos de capital privado que concentran la propiedad de los centros de datos y la propiedad intelectual de los modelos líderes. A nivel operativo, un estudio realizado sobre 62 525 empresas españolas demuestra que las firmas que integran inteligencia artificial registran incrementos en sus ventas superiores al 50% y logran otorgar un mayor valor añadido a sus productos mediante la optimización de procesos.",
+              "En el lado opuesto, los sectores expuestos a la volatilidad bursátil y las economías altamente endeudadas asumen el mayor riesgo sistémico. La eventual corrección en la valoración de estas empresas, o la aparición de fallos operativos no detectados en sistemas automatizados, amenaza con generar turbulencias financieras sobre los mercados globales, afectando la estabilidad del empleo y la asignación de recursos en la economía real."
+            ]
+          },
+          {
+            "heading": "Qué vigilar",
+            "paragraphs": [
+              "En los próximos trimestres será determinante vigilar la publicación de los informes de ganancias de las empresas cotizadas y la efectividad de los mecanismos de auditoría interna sobre los modelos de inteligencia artificial. Asimismo, el comportamiento de los índices bursátiles ante los requerimientos de consumo energético y suministro de chips determinará si las valoraciones alcanzadas por SpaceX y Anthropic pueden sostenerse o si el mercado se encamina hacia un ajuste estructural."
+            ]
+          }
+        ],
+        "tags": [
+          "economia",
+          "inteligencia artificial",
+          "mercados financieros",
+          "spacex",
+          "anthropic"
+        ],
+        "sources": [
+          {
+            "name": "The Conversation",
+            "title": "Economía 2026: incertidumbre, inteligencia artificial, guerra y energía",
+            "url": "https://theconversation.com/economia-2026-incertidumbre-inteligencia-artificial-guerra-y-energia-299604"
+          },
+          {
+            "name": "La Silla Rota",
+            "title": "Crisis energética, burbuja de IA y deuda: los desafíos económicos para 2027",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0d4Qm5ZWENiUWROa1dibjdpMlpFSXI2cnFWa3haX0ROcnVyaVMzbEhUTmxERXpQR3hxVlROYkZrY1JvZ1VKZGs0TUNPZ0xLOVF2dlFMbGl4bEltUTRKc18zcWdLOS00cGNqUm9NeTNBX2RnOS1KWHE0bWZhTmE4eTBLejQxaFNvaHcwZHBmUzl5M0NlbUctNGwwejZTX1k3ZVVpWFZSemtyNnZZQVZ5X1FtYTI5LVJLZUpmUQ?oc=5"
+          },
+          {
+            "name": "CDN",
+            "title": "Cuba despide el año entre la incertidumbre y el temor a nuevas acciones de EE. UU.",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdW5pTV9TX1dnS3dwdkk2Mms3YWZOSjVrRkJkaHpRSHNSOWE0LS16M2VtSVlTb0o4ZUcydkxyZ3NteTc1dzFJbW5iemEwdEhPSnVoRWJTN3htMllRWmVURFh4VjREc0doN1RkaVZ4LWVSUzVFaFJfbGxZSkl6b2FZa0w3cERtRDBKNlBrZmlsdTdZZEQ00gGcAUFVX3lxTE5SNWdTX0dzeWxId1BkaTRMXzBFaWhoS2hfRXl1QmZqZFN2amlPMFJBeDlZSVJjUjdwdnp5cktnMEJocThTeTZBVFd2d0lBVG8tZXp5SlA4UENWQ0gzb1JuU2s0UFBaeGlTb2NVZGxYUHVMTzRJS3NQVjZFOGFZQm9MektSVFpOeVFISmhXWS0ycTg0TmJJMmhRUXNOOA?oc=5"
+          },
+          {
+            "name": "EL PAÍS",
+            "title": "La crisis de Cuba reabre la incertidumbre sobre Taiwán, gran centro global de fabricación de chips para la IA",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMF90ZUcweG5ieFM5ckw3YzEwcW1HV3ZpWDVxUzBpNlZyM3M3Qlo4MWVQVXZHNzYzTzdRLW54WC1uUzFib1FVS2lMU3VjaXlsUEx0STBzRzh4Zy1LdE5GVmFMZWpTTEFaTE41STVfSS1TdzNOMjcxRVZtRlgzaXV5LUdBV05DMHUzZVp1NWx5aUl0S2Y2YldRQkhoWnBhS3ZoVlgzc3hDc0ZvbVVhNEVoVk9nXzJxdW5jeWdWYlFFWjNmVFV2ajVRMFJrd0lLRmNMMnRPcFdGeFJOaW52VHA1aG9SN0xhMDTSAfsBQVVfeXFMTXFBYXNZSHRJMTBGcWJvMXNPWWZNODRuazVHWUZHNktKcDFmVEdXeE02bjFSRDY3dlFBMGZ1UFNKUXpmLVV4dzNvVTJKVVRiY193Z21ZdE44UjVnTGhPczJLN3c2X2dPb084QmIzS2lnWFY0a1FVaW9UQUF0VWMxMGo0Yzk1UEN0VHpYSEtQNFJ4YmxQNC13YmNfdEpvblcwS19zT3MweFRRSzJvRVNTWmdsT0xMdVRucWVyTG9VZVVtRUUySXh0b3pqUTdkclNEclpOQ0k1WnJsd25VR2dCNmFVNW1DVDhFS0xVSGR3TGhwQ3FBdWJGV3VHMnM?oc=5"
+          },
+          {
+            "name": "Rosario Finanzas",
+            "title": "S&P 500 busca recuperarse a la espera de las actas de la Fed y ante incertidumbre global",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUGg0SmFjZDcybzJrZjBQSjh4dGk0RTVGSGdkRlBuM2psaUtyOXVBZW1uTE5kSHMxVmtmbWNhMC1aT2g3N0xSTnd2YWo3R282azhBVXUzS3pHOF95N2FRclJ3MVR4a3ltRTNGZGhzZFA0OGQ1WW8tYWUtTkUxYmFySW50RU8zY0Z0SzFiZF9uR0ZiSUdKM1NXektJMEtTOVo4THF2ei1zZmZTaE1MOWNXSlEyMWw5YllZQ3g1eExpOXV0QQ?oc=5"
+          }
+        ],
+        "wordCount": 707
+      },
+      "videoScript": {
+        "hook": "81 300 millones de dólares impulsan la burbuja.",
+        "beats": [
+          "Anthropic recaudó 81 300 millones de dólares en su primer día en el mercado.",
+          "Los folletos bursátiles admiten que la tecnología ya se autodesarrolla sin supervisión humana.",
+          "La especulación financiera premia eficiencias mientras el control operativo sobre el algoritmo desaparece."
+        ],
+        "close": "Síguenos: cada noche, una cifra que no te contaron."
+      },
+      "rawImageUrl": "https://estaticos-cdn.prensaiberica.es/clip/d1f9ff4a-2ef4-4334-b44a-24688ae8c791_16-9-discover-aspect-ratio_default_0_x600y225.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-31T01:51:55.878Z",
+      "cardImageUrl": "/news-cards/news-1qgwkuza3-1798681915879.jpg",
+      "reelCoverUrl": "/news-cards/news-1qgwkuza3-1798681916473-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-1qgwkuza3-1798681917003-ig.jpg",
+      "articleUrl": "https://puntociegoglobal.pages.dev/noticias/megapublicas-salidas-bolsa-spacex-anthropic-alcanzan-e0r7/"
+    },
+    "channels": {
+      "facebook": false,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": false
+    },
+    "scheduledFor": "2026-12-31T23:57:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-31T12:40:15.370Z",
     "igDeferred": true
   }
 ]
