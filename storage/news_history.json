@@ -708,6 +708,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "PUTIN Y TRUMP NEGOCIAN UCRANIA Y CUBA EN LLAMADA",
+      "normalizedTokens": [
+        "putin",
+        "trump",
+        "negocian",
+        "ucrania",
+        "cuba",
+        "llamada"
+      ],
+      "date": "2026-12-31T13:48:15.489Z"
+    },
+    {
+      "title": "Putin y Trump conversan por teléfono sobre crisis de Ucrania y Cuba, informa el Kremlin",
+      "normalizedTokens": [
+        "putin",
+        "trump",
+        "conversan",
+        "telefono",
+        "crisis",
+        "ucrania",
+        "cuba",
+        "informa",
+        "kremlin"
+      ],
+      "date": "2026-12-31T13:48:15.486Z"
+    },
+    {
       "title": "BURBUJA DE INTELIGENCIA ARTIFICIAL IMPULSA RECORD BURSÁTIL HISTÓRICO",
       "normalizedTokens": [
         "burbuja",
@@ -7551,33 +7578,6 @@
         "argentina"
       ],
       "date": "2026-12-11T00:11:26.277Z"
-    },
-    {
-      "title": "JENSEN HUANG ADMITE FALLAS DE SEGURIDAD EN NVIDIA",
-      "normalizedTokens": [
-        "jensen",
-        "huang",
-        "admite",
-        "fallas",
-        "seguridad",
-        "nvidia"
-      ],
-      "date": "2026-12-10T23:04:18.596Z"
-    },
-    {
-      "title": "CEO de Nvidia, Jensen Huang, se disculpa por su mal juicio en materia de seguridad",
-      "normalizedTokens": [
-        "ceo",
-        "nvidia",
-        "jensen",
-        "huang",
-        "disculpa",
-        "mal",
-        "juicio",
-        "materia",
-        "seguridad"
-      ],
-      "date": "2026-12-10T23:04:18.594Z"
     }
   ]
 }
