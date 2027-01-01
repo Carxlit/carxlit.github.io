@@ -709,9 +709,37 @@
     "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-de-cuba-miguel-diaz-canel-plantea-tratar-contradicciones-con-ee-uu-tras-ataque-a-la-habana-dialogo-respetuoso-serio-y-responsable-3613084",
     "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
     "https://www.infobae.com/peru/2027/01/01/pucallpa-ucayali-registra-un-sismo-de-magnitud-48/",
-    "https://www.dw.com/es/fuerte-explosión-de-hoguera-de-año-nuevo-en-francia-deja-20-heridos/a-80329520?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/fuerte-explosión-de-hoguera-de-año-nuevo-en-francia-deja-20-heridos/a-80329520?maca=spa-rss-sp-all-1122-rdf",
+    "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "OFENSIVA BALOCH DEJA DECENAS DE MUERTOS EN BASES MILITARES",
+      "normalizedTokens": [
+        "ofensiva",
+        "baloch",
+        "deja",
+        "decenas",
+        "muertos",
+        "bases",
+        "militares"
+      ],
+      "date": "2027-01-01T05:17:01.296Z"
+    },
+    {
+      "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+      "normalizedTokens": [
+        "pakistan",
+        "dozens",
+        "killed",
+        "baloch",
+        "rebels",
+        "target",
+        "army",
+        "post"
+      ],
+      "date": "2027-01-01T05:17:01.294Z"
+    },
     {
       "title": "EXPLOSIÓN EN HOGUERA DE AÑO NUEVO EN FRANCIA DEJA 20 HERIDOS",
       "normalizedTokens": [
@@ -7558,38 +7586,6 @@
         "geologico"
       ],
       "date": "2026-12-11T06:01:45.685Z"
-    },
-    {
-      "title": "EXPLOSIÓN NUCLEAR RUSA ACABÓ CON CIENTÍFICOS DE PROYECTO MILITAR",
-      "normalizedTokens": [
-        "explosion",
-        "nuclear",
-        "rusa",
-        "acabo",
-        "cientificos",
-        "proyecto",
-        "militar"
-      ],
-      "date": "2026-12-11T05:32:26.983Z"
-    },
-    {
-      "title": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project, documents show",
-      "normalizedTokens": [
-        "exclusive",
-        "russian",
-        "nuclear",
-        "plant",
-        "blast",
-        "killed",
-        "scientists",
-        "behind",
-        "experimental",
-        "military",
-        "project",
-        "documents",
-        "show"
-      ],
-      "date": "2026-12-11T05:32:26.981Z"
     }
   ]
 }

@@ -1,9 +1,4 @@
 {
-  "753273c6dedb19f9:t8j4i8wiu": {
-    "relevant": true,
-    "reason": "Muestra el premio oficial otorgado a Databricks por A-Team Group en inteligencia artificial para mercados de capitales.",
-    "at": "2026-11-20T12:02:56.698Z"
-  },
   "4d2125061a1a18fa:o53lgi1os": {
     "relevant": false,
     "reason": "La imagen muestra al presidente español Pedro Sánchez y no tiene relación con Rusia ni Cuba.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra vehículos de emergencia frente a una institución en Francia (La Maison de Saint Aubin) durante la respuesta a un incidente con heridos.",
     "at": "2027-01-01T05:01:36.637Z"
+  },
+  "7810b94ece4e7895:s8vrocxgv": {
+    "relevant": true,
+    "reason": "muestra a fuerzas de seguridad y patrullaje militar en una zona vinculada al conflicto de Baluchistán.",
+    "at": "2027-01-01T05:16:57.078Z"
   }
 }
