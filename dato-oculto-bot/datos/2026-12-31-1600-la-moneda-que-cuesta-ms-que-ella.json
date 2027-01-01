@@ -1,0 +1,361 @@
+{
+ "id": "2026-12-31-1600-la-moneda-que-cuesta-ms-que-ella",
+ "titulo": "La moneda que cuesta más que ella",
+ "tema": "la moneda que cuesta más que ella",
+ "categoria": "Dinero y economía",
+ "guion_numero": 15,
+ "cifra_heroe": "1¢ cuesta 3,69¢",
+ "horario_bogota": "16:00",
+ "escenas": [
+  {
+   "narracion": "Fabricar un centavo costaba 3,69 centavos.",
+   "cortes": [
+    {
+     "broll_query": "US penny coin",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "LA",
+       "color": "ambar"
+      },
+      {
+       "texto": "MONEDA",
+       "color": "blanco"
+      }
+     ],
+     "cifra": "1¢ cuesta 3,69¢"
+    },
+    {
+     "broll_query": "coin mint",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "LA",
+       "color": "ambar"
+      },
+      {
+       "texto": "MONEDA",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 2024.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "En 2024, fabricar una moneda de un centavo en Estados Unidos costaba 3,69 centavos: casi cuatro veces su valor.",
+   "cortes": [
+    {
+     "broll_query": "copper coins",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "LA",
+       "color": "ambar"
+      },
+      {
+       "texto": "MONEDA",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 2024.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "US penny coin",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "LA",
+       "color": "ambar"
+      },
+      {
+       "texto": "MONEDA",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 3.69,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 2024.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Materiales, planta y gastos. Cada moneda que salía de la fábrica ya nacía perdiendo plata.",
+   "cortes": [
+    {
+     "broll_query": "coin mint",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "LA",
+       "color": "ambar"
+      },
+      {
+       "texto": "MONEDA",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 3.69,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 2024.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "copper coins",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "LA",
+       "color": "ambar"
+      },
+      {
+       "texto": "MONEDA",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    }
+   ]
+  },
+  {
+   "narracion": "Detente un segundo y piensa en lo que esa cifra significa para ti, en tu vida de todos los días.",
+   "cortes": [
+    {
+     "broll_query": "US penny coin",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    },
+    {
+     "broll_query": "coin mint",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "No es un truco de pantalla ni una exageración: es un dato verificado que casi nadie se detiene a mirar.",
+   "cortes": [
+    {
+     "broll_query": "copper coins",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "US penny coin",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 3.69,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 2024.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "La próxima vez que lo veas, ya no va a parecerte un número más entre tantos otros números sueltos.",
+   "cortes": [
+    {
+     "broll_query": "coin mint",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 3.69,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 2024.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "copper coins",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Síguenos: mañana, otra cifra que no viste.",
+   "cortes": [
+    {
+     "broll_query": "US penny coin",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "coin mint",
+     "chart": "cierre",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption_ig": "Fabricar un centavo costaba 3,69 centavos. En 2024, fabricar una moneda de un centavo en Estados Unidos costaba 3,69 centavos: casi cuatro veces su valor. Materiales, planta y gastos. Cada moneda que salía de la fábrica ya nacía perdiendo plata. Síguenos: mañana, otra cifra que no viste.",
+ "caption_fb": "Fabricar un centavo costaba 3,69 centavos. En 2024, fabricar una moneda de un centavo en Estados Unidos costaba 3,69 centavos: casi cuatro veces su valor. Materiales, planta y gastos. Cada moneda que salía de la fábrica ya nacía perdiendo plata. ¿Te lo imaginabas? Sí o no, te leemos. Síguenos: mañana, otra cifra que no viste.",
+ "pregunta": "¿Te lo imaginabas? Sí o no.",
+ "primer_comentario": "¿Te lo imaginabas? Sí o no. 👁️ Mañana, otra cifra que no viste.",
+ "portada_titulo": [
+  {
+   "texto": "LA",
+   "color": "blanco"
+  },
+  {
+   "texto": "MONEDA",
+   "color": "ambar"
+  },
+  {
+   "texto": "QUE",
+   "color": "blanco"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "U.S. Mint",
+   "url": "https://www.usmint.gov/news/media-kit/penny"
+  }
+ ],
+ "hashtags": [
+  "#DatoOculto",
+  "#DatosCuriosos",
+  "#SabiasQue",
+  "#Ciencia"
+ ]
+}

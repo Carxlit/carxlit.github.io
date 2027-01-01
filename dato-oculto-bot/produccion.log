@@ -99,3 +99,19 @@
 2026-12-31T15:21:30-05:00 IG contenedor no rescatable intento 4: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
 2026-12-31T15:24:04-05:00 IG subida intento 5 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
 2026-12-31T15:26:08-05:00 IG contenedor no rescatable intento 5: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
+2026-12-31T20:51:23-05:00 GLM glm-4.7-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-31T20:51:39-05:00 GLM glm-4.7-flash guion rechazado: falta cierre Síguenos
+2026-12-31T20:51:40-05:00 GLM glm-4.5-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-31T20:51:44-05:00 GLM glm-4.5-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2026-12-31T20:51:48-05:00 fallback banco guion 15
+2026-12-31T20:54:16-05:00 producido 2026-12-31-1600-la-moneda-que-cuesta-ms-que-ella modelo=banco-verificado dur=44.1s
+2026-12-31T20:55:10-05:00 IG subida intento 1 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
+2026-12-31T20:57:14-05:00 IG contenedor no rescatable intento 1: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
+2026-12-31T20:58:17-05:00 IG subida intento 2 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
+2026-12-31T21:00:21-05:00 IG contenedor no rescatable intento 2: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
+2026-12-31T21:01:54-05:00 IG subida intento 3 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
+2026-12-31T21:03:58-05:00 IG contenedor no rescatable intento 3: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
+2026-12-31T21:06:01-05:00 IG subida intento 4 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
+2026-12-31T21:08:04-05:00 IG contenedor no rescatable intento 4: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
+2026-12-31T21:10:36-05:00 IG subida intento 5 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
+2026-12-31T21:12:39-05:00 IG contenedor no rescatable intento 5: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco

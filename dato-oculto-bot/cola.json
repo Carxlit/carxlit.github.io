@@ -493,6 +493,29 @@
    },
    "enlaces": {},
    "progreso_graph": {}
+  },
+  {
+   "id": "2026-12-31-1600-la-moneda-que-cuesta-ms-que-ella",
+   "fecha": "2026-12-31",
+   "hora_bogota": "16:00",
+   "estado": "ready",
+   "titulo": "La moneda que cuesta más que ella",
+   "categoria": "Dinero y economía",
+   "guion_numero": 15,
+   "cifra_heroe": "1¢ cuesta 3,69¢",
+   "duracion_s": 44.1,
+   "modelo": "banco-verificado",
+   "huella": "539dc76a1ad89d98",
+   "archivos": {
+    "video": "salida/2026-12-31-1600-la-moneda-que-cuesta-ms-que-ella/video.mp4",
+    "portada": "salida/2026-12-31-1600-la-moneda-que-cuesta-ms-que-ella/portada.jpg",
+    "caption_ig_publicar": "salida/2026-12-31-1600-la-moneda-que-cuesta-ms-que-ella/caption-ig-publicar.txt",
+    "caption_fb_publicar": "salida/2026-12-31-1600-la-moneda-que-cuesta-ms-que-ella/caption-fb-publicar.txt",
+    "primer_comentario_fb_publicar": "salida/2026-12-31-1600-la-moneda-que-cuesta-ms-que-ella/primer-comentario-fb-publicar.txt",
+    "registro_derechos": "salida/2026-12-31-1600-la-moneda-que-cuesta-ms-que-ella/registro-derechos.md"
+   },
+   "enlaces": {},
+   "progreso_graph": {}
   }
  ]
 }
