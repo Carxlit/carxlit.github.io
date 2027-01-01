@@ -706,9 +706,41 @@
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
     "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
     "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
-    "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-de-cuba-miguel-diaz-canel-plantea-tratar-contradicciones-con-ee-uu-tras-ataque-a-la-habana-dialogo-respetuoso-serio-y-responsable-3613084"
+    "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-de-cuba-miguel-diaz-canel-plantea-tratar-contradicciones-con-ee-uu-tras-ataque-a-la-habana-dialogo-respetuoso-serio-y-responsable-3613084",
+    "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
   ],
   "processedSignatures": [
+    {
+      "title": "RUSIA Y UCRANIA INTERCAMBIAN 700 PRISIONEROS EN TREGUA NAVIDEÑA",
+      "normalizedTokens": [
+        "rusia",
+        "ucrania",
+        "intercambian",
+        "700",
+        "prisioneros",
+        "tregua",
+        "navidena"
+      ],
+      "date": "2027-01-01T01:13:17.647Z"
+    },
+    {
+      "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+      "normalizedTokens": [
+        "russia",
+        "and",
+        "ukraine",
+        "swap",
+        "hundreds",
+        "more",
+        "prisoners",
+        "first",
+        "day",
+        "new",
+        "year",
+        "ceasefire"
+      ],
+      "date": "2027-01-01T01:13:17.644Z"
+    },
     {
       "title": "CUBA PLANTEA DIÁLOGO CON ESTADOS UNIDOS TRAS ATAQUE A LA HABANA",
       "normalizedTokens": [
@@ -7555,32 +7587,6 @@
         "dies"
       ],
       "date": "2026-12-11T05:01:41.124Z"
-    },
-    {
-      "title": "BANCO CENTRAL PERUANO MANTIENE TASA DE INTERÉS EN 4,5%",
-      "normalizedTokens": [
-        "banco",
-        "central",
-        "peruano",
-        "mantiene",
-        "tasa",
-        "interes"
-      ],
-      "date": "2026-12-11T02:39:34.284Z"
-    },
-    {
-      "title": "Banco Central peruano mantiene tasa de interés en 4,5%, contrario a expectativas",
-      "normalizedTokens": [
-        "banco",
-        "central",
-        "peruano",
-        "mantiene",
-        "tasa",
-        "interes",
-        "contrario",
-        "expectativas"
-      ],
-      "date": "2026-12-11T02:39:34.276Z"
     }
   ]
 }

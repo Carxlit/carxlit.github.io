@@ -1,9 +1,4 @@
 {
-  "64448bfc1230e231:79gtd0prw": {
-    "relevant": true,
-    "reason": "Muestra edificios destruidos y escombros en Kiev tras un ataque con misiles y drones rusos.",
-    "at": "2026-11-20T10:17:44.034Z"
-  },
   "751b8f6711b5505e:8cihjruvr": {
     "relevant": true,
     "reason": "Muestra un contenedor de recogida de ropa y vehículo de Cáritas, una de las principales ONG de reciclaje textil afectadas.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a Miguel Díaz-Canel (presidente de Cuba) y a un representante de Estados Unidos, los dos actores principales implicados en el diálogo bilateral que menciona el ti",
     "at": "2027-01-01T00:07:20.531Z"
+  },
+  "3fdd69fb2ac1bceb:gf4kibob9": {
+    "relevant": true,
+    "reason": "Muestra a personas envueltas en la bandera de Ucrania recibidas por una multitud con retratos de soldados, representando el intercambio de prisioneros.",
+    "at": "2027-01-01T01:13:14.881Z"
   }
 }
