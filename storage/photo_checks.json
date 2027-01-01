@@ -1,14 +1,4 @@
 {
-  "6bf6e9f74ec52bea:w1hx8ady0": {
-    "relevant": true,
-    "reason": "la imagen muestra al músico Antonio Carmona, protagonista del titular.",
-    "at": "2026-11-20T11:17:20.481Z"
-  },
-  "d27e1ad802b3b7f0:652yg2aa3": {
-    "relevant": true,
-    "reason": "La imagen muestra una manifestación con pancartas en italiano (SCIOPERO GENERALE) que ilustra directamente una huelga general en Italia.",
-    "at": "2026-11-20T11:32:56.971Z"
-  },
   "753273c6dedb19f9:t8j4i8wiu": {
     "relevant": true,
     "reason": "Muestra el premio oficial otorgado a Databricks por A-Team Group en inteligencia artificial para mercados de capitales.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "Muestra sismógrafos registrando las ondas sísmicas de un terremoto en una pantalla institucional.",
     "at": "2027-01-01T02:21:51.297Z"
+  },
+  "9ce9df52e7858a9f:9ittmwdqd": {
+    "relevant": false,
+    "reason": "La imagen muestra un centro de retiros en Saint-Aubin y no una hoguera de Año Nuevo ni la localidad de Montataire mencionada en el titular.",
+    "at": "2027-01-01T05:01:30.075Z"
+  },
+  "6e1bbf9916a27296:9ittmwdqd": {
+    "relevant": true,
+    "reason": "Muestra vehículos de emergencia frente a una institución en Francia (La Maison de Saint Aubin) durante la respuesta a un incidente con heridos.",
+    "at": "2027-01-01T05:01:36.637Z"
   }
 }

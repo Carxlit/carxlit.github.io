@@ -1,5 +1,91 @@
 [
   {
+    "slug": "explosion-hoguera-ano-nuevo-montataire-deja-hi5t",
+    "path": "noticias/explosion-hoguera-ano-nuevo-montataire-deja-hi5t/",
+    "title": "Explosión en hoguera de Año Nuevo en Montataire deja 20 heridos en Francia",
+    "headline": "EXPLOSIÓN EN HOGUERA DE AÑO NUEVO EN FRANCIA DEJA 20 HERIDOS",
+    "dek": "Una deflagración durante las celebraciones de fin de año en el norte de Francia dejó seis personas en condición crítica y obligó a una masiva movilización de bomberos y policías.",
+    "category": "SOCIEDAD",
+    "sourceName": "Deutsche Welle (DW)",
+    "image": "img/explosion-hoguera-ano-nuevo-montataire-deja-hi5t.jpg",
+    "photo": "img/explosion-hoguera-ano-nuevo-montataire-deja-hi5t-foto.jpg",
+    "publishedAt": "2027-01-01T05:01:40.368Z",
+    "article": {
+      "slug": "explosion-hoguera-ano-nuevo-montataire-deja-hi5t",
+      "title": "Explosión en hoguera de Año Nuevo en Montataire deja 20 heridos en Francia",
+      "dek": "Una deflagración durante las celebraciones de fin de año en el norte de Francia dejó seis personas en condición crítica y obligó a una masiva movilización de bomberos y policías.",
+      "keyFacts": [
+        "El incidente ocurrió el 31 de diciembre de 2026 en el campo deportivo de Montataire, a 70 kilómetros al norte de París.",
+        "Un total de 20 personas resultaron heridas, seis de ellas en condición crítica trasladadas a hospitales en Lille y París.",
+        "La onda expansiva rompió ventanas en edificios vecinos y causó lesiones por vidrios voladores y rotura de tímpanos.",
+        "La respuesta de emergencia movilizó a 120 bomberos, 100 policías y personal médico."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Una fuerte explosión registrada en una hoguera de Año Nuevo en el norte de Francia hirió este jueves a 20 personas, según confirmaron las autoridades locales. El incidente tuvo lugar en un campo deportivo de la localidad de Montataire, situada a unos 70 kilómetros al norte de París.",
+            "La prefectura del departamento de Oise informó que seis de los afectados se encontraban en condición crítica y fueron ingresados en hospitales de Lille y París debido a quemaduras graves y traumatismos. Otras 14 personas sufrieron lesiones menores como cortes por vidrios que volaban y daños en los tímpanos provocados por la onda expansiva, la cual también dañó las ventanas de los edificios colindantes."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Testigos y autoridades locales describieron el suceso con extrema preocupación. El político local Oualid Ouabel declaró a la agencia AFP que se trató de una explosión masiva que dejó a varias personas envueltas en llamas en medio de la celebración.",
+            "Ante la magnitud de la emergencia, los servicios de rescate desplegaron un operativo compuesto por unos 120 bomberos, 100 agentes de policía y personal médico especializado para evacuar a las víctimas y asegurar el perímetro afectado por los escombros acumulados."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Mientras la cobertura informativa se ha concentrado en el recuento de heridos y la inmediatez de la respuesta policial y de bomberos, la atención suele pasar por alto un factor estructural crítico: la permisividad institucional frente a la acumulación descontrolada de materiales en espacios públicos para estas celebraciones.",
+            "Las autoridades señalaron la presencia de una gran cantidad de escombros amontonados previamente, lo que sugiere que las hogueras se han convertido en depósitos clandestinos de elementos peligrosos sin que exista una supervisión municipal efectiva capaz de prevenir este tipo de tragedias antes de que inicien los festejos."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En este tipo de incidentes no existen beneficiarios políticos ni económicos, pero sí costos directos muy elevados para los servicios públicos locales. Los contribuyentes y las administraciones municipales asumen la factura de la movilización de más de dos centenares de efectivos de emergencia y la atención médica de alta complejidad.",
+            "Por otro lado, los residentes de comunidades como Montataire pierden la tranquilidad y la seguridad en sus propios espacios públicos, quedando expuestos a prácticas festivas que escapan al control de las fuerzas del orden."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los próximos movimientos oficiales se centrarán en los informes médicos de los seis pacientes en estado crítico y en las pesquisas de la prefectura de Oise para determinar si hubo negligencia en la selección de los materiales amontonados.",
+            "Asimismo, será clave observar si este incidente genera un cambio en las normativas municipales francesas para prohibir o fiscalizar de manera estricta la creación de hogueras masivas en zonas residenciales durante las festividades de fin de año."
+          ]
+        }
+      ],
+      "tags": [
+        "Francia",
+        "Seguridad",
+        "Accidente",
+        "Montataire",
+        "Sociedad"
+      ],
+      "sources": [
+        {
+          "name": "Deutsche Welle (DW)",
+          "title": "Fuerte explosión de hoguera de Año Nuevo en Francia deja 20 heridos",
+          "url": "https://www.dw.com/es/fuerte-explosión-de-hoguera-de-año-nuevo-en-francia-deja-20-heridos/a-80329520?maca=spa-rss-sp-all-1122-rdf"
+        },
+        {
+          "name": "Yahoo",
+          "title": "Fuerte explosión de hoguera de Año Nuevo en Francia deja 20 heridos",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZFB1bkJiSW5zdS1EOEhPTlhNRS1iLVM5WTIyVW1pSGpBb0RQdHNYdzdaY3YxR2xmSGNzbzA5ZS1RRkFTS0tuVndEVDRLR2hvQ0RRMmZ3WGh2NjlKU09HMkV6bVVJNVZQQ3BRZmkzX0JoMUp1V08zZGViM1dhbWhOQXNOUUJtcmdKNEc0TVpVRXliLUwyQWltbE9n?oc=5"
+        },
+        {
+          "name": "El Nuevo Dia (Colombia)",
+          "title": "Ataque terrorista con explosivos se registró en el Tolima: reportan heridos",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPakoyOC11VDU0Y0xSeXlSUi1yYXFXUUt4VTZOcnJLVDZ6TU9mQUgtR0tZU0pDVGktSlFxaVRtTHVSTURCN1ZySlNyY2sxWlV0dXFTenYxa1dLVERLZjFPYmZYYzBWZjlQOUpjN0dNR0MyNzBoZFc4bFNMNzJxN3d3R0loNVFIWFBOLWVmSkhpdFJGUEdVWm1JZnVtVnB4WE5KNGpJdWpfOE5WYXhnalJkUmpzLUt3b09LZllRcA?oc=5"
+        }
+      ],
+      "wordCount": 477
+    },
+    "blindSpot": "La cobertura se limita al recuento de heridos y la respuesta de emergencia, omitiendo la creciente peligrosidad de acumular materiales indiscriminados en espacios públicos urbanos y la falta de control preventivo municipal sobre estas prácticas tradicionales."
+  },
+  {
     "slug": "sismo-magnitud-4-8-sacudio-ciudad-19q5",
     "path": "noticias/sismo-magnitud-4-8-sacudio-ciudad-19q5/",
     "title": "Un sismo de magnitud 4.8 sacudió la ciudad peruana de Pucallpa a gran profundidad",

@@ -708,9 +708,37 @@
     "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
     "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-de-cuba-miguel-diaz-canel-plantea-tratar-contradicciones-con-ee-uu-tras-ataque-a-la-habana-dialogo-respetuoso-serio-y-responsable-3613084",
     "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
-    "https://www.infobae.com/peru/2027/01/01/pucallpa-ucayali-registra-un-sismo-de-magnitud-48/"
+    "https://www.infobae.com/peru/2027/01/01/pucallpa-ucayali-registra-un-sismo-de-magnitud-48/",
+    "https://www.dw.com/es/fuerte-explosión-de-hoguera-de-año-nuevo-en-francia-deja-20-heridos/a-80329520?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "EXPLOSIÓN EN HOGUERA DE AÑO NUEVO EN FRANCIA DEJA 20 HERIDOS",
+      "normalizedTokens": [
+        "explosion",
+        "hoguera",
+        "ano",
+        "nuevo",
+        "francia",
+        "deja",
+        "heridos"
+      ],
+      "date": "2027-01-01T05:01:40.548Z"
+    },
+    {
+      "title": "Fuerte explosión de hoguera de Año Nuevo en Francia deja 20 heridos",
+      "normalizedTokens": [
+        "fuerte",
+        "explosion",
+        "hoguera",
+        "ano",
+        "nuevo",
+        "francia",
+        "deja",
+        "heridos"
+      ],
+      "date": "2027-01-01T05:01:40.546Z"
+    },
     {
       "title": "SISMO DE MAGNITUD 4.8 SACUDE LA REGIÓN DE PUCALLPA EN PERÚ",
       "normalizedTokens": [
@@ -7562,30 +7590,6 @@
         "show"
       ],
       "date": "2026-12-11T05:32:26.981Z"
-    },
-    {
-      "title": "BOMBARDEO CONTRA DISIDENCIAS DE FARC DEJA 20 MUERTOS EN COLOMBIA",
-      "normalizedTokens": [
-        "bombardeo",
-        "disidencias",
-        "farc",
-        "deja",
-        "muertos",
-        "colombia"
-      ],
-      "date": "2026-12-11T05:16:48.956Z"
-    },
-    {
-      "title": "Suman 20 los muertos en bombardeo a disidentes de las FARC en Colombia",
-      "normalizedTokens": [
-        "suman",
-        "muertos",
-        "bombardeo",
-        "disidentes",
-        "farc",
-        "colombia"
-      ],
-      "date": "2026-12-11T05:16:48.953Z"
     }
   ]
 }
