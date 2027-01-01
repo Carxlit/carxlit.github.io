@@ -713,9 +713,35 @@
     "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
     "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
     "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army",
-    "https://cincodias.elpais.com/companias/2027-01-01/europa-dice-adios-a-las-importaciones-de-gas-natural-licuado-procedentes-de-rusia.html"
+    "https://cincodias.elpais.com/companias/2027-01-01/europa-dice-adios-a-las-importaciones-de-gas-natural-licuado-procedentes-de-rusia.html",
+    "https://www.abc.es/internacional/mueren-presuntos-paramilitares-acsn-bombardeo-gobierno-colombiano-20270101200915-nt.html"
   ],
   "processedSignatures": [
+    {
+      "title": "BOMBARDEO EN COLOMBIA DEJA 29 MUERTOS EN LA GUAJIRA",
+      "normalizedTokens": [
+        "bombardeo",
+        "colombia",
+        "deja",
+        "muertos",
+        "guajira"
+      ],
+      "date": "2027-01-01T23:05:27.325Z"
+    },
+    {
+      "title": "Mueren al menos 29 presuntos paramilitares en un bombardeo del Gobierno colombiano contra las ACSN",
+      "normalizedTokens": [
+        "mueren",
+        "menos",
+        "presuntos",
+        "paramilitares",
+        "bombardeo",
+        "gobierno",
+        "colombiano",
+        "acsn"
+      ],
+      "date": "2027-01-01T23:05:27.323Z"
+    },
     {
       "title": "LA UE PROHÍBE LAS IMPORTACIONES DE GAS RUSO",
       "normalizedTokens": [
@@ -7566,35 +7592,6 @@
         "polonia"
       ],
       "date": "2026-12-12T01:03:49.934Z"
-    },
-    {
-      "title": "ÉXODO DE MÉDICOS EN VENEZUELA AMENAZA INGRESOS CLAVE DE CUBA",
-      "normalizedTokens": [
-        "exodo",
-        "medicos",
-        "venezuela",
-        "amenaza",
-        "ingresos",
-        "clave",
-        "cuba"
-      ],
-      "date": "2026-12-11T23:57:06.751Z"
-    },
-    {
-      "title": "La salida de médicos de Venezuela amenaza ingresos cubanos de hasta 7,000 millones de dólares anuales",
-      "normalizedTokens": [
-        "salida",
-        "medicos",
-        "venezuela",
-        "amenaza",
-        "ingresos",
-        "cubanos",
-        "000",
-        "millones",
-        "dolares",
-        "anuales"
-      ],
-      "date": "2026-12-11T23:57:06.742Z"
     }
   ]
 }

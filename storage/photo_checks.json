@@ -1,9 +1,4 @@
 {
-  "e6928f2e64c0f968:w13ud3aeo": {
-    "relevant": false,
-    "reason": "es una foto decorativa o de stock con un peluche y rostros tachados, sin relación directa con la interfaz o la tecnología de Meta.",
-    "at": "2026-11-20T15:08:40.320Z"
-  },
   "9e787fc5ea261394:w13ud3aeo": {
     "relevant": true,
     "reason": "Ilustra la ruptura social y la eliminación masiva de contactos mediante una retícula de fotos de personas tachadas con cruces rojas.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra infraestructura industrial de procesamiento y transporte de gas natural, el elemento central de la noticia.",
     "at": "2027-01-01T13:47:43.286Z"
+  },
+  "29ba18f6decd5e22:wkp2eato5": {
+    "relevant": true,
+    "reason": "La imagen muestra a un alto funcionario del gobierno colombiano (en este caso, un ministro o figura oficial con la banda presidencial), lo cual representa adecuadamente al gobierno",
+    "at": "2027-01-01T23:05:22.381Z"
   }
 }
