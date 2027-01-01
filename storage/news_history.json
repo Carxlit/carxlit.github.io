@@ -712,9 +712,34 @@
     "https://www.dw.com/es/fuerte-explosión-de-hoguera-de-año-nuevo-en-francia-deja-20-heridos/a-80329520?maca=spa-rss-sp-all-1122-rdf",
     "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
     "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-    "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army"
+    "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army",
+    "https://cincodias.elpais.com/companias/2027-01-01/europa-dice-adios-a-las-importaciones-de-gas-natural-licuado-procedentes-de-rusia.html"
   ],
   "processedSignatures": [
+    {
+      "title": "LA UE PROHÍBE LAS IMPORTACIONES DE GAS RUSO",
+      "normalizedTokens": [
+        "prohibe",
+        "importaciones",
+        "gas",
+        "ruso"
+      ],
+      "date": "2027-01-01T13:47:47.589Z"
+    },
+    {
+      "title": "Europa dice adiós a las importaciones de gas natural licuado procedentes de Rusia",
+      "normalizedTokens": [
+        "europa",
+        "adios",
+        "importaciones",
+        "gas",
+        "natural",
+        "licuado",
+        "procedentes",
+        "rusia"
+      ],
+      "date": "2027-01-01T13:47:47.588Z"
+    },
     {
       "title": "RUSIA Y UCRANIA INTERCAMBIAN 700 PRISIONEROS EN TREGUA NAVIDEÑA",
       "normalizedTokens": [
@@ -7570,31 +7595,6 @@
         "anuales"
       ],
       "date": "2026-12-11T23:57:06.742Z"
-    },
-    {
-      "title": "TRUMP ANUNCIA TREGUA TEMPORAL DE NAVIDAD ENTRE RUSIA Y UCRANIA",
-      "normalizedTokens": [
-        "trump",
-        "anuncia",
-        "tregua",
-        "temporal",
-        "navidad",
-        "rusia",
-        "ucrania"
-      ],
-      "date": "2026-12-11T23:04:00.103Z"
-    },
-    {
-      "title": "Trump anuncia una tregua entre Rusia y Ucrania por Navidad",
-      "normalizedTokens": [
-        "trump",
-        "anuncia",
-        "tregua",
-        "rusia",
-        "ucrania",
-        "navidad"
-      ],
-      "date": "2026-12-11T23:04:00.092Z"
     }
   ]
 }

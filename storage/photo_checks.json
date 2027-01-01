@@ -1,9 +1,4 @@
 {
-  "825824d45c8c7bae:s24czn582": {
-    "relevant": true,
-    "reason": "Muestra el buque Semíramis, protagonista directo de la repatriación de los españoles liberados del Gulag.",
-    "at": "2026-11-20T14:09:19.131Z"
-  },
   "e6928f2e64c0f968:w13ud3aeo": {
     "relevant": false,
     "reason": "es una foto decorativa o de stock con un peluche y rostros tachados, sin relación directa con la interfaz o la tecnología de Meta.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra un vehículo militar envuelto en llamas, lo cual ilustra adecuadamente los ataques violentos contra el Ejército Colombiano mencionados en el titular.",
     "at": "2027-01-01T06:17:30.494Z"
+  },
+  "75d38d9cf7f63efb:j7ciked9l": {
+    "relevant": true,
+    "reason": "Muestra infraestructura industrial de procesamiento y transporte de gas natural, el elemento central de la noticia.",
+    "at": "2027-01-01T13:47:43.286Z"
   }
 }

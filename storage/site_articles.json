@@ -1,5 +1,97 @@
 [
   {
+    "slug": "union-europea-prohibe-importaciones-gas-natural-jd1z",
+    "path": "noticias/union-europea-prohibe-importaciones-gas-natural-jd1z/",
+    "title": "La Unión Europea prohíbe las importaciones de gas natural licuado de Rusia",
+    "headline": "LA UE PROHÍBE LAS IMPORTACIONES DE GAS RUSO",
+    "dek": "Entra en vigor el veto a los cargamentos marítimos rusos, medida que alcanzará a los gasoductos en septiembre. La decisión coincide con un mercado bajo presión por la crisis en Irán.",
+    "category": "ECONOMÍA",
+    "sourceName": "Cinco Días Mercados",
+    "image": "img/union-europea-prohibe-importaciones-gas-natural-jd1z.jpg",
+    "photo": "img/union-europea-prohibe-importaciones-gas-natural-jd1z-foto.jpg",
+    "publishedAt": "2027-01-01T13:47:47.375Z",
+    "article": {
+      "slug": "union-europea-prohibe-importaciones-gas-natural-jd1z",
+      "title": "La Unión Europea prohíbe las importaciones de gas natural licuado de Rusia",
+      "dek": "Entra en vigor el veto a los cargamentos marítimos rusos, medida que alcanzará a los gasoductos en septiembre. La decisión coincide con un mercado bajo presión por la crisis en Irán.",
+      "keyFacts": [
+        "Entrada en vigor del veto total de la Unión Europea al gas natural licuado (GNL) procedente de Rusia por vía marítima.",
+        "La prohibición de importación se extenderá al gas ruso transportado mediante gasoducto a partir de septiembre.",
+        "La medida coincide con tensiones de oferta en los mercados internacionales provocadas por la crisis en Irán.",
+        "Según reportes de Cinco Días Mercados y Demócrata, los países miembros evalúan el impacto directo en las tarifas del gas y la electricidad."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "La Unión Europea aplicó la prohibición total sobre las importaciones de gas natural licuado (GNL) procedentes de Rusia que ingresan al continente mediante buques metaneros. De acuerdo con información divulgada por Cinco Días Mercados, esta restricción comercial forma parte del plan comunitario para desmantelar la dependencia energética frente a Moscú.",
+            "El calendario regulatorio aprobado establece que el bloqueo no se limitará al transporte marítimo. A partir del próximo mes de septiembre, la prohibición se ampliará formalmente a las importaciones de gas natural rusas canalizadas a través de gasoductos terrestres, completando el cierre del flujo energético legal hacia el territorio de los Veintisiete."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "La desconexión comercial del gas ruso ocurre en un contexto de elevada volatilidad en los mercados internacionales de materias primas. Como destacan publicaciones de Demócrata y Dosya Haber, la coincidencia del veto con el agravamiento de la crisis política y militar en Irán ha puesto bajo tensión la cadena global de suministro de hidrocarburos.",
+            "Hasta antes de la medida, el GNL ruso continuaba ingresando en volúmenes significativos a través de terminales de regasificación europeas situadas en la costa atlántica y el mar Cantábrico. El fin de estos contratos obliga a los comercializadores europeos a buscar cargamentos de reemplazo en una coyuntura donde los precios globales registran fluctuaciones al alza."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El análisis de Punto Ciego evidencia que la narrativa institucional centrada en la independencia de Moscú oculta un cambio estructural en la vulnerabilidad de la economía europea. Reemplazar la molécula rusa por cargamentos procedentes de Estados Unidos y de los productores del Golfo Pérsico implica trasladar el riesgo geopolítico directo hacia el estrecho de Ormuz, un paso marítimo altamente expuesto a conflictos armados.",
+            "Asimismo, el diferencial de precios entre el gas por gasoducto largo plazo y el GNL de mercado spot penaliza a los sectores industriales intensivos de la Unión Europea. La sustitución de proveedores no ha reducido la brecha de costos de insumos respecto a competidores continentales en América del Norte y Asia, consolidando una desventaja competitiva permanente para las fábricas europeas."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "Los principales beneficiarios de este reordenamiento comercial son los exportadores norteamericanos de gas natural licuado y los intermediarios energéticos en la península arábiga, quienes capturan cuotas de mercado consolidadas con primas de precio superiores a la media histórica.",
+            "En el extremo opuesto, los consumidores finales y las industrias pesadas europeas asumen el costo del ajuste. Países con elevada capacidad de regasificación como España experimentan una reorganización forzada de sus carteras de suministro, aumentando los costos de almacenamiento y la incertidumbre en las subastas del sistema eléctrico."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Corresponderá monitorear el comportamiento de las tarifas de la luz y el gas durante la transición previa al cierre de gasoductos en septiembre, así como la evolución de las reservas en los depósitos subterráneos europeos de cara al próximo invierno.",
+            "Resultará clave vigilar las posibles grietas en la aplicación del veto, la triangulación de cargamentos a través de terceros países no alineados y el impacto real del estrechamiento del mercado de GNL sobre la inflación en los Estados miembros."
+          ]
+        }
+      ],
+      "tags": [
+        "Unión Europea",
+        "Rusia",
+        "Gas natural licuado",
+        "Energía",
+        "Sanciones",
+        "Geopolítica"
+      ],
+      "sources": [
+        {
+          "name": "Cinco Días Mercados",
+          "title": "Europa dice adiós a las importaciones de gas natural licuado procedentes de Rusia",
+          "url": "https://cincodias.elpais.com/companias/2027-01-01/europa-dice-adios-a-las-importaciones-de-gas-natural-licuado-procedentes-de-rusia.html"
+        },
+        {
+          "name": "Cinco Días",
+          "title": "Europa dice adiós a las importaciones de gas natural licuado procedentes de Rusia",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT0tRUlpSdmNsakctdWV2QmNPRng0WTdsZGc2eGkxTGhOY2FWNXY5b294UWZ3T1I0dkNMM1QzX0Z1S256dzZ6bEh4ZWRWUDZ2V0RxSk5zaFM4TFdfLTgzX0RrRFBrUnBEN3hlZVMyMDdBY0Zoa25Ya1NObW1KX0tjVG1YZ215YkNJX2RsT0R5U0d0UWpNTmdMbDRpQlFDdE9GTGIxd2FkaGM0bWxyWjN2TDZBd1dBV2VGMEZxQWNDNHUxQzFnelJMTnNmSlA5QzFrLUHSAeYBQVVfeXFMT2RIVWZqdnEtY3lJU3paNndpejVZOGpIallYSVNHZnZrNHlDYlB4TXdaTHl6d3RXNHlfSXlScTZkSVJ0Sk5sWmxfTWdxdUtuUjZsMnFURTVaY0ttZ1dLaU9TNGYxU2N1LTFTeVpFVWVLSHAzQVFFRnpmaWY4UDh0QXhPQU83dkVOaXN1Yy1XcC1LVjlTV2EyMHpEVFl2NmwzMHlIdld6UVpIeDllSnYyc05ScVI5a0VpWWVrbVN2YTBud1RKck42S3NPQ3g1cmxFTS1UQU1vN2oxbklyTHh5LXh2YXQ1amc?oc=5"
+        },
+        {
+          "name": "Demócrata",
+          "title": "Europa dice adiós al gas ruso licuado desde hoy: ¿qué pasa en España con la luz y el gas?",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10UTNJd25Yd1cyNE14ekdKdUZDMWU5TXlRMkRQLUlpTV9iSzZoZ09PdWw5SUVKVzFTaTM3cnRpOE5fVElRYzJlTkxOaTNpNmRrT1hKVTlrc3ZPcEZEdlZlX3FCUm8xRGpEbXpR0gFwQVVfeXFMTjB6aHlKc01zamZjcjBMYVRPQUdneGtzUE1QbGdHb1NZM0dBckZjbWNpVHNxQ083OVJ6UXhHSGw4UWp1QzZhRTlfUnBqZnJXUjR2dXZhNzVPVl9kNHVyS05xYnhEdlBsbUpMWEVxcDMxVw?oc=5"
+        },
+        {
+          "name": "Dosya Haber",
+          "title": "La UE veta el gas ruso por barco y fija el adiós a los gasoductos",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdjk5TlBGT0VkNE92R1Iya3M2U2ROdzU4RkFfdFBmLVRDQ0hndUdManM3ZUp6ZWo0TVFtMFU2Q09SdVhTalBZZ21FNEQ0Qmd3OHI1b3h5TGo5TUh4c0Rxa0JTek1lVWtRa2RxTW9FMWNYTHZqQkxCeFZISVRYZ05IYlpiSzRTeERuTS1RUFEzTlc1al84dWc4TFR5OU1KbXBlLUI1R21QSnZITWg0?oc=5"
+        }
+      ],
+      "wordCount": 530
+    },
+    "blindSpot": "Mientras la narrativa oficial presenta la prohibición como la desconexión definitiva de la maquinaria de guerra de Moscú, la sustitución del GNL ruso desplaza la vulnerabilidad europea hacia el estrecho de Ormuz y el gas estadounidense a precio de mercado spot. El costo real no es la falta de molécula, sino una factura energética estructuralmente más alta que merma la competitividad de la industria europea."
+  },
+  {
     "slug": "dos-soldados-muertos-cuatro-heridos-ataques-r29e",
     "path": "noticias/dos-soldados-muertos-cuatro-heridos-ataques-r29e/",
     "title": "Dos soldados muertos y cuatro heridos en ataques contra el ejército en Colombia",
