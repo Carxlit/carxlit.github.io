@@ -548,6 +548,38 @@
     "fb_video_id": "1514676118400634"
    },
    "fecha_publicada": "2027-01-01"
+  },
+  {
+   "id": "2027-01-01-0730-buffett-despus-de-los-50",
+   "fecha": "2027-01-01",
+   "hora_bogota": "07:30",
+   "estado": "published",
+   "titulo": "Buffett después de los 50",
+   "categoria": "Dinero y economía",
+   "guion_numero": 16,
+   "cifra_heroe": "99% después de los 50",
+   "duracion_s": 47.4,
+   "modelo": "banco-verificado",
+   "huella": "74a76437b4e05c5f",
+   "archivos": {
+    "video": "salida/2027-01-01-0730-buffett-despus-de-los-50/video.mp4",
+    "portada": "salida/2027-01-01-0730-buffett-despus-de-los-50/portada.jpg",
+    "caption_ig_publicar": "salida/2027-01-01-0730-buffett-despus-de-los-50/caption-ig-publicar.txt",
+    "caption_fb_publicar": "salida/2027-01-01-0730-buffett-despus-de-los-50/caption-fb-publicar.txt",
+    "primer_comentario_fb_publicar": "salida/2027-01-01-0730-buffett-despus-de-los-50/primer-comentario-fb-publicar.txt",
+    "registro_derechos": "salida/2027-01-01-0730-buffett-despus-de-los-50/registro-derechos.md"
+   },
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/Dhqp37dsi4d/",
+    "facebook": "https://www.facebook.com/reel/1736675401179061/"
+   },
+   "progreso_graph": {
+    "ig_container": "18120084925992777",
+    "ig_media_id": "17947085154403646",
+    "ig_comentario": "",
+    "fb_video_id": "1736675401179061"
+   },
+   "fecha_publicada": "2027-01-01"
   }
  ]
 }

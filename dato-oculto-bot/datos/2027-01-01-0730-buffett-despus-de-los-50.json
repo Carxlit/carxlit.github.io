@@ -1,0 +1,434 @@
+{
+ "id": "2027-01-01-0730-buffett-despus-de-los-50",
+ "titulo": "Buffett después de los 50",
+ "tema": "buffett después de los 50",
+ "categoria": "Dinero y economía",
+ "guion_numero": 16,
+ "cifra_heroe": "99% después de los 50",
+ "horario_bogota": "07:30",
+ "escenas": [
+  {
+   "narracion": "Buffett hizo su fortuna después de los 50.",
+   "cortes": [
+    {
+     "broll_query": "stock market graph",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "BUFFETT",
+       "color": "ambar"
+      },
+      {
+       "texto": "DESPUÉS",
+       "color": "blanco"
+      }
+     ],
+     "cifra": "99% después de los 50"
+    },
+    {
+     "broll_query": "compound interest",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "BUFFETT",
+       "color": "ambar"
+      },
+      {
+       "texto": "DESPUÉS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 82400.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "A los 52 años, Warren Buffett tenía unos 250 millones de dólares.",
+   "cortes": [
+    {
+     "broll_query": "investor",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "BUFFETT",
+       "color": "ambar"
+      },
+      {
+       "texto": "DESPUÉS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 82400.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "stock market graph",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "BUFFETT",
+       "color": "ambar"
+      },
+      {
+       "texto": "DESPUÉS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 250.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 82400.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "A los 90, unos 82.400 millones.",
+   "cortes": [
+    {
+     "broll_query": "compound interest",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "BUFFETT",
+       "color": "ambar"
+      },
+      {
+       "texto": "DESPUÉS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 250.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 82400.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "investor",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "BUFFETT",
+       "color": "ambar"
+      },
+      {
+       "texto": "DESPUÉS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    }
+   ]
+  },
+  {
+   "narracion": "Más del 99% de su fortuna llegó después de los 50.",
+   "cortes": [
+    {
+     "broll_query": "stock market graph",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "BUFFETT",
+       "color": "ambar"
+      },
+      {
+       "texto": "DESPUÉS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    },
+    {
+     "broll_query": "compound interest",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "BUFFETT",
+       "color": "ambar"
+      },
+      {
+       "texto": "DESPUÉS",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "No fue un golpe de suerte: fue interés compuesto trabajando décadas.",
+   "cortes": [
+    {
+     "broll_query": "investor",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "BUFFETT",
+       "color": "ambar"
+      },
+      {
+       "texto": "DESPUÉS",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "stock market graph",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "BUFFETT",
+       "color": "ambar"
+      },
+      {
+       "texto": "DESPUÉS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 250.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 82400.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Detente un segundo y piensa en lo que esa cifra significa para ti, en tu vida de todos los días.",
+   "cortes": [
+    {
+     "broll_query": "compound interest",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 250.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 82400.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "investor",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "No es un truco de pantalla ni una exageración: es un dato verificado que casi nadie se detiene a mirar.",
+   "cortes": [
+    {
+     "broll_query": "stock market graph",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "compound interest",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "La próxima vez que lo veas, ya no va a parecerte un número más entre tantos otros números sueltos.",
+   "cortes": [
+    {
+     "broll_query": "investor",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "stock market graph",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 82400.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Síguenos: mañana, otra cifra que no viste.",
+   "cortes": [
+    {
+     "broll_query": "compound interest",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "investor",
+     "chart": "cierre",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption_ig": "Buffett hizo su fortuna después de los 50. A los 52 años, Warren Buffett tenía unos 250 millones de dólares. A los 90, unos 82.400 millones. Más del 99% de su fortuna llegó después de los 50. No fue un golpe de suerte: fue interés compuesto trabajando décadas. Síguenos: mañana, otra cifra que no viste.",
+ "caption_fb": "Buffett hizo su fortuna después de los 50. A los 52 años, Warren Buffett tenía unos 250 millones de dólares. A los 90, unos 82.400 millones. Más del 99% de su fortuna llegó después de los 50. No fue un golpe de suerte: fue interés compuesto trabajando décadas. ¿Te lo imaginabas? Sí o no, te leemos. Síguenos: mañana, otra cifra que no viste.",
+ "pregunta": "¿Te lo imaginabas? Sí o no.",
+ "primer_comentario": "¿Te lo imaginabas? Sí o no. 👁️ Mañana, otra cifra que no viste.",
+ "portada_titulo": [
+  {
+   "texto": "BUFFETT",
+   "color": "blanco"
+  },
+  {
+   "texto": "DESPUÉS",
+   "color": "ambar"
+  },
+  {
+   "texto": "DE",
+   "color": "blanco"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Forbes Middle East",
+   "url": "https://analytics.forbesmiddleeast.com/money/banking-finance/warren-buffet-who-turns-90-today-achieved-great-success-after-the-age-of-50"
+  }
+ ],
+ "hashtags": [
+  "#DatoOculto",
+  "#DatosCuriosos",
+  "#SabiasQue",
+  "#Ciencia"
+ ]
+}
