@@ -1,9 +1,4 @@
 {
-  "fe04a746ff1aa5a9:w4iignbka": {
-    "relevant": true,
-    "reason": "Muestra un automóvil destruido por ataques en Kiev, ilustrando los daños materiales mencionados en el contexto de la noticia.",
-    "at": "2026-11-20T07:16:05.432Z"
-  },
   "64448bfc1230e231:79gtd0prw": {
     "relevant": true,
     "reason": "Muestra edificios destruidos y escombros en Kiev tras un ataque con misiles y drones rusos.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra el parqué de la Bolsa española (BME) y un calendario que marca el último día del año, lo cual ilustra adecuadamente el cierre anual del IBEX 35.",
     "at": "2026-12-31T23:11:42.863Z"
+  },
+  "c14bba7f9fdd80a7:cgvinopo5": {
+    "relevant": true,
+    "reason": "La imagen muestra a Miguel Díaz-Canel (presidente de Cuba) y a un representante de Estados Unidos, los dos actores principales implicados en el diálogo bilateral que menciona el ti",
+    "at": "2027-01-01T00:07:20.531Z"
   }
 }
