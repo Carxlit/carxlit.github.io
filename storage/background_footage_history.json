@@ -179,5 +179,16 @@
     "license": "Dominio público (gobierno de EE. UU.)",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mapping_Snow_Drought_in_the_Pacific_Northwest_(SVS5671_-_WaterVapor).webm",
     "query": "drought"
+  },
+  {
+    "key": "wikimedia:195330061",
+    "newsId": "9ittmwdqd",
+    "usedAt": "2027-01-01T05:03:38.306Z",
+    "provider": "wikimedia",
+    "title": "215th Military Police Detachment conducts joint patrol with German Military Police (987175)",
+    "author": "U.S. Army 107MPAD by Spc. Brandi Frizzell",
+    "license": "Dominio público (gobierno de EE. UU.)",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:215th_Military_Police_Detachment_conducts_joint_patrol_with_German_Military_Police_(987175).webm",
+    "query": "police patrol"
   }
 ]
