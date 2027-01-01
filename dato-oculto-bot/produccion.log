@@ -115,3 +115,12 @@
 2026-12-31T21:08:04-05:00 IG contenedor no rescatable intento 4: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
 2026-12-31T21:10:36-05:00 IG subida intento 5 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
 2026-12-31T21:12:39-05:00 IG contenedor no rescatable intento 5: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
+2027-01-01T02:31:25-05:00 GLM glm-4.7-flash cifra no permitida [1799.0]: descartado
+2027-01-01T02:31:26-05:00 GLM glm-4.7-flash sin respuesta: {'error_http': 429, 'body': '{"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}'}
+2027-01-01T02:31:54-05:00 GLM glm-4.5-flash guion rechazado: falta cierre Síguenos
+2027-01-01T02:32:20-05:00 GLM glm-4.5-flash guion rechazado: falta cierre Síguenos
+2027-01-01T02:32:20-05:00 fallback banco guion 14
+2027-01-01T02:35:50-05:00 producido 2027-01-01-1930-star-wars-y-la-guillotina modelo=banco-verificado dur=44.1s
+2027-01-01T02:37:20-05:00 IG subida intento 1 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
+2027-01-01T02:39:23-05:00 IG contenedor no rescatable intento 1: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
+2027-01-01T02:40:42-05:00 publicado 2027-01-01-1930-star-wars-y-la-guillotina {"instagram": "https://www.instagram.com/reel/DhpSWjXMzMH/", "facebook": "https://www.facebook.com/reel/1514676118400634/"}

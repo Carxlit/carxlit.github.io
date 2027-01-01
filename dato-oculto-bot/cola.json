@@ -516,6 +516,38 @@
    },
    "enlaces": {},
    "progreso_graph": {}
+  },
+  {
+   "id": "2027-01-01-1930-star-wars-y-la-guillotina",
+   "fecha": "2027-01-01",
+   "hora_bogota": "19:30",
+   "estado": "published",
+   "titulo": "Star Wars y la guillotina",
+   "categoria": "Historia",
+   "guion_numero": 14,
+   "cifra_heroe": "1977",
+   "duracion_s": 44.1,
+   "modelo": "banco-verificado",
+   "huella": "c396e11e99e9bd03",
+   "archivos": {
+    "video": "salida/2027-01-01-1930-star-wars-y-la-guillotina/video.mp4",
+    "portada": "salida/2027-01-01-1930-star-wars-y-la-guillotina/portada.jpg",
+    "caption_ig_publicar": "salida/2027-01-01-1930-star-wars-y-la-guillotina/caption-ig-publicar.txt",
+    "caption_fb_publicar": "salida/2027-01-01-1930-star-wars-y-la-guillotina/caption-fb-publicar.txt",
+    "primer_comentario_fb_publicar": "salida/2027-01-01-1930-star-wars-y-la-guillotina/primer-comentario-fb-publicar.txt",
+    "registro_derechos": "salida/2027-01-01-1930-star-wars-y-la-guillotina/registro-derechos.md"
+   },
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DhpSWjXMzMH/",
+    "facebook": "https://www.facebook.com/reel/1514676118400634/"
+   },
+   "progreso_graph": {
+    "ig_container": "18119941486992777",
+    "ig_media_id": "18513872536102976",
+    "ig_comentario": "",
+    "fb_video_id": "1514676118400634"
+   },
+   "fecha_publicada": "2027-01-01"
   }
  ]
 }

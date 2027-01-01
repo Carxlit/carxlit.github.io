@@ -1,0 +1,374 @@
+{
+ "id": "2027-01-01-1930-star-wars-y-la-guillotina",
+ "titulo": "Star Wars y la guillotina",
+ "tema": "star wars y la guillotina",
+ "categoria": "Historia",
+ "guion_numero": 14,
+ "cifra_heroe": "1977",
+ "horario_bogota": "19:30",
+ "escenas": [
+  {
+   "narracion": "Star Wars y guillotina compartieron año.",
+   "cortes": [
+    {
+     "broll_query": "guillotine museum",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "STAR",
+       "color": "ambar"
+      },
+      {
+       "texto": "WARS",
+       "color": "blanco"
+      }
+     ],
+     "cifra": "1977"
+    },
+    {
+     "broll_query": "cinema film",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "STAR",
+       "color": "ambar"
+      },
+      {
+       "texto": "WARS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1977.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Star Wars se estrenó en mayo de 1977.",
+   "cortes": [
+    {
+     "broll_query": "Paris history",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "STAR",
+       "color": "ambar"
+      },
+      {
+       "texto": "WARS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1977.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "guillotine museum",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "STAR",
+       "color": "ambar"
+      },
+      {
+       "texto": "WARS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1977.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "En septiembre de ese mismo año, Francia hizo su última ejecución con guillotina.",
+   "cortes": [
+    {
+     "broll_query": "cinema film",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "STAR",
+       "color": "ambar"
+      },
+      {
+       "texto": "WARS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1977.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "Paris history",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "STAR",
+       "color": "ambar"
+      },
+      {
+       "texto": "WARS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    }
+   ]
+  },
+  {
+   "narracion": "La asocias con la Revolución francesa, pero siguió cortando cabezas legalmente hasta la era de las naves espaciales.",
+   "cortes": [
+    {
+     "broll_query": "guillotine museum",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "STAR",
+       "color": "ambar"
+      },
+      {
+       "texto": "WARS",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    },
+    {
+     "broll_query": "cinema film",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "STAR",
+       "color": "ambar"
+      },
+      {
+       "texto": "WARS",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Detente un segundo y piensa en lo que esa cifra significa para ti, en tu vida de todos los días.",
+   "cortes": [
+    {
+     "broll_query": "Paris history",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "guillotine museum",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1977.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "No es un truco de pantalla ni una exageración: es un dato verificado que casi nadie se detiene a mirar.",
+   "cortes": [
+    {
+     "broll_query": "cinema film",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1977.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "Paris history",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "La próxima vez que lo veas, ya no va a parecerte un número más entre tantos otros números sueltos.",
+   "cortes": [
+    {
+     "broll_query": "guillotine museum",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "cinema film",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Síguenos: mañana, otra cifra que no viste.",
+   "cortes": [
+    {
+     "broll_query": "Paris history",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "guillotine museum",
+     "chart": "cierre",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption_ig": "Star Wars y guillotina compartieron año. Star Wars se estrenó en mayo de 1977. En septiembre de ese mismo año, Francia hizo su última ejecución con guillotina. La asocias con la Revolución francesa, pero siguió cortando cabezas legalmente hasta la era de las naves espaciales. Síguenos: mañana, otra cifra que no viste.",
+ "caption_fb": "Star Wars y guillotina compartieron año. Star Wars se estrenó en mayo de 1977. En septiembre de ese mismo año, Francia hizo su última ejecución con guillotina. La asocias con la Revolución francesa, pero siguió cortando cabezas legalmente hasta la era de las naves espaciales. ¿Te lo imaginabas? Sí o no, te leemos. Síguenos: mañana, otra cifra que no viste.",
+ "pregunta": "¿Te lo imaginabas? Sí o no.",
+ "primer_comentario": "¿Te lo imaginabas? Sí o no. 👁️ Mañana, otra cifra que no viste.",
+ "portada_titulo": [
+  {
+   "texto": "STAR",
+   "color": "blanco"
+  },
+  {
+   "texto": "WARS",
+   "color": "ambar"
+  },
+  {
+   "texto": "Y",
+   "color": "blanco"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "La Nación",
+   "url": "https://www.lanacion.com.ar/lifestyle/en-las-redes/star-wars-en-la-epoca-de-la-guillotina-y-otros-ocho-datos-historicos-que-te-pueden-parecer-mentira-nid27042024/"
+  }
+ ],
+ "hashtags": [
+  "#DatoOculto",
+  "#DatosCuriosos",
+  "#SabiasQue",
+  "#Ciencia"
+ ]
+}
