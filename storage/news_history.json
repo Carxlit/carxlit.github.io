@@ -707,9 +707,33 @@
     "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
     "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
     "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-de-cuba-miguel-diaz-canel-plantea-tratar-contradicciones-con-ee-uu-tras-ataque-a-la-habana-dialogo-respetuoso-serio-y-responsable-3613084",
-    "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
+    "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+    "https://www.infobae.com/peru/2027/01/01/pucallpa-ucayali-registra-un-sismo-de-magnitud-48/"
   ],
   "processedSignatures": [
+    {
+      "title": "SISMO DE MAGNITUD 4.8 SACUDE LA REGIÓN DE PUCALLPA EN PERÚ",
+      "normalizedTokens": [
+        "sismo",
+        "magnitud",
+        "sacude",
+        "region",
+        "pucallpa",
+        "peru"
+      ],
+      "date": "2027-01-01T02:21:55.824Z"
+    },
+    {
+      "title": "Pucallpa, Ucayali, registra un sismo de magnitud 4.8",
+      "normalizedTokens": [
+        "pucallpa",
+        "ucayali",
+        "registra",
+        "sismo",
+        "magnitud"
+      ],
+      "date": "2027-01-01T02:21:55.821Z"
+    },
     {
       "title": "RUSIA Y UCRANIA INTERCAMBIAN 700 PRISIONEROS EN TREGUA NAVIDEÑA",
       "normalizedTokens": [
@@ -7562,31 +7586,6 @@
         "colombia"
       ],
       "date": "2026-12-11T05:16:48.953Z"
-    },
-    {
-      "title": "MURIÓ DON MCLEAN CREADOR DE AMERICAN PIE A LOS 81",
-      "normalizedTokens": [
-        "murio",
-        "don",
-        "mclean",
-        "creador",
-        "american",
-        "pie"
-      ],
-      "date": "2026-12-11T05:01:41.126Z"
-    },
-    {
-      "title": "'American Pie' singer-songwriter Don McLean dies at 81",
-      "normalizedTokens": [
-        "american",
-        "pie",
-        "singer",
-        "songwriter",
-        "don",
-        "mclean",
-        "dies"
-      ],
-      "date": "2026-12-11T05:01:41.124Z"
     }
   ]
 }

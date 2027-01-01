@@ -1,9 +1,4 @@
 {
-  "751b8f6711b5505e:8cihjruvr": {
-    "relevant": true,
-    "reason": "Muestra un contenedor de recogida de ropa y vehículo de Cáritas, una de las principales ONG de reciclaje textil afectadas.",
-    "at": "2026-11-20T11:02:47.096Z"
-  },
   "6bf6e9f74ec52bea:w1hx8ady0": {
     "relevant": true,
     "reason": "la imagen muestra al músico Antonio Carmona, protagonista del titular.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra a personas envueltas en la bandera de Ucrania recibidas por una multitud con retratos de soldados, representando el intercambio de prisioneros.",
     "at": "2027-01-01T01:13:14.881Z"
+  },
+  "be0d5bf9c0906a3a:kuwfb11ay": {
+    "relevant": true,
+    "reason": "Muestra sismógrafos registrando las ondas sísmicas de un terremoto en una pantalla institucional.",
+    "at": "2027-01-01T02:21:51.297Z"
   }
 }

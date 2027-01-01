@@ -1,5 +1,87 @@
 [
   {
+    "slug": "sismo-magnitud-4-8-sacudio-ciudad-19q5",
+    "path": "noticias/sismo-magnitud-4-8-sacudio-ciudad-19q5/",
+    "title": "Un sismo de magnitud 4.8 sacudió la ciudad peruana de Pucallpa a gran profundidad",
+    "headline": "SISMO DE MAGNITUD 4.8 SACUDE LA REGIÓN DE PUCALLPA EN PERÚ",
+    "dek": "El movimiento sísmico registrado en el departamento de Ucayali no provocó víctimas ni pérdidas materiales. El análisis de Punto Ciego revela la permanente postergación de los planes de contingencia en la Amazonía peruana.",
+    "category": "CLIMA",
+    "sourceName": "Infobae América",
+    "image": "img/sismo-magnitud-4-8-sacudio-ciudad-19q5.jpg",
+    "photo": "img/sismo-magnitud-4-8-sacudio-ciudad-19q5-foto.jpg",
+    "publishedAt": "2027-01-01T02:21:55.597Z",
+    "article": {
+      "slug": "sismo-magnitud-4-8-sacudio-ciudad-19q5",
+      "title": "Un sismo de magnitud 4.8 sacudió la ciudad peruana de Pucallpa a gran profundidad",
+      "dek": "El movimiento sísmico registrado en el departamento de Ucayali no provocó víctimas ni pérdidas materiales. El análisis de Punto Ciego revela la permanente postergación de los planes de contingencia en la Amazonía peruana.",
+      "keyFacts": [
+        "El sismo alcanzó una magnitud de 4.8 a 175 kilómetros al este de Pucallpa, en la provincia de Coronel Portillo.",
+        "El movimiento telúrico se originó a 153 kilómetros de profundidad a las 15:52 horas del jueves 31 de diciembre.",
+        "La Red Sísmica Nacional asignó un rango de alerta color amarillo, correspondiente a eventos de entre 4.5 y 6.0 de magnitud.",
+        "Perú se localiza en el Cinturón de Fuego del Pacífico, zona que alberga el 75% de los volcanes y concentra el 80% de la actividad sísmica mundial."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Un movimiento telúrico de magnitud 4.8 fue registrado en el departamento de Ucayali, en el centro oriente del Perú, según los reportes del Centro Sismológico Nacional del Instituto Geofísico del Perú. El evento ocurrió a las 15:52 hora local y tuvo su hipocentro a una profundidad de 153 kilómetros, situándose a 175 kilómetros al Este de la provincia de Coronel Portillo, cerca de la ciudad de Pucallpa.",
+            "Debido al rango de magnitud alcanzado, la Red Sísmica Nacional asignó al sismo una alerta de código amarillo, categoría reservada para eventos sísmicos con magnitudes comprendidas entre los 4.5 y los 6.0 grados. A pesar de haber sido percibido por parte de la población local, el origen profundo del movimiento impidió la aceleración violenta del suelo, evitándose daños a la infraestructura pública, colapsos de viviendas o personas lesionadas en las localidades cercanas."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El territorio peruano se encuentra emplazado sobre el denominado Cinturón de Fuego del Pacífico, un área geológicamente activa que adopta la forma de una herradura a lo largo de 40 mil kilómetros y alberga más de 450 volcanes. Esta zona geográfica concentra cerca del 80% de los terremotos de mayor magnitud a nivel global debido a las dinámicas de tectónica de placas en los bordes continentales.",
+            "En el caso específico de Perú, la corteza continental correspondiente a la placa Sudamericana colisiona frontalmente contra la placa de Nazca. La fricción constante acumulada por esta convergencia genera tensiones tectónicas que son liberadas de manera recurrente mediante sismos de diversa magnitud y profundidad. La historia del país registra precedentes de alta severidad, como el terremoto de Áncash en mayo de 1970 de magnitud 7.9, el cual provocó la muerte de unas 67 mil personas tras un subsecuente alud que sepultó la ciudad de Yungay."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El verdadero punto ciego de este evento no radica en la magnitud reportada, sino en la complacencia institucional que genera el origen profundo de estos sismos en la Amazonía. Al no producir destrozos inmediatos ni pérdidas humanas, la atención política y mediática pasa por alto el hecho de que la selva peruana carece de una red densa de monitoreo y de protocolos de respuesta adaptados a su geografía.",
+            "Las estrategias del Instituto Nacional de Defensa Civil y los recursos del Estado suelen concentrarse de forma prioritaria en la franja costera y en los valles interandinos, donde la densidad poblacional es mayor. Esta distribución asimétrica deja a las provincias amazónicas como Ucayali expuestas a un aislamiento crítico ante un hipotético sismo intraplaca de menor profundidad, en el cual las vías fluviales y los aeródromos locales podrían quedar inoperativos sin capacidad de apoyo exterior en las primeras horas decisivas."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En la coyuntura actual, las autoridades centrales salen favorecidas al no tener que gestionar una crisis logística ni desplegar ayuda de emergencia en zonas de difícil acceso geográfico. La naturaleza profunda del sismo actuó como un amortiguador natural que disipó la energía telúrica antes de impactar con violencia la superficie.",
+            "Por otro lado, pierden las comunidades locales de la selva y las economías regionales. Al no generarse emergencias inmediatas, las demandas de presupuesto para fortalecer hospitales, mejorar la infraestructura vial y expandir la red de estaciones de aceleración sísmica en el departamento de Ucayali continúan postergadas dentro de la agenda pública nacional."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Corresponde observar el comportamiento de la Red Sísmica Nacional y los informes técnicos que el Instituto Geofísico del Perú emita sobre la deformación cortical en la zona limítrofe entre la Amazonía y los Andes. Asimismo, será determinante fiscalizar la asignación presupuestaria para la gestión del riesgo de desastres en los gobiernos regionales selváticos.",
+            "La frecuencia de eventos telúricos intermedios y profundos en la Amazonía servirá como indicador para determinar si los organismos públicos adoptan medidas preventivas reales o si mantendrán el esquema de respuesta reactiva centrado casi exclusivamente en la costa del Pacífico."
+          ]
+        }
+      ],
+      "tags": [
+        "Sismo",
+        "Perú",
+        "Ucayali",
+        "Pucallpa",
+        "Geofísica",
+        "Desastres Naturales"
+      ],
+      "sources": [
+        {
+          "name": "Infobae América",
+          "title": "Pucallpa, Ucayali, registra un sismo de magnitud 4.8",
+          "url": "https://www.infobae.com/peru/2027/01/01/pucallpa-ucayali-registra-un-sismo-de-magnitud-48/"
+        },
+        {
+          "name": "Facebook",
+          "title": "🔴🔵 Temblor en Pucallpa. De acuerdo con el Instituto Geofísico del Perú (IGP), un sismo de magnitud 4.8 ocurrió en Ucayali al promediar las 20:52 horas de este jueves, 31 de diciembre. El movimiento telúrico fue registrado a 175 km al este de Pucallpa, Coronel Portillo – Ucayali.\n\n🌐Más información en: https://www.exitosanoticias.pe",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYXQyWG41Yl80SlhHcXNQR0M1U3Mxc3hDUjJCbUxiV3psWmFxNVYtMjY4X2VMZE5NSkJ0anAyZzRURU94aTkwejlicmwybGQxbXIxcTlXbHAyS1FHYV9Yal9JZUxtcmh4Y3I1cEVJTVJyWldVN0FlblBDRl9aYVl0cDdFZ090TjhEZ3VDUWhJNDZOaUNZZTRSZFdlZU5jODdmdS1BMW5PR0xtaTlZU2NKZ21JNUE4RmFlS3JNRW5UdFRoQ2RGZTFJQkVjU21pcENzbDhDZHMzWEhVSU8ySUIyWks4VllrZ1NqZkVn?oc=5"
+        }
+      ],
+      "wordCount": 665
+    },
+    "blindSpot": "La cobertura mediática suele ignorar los eventos sísmicos amazónicos debido a su escaso impacto inmediato cuando ocurren a gran profundidad. Sin embargo, este aparente silencio invisibiliza la persistente falta de planes de contingencia e infraestructura sísmica adaptada a las particularidades logísticas de la selva peruana."
+  },
+  {
     "slug": "rusia-ucrania-intercambian-700-prisioneros-guerra-ex29",
     "path": "noticias/rusia-ucrania-intercambian-700-prisioneros-guerra-ex29/",
     "title": "Rusia y Ucrania intercambian 700 prisioneros de guerra en el inicio de la tregua",
