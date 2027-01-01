@@ -190,5 +190,16 @@
     "license": "Dominio público (gobierno de EE. UU.)",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:215th_Military_Police_Detachment_conducts_joint_patrol_with_German_Military_Police_(987175).webm",
     "query": "police patrol"
+  },
+  {
+    "key": "wikimedia:174074367",
+    "newsId": "s8vrocxgv",
+    "usedAt": "2027-01-01T05:18:42.088Z",
+    "provider": "wikimedia",
+    "title": "U.S. Army AH-64E Apache Guardian Launching a SPIKE NLOS Missile",
+    "author": "Sgt. Jamie Robinson",
+    "license": "Dominio público (gobierno de EE. UU.)",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:U.S._Army_AH-64E_Apache_Guardian_Launching_a_SPIKE_NLOS_Missile.webm",
+    "query": "missile launch"
   }
 ]
