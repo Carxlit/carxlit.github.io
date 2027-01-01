@@ -1,5 +1,86 @@
 [
   {
+    "slug": "dos-soldados-muertos-cuatro-heridos-ataques-r29e",
+    "path": "noticias/dos-soldados-muertos-cuatro-heridos-ataques-r29e/",
+    "title": "Dos soldados muertos y cuatro heridos en ataques contra el ejército en Colombia",
+    "headline": "ATENTADOS CONTRA EL EJÉRCITO COLOMBIANO CIERRAN EL AÑO",
+    "dek": "La nación sudamericana cerró el año con una nueva ola de violencia armada que golpeó a tres departamentos, desafiando la estrategia de seguridad del gobierno.",
+    "category": "SEGURIDAD",
+    "sourceName": "Euronews",
+    "image": "img/dos-soldados-muertos-cuatro-heridos-ataques-r29e.jpg",
+    "photo": "img/dos-soldados-muertos-cuatro-heridos-ataques-r29e-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "CD8NU_yoSSc",
+      "title": "3 soldiers killed in Colombia! ELN drones",
+      "channel": "Mundo al Día"
+    },
+    "publishedAt": "2027-01-01T06:17:33.459Z",
+    "article": {
+      "slug": "dos-soldados-muertos-cuatro-heridos-ataques-r29e",
+      "title": "Dos soldados muertos y cuatro heridos en ataques contra el ejército en Colombia",
+      "dek": "La nación sudamericana cerró el año con una nueva ola de violencia armada que golpeó a tres departamentos, desafiando la estrategia de seguridad del gobierno.",
+      "keyFacts": [
+        "Dos soldados muertos y cuatro heridos en tres ataques en Antioquia, Tolima y Norte de Santander.",
+        "El presidente Abelardo de la Espriella atribuyó el ataque en Segovia a disidencias de las FARC vinculadas al Estado Mayor de Bloques y Frentes.",
+        "Se registraron más de 300 ataques con drones entre enero y septiembre de 2026, un 15% más que en todo 2025.",
+        "Los grupos armados organizados cuentan con unos 29 mil miembros, reflejando un aumento del 120% en los últimos cinco años."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Al menos dos miembros del ejército colombiano murieron y otros cuatro resultaron heridos tras una serie de atentados perpetrados en los departamentos de Antioquia, Tolima y Norte de Santander. Los hechos se registraron en las postrimerías de 2026, marcando un repunte en las acciones armadas contra la fuerza pública y la infraestructura regional.",
+            "En el municipio de Segovia, Antioquia, el saldo fatal provino de un atentado directo. En Tolima, las detonaciones causaron daños materiales en viviendas cercanas a una instalación militar, mientras que en Villagarzón, Putumayo, las oficinas de la Fiscalía General de la Nación también sufrieron afectaciones materiales, según confirmaron las autoridades locales."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "El presidente Abelardo de la Espriella responsabilizó de la acción en Antioquia a las disidencias de las antiguas FARC, específicamente al Estado Mayor de Bloques y Frentes, bajo el mando de un cabecilla conocido como Calarcá. Tras asumir el cargo en agosto, el actual mandatario dio por terminada la participación del Estado en los diálogos de la política de 'Paz Total' e impulsó una directriz de mayor firmeza y operaciones militares contra estas estructuras.",
+            "La respuesta institucional no se hizo esperar: el Ejecutivo ordenó intensificar la ofensiva militar en las zonas de influencia de los grupos irregulares. Paralelamente, gobernadores locales como Adriana Magali Matiz, en Tolima, advirtieron sobre el impacto psicológico y material de la violencia en los municipios, exigiendo una presencia estatal más firme que evite la normalización del terror en los territorios."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "Más allá del cruce de declaraciones y las órdenes de operaciones ofensivas, el análisis de los datos revela una transformación cualitativa y cuantitativa de la amenaza. Informes de la Fundación Ideas for Peace compilados por la Comisión Interamericana de Derechos Humanos documentan más de 300 ataques con drones entre enero y septiembre de 2026, lo que representa un incremento del 15% en comparación con todo el año anterior.",
+            "Asimismo, los registros del Ministerio de Defensa indican que las organizaciones armadas ilegales agrupan a unos 29 mil integrantes, considerando combatientes y redes de apoyo, lo que supone un crecimiento del 120% en los últimos cinco años. Esta expansión constante demuestra que la capacidad de reposición y adaptación táctica de estos grupos supera la contención tradicional."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el tablero de poder interno, las estructuras guerrilleras y las disidencias buscan consolidar corredores estratégicos y demostrar capacidad de disuasión ante el viraje punitivo del gobierno. Por su parte, la administración central asume el costo político e institucional de un conflicto que se niega a ceder terreno a pesar de la presión castrense.",
+            "Los civiles en las zonas periféricas continúan absorbiendo el costo humanitario más alto, atrapados entre la disputa territorial de los actores armados y una estrategia estatal que prioriza la confrontación militar directa sobre el control integral del espacio público."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Los indicadores clave a seguir incluyen la evolución en el uso de tecnología militar no convencional, como los drones artillados por parte de los grupos ilegales, y la sostenibilidad financiera y logística de las Fuerzas Armadas en múltiples frentes simultáneos. También será determinante medir el impacto real de la suspensión de los diálogos en las tasas de violencia urbana y rural durante el primer trimestre de 2027."
+          ]
+        }
+      ],
+      "tags": [
+        "Colombia",
+        "Ejército",
+        "Seguridad",
+        "FARC",
+        "Conflicto Armado"
+      ],
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Two soldiers killed as Colombia ends 2026 with attacks on army",
+          "url": "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army"
+        }
+      ],
+      "wordCount": 547
+    },
+    "blindSpot": "Mientras el gobierno de Abelardo de la Espriella prioriza la ofensiva militar tras romper los diálogos de 'Paz Total', la escalada incluye más de 300 ataques con drones en 2026 y un crecimiento del 120% en las estructuras armadas en cinco años, revelando una expansión táctica que va más allá de un simple coletazo de violencia."
+  },
+  {
     "slug": "menos-60-muertos-deja-masiva-avalancha-tov0",
     "path": "noticias/menos-60-muertos-deja-masiva-avalancha-tov0/",
     "title": "Al menos 60 muertos deja una masiva avalancha en una remota aldea de Caxmire",

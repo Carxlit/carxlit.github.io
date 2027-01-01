@@ -711,9 +711,36 @@
     "https://www.infobae.com/peru/2027/01/01/pucallpa-ucayali-registra-un-sismo-de-magnitud-48/",
     "https://www.dw.com/es/fuerte-explosión-de-hoguera-de-año-nuevo-en-francia-deja-20-heridos/a-80329520?maca=spa-rss-sp-all-1122-rdf",
     "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
-    "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army"
   ],
   "processedSignatures": [
+    {
+      "title": "ATENTADOS CONTRA EL EJÉRCITO COLOMBIANO CIERRAN EL AÑO",
+      "normalizedTokens": [
+        "atentados",
+        "ejercito",
+        "colombiano",
+        "cierran",
+        "ano"
+      ],
+      "date": "2027-01-01T06:17:33.663Z"
+    },
+    {
+      "title": "Two soldiers killed as Colombia ends 2026 with attacks on army",
+      "normalizedTokens": [
+        "two",
+        "soldiers",
+        "killed",
+        "colombia",
+        "ends",
+        "2026",
+        "with",
+        "attacks",
+        "army"
+      ],
+      "date": "2027-01-01T06:17:33.661Z"
+    },
     {
       "title": "ALUD EN CAXMIRE SEPULTA UNA ALDEA DEJANDO DECENAS DE MUERTOS",
       "normalizedTokens": [
@@ -7561,33 +7588,6 @@
         "ano"
       ],
       "date": "2026-12-11T12:28:28.770Z"
-    },
-    {
-      "title": "MILEI PROMULGA LA REFORMA DEL BANCO CENTRAL ARGENTINO",
-      "normalizedTokens": [
-        "milei",
-        "promulga",
-        "reforma",
-        "banco",
-        "central",
-        "argentino"
-      ],
-      "date": "2026-12-11T11:23:31.154Z"
-    },
-    {
-      "title": "Javier Milei promulga en un acto la reforma del Banco Central de la República Argentina",
-      "normalizedTokens": [
-        "javier",
-        "milei",
-        "promulga",
-        "acto",
-        "reforma",
-        "banco",
-        "central",
-        "republica",
-        "argentina"
-      ],
-      "date": "2026-12-11T11:23:31.151Z"
     }
   ]
 }
