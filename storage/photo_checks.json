@@ -1,9 +1,4 @@
 {
-  "4d2125061a1a18fa:o53lgi1os": {
-    "relevant": false,
-    "reason": "La imagen muestra al presidente español Pedro Sánchez y no tiene relación con Rusia ni Cuba.",
-    "at": "2026-11-20T13:13:40.446Z"
-  },
   "3fde961bef77b0d8:o53lgi1os": {
     "relevant": true,
     "reason": "Muestra el Kremlin y símbolos del gobierno de Rusia, que es el actor principal de la noticia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "muestra a fuerzas de seguridad y patrullaje militar en una zona vinculada al conflicto de Baluchistán.",
     "at": "2027-01-01T05:16:57.078Z"
+  },
+  "b8362122877c175d:145clp8tq": {
+    "relevant": true,
+    "reason": "Muestra una operación de rescate o evacuación con un helicóptero militar en una zona montañosa nevada, lo cual es coherente con el contexto de una avalancha y los trabajos de auxil",
+    "at": "2027-01-01T05:46:24.087Z"
   }
 }

@@ -710,9 +710,36 @@
     "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
     "https://www.infobae.com/peru/2027/01/01/pucallpa-ucayali-registra-un-sismo-de-magnitud-48/",
     "https://www.dw.com/es/fuerte-explosión-de-hoguera-de-año-nuevo-en-francia-deja-20-heridos/a-80329520?maca=spa-rss-sp-all-1122-rdf",
-    "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
+    "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "ALUD EN CAXMIRE SEPULTA UNA ALDEA DEJANDO DECENAS DE MUERTOS",
+      "normalizedTokens": [
+        "alud",
+        "caxmire",
+        "sepulta",
+        "aldea",
+        "dejando",
+        "decenas",
+        "muertos"
+      ],
+      "date": "2027-01-01T05:46:26.865Z"
+    },
+    {
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "normalizedTokens": [
+        "least",
+        "dead",
+        "after",
+        "avalanche",
+        "buries",
+        "kashmir",
+        "village"
+      ],
+      "date": "2027-01-01T05:46:26.863Z"
+    },
     {
       "title": "OFENSIVA BALOCH DEJA DECENAS DE MUERTOS EN BASES MILITARES",
       "normalizedTokens": [
@@ -7561,31 +7588,6 @@
         "argentina"
       ],
       "date": "2026-12-11T11:23:31.151Z"
-    },
-    {
-      "title": "SISMO MODERADO SACUDE EL NORTE DE VENEZUELA Y CARACAS",
-      "normalizedTokens": [
-        "sismo",
-        "moderado",
-        "sacude",
-        "norte",
-        "venezuela",
-        "caracas"
-      ],
-      "date": "2026-12-11T06:01:45.686Z"
-    },
-    {
-      "title": "Sismo de magnitud 4,6 sacude Venezuela, según el Servicio Geológico de EE.UU.",
-      "normalizedTokens": [
-        "sismo",
-        "magnitud",
-        "sacude",
-        "venezuela",
-        "segun",
-        "servicio",
-        "geologico"
-      ],
-      "date": "2026-12-11T06:01:45.685Z"
     }
   ]
 }
