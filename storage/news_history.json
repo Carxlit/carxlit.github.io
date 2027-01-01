@@ -716,6 +716,39 @@
   ],
   "processedSignatures": [
     {
+      "title": "CUBA PLANTEA DIÁLOGO CON ESTADOS UNIDOS TRAS ATAQUE A LA HABANA",
+      "normalizedTokens": [
+        "cuba",
+        "plantea",
+        "dialogo",
+        "estados",
+        "unidos",
+        "ataque",
+        "habana"
+      ],
+      "date": "2027-01-01T11:14:15.330Z"
+    },
+    {
+      "title": "Presidente de Cuba, Miguel Díaz-Canel, plantea tratar 'contradicciones' con EE. UU. tras ataque a La Habana: 'Diálogo respetuoso, serio y responsable'",
+      "normalizedTokens": [
+        "presidente",
+        "cuba",
+        "miguel",
+        "diaz",
+        "canel",
+        "plantea",
+        "tratar",
+        "contradicciones",
+        "ataque",
+        "habana",
+        "dialogo",
+        "respetuoso",
+        "serio",
+        "responsable"
+      ],
+      "date": "2027-01-01T11:14:15.328Z"
+    },
+    {
       "title": "ATENTADOS CONTRA EL EJÉRCITO COLOMBIANO CIERRAN EL AÑO",
       "normalizedTokens": [
         "atentados",
@@ -7557,37 +7590,6 @@
         "expectativas"
       ],
       "date": "2026-12-11T13:29:42.049Z"
-    },
-    {
-      "title": "DARIO AMODEI ES PERSONA DEL AÑO DE TIME TRAS SALIDA A BOLSA RECORD",
-      "normalizedTokens": [
-        "dario",
-        "amodei",
-        "persona",
-        "ano",
-        "time",
-        "salida",
-        "bolsa",
-        "record"
-      ],
-      "date": "2026-12-11T12:28:28.772Z"
-    },
-    {
-      "title": "El hombre que advierte sobre los peligros de la IA también está ayudando a construir su futuro: Time lo eligió Persona del Año",
-      "normalizedTokens": [
-        "hombre",
-        "advierte",
-        "peligros",
-        "tambien",
-        "ayudando",
-        "construir",
-        "futuro",
-        "time",
-        "eligio",
-        "persona",
-        "ano"
-      ],
-      "date": "2026-12-11T12:28:28.770Z"
     }
   ]
 }
