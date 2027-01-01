@@ -212,5 +212,17 @@
     "license": "Dominio público (gobierno de EE. UU.)",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Drought_and_Heatwaves_in_Europe_Lead_to_Visible_Changes_From_Satellites_(CIRA_2026-08-11_-_labels).webm",
     "query": "drought"
+  },
+  {
+    "key": "wikimedia:78940631",
+    "newsId": "2wl30vqbi",
+    "usedAt": "2027-01-01T06:19:19.256Z",
+    "provider": "wikimedia",
+    "title": "USS Montgomery (LCS 8) launches a RIM-116 Rolling Airframe Missile (RAM)",
+    "author": "U.S. Navy",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:USS_Montgomery_(LCS_8)_launches_a_RIM-116_Rolling_Airframe_Missile_(RAM).webm",
+    "query": "missile launch"
   }
 ]
