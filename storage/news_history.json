@@ -722,9 +722,37 @@
     "https://www.thehindu.com/news/international/iran-says-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes/article71882589.ece",
     "https://www.bbc.com/mundo/articles/c6z770l11yexo?at_medium=RSS&at_campaign=rss",
     "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5"
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
+    "https://www.expansion.com/economia/politica/2027/01/02/13-muertos-24-heridos-irak-ataque-eeuu-e-israel-iran.html"
   ],
   "processedSignatures": [
+    {
+      "title": "BOMBARDEOS EN IRAK DEJAN 28 MUERTOS TRAS OFENSIVA CONTRA IRÁN",
+      "normalizedTokens": [
+        "bombardeos",
+        "irak",
+        "dejan",
+        "muertos",
+        "ofensiva",
+        "iran"
+      ],
+      "date": "2027-01-02T12:20:17.574Z"
+    },
+    {
+      "title": "Irak confirma 28 muertos y más de 100 heridos por ataques durante la ofensiva en Irán",
+      "normalizedTokens": [
+        "irak",
+        "confirma",
+        "muertos",
+        "mas",
+        "100",
+        "heridos",
+        "ataques",
+        "ofensiva",
+        "iran"
+      ],
+      "date": "2027-01-02T12:20:17.572Z"
+    },
     {
       "title": "AVALANCHAS EN CACHEMIRA DEJAN 72 MUERTOS Y COMUNIDADES AISLADAS",
       "normalizedTokens": [
@@ -7552,37 +7580,6 @@
         "gobierno"
       ],
       "date": "2026-12-12T14:25:16.679Z"
-    },
-    {
-      "title": "BILL GATES ADVIERTE CIBERATAQUES SEMANALES CON INTELIGENCIA ARTIFICIAL PARA 2027",
-      "normalizedTokens": [
-        "bill",
-        "gates",
-        "advierte",
-        "ciberataques",
-        "semanales",
-        "inteligencia",
-        "artificial",
-        "2027"
-      ],
-      "date": "2026-12-12T13:14:26.323Z"
-    },
-    {
-      "title": "Bill Gates advierte que en 2027 los ciberataques a empresas y organizaciones podrían ocurrir \"cada semana\"",
-      "normalizedTokens": [
-        "bill",
-        "gates",
-        "advierte",
-        "2027",
-        "ciberataques",
-        "empresas",
-        "organizaciones",
-        "podrian",
-        "ocurrir",
-        "cada",
-        "semana"
-      ],
-      "date": "2026-12-12T13:14:26.320Z"
     }
   ]
 }

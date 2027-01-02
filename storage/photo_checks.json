@@ -1,9 +1,4 @@
 {
-  "78630fc0f639da96:0qd2lzyem": {
-    "relevant": true,
-    "reason": "La imagen muestra una protesta en Israel con una pancarta que contrasta la imagen de Yitzhak Rabin con la de Benjamin Netanyahu, vinculando directamente la incitación política actu",
-    "at": "2026-11-21T07:01:44.511Z"
-  },
   "e52fbbd5fea5bf34:46hv7b4hz": {
     "relevant": true,
     "reason": "Muestra un sismógrafo registrando ondas telúricas, lo cual ilustra adecuadamente una noticia sobre un sismo.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "La imagen muestra a rescatistas ucranianos atendiendo un incidente en Ucrania, mientras la noticia trata sobre ataques a las Fuerzas de Movilización Popular en Irak.",
     "at": "2027-01-02T06:46:24.285Z"
+  },
+  "4c698f8b1f15f7da:n69x4saok": {
+    "relevant": true,
+    "reason": "Muestra una gran explosión y humo en un entorno urbano, representando visualmente los bombardeos descritos en el titular.",
+    "at": "2027-01-02T12:20:13.883Z"
   }
 }
