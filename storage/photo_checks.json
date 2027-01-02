@@ -1,9 +1,4 @@
 {
-  "7afc84fef950bcc0:oek6bfyjw": {
-    "relevant": false,
-    "reason": "La imagen muestra un mapa militar de Ucrania en 2026, lo cual no ilustra directamente una propuesta diplomática a Europa o la tensión actual descrita en el titular.",
-    "at": "2026-11-20T18:18:01.596Z"
-  },
   "527195cfa38e5bf6:91pparbb0": {
     "relevant": true,
     "reason": "la ilustración humorística encaja bien con un artículo sobre ofertas anticipadas de Black Friday en tecnología.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra el helicóptero y personal de emergencia respondiendo al incendio forestal en Soacha mencionado en la noticia.",
     "at": "2027-01-02T03:22:41.111Z"
+  },
+  "e20a8e80d6eb4241:korcswoma": {
+    "relevant": true,
+    "reason": "La imagen muestra claramente a Saeed Jalili, el exnegociador nuclear iraní mencionado en el titular.",
+    "at": "2027-01-02T05:01:42.488Z"
   }
 }

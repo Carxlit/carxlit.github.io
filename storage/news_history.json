@@ -718,9 +718,38 @@
     "https://www.abc.es/internacional/cuba-reconoce-fabricaba-drones-defensivos-instalacion-bombardeada-20270101190800-nt.html",
     "https://www.dw.com/es/asciende-a-72-el-número-de-muertos-por-avalanchas-en-cachemira-india/a-80332888?maca=spa-rss-sp-all-1122-rdf",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDY5cXI3cnZIcUdKZVd5eEhwWndFdGZPNlF5THAxRkx6aW5SaFRtVF95LTNlcE1jNTI5S1k2MkJaeDNMS1JNTkF3T1c0SE4wM3NVdVlRYldTRnZ2OUM2YzJPdmI1UHFoY0tyUWdzb0pZUDB0d2xsRy1kamFEQjZLNjM1bmMzTTYtN3liUFFnVngwa2s?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaFo1dmk0NTFmZXc1RWhxZUI0cVRNSjE5RmxVbVVySHY4NUlSdy1EZ3dobXl6aFpKMjYxcnV5QnVEM3p6MWV6M1RVZXVEa09fTEVWR29uR2dJYjNpMDJScElqaEN5UTdyOFpjQ1ByYVJfdElLUW15NEUwWGtHd21jR0lOSUdLYmFBTGpQWXg0MFBmR1RYYWExNDZVMFV2MExpUnhmcGJ1cFdhRUNRdmdNQUFMU1BEZw?oc=5"
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaFo1dmk0NTFmZXc1RWhxZUI0cVRNSjE5RmxVbVVySHY4NUlSdy1EZ3dobXl6aFpKMjYxcnV5QnVEM3p6MWV6M1RVZXVEa09fTEVWR29uR2dJYjNpMDJScElqaEN5UTdyOFpjQ1ByYVJfdElLUW15NEUwWGtHd21jR0lOSUdLYmFBTGpQWXg0MFBmR1RYYWExNDZVMFV2MExpUnhmcGJ1cFdhRUNRdmdNQUFMU1BEZw?oc=5",
+    "https://www.thehindu.com/news/international/iran-says-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes/article71882589.ece"
   ],
   "processedSignatures": [
+    {
+      "title": "ESTADOS UNIDOS E ISRAEL MATAN A EXNEGOCIADOR NUCLEAR IRANÍ",
+      "normalizedTokens": [
+        "estados",
+        "unidos",
+        "israel",
+        "matan",
+        "exnegociador",
+        "nuclear",
+        "irani"
+      ],
+      "date": "2027-01-02T05:01:45.594Z"
+    },
+    {
+      "title": "Iran says ex-nuclear negotiator Saeed Jalili killed in U.S.-Israel strikes",
+      "normalizedTokens": [
+        "iran",
+        "says",
+        "nuclear",
+        "negotiator",
+        "saeed",
+        "jalili",
+        "killed",
+        "israel",
+        "strikes"
+      ],
+      "date": "2027-01-02T05:01:45.592Z"
+    },
     {
       "title": "INCENDIO FORESTAL EN SOACHA IMPACTA LA CALIDAD DEL AIRE EN BOGOTÁ",
       "normalizedTokens": [
@@ -7553,33 +7582,6 @@
         "gaza"
       ],
       "date": "2026-12-12T05:31:48.700Z"
-    },
-    {
-      "title": "ATENTADO NEO NAZI EN MILWAUKEE DEJA UN MUERTO",
-      "normalizedTokens": [
-        "atentado",
-        "neo",
-        "nazi",
-        "milwaukee",
-        "deja",
-        "muerto"
-      ],
-      "date": "2026-12-12T05:17:10.218Z"
-    },
-    {
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "normalizedTokens": [
-        "one",
-        "person",
-        "killed",
-        "targeted",
-        "attack",
-        "muslim",
-        "community",
-        "milwaukee",
-        "mosque"
-      ],
-      "date": "2026-12-12T05:17:10.216Z"
     }
   ]
 }
