@@ -1,9 +1,4 @@
 {
-  "ae722def953bd240:ma9hi4xdu": {
-    "relevant": true,
-    "reason": "La imagen muestra a la policía y fuerzas de seguridad en Polonia, el lugar central de la noticia sobre el impacto de misiles en su territorio.",
-    "at": "2026-11-20T16:56:07.175Z"
-  },
   "cca2570477fa4cf6:oek6bfyjw": {
     "relevant": false,
     "reason": "la imagen muestra destrozos de la guerra en Kiev (Ucrania), por lo que no representa visualmente la propuesta de diálogo diplomático entre Moscú y Europa.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "Muestra personas y equipos de rescate entre escombros y abundante nieve tras una avalancha en una zona montañosa.",
     "at": "2027-01-02T01:13:20.860Z"
+  },
+  "f03e6f27b5e94569:lwbsf9pgd": {
+    "relevant": true,
+    "reason": "La imagen muestra a una persona utilizando un teléfono móvil, lo cual ilustra adecuadamente el uso de tecnologías digitales y aplicaciones de inteligencia artificial mencionadas en",
+    "at": "2027-01-02T02:18:00.175Z"
   }
 }
