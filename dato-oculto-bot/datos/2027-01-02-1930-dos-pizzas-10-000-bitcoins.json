@@ -1,0 +1,434 @@
+{
+ "id": "2027-01-02-1930-dos-pizzas-10-000-bitcoins",
+ "titulo": "Dos pizzas, 10.000 bitcoins",
+ "tema": "dos pizzas, 10.000 bitcoins",
+ "categoria": "Dinero y economía",
+ "guion_numero": 17,
+ "cifra_heroe": "10.000 BTC = US$41",
+ "horario_bogota": "19:30",
+ "escenas": [
+  {
+   "narracion": "Dos pizzas costaron 10.000 bitcoins.",
+   "cortes": [
+    {
+     "broll_query": "bitcoin coin",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "DOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "PIZZAS,",
+       "color": "blanco"
+      }
+     ],
+     "cifra": "10.000 BTC = US$41"
+    },
+    {
+     "broll_query": "pizza oven",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "DOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "PIZZAS,",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 10000.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "El 22 de mayo de 2010, Laszlo Hanyecz pagó 10.000 bitcoins por dos pizzas grandes.",
+   "cortes": [
+    {
+     "broll_query": "cryptocurrency",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "DOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "PIZZAS,",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 10000.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "bitcoin coin",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "DOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "PIZZAS,",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 2010.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 10000.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "En ese momento valían unos 41 dólares.",
+   "cortes": [
+    {
+     "broll_query": "pizza oven",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "DOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "PIZZAS,",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 2010.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 10000.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "cryptocurrency",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "DOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "PIZZAS,",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    }
+   ]
+  },
+  {
+   "narracion": "Fue la primera compra real con bitcoin.",
+   "cortes": [
+    {
+     "broll_query": "bitcoin coin",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "DOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "PIZZAS,",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    },
+    {
+     "broll_query": "pizza oven",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "DOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "PIZZAS,",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Hoy esa pizza es la más cara de la historia, y ni siquiera era buena.",
+   "cortes": [
+    {
+     "broll_query": "cryptocurrency",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "DOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "PIZZAS,",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "bitcoin coin",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "DOS",
+       "color": "ambar"
+      },
+      {
+       "texto": "PIZZAS,",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 2010.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 10000.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Detente un segundo y piensa en lo que esa cifra significa para ti, en tu vida de todos los días.",
+   "cortes": [
+    {
+     "broll_query": "pizza oven",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 2010.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 10000.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "cryptocurrency",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "No es un truco de pantalla ni una exageración: es un dato verificado que casi nadie se detiene a mirar.",
+   "cortes": [
+    {
+     "broll_query": "bitcoin coin",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "pizza oven",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "La próxima vez que lo veas, ya no va a parecerte un número más entre tantos otros números sueltos.",
+   "cortes": [
+    {
+     "broll_query": "cryptocurrency",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "bitcoin coin",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 10000.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Síguenos: mañana, otra cifra que no viste.",
+   "cortes": [
+    {
+     "broll_query": "pizza oven",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "cryptocurrency",
+     "chart": "cierre",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption_ig": "Dos pizzas costaron 10.000 bitcoins. El 22 de mayo de 2010, Laszlo Hanyecz pagó 10.000 bitcoins por dos pizzas grandes. En ese momento valían unos 41 dólares. Fue la primera compra real con bitcoin. Hoy esa pizza es la más cara de la historia, y ni siquiera era buena. Síguenos: mañana, otra cifra que no viste.",
+ "caption_fb": "Dos pizzas costaron 10.000 bitcoins. El 22 de mayo de 2010, Laszlo Hanyecz pagó 10.000 bitcoins por dos pizzas grandes. En ese momento valían unos 41 dólares. Fue la primera compra real con bitcoin. Hoy esa pizza es la más cara de la historia, y ni siquiera era buena. ¿Te lo imaginabas? Sí o no, te leemos. Síguenos: mañana, otra cifra que no viste.",
+ "pregunta": "¿Te lo imaginabas? Sí o no.",
+ "primer_comentario": "¿Te lo imaginabas? Sí o no. 👁️ Mañana, otra cifra que no viste.",
+ "portada_titulo": [
+  {
+   "texto": "DOS",
+   "color": "blanco"
+  },
+  {
+   "texto": "PIZZAS,",
+   "color": "ambar"
+  },
+  {
+   "texto": "10.000",
+   "color": "blanco"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "CriptoNoticias",
+   "url": "https://www.criptonoticias.com/criptopedia/bitcoin-pizza-day-compra-cambio-historia-criptomonedas/"
+  }
+ ],
+ "hashtags": [
+  "#DatoOculto",
+  "#DatosCuriosos",
+  "#SabiasQue",
+  "#Ciencia"
+ ]
+}

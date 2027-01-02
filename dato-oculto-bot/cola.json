@@ -612,6 +612,38 @@
     "fb_video_id": "1658065279822835"
    },
    "fecha_publicada": "2027-01-01"
+  },
+  {
+   "id": "2027-01-02-1930-dos-pizzas-10-000-bitcoins",
+   "fecha": "2027-01-02",
+   "hora_bogota": "19:30",
+   "estado": "published",
+   "titulo": "Dos pizzas, 10.000 bitcoins",
+   "categoria": "Dinero y economía",
+   "guion_numero": 17,
+   "cifra_heroe": "10.000 BTC = US$41",
+   "duracion_s": 47.0,
+   "modelo": "banco-verificado",
+   "huella": "0bd6ba6fbcdd462f",
+   "archivos": {
+    "video": "salida/2027-01-02-1930-dos-pizzas-10-000-bitcoins/video.mp4",
+    "portada": "salida/2027-01-02-1930-dos-pizzas-10-000-bitcoins/portada.jpg",
+    "caption_ig_publicar": "salida/2027-01-02-1930-dos-pizzas-10-000-bitcoins/caption-ig-publicar.txt",
+    "caption_fb_publicar": "salida/2027-01-02-1930-dos-pizzas-10-000-bitcoins/caption-fb-publicar.txt",
+    "primer_comentario_fb_publicar": "salida/2027-01-02-1930-dos-pizzas-10-000-bitcoins/primer-comentario-fb-publicar.txt",
+    "registro_derechos": "salida/2027-01-02-1930-dos-pizzas-10-000-bitcoins/registro-derechos.md"
+   },
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DhrzD5WuVHi/",
+    "facebook": "https://www.facebook.com/reel/1168930256035236/"
+   },
+   "progreso_graph": {
+    "ig_container": "18120185362992777",
+    "ig_media_id": "18438846190149900",
+    "ig_comentario": "",
+    "fb_video_id": "1168930256035236"
+   },
+   "fecha_publicada": "2027-01-02"
   }
  ]
 }
