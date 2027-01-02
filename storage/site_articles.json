@@ -1,5 +1,106 @@
 [
   {
+    "slug": "cuba-admite-produccion-drones-defensivos-planta-gn55",
+    "path": "noticias/cuba-admite-produccion-drones-defensivos-planta-gn55/",
+    "title": "Cuba admite producción de drones defensivos en planta destruida por bombas de Estados Unidos",
+    "headline": "CUBA ADMITE FABRICACIÓN DE DRONES TRAS ATAQUE DE ESTADOS UNIDOS",
+    "dek": "Un mando militar cubano reconoció la fabricación de dispositivos aéreos y navales en La Habana, mientras informes de inteligencia de Estados Unidos descartaban una amenaza real al territorio continental.",
+    "category": "GEOPOLÍTICA",
+    "sourceName": "ABC Internacional",
+    "image": "img/cuba-admite-produccion-drones-defensivos-planta-gn55.jpg",
+    "photo": "img/cuba-admite-produccion-drones-defensivos-planta-gn55-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "VAiUpz9ltdw",
+      "title": "Cuba admite haber estado fabricando drones en el sitio bombardeado por EEUU",
+      "channel": "Telemundo 51 Miami"
+    },
+    "publishedAt": "2027-01-02T00:07:35.857Z",
+    "article": {
+      "slug": "cuba-admite-produccion-drones-defensivos-planta-gn55",
+      "title": "Cuba admite producción de drones defensivos en planta destruida por bombas de Estados Unidos",
+      "dek": "Un mando militar cubano reconoció la fabricación de dispositivos aéreos y navales en La Habana, mientras informes de inteligencia de Estados Unidos descartaban una amenaza real al territorio continental.",
+      "keyFacts": [
+        "El ataque estadounidense del lunes contra la Empresa Militar Industrial Granma representa la primera ofensiva directa contra Cuba desde 1961.",
+        "El capitán Lázaro Hernández Gómez confirmó la presencia de entre veinte y treinta drones aéreos y cerca de cincuenta navales en las instalaciones.",
+        "La Casa Blanca afirmó que los aviones de combate lanzaron treinta y dos bombas, mientras fuentes militares cubanas aseguraron haber contabilizado dieciséis impactos.",
+        "Informes de la CIA revelados por cadenas internacionales determinaron que los aparatos no poseían capacidad para alcanzar el territorio de Estados Unidos."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasó",
+          "paragraphs": [
+            "Un oficial del ejército cubano confirmó este viernes que la planta industrial situada en el barrio Casablanca de La Habana fabricaba drones aéreos y navales destinados a la defensa nacional. La revelación ocurrió durante una visita guiada para medios internacionales organizada cuatro días después de que la aviación de Estados Unidos bombardeara el complejo industrial en una operación sin precedentes desde 1961.",
+            "El director de la fábrica, el capitán Lázaro Hernández Gómez, detalló que en el lugar se encontraban entre veinte y treinta unidades de drones aéreos y aproximadamente cincuenta de carácter naval. Entre los escombros de los depósitos destruidos aún se aprecian restos de maquinaria industrial y electrodomésticos que también se ensamblaban en el recinto."
+          ]
+        },
+        {
+          "heading": "El contexto",
+          "paragraphs": [
+            "Para justificar el bombardeo, la administración de Donald Trump sostuvo que Cuba desarrollaba un programa armamentístico con capacidad de proyectarse hasta el territorio estadounidense. Los mandos militares norteamericanos aseguraron haber empleado treinta y dos bombas en la incursión, una cifra que difiere de los dieciséis impactos reportados por las autoridades cubanas en el terreno.",
+            "Durante el recorrido oficial, los representantes de la isla negaron la existencia de instalaciones subterráneas o actividades clandestinas complejas, señalando que la planta operaba a cielo abierto y había recibido múltiples visitas de inspección previas sin que se levantaran alertas de seguridad de carácter ofensivo."
+          ]
+        },
+        {
+          "heading": "El punto ciego",
+          "paragraphs": [
+            "El aspecto central que los comunicados oficiales minimizaron radica en las conclusiones emitidas por los servicios de inteligencia de la CIA, difundidas por medios como CNN y CBS. Dichos informes internos determinaron que los vehículos no tripulados ensamblados en La Habana carecían de la autonomía y el alcance técnico necesarios para representar un peligro militar directo para el territorio continental estadounidense.",
+            "Esta discrepancia técnica deja al descubierto que la magnitud de la respuesta militar estadounidense obedeció a una lógica de disuasión política y endurecimiento de la doctrina exterior más que a una vulnerabilidad táctica inminente derivada del modesto inventario de drones defensivos de la isla."
+          ]
+        },
+        {
+          "heading": "Quién gana y quién pierde",
+          "paragraphs": [
+            "En el tablero geopolítico, la administración estadounidense impone un nuevo estándar de acción directa en el Caribe, rompiendo una moratoria de facto de más de seis décadas respecto al uso de la fuerza militar en suelo cubano. Washington capitaliza la demostración de poder para disuadir cualquier cooperación tecnológica futura entre La Habana y potencias rivales.",
+            "Por su parte, el Estado cubano sufre un golpe crítico en su infraestructura militar industrial y en su capacidad de disuasión asimétrica, quedando expuesto a una vulnerabilidad operacional severa frente al poderío aéreo estadounidense sin contar con los recursos económicos para un reemplazo inmediato."
+          ]
+        },
+        {
+          "heading": "Qué vigilar",
+          "paragraphs": [
+            "Resulta imperativo observar las reacciones diplomáticas de los aliados tradicionales de Cuba en América Latina y Europa, así como el tono de las futuras comunicaciones del Departamento de Estado sobre la ampliación de operaciones en la región. Asimismo, la respuesta interna del aparato militar cubano marcará el ritmo de la reconstrucción de sus capacidades defensivas básicas."
+          ]
+        }
+      ],
+      "tags": [
+        "Geopolítica",
+        "Cuba",
+        "Estados Unidos",
+        "Defensa",
+        "Inteligencia"
+      ],
+      "sources": [
+        {
+          "name": "ABC Internacional",
+          "title": "Cuba reconoce que fabricaba drones «defensivos» en la instalación bombardeada por EE.UU.",
+          "url": "https://www.abc.es/internacional/cuba-reconoce-fabricaba-drones-defensivos-instalacion-bombardeada-20270101190800-nt.html"
+        },
+        {
+          "name": "Yahoo",
+          "title": "Cuba reconoce programa de drones defensivos pero niega amenaza a EEUU",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONTdpYVVlWHNJbExRZ0lBdFo4SHdRVTRmcWVGaFhpZ2lWNWdjemFKRmpwLWE5eXdoaXdNSDJhSG1WOGNMTThtQThuTmx2NHVWSnRZbS1fMHkyQ0FZSWxLNUZtdG41dHpNeTBZUXd5OWlFYW1NMnFvRy1sdDc1TkNCNDZNOXNBZkpt?oc=5"
+        },
+        {
+          "name": "Univision",
+          "title": "Cuba reconoce programa de drones defensivos, pero niega amenaza a Estados Unidos",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZzNvLXJPbzlhTnhDX09adGl6NF9aWWl2Z25ieXZobVF6MXF4aW9FU2JMN2M4bDVZV1A4bl9nZUFJVUJrY2FsaUZLbVdicmFuc1hlcnc4eDgwTHJqSWo3LWFKN2I2cW1QYU1ZZTJNQ2U4dmd0bnV6MmllSkc3OTd6c2lXSVFiaFpUR0djSy12NGM0ZWpxQS1rSHBSTzhjUmVxVFJNaEs1VUdWQmJESDhGR0RLUVNlbVhRTHJ4NGo2SERoX0RZY2RobA?oc=5"
+        },
+        {
+          "name": "DW.com",
+          "title": "Cuba reconoce que el edificio bombardeado por EE. UU. fabricaba drones defensivos",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHpCeTAzd0NhTXNOamk0Y3JKQlMtUE5obHNYbTdNVDg2NUZNX3k2YUpuZjhrbTA5TWRGRUhXQnp5ZkNjMzhwUTZ3Z0prYmNsYkFnS3JaaG51am1Wdl9rQWZzTDNPNjVnTkZXLWozYUt4aVJ6T29xbWNGbW8wM3RzMHlKUmJ6T0FfeUU4bnVJLW1tYkRfQm84SElUTFRISHVaVk13X1ZSSTXSAagBQVVfeXFMT3VsZUNfVGp0dEROS3dHRVJhMXdkbzRnVGxpdXRVLXZaczNfbWc0TDFmUkVXOE5jVWxKZHNZdy1fSHhLSTNQWl9vS0xZbnNQb0RLMXhMOS1GbGRteHdzRnZmXzAtaTdoT2VaaExJRWx0T0pNaDhwR3BGQUJKZmtrUHB4VkxOTUtSNnY0bGJFdGdmSjRNdlFkVl9VbmlhVDE1c0dyYjRVTGR2?oc=5"
+        },
+        {
+          "name": "El Nacional",
+          "title": "Cuba reconoce que fabricaba drones \"defensivos\" en instalación bombardeada por EE UU",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZElTd0ZsbUtTUWphRHpwSmppSERTdDdaQWhOZXBhb2dMVndjaThiVWpzRndMVUJJVmhEZWxSZjkwRVcwLTdxODBEVXZyR1lHQ014RGJiVG4xU1NtSEhBY3FMZ2h5dnFqd1BFMm50SDVEQ2RwRlJKWmFiQ1BUVVFlSDZwc25WTnQxZjlmTXpic1F0RmNXeWhNZHhNLXVIdVdtYlRsYzJBTXNWLWxqUWdFVHROQXR1QXFvcHc?oc=5"
+        }
+      ],
+      "wordCount": 504
+    },
+    "blindSpot": "Mientras Washington justificó la ofensiva señalando un supuesto peligro existencial, los informes internos de la CIA descartaron que dichos dispositivos tuvieran alcance hacia territorio estadounidense. La contradicción expone el uso de una amenaza sobredimensionada para redibujar las líneas rojas en el Caribe."
+  },
+  {
     "slug": "bombardeo-militar-guajira-deja-29-presuntos-r1pi",
     "path": "noticias/bombardeo-militar-guajira-deja-29-presuntos-r1pi/",
     "title": "Un bombardeo militar en La Guajira deja 29 presuntos paramilitares muertos",

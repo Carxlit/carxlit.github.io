@@ -1,9 +1,4 @@
 {
-  "9e787fc5ea261394:w13ud3aeo": {
-    "relevant": true,
-    "reason": "Ilustra la ruptura social y la eliminación masiva de contactos mediante una retícula de fotos de personas tachadas con cruces rojas.",
-    "at": "2026-11-20T15:08:51.562Z"
-  },
   "5b22f4f62a73e654:ma9hi4xdu": {
     "relevant": false,
     "reason": "La imagen muestra el lanzamiento de un misil balístico táctico estadounidense (ATACMS) desde un lanzador HIMARS, lo cual no corresponde a los misiles rusos Kh-101 mencionados en la",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "La imagen muestra a un alto funcionario del gobierno colombiano (en este caso, un ministro o figura oficial con la banda presidencial), lo cual representa adecuadamente al gobierno",
     "at": "2027-01-01T23:05:22.381Z"
+  },
+  "7b3c2b46bf94054b:u1isnytt5": {
+    "relevant": true,
+    "reason": "La imagen muestra un dron expuesto en el lugar del supuesto ataque, relacionándose directamente con la fabricación y el bombardeo mencionado en el titular.",
+    "at": "2027-01-02T00:07:32.207Z"
   }
 }

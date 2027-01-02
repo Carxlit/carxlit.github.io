@@ -714,9 +714,36 @@
     "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
     "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army",
     "https://cincodias.elpais.com/companias/2027-01-01/europa-dice-adios-a-las-importaciones-de-gas-natural-licuado-procedentes-de-rusia.html",
-    "https://www.abc.es/internacional/mueren-presuntos-paramilitares-acsn-bombardeo-gobierno-colombiano-20270101200915-nt.html"
+    "https://www.abc.es/internacional/mueren-presuntos-paramilitares-acsn-bombardeo-gobierno-colombiano-20270101200915-nt.html",
+    "https://www.abc.es/internacional/cuba-reconoce-fabricaba-drones-defensivos-instalacion-bombardeada-20270101190800-nt.html"
   ],
   "processedSignatures": [
+    {
+      "title": "CUBA ADMITE FABRICACIÓN DE DRONES TRAS ATAQUE DE ESTADOS UNIDOS",
+      "normalizedTokens": [
+        "cuba",
+        "admite",
+        "fabricacion",
+        "drones",
+        "ataque",
+        "estados",
+        "unidos"
+      ],
+      "date": "2027-01-02T00:07:36.151Z"
+    },
+    {
+      "title": "Cuba reconoce que fabricaba drones «defensivos» en la instalación bombardeada por EE.UU.",
+      "normalizedTokens": [
+        "cuba",
+        "reconoce",
+        "fabricaba",
+        "drones",
+        "defensivos",
+        "instalacion",
+        "bombardeada"
+      ],
+      "date": "2027-01-02T00:07:36.149Z"
+    },
     {
       "title": "BOMBARDEO EN COLOMBIA DEJA 29 MUERTOS EN LA GUAJIRA",
       "normalizedTokens": [
@@ -7566,32 +7593,6 @@
         "patrulla"
       ],
       "date": "2026-12-12T01:56:39.887Z"
-    },
-    {
-      "title": "POLONIA RESCATA NUEVE BISONTES EN UN PANTANO HELADO",
-      "normalizedTokens": [
-        "polonia",
-        "rescata",
-        "nueve",
-        "bisontes",
-        "pantano",
-        "helado"
-      ],
-      "date": "2026-12-12T01:03:49.936Z"
-    },
-    {
-      "title": "Rescatan a nueve bisontes europeos que quedaron atrapados en un pantano de Polonia",
-      "normalizedTokens": [
-        "rescatan",
-        "nueve",
-        "bisontes",
-        "europeos",
-        "quedaron",
-        "atrapados",
-        "pantano",
-        "polonia"
-      ],
-      "date": "2026-12-12T01:03:49.934Z"
     }
   ]
 }
