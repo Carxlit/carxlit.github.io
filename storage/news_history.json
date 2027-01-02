@@ -715,9 +715,34 @@
     "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army",
     "https://cincodias.elpais.com/companias/2027-01-01/europa-dice-adios-a-las-importaciones-de-gas-natural-licuado-procedentes-de-rusia.html",
     "https://www.abc.es/internacional/mueren-presuntos-paramilitares-acsn-bombardeo-gobierno-colombiano-20270101200915-nt.html",
-    "https://www.abc.es/internacional/cuba-reconoce-fabricaba-drones-defensivos-instalacion-bombardeada-20270101190800-nt.html"
+    "https://www.abc.es/internacional/cuba-reconoce-fabricaba-drones-defensivos-instalacion-bombardeada-20270101190800-nt.html",
+    "https://www.dw.com/es/asciende-a-72-el-número-de-muertos-por-avalanchas-en-cachemira-india/a-80332888?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "AVALANCHAS EN CACHEMIRA DEJAN 72 MUERTOS Y COMUNIDADES AISLADAS",
+      "normalizedTokens": [
+        "avalanchas",
+        "cachemira",
+        "dejan",
+        "muertos",
+        "comunidades",
+        "aisladas"
+      ],
+      "date": "2027-01-02T01:13:23.342Z"
+    },
+    {
+      "title": "Asciende a 72 el número de muertos por avalanchas en Cachemira india",
+      "normalizedTokens": [
+        "asciende",
+        "numero",
+        "muertos",
+        "avalanchas",
+        "cachemira",
+        "india"
+      ],
+      "date": "2027-01-02T01:13:23.339Z"
+    },
     {
       "title": "CUBA ADMITE FABRICACIÓN DE DRONES TRAS ATAQUE DE ESTADOS UNIDOS",
       "normalizedTokens": [
@@ -7560,39 +7585,6 @@
         "semana"
       ],
       "date": "2026-12-12T02:53:34.552Z"
-    },
-    {
-      "title": "ATAQUE ARMADO EN CÚCUTA DEJA UN POLICÍA MUERTO Y DOS HERIDOS",
-      "normalizedTokens": [
-        "ataque",
-        "armado",
-        "cucuta",
-        "deja",
-        "policia",
-        "muerto",
-        "dos",
-        "heridos"
-      ],
-      "date": "2026-12-12T01:56:39.898Z"
-    },
-    {
-      "title": "Ataque armado en Cúcuta dejó un policía muerto y dos uniformados heridos: les dispararon mientras tanqueaban una patrulla",
-      "normalizedTokens": [
-        "ataque",
-        "armado",
-        "cucuta",
-        "dejo",
-        "policia",
-        "muerto",
-        "dos",
-        "uniformados",
-        "heridos",
-        "dispararon",
-        "mientras",
-        "tanqueaban",
-        "patrulla"
-      ],
-      "date": "2026-12-12T01:56:39.887Z"
     }
   ]
 }
