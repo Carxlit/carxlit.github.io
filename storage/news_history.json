@@ -719,9 +719,37 @@
     "https://www.dw.com/es/asciende-a-72-el-número-de-muertos-por-avalanchas-en-cachemira-india/a-80332888?maca=spa-rss-sp-all-1122-rdf",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDY5cXI3cnZIcUdKZVd5eEhwWndFdGZPNlF5THAxRkx6aW5SaFRtVF95LTNlcE1jNTI5S1k2MkJaeDNMS1JNTkF3T1c0SE4wM3NVdVlRYldTRnZ2OUM2YzJPdmI1UHFoY0tyUWdzb0pZUDB0d2xsRy1kamFEQjZLNjM1bmMzTTYtN3liUFFnVngwa2s?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaFo1dmk0NTFmZXc1RWhxZUI0cVRNSjE5RmxVbVVySHY4NUlSdy1EZ3dobXl6aFpKMjYxcnV5QnVEM3p6MWV6M1RVZXVEa09fTEVWR29uR2dJYjNpMDJScElqaEN5UTdyOFpjQ1ByYVJfdElLUW15NEUwWGtHd21jR0lOSUdLYmFBTGpQWXg0MFBmR1RYYWExNDZVMFV2MExpUnhmcGJ1cFdhRUNRdmdNQUFMU1BEZw?oc=5",
-    "https://www.thehindu.com/news/international/iran-says-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes/article71882589.ece"
+    "https://www.thehindu.com/news/international/iran-says-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes/article71882589.ece",
+    "https://www.bbc.com/mundo/articles/c6z770l11yexo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "ACTUALIZACIÓN: OPERATIVO EN LA GUAJIRA DEJA 31 MUERTOS",
+      "normalizedTokens": [
+        "actualizacion",
+        "operativo",
+        "guajira",
+        "deja",
+        "muertos"
+      ],
+      "date": "2027-01-02T05:17:01.240Z"
+    },
+    {
+      "title": "De la Espriella redobla su ofensiva contra los grupos armados en Colombia con un operativo que deja al menos 31 muertos",
+      "normalizedTokens": [
+        "espriella",
+        "redobla",
+        "ofensiva",
+        "grupos",
+        "armados",
+        "colombia",
+        "operativo",
+        "deja",
+        "menos",
+        "muertos"
+      ],
+      "date": "2027-01-02T05:17:01.238Z"
+    },
     {
       "title": "ESTADOS UNIDOS E ISRAEL MATAN A EXNEGOCIADOR NUCLEAR IRANÍ",
       "normalizedTokens": [
@@ -7557,31 +7585,6 @@
         "mosque"
       ],
       "date": "2026-12-12T06:46:41.331Z"
-    },
-    {
-      "title": "NUEVA OFENSIVA EN GAZA TRAS ASUNCIÓN DE GADI EISENKOT",
-      "normalizedTokens": [
-        "nueva",
-        "ofensiva",
-        "gaza",
-        "asuncion",
-        "gadi",
-        "eisenkot"
-      ],
-      "date": "2026-12-12T05:31:48.702Z"
-    },
-    {
-      "title": "Ataques israelíes dejan al menos diez muertos en Gaza",
-      "normalizedTokens": [
-        "ataques",
-        "israelies",
-        "dejan",
-        "menos",
-        "diez",
-        "muertos",
-        "gaza"
-      ],
-      "date": "2026-12-12T05:31:48.700Z"
     }
   ]
 }
