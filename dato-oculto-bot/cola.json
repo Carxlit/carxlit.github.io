@@ -580,6 +580,38 @@
     "fb_video_id": "1736675401179061"
    },
    "fecha_publicada": "2027-01-01"
+  },
+  {
+   "id": "2027-01-01-1600-el-correo-es-mayor-que-la-web",
+   "fecha": "2027-01-01",
+   "hora_bogota": "16:00",
+   "estado": "published",
+   "titulo": "El correo es mayor que la web",
+   "categoria": "Tecnología e internet",
+   "guion_numero": 18,
+   "cifra_heroe": "1971 vs. 1989",
+   "duracion_s": 44.4,
+   "modelo": "banco-verificado",
+   "huella": "1cc593860e8f3682",
+   "archivos": {
+    "video": "salida/2027-01-01-1600-el-correo-es-mayor-que-la-web/video.mp4",
+    "portada": "salida/2027-01-01-1600-el-correo-es-mayor-que-la-web/portada.jpg",
+    "caption_ig_publicar": "salida/2027-01-01-1600-el-correo-es-mayor-que-la-web/caption-ig-publicar.txt",
+    "caption_fb_publicar": "salida/2027-01-01-1600-el-correo-es-mayor-que-la-web/caption-fb-publicar.txt",
+    "primer_comentario_fb_publicar": "salida/2027-01-01-1600-el-correo-es-mayor-que-la-web/primer-comentario-fb-publicar.txt",
+    "registro_derechos": "salida/2027-01-01-1600-el-correo-es-mayor-que-la-web/registro-derechos.md"
+   },
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DhrQYqXBjQA/",
+    "facebook": "https://www.facebook.com/reel/1658065279822835/"
+   },
+   "progreso_graph": {
+    "ig_container": "18120135802992777",
+    "ig_media_id": "17949188442400828",
+    "ig_comentario": "",
+    "fb_video_id": "1658065279822835"
+   },
+   "fecha_publicada": "2027-01-01"
   }
  ]
 }

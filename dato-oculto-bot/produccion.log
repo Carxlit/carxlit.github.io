@@ -131,3 +131,12 @@
 2027-01-01T15:17:20-05:00 fallback banco guion 16
 2027-01-01T15:24:38-05:00 producido 2027-01-01-0730-buffett-despus-de-los-50 modelo=banco-verificado dur=47.4s
 2027-01-01T15:25:38-05:00 publicado 2027-01-01-0730-buffett-despus-de-los-50 {"instagram": "https://www.instagram.com/reel/Dhqp37dsi4d/", "facebook": "https://www.facebook.com/reel/1736675401179061/"}
+2027-01-01T20:54:52-05:00 GLM glm-4.7-flash cifra no permitida [89.0]: descartado
+2027-01-01T20:55:08-05:00 GLM glm-4.7-flash guion rechazado: palabras=172 fuera de 85-145
+2027-01-01T20:55:28-05:00 GLM glm-4.5-flash guion rechazado: falta cierre Síguenos
+2027-01-01T20:55:43-05:00 GLM glm-4.5-flash guion rechazado: palabras=84 fuera de 85-145
+2027-01-01T20:55:43-05:00 fallback banco guion 18
+2027-01-01T20:57:57-05:00 producido 2027-01-01-1600-el-correo-es-mayor-que-la-web modelo=banco-verificado dur=44.4s
+2027-01-01T20:58:32-05:00 IG subida intento 1 falló {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; sondeando contenedor
+2027-01-01T21:00:35-05:00 IG contenedor no rescatable intento 1: {'error_http': 400, 'body': '{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'}; contenedor fresco
+2027-01-01T21:01:51-05:00 publicado 2027-01-01-1600-el-correo-es-mayor-que-la-web {"instagram": "https://www.instagram.com/reel/DhrQYqXBjQA/", "facebook": "https://www.facebook.com/reel/1658065279822835/"}

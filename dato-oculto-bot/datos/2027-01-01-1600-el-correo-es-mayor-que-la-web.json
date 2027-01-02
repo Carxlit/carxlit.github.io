@@ -1,0 +1,434 @@
+{
+ "id": "2027-01-01-1600-el-correo-es-mayor-que-la-web",
+ "titulo": "El correo es mayor que la web",
+ "tema": "el correo es mayor que la web",
+ "categoria": "Tecnología e internet",
+ "guion_numero": 18,
+ "cifra_heroe": "1971 vs. 1989",
+ "horario_bogota": "16:00",
+ "escenas": [
+  {
+   "narracion": "El correo nació antes que la web.",
+   "cortes": [
+    {
+     "broll_query": "old computer email",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "CORREO",
+       "color": "blanco"
+      }
+     ],
+     "cifra": "1971 vs. 1989"
+    },
+    {
+     "broll_query": "internet network",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "CORREO",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1989.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "El primer correo entre computadoras en red se envió en 1971.",
+   "cortes": [
+    {
+     "broll_query": "vintage computer",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "CORREO",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1989.0,
+       "color": "arena"
+      }
+     ]
+    },
+    {
+     "broll_query": "old computer email",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "CORREO",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1971.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 1989.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "La web, las páginas enlazadas, llegó en 1989.",
+   "cortes": [
+    {
+     "broll_query": "internet network",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "CORREO",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1971.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 1989.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "vintage computer",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "CORREO",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    }
+   ]
+  },
+  {
+   "narracion": "El correo es 18 años mayor que la web.",
+   "cortes": [
+    {
+     "broll_query": "old computer email",
+     "chart": "diagram",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "CORREO",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "ANTES",
+       "value": 0,
+       "color": "arena"
+      },
+      {
+       "label": "AHORA",
+       "value": 0,
+       "color": "ambar"
+      }
+     ],
+     "relacion": "↓"
+    },
+    {
+     "broll_query": "internet network",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "CORREO",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Internet y web no son lo mismo, y el abuelo es el email.",
+   "cortes": [
+    {
+     "broll_query": "vintage computer",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "CORREO",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "old computer email",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "EL",
+       "color": "ambar"
+      },
+      {
+       "texto": "CORREO",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1971.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 1989.0,
+       "color": "ambar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Detente un segundo y piensa en lo que esa cifra significa para ti, en tu vida de todos los días.",
+   "cortes": [
+    {
+     "broll_query": "internet network",
+     "chart": "bars",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1971.0,
+       "color": "arena"
+      },
+      {
+       "label": "DATO",
+       "value": 1989.0,
+       "color": "ambar"
+      }
+     ]
+    },
+    {
+     "broll_query": "vintage computer",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "No es un truco de pantalla ni una exageración: es un dato verificado que casi nadie se detiene a mirar.",
+   "cortes": [
+    {
+     "broll_query": "old computer email",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "internet network",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "La próxima vez que lo veas, ya no va a parecerte un número más entre tantos otros números sueltos.",
+   "cortes": [
+    {
+     "broll_query": "vintage computer",
+     "chart": "hero",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "old computer email",
+     "chart": "counter",
+     "titulo": [
+      {
+       "texto": "PIÉNSALO",
+       "color": "ambar"
+      },
+      {
+       "texto": "OTRA VEZ",
+       "color": "blanco"
+      }
+     ],
+     "data": [
+      {
+       "label": "DATO",
+       "value": 1989.0,
+       "color": "arena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "narracion": "Síguenos: mañana, otra cifra que no viste.",
+   "cortes": [
+    {
+     "broll_query": "internet network",
+     "chart": "question",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    },
+    {
+     "broll_query": "vintage computer",
+     "chart": "cierre",
+     "titulo": [
+      {
+       "texto": "OTRA CIFRA",
+       "color": "ambar"
+      },
+      {
+       "texto": "QUE NO VISTE",
+       "color": "blanco"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption_ig": "El correo nació antes que la web. El primer correo entre computadoras en red se envió en 1971. La web, las páginas enlazadas, llegó en 1989. El correo es 18 años mayor que la web. Internet y web no son lo mismo, y el abuelo es el email. Síguenos: mañana, otra cifra que no viste.",
+ "caption_fb": "El correo nació antes que la web. El primer correo entre computadoras en red se envió en 1971. La web, las páginas enlazadas, llegó en 1989. El correo es 18 años mayor que la web. Internet y web no son lo mismo, y el abuelo es el email. ¿Te lo imaginabas? Sí o no, te leemos. Síguenos: mañana, otra cifra que no viste.",
+ "pregunta": "¿Te lo imaginabas? Sí o no.",
+ "primer_comentario": "¿Te lo imaginabas? Sí o no. 👁️ Mañana, otra cifra que no viste.",
+ "portada_titulo": [
+  {
+   "texto": "EL",
+   "color": "blanco"
+  },
+  {
+   "texto": "CORREO",
+   "color": "ambar"
+  },
+  {
+   "texto": "ES",
+   "color": "blanco"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Marketing Museum",
+   "url": "https://marketing.museum/ray-tomlinson-and-the-first-network-email-in-1971-how-computer-mail-became-communication-infrastructure/"
+  }
+ ],
+ "hashtags": [
+  "#DatoOculto",
+  "#DatosCuriosos",
+  "#SabiasQue",
+  "#Ciencia"
+ ]
+}
