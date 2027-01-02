@@ -236,5 +236,17 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Tampa_police_horse_patrol_demo-_WMNF_News.webm",
     "query": "police patrol"
+  },
+  {
+    "key": "wikimedia:119210731",
+    "newsId": "ronc6asyn",
+    "usedAt": "2027-01-02T05:18:45.423Z",
+    "provider": "wikimedia",
+    "title": "Fars News - Launch of missiles buried deep into the ground by the IRGCASF as part of the Great Prophet XIV exercise",
+    "author": "Fars Media Corporation",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Fars_News_-_Launch_of_missiles_buried_deep_into_the_ground_by_the_IRGCASF_as_part_of_the_Great_Prophet_XIV_exercise.webm",
+    "query": "missile launch"
   }
 ]
