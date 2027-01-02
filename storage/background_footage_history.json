@@ -248,5 +248,16 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Fars_News_-_Launch_of_missiles_buried_deep_into_the_ground_by_the_IRGCASF_as_part_of_the_Great_Prophet_XIV_exercise.webm",
     "query": "missile launch"
+  },
+  {
+    "key": "wikimedia:198918756",
+    "newsId": "t87r878ia",
+    "usedAt": "2027-01-02T05:35:20.193Z",
+    "provider": "wikimedia",
+    "title": "CENTCOM Destroys 3 IRGC Oil Tankers After Iran Targets 2 U S Navy Warships (1021952)",
+    "author": "Wikimedia Commons",
+    "license": "Dominio público (gobierno de EE. UU.)",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:CENTCOM_Destroys_3_IRGC_Oil_Tankers_After_Iran_Targets_2_U_S_Navy_Warships_(1021952).webm",
+    "query": "oil tanker"
   }
 ]
