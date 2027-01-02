@@ -224,5 +224,17 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:USS_Montgomery_(LCS_8)_launches_a_RIM-116_Rolling_Airframe_Missile_(RAM).webm",
     "query": "missile launch"
+  },
+  {
+    "key": "wikimedia:70997382",
+    "newsId": "korcswoma",
+    "usedAt": "2027-01-02T05:03:45.358Z",
+    "provider": "wikimedia",
+    "title": "Tampa police horse patrol demo- WMNF News",
+    "author": "wmnfnews",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Tampa_police_horse_patrol_demo-_WMNF_News.webm",
+    "query": "police patrol"
   }
 ]
