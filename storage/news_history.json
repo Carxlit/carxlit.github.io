@@ -721,9 +721,36 @@
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaFo1dmk0NTFmZXc1RWhxZUI0cVRNSjE5RmxVbVVySHY4NUlSdy1EZ3dobXl6aFpKMjYxcnV5QnVEM3p6MWV6M1RVZXVEa09fTEVWR29uR2dJYjNpMDJScElqaEN5UTdyOFpjQ1ByYVJfdElLUW15NEUwWGtHd21jR0lOSUdLYmFBTGpQWXg0MFBmR1RYYWExNDZVMFV2MExpUnhmcGJ1cFdhRUNRdmdNQUFMU1BEZw?oc=5",
     "https://www.thehindu.com/news/international/iran-says-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes/article71882589.ece",
     "https://www.bbc.com/mundo/articles/c6z770l11yexo?at_medium=RSS&at_campaign=rss",
-    "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"
+    "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "DIEZ MUERTOS EN ATAQUES CONTRA LAS FUERZAS DE MOVILIZACIÓN POPULAR EN IRAK",
+      "normalizedTokens": [
+        "diez",
+        "muertos",
+        "ataques",
+        "fuerzas",
+        "movilizacion",
+        "popular",
+        "irak"
+      ],
+      "date": "2027-01-02T06:46:25.864Z"
+    },
+    {
+      "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
+      "normalizedTokens": [
+        "least",
+        "killed",
+        "strikes",
+        "iraq",
+        "popular",
+        "mobilisation",
+        "forces"
+      ],
+      "date": "2027-01-02T06:46:25.862Z"
+    },
     {
       "title": "ESTADOS UNIDOS E ISRAEL LANZAN ATAQUE AÉREO MASIVO CONTRA IRÁN",
       "normalizedTokens": [
@@ -7565,44 +7592,6 @@
         "patrulla"
       ],
       "date": "2026-12-12T12:13:26.993Z"
-    },
-    {
-      "title": "LA RESERVA FEDERAL SANCIONA A EXEMPLEADOS DE TRES BANCOS REGIONALES",
-      "normalizedTokens": [
-        "reserva",
-        "federal",
-        "sanciona",
-        "exempleados",
-        "tres",
-        "bancos",
-        "regionales"
-      ],
-      "date": "2026-12-12T11:22:27.218Z"
-    },
-    {
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "normalizedTokens": [
-        "federal",
-        "reserve",
-        "board",
-        "issues",
-        "enforcement",
-        "actions",
-        "with",
-        "former",
-        "employee",
-        "bancfirst",
-        "former",
-        "employee",
-        "bank",
-        "hawaii",
-        "and",
-        "former",
-        "employee",
-        "frost",
-        "bank"
-      ],
-      "date": "2026-12-12T11:22:27.217Z"
     }
   ]
 }

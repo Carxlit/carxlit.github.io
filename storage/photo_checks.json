@@ -1,14 +1,4 @@
 {
-  "5bc1925a733cd261:ri9gwqjnz": {
-    "relevant": true,
-    "reason": "Muestra un mapa con el epicentro del sismo en Perú y a la población evacuando en la calle tras el temblor.",
-    "at": "2026-11-21T05:02:22.078Z"
-  },
-  "a2c30755da4b881e:9cayphnqx": {
-    "relevant": true,
-    "reason": "Muestra a soldados salvadoreños con uniforme militar, representando directamente a los protagonistas del titular.",
-    "at": "2026-11-21T05:16:25.561Z"
-  },
   "78630fc0f639da96:0qd2lzyem": {
     "relevant": true,
     "reason": "La imagen muestra una protesta en Israel con una pancarta que contrasta la imagen de Yitzhak Rabin con la de Benjamin Netanyahu, vinculando directamente la incitación política actu",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "La imagen muestra un avión de combate militar moderno en un portaaviones, lo cual es relevante para ilustrar una ofensiva aérea masiva.",
     "at": "2027-01-02T05:33:25.140Z"
+  },
+  "f80c91fd2d20f6a3:hz0l11owl": {
+    "relevant": false,
+    "reason": "La imagen muestra destrucción y un vehículo en Gaza, mientras el titular trata sobre un ataque a las Fuerzas de Movilización Popular en Irak.",
+    "at": "2027-01-02T06:46:22.299Z"
+  },
+  "8ef1af8a75217c6f:hz0l11owl": {
+    "relevant": false,
+    "reason": "La imagen muestra a rescatistas ucranianos atendiendo un incidente en Ucrania, mientras la noticia trata sobre ataques a las Fuerzas de Movilización Popular en Irak.",
+    "at": "2027-01-02T06:46:24.285Z"
   }
 }
